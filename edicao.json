@@ -2,292 +2,372 @@
   "schema": 1,
   "status": "publicada",
   "date": "2026-12-29",
-  "updatedAt": "2026-12-29T11:38:07.536593-03:00",
-  "lead": "n-bdbac267447cdd606e786ce6",
+  "updatedAt": "2026-12-29T14:06:57.790425-03:00",
+  "lead": "n-8577d674e89188877fc44fa5",
   "cover": [
-    "n-4f5955220082e42677dfb0e6",
-    "n-846cd5fe7ee284960b494a0e",
-    "n-1e84ba653121e448848e89e5",
-    "n-2921a6dc3a201d2baaeb72cc",
-    "n-bdbac267447cdd606e786ce6",
-    "n-06b45cf2fc42eda3f20e5b7b",
-    "n-addebc14608e3a651f1c39d3",
-    "n-51dd827122f65b2f2aed2bee",
-    "n-e1db6ded7a5cd6bd93cbeff9"
+    "n-7cfd77d7830a994af09fcd55",
+    "n-6d2a65e0506f7f80056ee6e3",
+    "n-17775078bb45387b6fac9182",
+    "n-d542d0c81b0cbd20f8c37ea3",
+    "n-8577d674e89188877fc44fa5",
+    "n-a0539ce947a9b5a7478e47df",
+    "n-99ca8b48cb9e836b5563c599",
+    "n-766cd8e6106bf42d78b8d985",
+    "n-2b2f71441efc02f7fb706e84"
   ],
   "daily": {
     "Brasil": [
-      "n-4f5955220082e42677dfb0e6",
-      "n-846cd5fe7ee284960b494a0e",
-      "n-1e84ba653121e448848e89e5",
-      "n-2921a6dc3a201d2baaeb72cc",
-      "n-04ac2a845915d94b3c3a973d"
+      "n-8577d674e89188877fc44fa5",
+      "n-7cfd77d7830a994af09fcd55",
+      "n-6d2a65e0506f7f80056ee6e3",
+      "n-17775078bb45387b6fac9182",
+      "n-d542d0c81b0cbd20f8c37ea3"
     ],
     "Mundo": [
-      "n-bdbac267447cdd606e786ce6",
-      "n-06b45cf2fc42eda3f20e5b7b",
-      "n-addebc14608e3a651f1c39d3",
-      "n-51dd827122f65b2f2aed2bee",
-      "n-e1db6ded7a5cd6bd93cbeff9"
+      "n-a0539ce947a9b5a7478e47df",
+      "n-99ca8b48cb9e836b5563c599",
+      "n-766cd8e6106bf42d78b8d985",
+      "n-2b2f71441efc02f7fb706e84",
+      "n-6af5c2a922b4bfa41d1e212c"
     ]
   },
   "news": [
     {
-      "id": "n-4f5955220082e42677dfb0e6",
-      "cat": "Brasil",
-      "type": "Trabalho e empresas",
-      "title": "Desemprego no Brasil cai a 5,0% em novembro, menor nível da série",
-      "source": "www.infomoney.com.br",
-      "date": "29/12",
-      "url": "https://www.infomoney.com.br/economia/desemprego-no-brasil-cai-a-50-em-novembro-menor-nivel-da-serie/",
-      "youtube": [
-        "DESEMPREGO NO BRASIL CAI A 5,0% EM NOVEMBRO, MENOR NÍVEL DA SÉRIE"
-      ],
-      "thumbnail": []
-    },
-    {
-      "id": "n-846cd5fe7ee284960b494a0e",
-      "cat": "Brasil",
-      "type": "Política e instituições",
-      "title": "Taxas do Tesouro Direto sobem após governo prever dívida pública maior",
-      "source": "www.infomoney.com.br",
-      "date": "29/12",
-      "url": "https://www.infomoney.com.br/onde-investir/tesouro-direto-abertura-fechamento-29122026/",
-      "youtube": [
-        "TAXAS DO TESOURO DIRETO SOBEM APÓS GOVERNO PREVER DÍVIDA PÚBLICA MAIOR"
-      ],
-      "thumbnail": []
-    },
-    {
-      "id": "n-1e84ba653121e448848e89e5",
+      "id": "n-8577d674e89188877fc44fa5",
       "cat": "Brasil",
       "type": "Crises e geopolítica",
-      "title": "Tensão entre EUA e Cuba pressiona mercados e impulsiona dólar no Brasil",
-      "source": "www.correiobraziliense.com.br",
+      "title": "Ataque dos EUA a Cuba coloca à prova nova aliança entre Brasil, México e Canadá",
+      "source": "www.infomoney.com.br",
       "date": "29/12",
-      "url": "https://www.correiobraziliense.com.br/economia/2026/12/7560604-tensao-entre-eua-e-cuba-pressiona-mercados-e-impulsiona-dolar-no-brasil.html",
+      "url": "https://www.infomoney.com.br/mundo/ataque-dos-eua-a-cuba-coloca-a-prova-nova-alianca-entre-brasil-mexico-e-canada/",
       "youtube": [
-        "TENSÃO ENTRE EUA E CUBA PRESSIONA MERCADOS E IMPULSIONA DÓLAR NO BRASIL"
+        "ATAQUE DOS EUA A CUBA COLOCA À PROVA NOVA ALIANÇA ENTRE BRASIL, MÉXICO E CANADÁ"
       ],
       "thumbnail": []
     },
     {
-      "id": "n-2921a6dc3a201d2baaeb72cc",
+      "id": "n-7cfd77d7830a994af09fcd55",
       "cat": "Brasil",
-      "type": "Emergências e tragédias",
-      "title": "Situação de emergência em Pernambuco: 90 cidades sofrem com seca",
+      "type": "Política e instituições",
+      "title": "Lula recebe comandante do Exército e deve oficializar ida para o GSI",
       "source": "g1.globo.com",
       "date": "29/12",
-      "url": "https://g1.globo.com/pe/caruaru-regiao/noticia/2026/12/29/governo-decreta-situacao-de-emergencia-por-estiagem-em-90-municipios-de-pernambuco.ghtml",
+      "url": "https://g1.globo.com/politica/blog/valdo-cruz/post/2026/12/29/lula-recebe-comandante-do-exercito-e-deve-oficializar-ida-para-o-gsi.ghtml",
       "youtube": [
-        "SITUAÇÃO DE EMERGÊNCIA EM PERNAMBUCO: 90 CIDADES SOFREM COM SECA"
+        "LULA RECEBE COMANDANTE DO EXÉRCITO E DEVE OFICIALIZAR IDA PARA O GSI"
       ],
       "thumbnail": []
     },
     {
-      "id": "n-04ac2a845915d94b3c3a973d",
+      "id": "n-6d2a65e0506f7f80056ee6e3",
       "cat": "Brasil",
-      "type": "Notícias",
-      "title": "Gasolina e diesel: por que abastecer pode ficar mais caro em 2027",
-      "source": "www.uol.com.br",
-      "date": "29/12",
-      "url": "https://www.uol.com.br/carros/colunas/paula-gama/2026/12/29/gasolina-e-diesel-por-que-abastecer-pode-ficar-mais-caro-em-2027.htm",
-      "youtube": [
-        "GASOLINA E DIESEL: POR QUE ABASTECER PODE FICAR MAIS CARO EM 2027"
-      ],
-      "thumbnail": []
-    },
-    {
-      "id": "n-bc2f07677d22f6a6332c6542",
-      "cat": "Brasil",
-      "type": "Notícias",
-      "title": "Inspeção veicular: Brasil ainda espera por aplicação da lei",
-      "source": "www.terra.com.br",
-      "date": "29/12",
-      "url": "https://www.terra.com.br/mobilidade/inspecao-veicular-brasil-ainda-espera-por-aplicacao-da-lei,e8471590b6a59f9c8af7202352e9eaa0wvq352ga.html",
-      "youtube": [
-        "INSPEÇÃO VEICULAR: BRASIL AINDA ESPERA POR APLICAÇÃO DA LEI"
-      ],
-      "thumbnail": []
-    },
-    {
-      "id": "n-bdbac267447cdd606e786ce6",
-      "cat": "Mundo",
       "type": "Política e instituições",
-      "title": "Lula condena o ataque dos EUA contra Cuba por ameaçar a América Latina como uma zona de paz",
-      "source": "efe.com",
+      "title": "Governo planeja retirar gradualmente subsÃ­dio Ã gasolina a partir de janeiro",
+      "source": "www1.folha.uol.com.br",
       "date": "29/12",
-      "url": "https://efe.com/mundo/2026-12-29/lula-condena-ataque-eeuu-cuba-amenaza/",
+      "url": "https://www1.folha.uol.com.br/mercado/2026/12/governo-planeja-retirar-gradualmente-subsidio-a-gasolina-a-partir-de-janeiro.shtml",
       "youtube": [
-        "LULA CONDENA O ATAQUE DOS EUA CONTRA CUBA POR AMEAÇAR A AMÉRICA LATINA COMO UMA ZONA DE PAZ"
+        "GOVERNO PLANEJA RETIRAR GRADUALMENTE SUBSÃ­DIO Ã GASOLINA A PARTIR DE JANEIRO"
       ],
       "thumbnail": []
     },
     {
-      "id": "n-06b45cf2fc42eda3f20e5b7b",
-      "cat": "Mundo",
+      "id": "n-17775078bb45387b6fac9182",
+      "cat": "Brasil",
+      "type": "Trabalho e empresas",
+      "title": "Desemprego cai ao menor nível da série, mas deve voltar a subir em 2027",
+      "source": "www.infomoney.com.br",
+      "date": "29/12",
+      "url": "https://www.infomoney.com.br/economia/desemprego-cai-para-5-pnad-continua-novembro-2026-projecoes-2027/",
+      "youtube": [
+        "DESEMPREGO CAI AO MENOR NÍVEL DA SÉRIE, MAS DEVE VOLTAR A SUBIR EM 2027"
+      ],
+      "thumbnail": []
+    },
+    {
+      "id": "n-d542d0c81b0cbd20f8c37ea3",
+      "cat": "Brasil",
+      "type": "Política e instituições",
+      "title": "Padre de Goiás é autorizado a visitar Bolsonaro após veto de Malafaia",
+      "source": "g1.globo.com",
+      "date": "29/12",
+      "url": "https://g1.globo.com/go/goias/noticia/2026/12/29/veja-quem-e-o-padre-de-goias-autorizado-a-visitar-bolsonaro-em-decisao-que-vetou-ida-de-malafaia.ghtml",
+      "youtube": [
+        "PADRE DE GOIÁS É AUTORIZADO A VISITAR BOLSONARO APÓS VETO DE MALAFAIA"
+      ],
+      "thumbnail": []
+    },
+    {
+      "id": "n-78ec0c3759e8f91372641e2a",
+      "cat": "Brasil",
       "type": "Notícias",
-      "title": "Polônia confirmou que o drone que caiu em seu território é russo e enviará as provas ao Kremlin 'para que não restem dúvidas'",
-      "source": "www.clarin.com",
+      "title": "MP muda divisão das loterias e pode reduzir prêmio da Mega da Virada",
+      "source": "noticias.uol.com.br",
       "date": "29/12",
-      "url": "https://www.clarin.com/mundo/polonia-confirmo-dron-cayo-territorio-ruso-enviara-pruebas-kremlin-queden-dudas_0_dvfSKmISJE.html",
+      "url": "https://noticias.uol.com.br/cotidiano/ultimas-noticias/2026/12/29/mp-premio-mega-sena-premio.ghtm",
       "youtube": [
-        "DRONE RUSSO NA POLÔNIA"
+        "MP MUDA DIVISÃO DAS LOTERIAS E PODE REDUZIR PRÊMIO DA MEGA DA VIRADA"
       ],
       "thumbnail": []
     },
     {
-      "id": "n-addebc14608e3a651f1c39d3",
+      "id": "n-7e8404e995c9c76f59802805",
+      "cat": "Brasil",
+      "type": "Notícias",
+      "title": "A difícil tarefa de controlar a infidelidade parlamentar",
+      "source": "www1.folha.uol.com.br",
+      "date": "29/12",
+      "url": "https://www1.folha.uol.com.br/colunas/dora-kramer/2026/12/a-dificil-tarefa-de-controlar-a-infidelidade-parlamentar.shtml",
+      "youtube": [
+        "A DIFÍCIL TAREFA DE CONTROLAR A INFIDELIDADE PARLAMENTAR"
+      ],
+      "thumbnail": []
+    },
+    {
+      "id": "n-e904db3efb38673aae8b4112",
+      "cat": "Brasil",
+      "type": "Trabalho e empresas",
+      "title": "Ações do Magazine Luiza despencam mais de 10% após empresa negar negociações com gigante chinesa",
+      "source": "g1.globo.com",
+      "date": "29/12",
+      "url": "https://g1.globo.com/economia/noticia/2026/12/29/acoes-do-magazine-luiza-despencam-mais-de-10percent-apos-empresa-negar-negociacoes-com-gigante-chinesa.ghtml",
+      "youtube": [
+        "AÇÕES DO MAGAZINE LUIZA DESPENCAM MAIS DE 10% APÓS EMPRESA NEGAR NEGOCIAÇÕES COM GIGANTE CHINESA"
+      ],
+      "thumbnail": []
+    },
+    {
+      "id": "n-bae44be06f39db331675ed8d",
+      "cat": "Brasil",
+      "type": "Notícias",
+      "title": "Vigilância Sanitária interdita casa de repouso que pegou fogo na Zona Leste de SP e matou duas idosas",
+      "source": "g1.globo.com",
+      "date": "29/12",
+      "url": "https://g1.globo.com/sp/sao-paulo/noticia/2026/12/29/vigilancia-sanitaria-interdita-casa-de-repouso-que-pegou-fogo-na-zona-leste-de-sp-e-matou-duas-idosas.ghtml",
+      "youtube": [
+        "INTERDIÇÃO APÓS INCÊNDIO EM SP"
+      ],
+      "thumbnail": []
+    },
+    {
+      "id": "n-ec483ed3bd69902eb58f0f89",
+      "cat": "Brasil",
+      "type": "Notícias",
+      "title": "Setor de IA enfrenta investidores em busca de novas oportunidades em 2027",
+      "source": "www.infomoney.com.br",
+      "date": "29/12",
+      "url": "https://www.infomoney.com.br/mercados/setor-de-ia-enfrenta-investidores-em-busca-de-novas-oportunidades-em-2027/",
+      "youtube": [
+        "SETOR DE IA ENFRENTA INVESTIDORES EM BUSCA DE NOVAS OPORTUNIDADES EM 2027"
+      ],
+      "thumbnail": []
+    },
+    {
+      "id": "n-9dc32e14d183ffa7e8f7d6a0",
+      "cat": "Brasil",
+      "type": "Notícias",
+      "title": "Rali ou montanha-russa? O que pode impulsionar ou derrubar as bolsas em 2027",
+      "source": "www.infomoney.com.br",
+      "date": "29/12",
+      "url": "https://www.infomoney.com.br/business/global/rali-ou-montanha-russa-o-que-pode-impulsionar-ou-derrubar-as-bolsas-em-2027/",
+      "youtube": [
+        "RALI OU MONTANHA-RUSSA? O QUE PODE IMPULSIONAR OU DERRUBAR AS BOLSAS EM 2027"
+      ],
+      "thumbnail": []
+    },
+    {
+      "id": "n-a0539ce947a9b5a7478e47df",
       "cat": "Mundo",
       "type": "Crises e geopolítica",
-      "title": "Ucrânia e Rússia anunciam uma troca de 700 prisioneiros esta semana",
-      "source": "www.ansa.it",
-      "date": "29/12",
-      "url": "https://www.ansa.it/sito/notizie/mondo/2026/12/29/ucraina-e-russia-annunciano-uno-scambio-di-700-prigionieri-questa-settimana_fb4a7756-2f86-4c2e-bdc3-87de1b9b99d5.html",
-      "youtube": [
-        "UCRÂNIA E RÚSSIA ANUNCIAM UMA TROCA DE 700 PRISIONEIROS ESTA SEMANA"
-      ],
-      "thumbnail": []
-    },
-    {
-      "id": "n-51dd827122f65b2f2aed2bee",
-      "cat": "Mundo",
-      "type": "Notícias",
-      "title": "Via livre definitiva do Senado à manobra com 107 votos a favor, é lei",
-      "source": "www.ansa.it",
-      "date": "29/12",
-      "url": "https://www.ansa.it/sito/notizie/topnews/2026/12/29/via-libera-definitivo-del-senato-alla-manovra-con-107-si-e-legge_5e8ce1b1-1164-4623-850f-76079a657959.html",
-      "youtube": [
-        "VIA LIVRE DEFINITIVA DO SENADO À MANOBRA COM 107 VOTOS A FAVOR, É LEI"
-      ],
-      "thumbnail": []
-    },
-    {
-      "id": "n-e1db6ded7a5cd6bd93cbeff9",
-      "cat": "Mundo",
-      "type": "Notícias",
-      "title": "Raúl Castro pediu à sua família que o matem se os Estados Unidos tentarem capturá-lo, segundo revelou um meio britânico",
-      "source": "www.clarin.com",
-      "date": "29/12",
-      "url": "https://www.clarin.com/mundo/raul-castro-pidio-familia-maten-estados-unidos-intenta-capturarlo-revelo-medio-britanico_0_kGkkV6JODC.html",
-      "youtube": [
-        "RAÚL CASTRO E AMEAÇA DOS EUA"
-      ],
-      "thumbnail": []
-    },
-    {
-      "id": "n-11713e21c2b27ef54f5e6029",
-      "cat": "Mundo",
-      "type": "Crises e geopolítica",
-      "title": "Irã diz que outros três petroleiros colidiram com minas e incendiaram-se em Ormuz",
-      "source": "efe.com",
-      "date": "29/12",
-      "url": "https://efe.com/mundo/2026-12-29/iran-petroleros-ormuz-choques/",
-      "youtube": [
-        "IRÃ DIZ QUE OUTROS TRÊS PETROLEIROS COLIDIRAM COM MINAS E INCENDIARAM-SE EM ORMUZ"
-      ],
-      "thumbnail": []
-    },
-    {
-      "id": "n-a5df7bc603e9dc9ca1125870",
-      "cat": "Mundo",
-      "type": "Notícias",
-      "title": "Coreia do Norte roubou ativos virtuais no valor de US$6,9 bilhões em 2026, afirma Seul",
-      "source": "www.terra.com.br",
-      "date": "29/12",
-      "url": "https://www.terra.com.br/noticias/mundo/coreia-do-norte-roubou-ativos-virtuais-no-valor-de-us69-bilhoes-em-2026-afirma-seul,58fc1bf74bf83902f59a68ad74b8fe9bq004hq8r.html",
-      "youtube": [
-        "COREIA DO NORTE ROUBOU ATIVOS VIRTUAIS NO VALOR DE US$6,9 BILHÕES EM 2026, AFIRMA SEUL"
-      ],
-      "thumbnail": []
-    },
-    {
-      "id": "n-5326d90bd47a1e17f1bd34d4",
-      "cat": "Mundo",
-      "type": "Emergências e tragédias",
-      "title": "Tendas em Gaza inundam enquanto autoridades alertam que tempestade representa 'perigo extremo'",
+      "title": "O que motiva Marco Rubio, mentor do ataque dos EUA a Cuba?",
       "source": "www.aljazeera.com",
       "date": "29/12",
-      "url": "https://www.aljazeera.com/news/2026/12/29/gaza-tents-flooded-as-officials-warn-storm-poses-extreme-danger?traffic_source=rss",
+      "url": "https://www.aljazeera.com/news/2026/12/29/whats-driving-marco-rubio-mastermind-behind-us-strike-on-cuba?traffic_source=rss",
       "youtube": [
-        "TENDAS EM GAZA INUNDAM ENQUANTO AUTORIDADES ALERTAM QUE TEMPESTADE REPRESENTA 'PERIGO EXTREMO'"
+        "O QUE MOTIVA MARCO RUBIO, MENTOR DO ATAQUE DOS EUA A CUBA?"
       ],
       "thumbnail": []
     },
     {
-      "id": "n-3e3352fae01dadfef3889b03",
+      "id": "n-99ca8b48cb9e836b5563c599",
       "cat": "Mundo",
       "type": "Notícias",
-      "title": "Tragédia na Nigéria: há 41 mortos e mais de 70 feridos pelo capotamento de um caminhão lotado de passageiros, gado e mercadorias",
-      "source": "www.clarin.com",
+      "title": "Putin fala com Diaz-Canel, 'dos EUA violação do direito internacional'",
+      "source": "www.ansa.it",
       "date": "29/12",
-      "url": "https://www.clarin.com/mundo/tragedia-nigeria-41-muertos-70-heridos-vuelco-camion-abarrotado-pasajeros-ganado-mercaderia_0_pmnxZPToqg.html",
+      "url": "https://www.ansa.it/sito/notizie/topnews/2026/12/29/putin-parla-con-diaz-canel-dagli-usa-violazione-del-diritto_8d789315-3a5e-4239-a547-8962e088f743.html",
       "youtube": [
-        "TRAGÉDIA COM CAMINHÃO NA NIGÉRIA"
+        "PUTIN FALA COM DIAZ-CANEL, 'DOS EUA VIOLAÇÃO DO DIREITO INTERNACIONAL'"
       ],
       "thumbnail": []
     },
     {
-      "id": "n-e48b034f737974d072544f27",
+      "id": "n-766cd8e6106bf42d78b8d985",
+      "cat": "Mundo",
+      "type": "Crises e geopolítica",
+      "title": "Que laços Cuba tem com a Rússia e a China, e eles poderiam agir?",
+      "source": "www.aljazeera.com",
+      "date": "29/12",
+      "url": "https://www.aljazeera.com/news/2026/12/29/what-ties-does-cuba-have-to-russia-and-china-and-could-they-act?traffic_source=rss",
+      "youtube": [
+        "QUE LAÇOS CUBA TEM COM A RÚSSIA E A CHINA, E ELES PODERIAM AGIR?"
+      ],
+      "thumbnail": []
+    },
+    {
+      "id": "n-2b2f71441efc02f7fb706e84",
+      "cat": "Mundo",
+      "type": "Protestos e conflitos sociais",
+      "title": "Residentes cubanos, 'forçados a participar do protesto anti-EUA'",
+      "source": "www.ansa.it",
+      "date": "29/12",
+      "url": "https://www.ansa.it/sito/notizie/mondo/americalatina/2026/12/29/residenti-cubani-costretti-a-partecipare-alla-protesta-anti-usa_f3043a6e-846e-44cc-8b18-9f95c52e7ba4.html",
+      "youtube": [
+        "RESIDENTES CUBANOS, 'FORÇADOS A PARTICIPAR DO PROTESTO ANTI-EUA'"
+      ],
+      "thumbnail": []
+    },
+    {
+      "id": "n-6af5c2a922b4bfa41d1e212c",
+      "cat": "Mundo",
+      "type": "Crises e geopolítica",
+      "title": "Ataques russos matam três em Zaporizhzhia, na Ucrânia, antes de troca de prisioneiros",
+      "source": "www.aljazeera.com",
+      "date": "29/12",
+      "url": "https://www.aljazeera.com/news/2026/12/29/russian-attacks-kill-three-in-ukraines-zaporizhzhia-before-prisoner-swap?traffic_source=rss",
+      "youtube": [
+        "ATAQUES RUSSOS MATAM TRÊS EM ZAPORIZHZHIA, NA UCRÂNIA, ANTES DE TROCA DE PRISIONEIROS"
+      ],
+      "thumbnail": []
+    },
+    {
+      "id": "n-28b8362b9e64e73e541423b3",
+      "cat": "Mundo",
+      "type": "Política e instituições",
+      "title": "Espanha mais perto da investidura: Felipe VI encerra rodada de consultas e encarrega Alberto Núñez Feijóo de formar governo",
+      "source": "www.clarin.com",
+      "date": "29/12",
+      "url": "https://www.clarin.com/mundo/espana-cerca-investidura-felipe-vi-cierra-ronda-consultas-encarga-alberto-nunez-feijoo-formar-gobierno_0_e22gmp9ne3.html",
+      "youtube": [
+        "FEIJÓO DEVE FORMAR GOVERNO NA ESPANHA"
+      ],
+      "thumbnail": []
+    },
+    {
+      "id": "n-a6dbc462c3a85c40286bfbb9",
+      "cat": "Mundo",
+      "type": "Notícias",
+      "title": "Mortes por agitação em Bangladesh sobre Hasina sobem para 17, ex-capitão de críquete entre os presos",
+      "source": "www.channelnewsasia.com",
+      "date": "29/12",
+      "url": "https://www.channelnewsasia.com/asia/bangladesh-unrest-17-deaths-sheikh-hasina-arrests-6741456",
+      "youtube": [
+        "MORTES POR AGITAÇÃO EM BANGLADESH SOBRE HASINA SOBEM PARA 17, EX-CAPITÃO DE CRÍQUETE ENTRE OS PRESOS"
+      ],
+      "thumbnail": []
+    },
+    {
+      "id": "n-1c625badba49530fda119729",
       "cat": "Mundo",
       "type": "Economia e impostos",
-      "title": "Economia global enfrenta choques de energia, alimentos e dívidas em 2027",
+      "title": "Economia global enfrenta choques de energia, alimentos e dívida em 2027",
       "source": "www.dw.com",
       "date": "29/12",
-      "url": "https://www.dw.com/en/5-global-economic-risks-in-2027/a-80260692?maca=en-rss-en-top-1022-xml-atom",
+      "url": "https://www.dw.com/en/5-global-economic-risks-in-2027/a-80260692?maca=en-rss-en-top-1022-rdf",
       "youtube": [
-        "ECONOMIA GLOBAL ENFRENTA CHOQUES DE ENERGIA, ALIMENTOS E DÍVIDAS EM 2027"
+        "ECONOMIA GLOBAL ENFRENTA CHOQUES DE ENERGIA, ALIMENTOS E DÍVIDA EM 2027"
+      ],
+      "thumbnail": []
+    },
+    {
+      "id": "n-5cbfd52fd3a82231264b1e85",
+      "cat": "Mundo",
+      "type": "Emergências e tragédias",
+      "title": "12 países, incluindo Canadá, Polônia e Reino Unido, pedem que famílias guardem dinheiro em espécie temendo ataque cibernético de IA",
+      "source": "economictimes.indiatimes.com",
+      "date": "29/12",
+      "url": "https://economictimes.indiatimes.com/world/us/12-countries-including-canada-poland-and-the-uk-urge-households-to-keep-emergency-cash-amid-ai-cyberattack-fears-which-essential-services-are-most-vulnerable-and-what-should-you-protect/articleshow/137143024.cms",
+      "youtube": [
+        "AVISO SOBRE ATAQUE CIBERNÉTICO DE IA"
+      ],
+      "thumbnail": []
+    },
+    {
+      "id": "n-e6950a4b609eddccdc200f77",
+      "cat": "Mundo",
+      "type": "Crises e geopolítica",
+      "title": "Irã vê 'mal-entendidos' com Bagdá sobre controle de milícias",
+      "source": "www.aljazeera.com",
+      "date": "29/12",
+      "url": "https://www.aljazeera.com/news/2026/12/29/iran-sees-misunderstandings-with-baghdad-on-militia-control?traffic_source=rss",
+      "youtube": [
+        "IRÃ VÊ 'MAL-ENTENDIDOS' COM BAGDÁ SOBRE CONTROLE DE MILÍCIAS"
       ],
       "thumbnail": []
     }
   ],
   "photos": {
-    "n-4f5955220082e42677dfb0e6": {
+    "n-8577d674e89188877fc44fa5": {
       "unavailable": true
     },
-    "n-846cd5fe7ee284960b494a0e": {
+    "n-7cfd77d7830a994af09fcd55": {
       "unavailable": true
     },
-    "n-1e84ba653121e448848e89e5": {
+    "n-6d2a65e0506f7f80056ee6e3": {
       "unavailable": true
     },
-    "n-2921a6dc3a201d2baaeb72cc": {
+    "n-17775078bb45387b6fac9182": {
       "unavailable": true
     },
-    "n-04ac2a845915d94b3c3a973d": {
+    "n-d542d0c81b0cbd20f8c37ea3": {
       "unavailable": true
     },
-    "n-bc2f07677d22f6a6332c6542": {
+    "n-78ec0c3759e8f91372641e2a": {
       "unavailable": true
     },
-    "n-bdbac267447cdd606e786ce6": {
+    "n-7e8404e995c9c76f59802805": {
       "unavailable": true
     },
-    "n-06b45cf2fc42eda3f20e5b7b": {
+    "n-e904db3efb38673aae8b4112": {
       "unavailable": true
     },
-    "n-addebc14608e3a651f1c39d3": {
+    "n-bae44be06f39db331675ed8d": {
       "unavailable": true
     },
-    "n-51dd827122f65b2f2aed2bee": {
+    "n-ec483ed3bd69902eb58f0f89": {
       "unavailable": true
     },
-    "n-e1db6ded7a5cd6bd93cbeff9": {
+    "n-9dc32e14d183ffa7e8f7d6a0": {
       "unavailable": true
     },
-    "n-11713e21c2b27ef54f5e6029": {
+    "n-a0539ce947a9b5a7478e47df": {
       "unavailable": true
     },
-    "n-a5df7bc603e9dc9ca1125870": {
+    "n-99ca8b48cb9e836b5563c599": {
       "unavailable": true
     },
-    "n-5326d90bd47a1e17f1bd34d4": {
+    "n-766cd8e6106bf42d78b8d985": {
       "unavailable": true
     },
-    "n-3e3352fae01dadfef3889b03": {
+    "n-2b2f71441efc02f7fb706e84": {
       "unavailable": true
     },
-    "n-e48b034f737974d072544f27": {
+    "n-6af5c2a922b4bfa41d1e212c": {
+      "unavailable": true
+    },
+    "n-28b8362b9e64e73e541423b3": {
+      "unavailable": true
+    },
+    "n-a6dbc462c3a85c40286bfbb9": {
+      "unavailable": true
+    },
+    "n-1c625badba49530fda119729": {
+      "unavailable": true
+    },
+    "n-5cbfd52fd3a82231264b1e85": {
+      "unavailable": true
+    },
+    "n-e6950a4b609eddccdc200f77": {
       "unavailable": true
     }
   },
