@@ -2,372 +2,417 @@
   "schema": 1,
   "status": "publicada",
   "date": "2026-12-29",
-  "updatedAt": "2026-12-29T14:06:57.790425-03:00",
-  "lead": "n-8577d674e89188877fc44fa5",
+  "updatedAt": "2026-12-29T17:14:27.704054-03:00",
+  "lead": "n-01d5abd6fd38b2ec612fa097",
   "cover": [
-    "n-7cfd77d7830a994af09fcd55",
-    "n-6d2a65e0506f7f80056ee6e3",
-    "n-17775078bb45387b6fac9182",
-    "n-d542d0c81b0cbd20f8c37ea3",
-    "n-8577d674e89188877fc44fa5",
+    "n-685e66b7e0b9578045c589ad",
+    "n-2caaf71171f3593ca3e4e7c3",
+    "n-a73c2b286e71221b200ba148",
+    "n-a6ba50f02324198912bbb71b",
+    "n-01d5abd6fd38b2ec612fa097",
+    "n-c8208521071abc76ecd10ea1",
     "n-a0539ce947a9b5a7478e47df",
-    "n-99ca8b48cb9e836b5563c599",
-    "n-766cd8e6106bf42d78b8d985",
-    "n-2b2f71441efc02f7fb706e84"
+    "n-31b3182d507de8c9950920d6",
+    "n-9868fc1e69a3f2379f319cb8"
   ],
   "daily": {
     "Brasil": [
-      "n-8577d674e89188877fc44fa5",
-      "n-7cfd77d7830a994af09fcd55",
-      "n-6d2a65e0506f7f80056ee6e3",
-      "n-17775078bb45387b6fac9182",
-      "n-d542d0c81b0cbd20f8c37ea3"
+      "n-01d5abd6fd38b2ec612fa097",
+      "n-685e66b7e0b9578045c589ad",
+      "n-2caaf71171f3593ca3e4e7c3",
+      "n-a73c2b286e71221b200ba148",
+      "n-a6ba50f02324198912bbb71b"
     ],
     "Mundo": [
+      "n-c8208521071abc76ecd10ea1",
       "n-a0539ce947a9b5a7478e47df",
-      "n-99ca8b48cb9e836b5563c599",
-      "n-766cd8e6106bf42d78b8d985",
-      "n-2b2f71441efc02f7fb706e84",
-      "n-6af5c2a922b4bfa41d1e212c"
+      "n-31b3182d507de8c9950920d6",
+      "n-9868fc1e69a3f2379f319cb8",
+      "n-6191e7fa42d3c5d112a455e2"
     ]
   },
+  "videoTitles": [
+    "OAB APOIA MUDANÇA NO STF / SENADOR PROMETE AÇÃO CONTRA AUXÍLIOS E A CRISE EM CUBA"
+  ],
   "news": [
     {
-      "id": "n-8577d674e89188877fc44fa5",
-      "cat": "Brasil",
-      "type": "Crises e geopolítica",
-      "title": "Ataque dos EUA a Cuba coloca à prova nova aliança entre Brasil, México e Canadá",
-      "source": "www.infomoney.com.br",
-      "date": "29/12",
-      "url": "https://www.infomoney.com.br/mundo/ataque-dos-eua-a-cuba-coloca-a-prova-nova-alianca-entre-brasil-mexico-e-canada/",
-      "youtube": [
-        "ATAQUE DOS EUA A CUBA COLOCA À PROVA NOVA ALIANÇA ENTRE BRASIL, MÉXICO E CANADÁ"
-      ],
-      "thumbnail": []
-    },
-    {
-      "id": "n-7cfd77d7830a994af09fcd55",
+      "id": "n-01d5abd6fd38b2ec612fa097",
       "cat": "Brasil",
       "type": "Política e instituições",
-      "title": "Lula recebe comandante do Exército e deve oficializar ida para o GSI",
-      "source": "g1.globo.com",
+      "title": "OAB manifesta apoio à proposta de Fachin contra ‘guerra de liminares’ no Supremo",
+      "source": "www.estadao.com.br",
       "date": "29/12",
-      "url": "https://g1.globo.com/politica/blog/valdo-cruz/post/2026/12/29/lula-recebe-comandante-do-exercito-e-deve-oficializar-ida-para-o-gsi.ghtml",
+      "url": "https://www.estadao.com.br/politica/oab-manifesta-apoio-a-proposta-de-fachin-contra-guerra-de-liminares-no-supremo/",
       "youtube": [
-        "LULA RECEBE COMANDANTE DO EXÉRCITO E DEVE OFICIALIZAR IDA PARA O GSI"
+        "OAB ENDOSSA PROPOSTA DE MINISTRO DO STF PARA CONTER GUERRA DE LIMINARES JUDICIAIS NO BRASIL"
       ],
-      "thumbnail": []
+      "thumbnail": [
+        "OAB ENDOSSA PROPOSTA DE MINISTRO DO STF PARA CONTER GUERRA DE LIMINARES JUDICIAIS NO BRASIL"
+      ]
     },
     {
-      "id": "n-6d2a65e0506f7f80056ee6e3",
+      "id": "n-685e66b7e0b9578045c589ad",
       "cat": "Brasil",
-      "type": "Política e instituições",
-      "title": "Governo planeja retirar gradualmente subsÃ­dio Ã gasolina a partir de janeiro",
-      "source": "www1.folha.uol.com.br",
+      "type": "Escândalos e justiça",
+      "title": "Gilmar dá 15 dias para Tribunal de Contas do DF explique pagamento de penduricalhos",
+      "source": "www.estadao.com.br",
       "date": "29/12",
-      "url": "https://www1.folha.uol.com.br/mercado/2026/12/governo-planeja-retirar-gradualmente-subsidio-a-gasolina-a-partir-de-janeiro.shtml",
+      "url": "https://www.estadao.com.br/politica/gilmar-da-15-dias-para-tribunal-de-contas-do-df-explique-pagamento-de-penduricalhos-nprp/",
       "youtube": [
-        "GOVERNO PLANEJA RETIRAR GRADUALMENTE SUBSÃ­DIO Ã GASOLINA A PARTIR DE JANEIRO"
+        "MINISTRO DO STF EXIGE EXPLICAÇÕES DO TRIBUNAL DE CONTAS DO DF SOBRE PAGAMENTOS DE PENDURICALHOS"
       ],
-      "thumbnail": []
+      "thumbnail": [
+        "MINISTRO DO STF EXIGE EXPLICAÇÕES DO TRIBUNAL DE CONTAS DO DF SOBRE PAGAMENTOS DE PENDURICALHOS"
+      ]
     },
     {
-      "id": "n-17775078bb45387b6fac9182",
+      "id": "n-2caaf71171f3593ca3e4e7c3",
       "cat": "Brasil",
-      "type": "Trabalho e empresas",
-      "title": "Desemprego cai ao menor nível da série, mas deve voltar a subir em 2027",
-      "source": "www.infomoney.com.br",
-      "date": "29/12",
-      "url": "https://www.infomoney.com.br/economia/desemprego-cai-para-5-pnad-continua-novembro-2026-projecoes-2027/",
-      "youtube": [
-        "DESEMPREGO CAI AO MENOR NÍVEL DA SÉRIE, MAS DEVE VOLTAR A SUBIR EM 2027"
-      ],
-      "thumbnail": []
-    },
-    {
-      "id": "n-d542d0c81b0cbd20f8c37ea3",
-      "cat": "Brasil",
-      "type": "Política e instituições",
-      "title": "Padre de Goiás é autorizado a visitar Bolsonaro após veto de Malafaia",
-      "source": "g1.globo.com",
-      "date": "29/12",
-      "url": "https://g1.globo.com/go/goias/noticia/2026/12/29/veja-quem-e-o-padre-de-goias-autorizado-a-visitar-bolsonaro-em-decisao-que-vetou-ida-de-malafaia.ghtml",
-      "youtube": [
-        "PADRE DE GOIÁS É AUTORIZADO A VISITAR BOLSONARO APÓS VETO DE MALAFAIA"
-      ],
-      "thumbnail": []
-    },
-    {
-      "id": "n-78ec0c3759e8f91372641e2a",
-      "cat": "Brasil",
-      "type": "Notícias",
-      "title": "MP muda divisão das loterias e pode reduzir prêmio da Mega da Virada",
+      "type": "Escândalos e justiça",
+      "title": "Cleitinho diz que entrará na Justiça contra reajuste de auxílio: 'Escárnio'",
       "source": "noticias.uol.com.br",
       "date": "29/12",
-      "url": "https://noticias.uol.com.br/cotidiano/ultimas-noticias/2026/12/29/mp-premio-mega-sena-premio.ghtm",
+      "url": "https://noticias.uol.com.br/politica/ultimas-noticias/2026/12/29/cleitinho-diz-que-entrara-na-justica-contra-reajuste-de-auxilio-escarnio.ghtm",
       "youtube": [
-        "MP MUDA DIVISÃO DAS LOTERIAS E PODE REDUZIR PRÊMIO DA MEGA DA VIRADA"
+        "SENADOR PROMETE AÇÃO JUDICIAL CONTRA AUMENTO DE AUXÍLIO E CLASSIFICA REAJUSTE COMO ESCÁRNIO"
       ],
-      "thumbnail": []
+      "thumbnail": [
+        "SENADOR PROMETE AÇÃO JUDICIAL CONTRA AUMENTO DE AUXÍLIO E CLASSIFICA REAJUSTE COMO ESCÁRNIO"
+      ]
     },
     {
-      "id": "n-7e8404e995c9c76f59802805",
+      "id": "n-a73c2b286e71221b200ba148",
       "cat": "Brasil",
       "type": "Notícias",
-      "title": "A difícil tarefa de controlar a infidelidade parlamentar",
-      "source": "www1.folha.uol.com.br",
+      "title": "Kassab anuncia equipe de ministério das Cidades com ex-prefeitos de Sorocaba e Ribeirão Preto",
+      "source": "www.estadao.com.br",
       "date": "29/12",
-      "url": "https://www1.folha.uol.com.br/colunas/dora-kramer/2026/12/a-dificil-tarefa-de-controlar-a-infidelidade-parlamentar.shtml",
+      "url": "https://www.estadao.com.br/politica/kassab-anuncia-equipe-de-ministerio-das-cidades-com-ex-prefeitos-de-sorocaba-e-ribeirao-preto/",
       "youtube": [
-        "A DIFÍCIL TAREFA DE CONTROLAR A INFIDELIDADE PARLAMENTAR"
+        "KASSAB DEFINE NOVA EQUIPE PARA O MINISTÉRIO DAS CIDADES COM EX-PREFEITOS PAULISTAS"
       ],
-      "thumbnail": []
+      "thumbnail": [
+        "KASSAB DEFINE NOVA EQUIPE PARA O MINISTÉRIO DAS CIDADES COM EX-PREFEITOS PAULISTAS"
+      ]
     },
     {
-      "id": "n-e904db3efb38673aae8b4112",
+      "id": "n-a6ba50f02324198912bbb71b",
+      "cat": "Brasil",
+      "type": "Notícias",
+      "title": "PF indicia quatro pessoas por agressão a vereadora do PT em Montes Claros",
+      "source": "g1.globo.com",
+      "date": "29/12",
+      "url": "https://g1.globo.com/mg/grande-minas/noticia/2026/12/29/pf-indicia-quatro-pessoas-por-agressao-a-vereadora-do-pt-em-montes-claros.ghtml",
+      "youtube": [
+        "POLÍCIA FEDERAL INDICIA QUATRO SUSPEITOS DE AGREDIREM VEREADORA PETISTA EM MINAS GERAIS"
+      ],
+      "thumbnail": [
+        "POLÍCIA FEDERAL INDICIA QUATRO SUSPEITOS DE AGREDIREM VEREADORA PETISTA EM MINAS GERAIS"
+      ]
+    },
+    {
+      "id": "n-ff88782b99de91f3232b950a",
+      "cat": "Brasil",
+      "type": "Economia e impostos",
+      "title": "Tesouro Direto hoje paga até 13,92% ao ano e IPCA + 7,42%",
+      "source": "www.estadao.com.br",
+      "date": "29/12",
+      "url": "https://www.estadao.com.br/einvestidor/cenarios-e-mercado/juro-de-quase-14-e-ipca-742-estao-na-vitrine-do-tesouro-na-reta-final-de-2026/",
+      "youtube": [
+        "TAXAS DO TESOURO DIRETO ATINGEM ALTO RENDIMENTO COM IPCA MAIS SETE PONTO QUARENTA E DOIS"
+      ],
+      "thumbnail": [
+        "TAXAS DO TESOURO DIRETO ATINGEM ALTO RENDIMENTO COM IPCA MAIS SETE PONTO QUARENTA E DOIS"
+      ]
+    },
+    {
+      "id": "n-67f4814b5bc37412c7cce6c0",
       "cat": "Brasil",
       "type": "Trabalho e empresas",
-      "title": "Ações do Magazine Luiza despencam mais de 10% após empresa negar negociações com gigante chinesa",
+      "title": "Taxa de desemprego fica em 5% no trimestre encerrado em novembro, menor nível da série histórica",
+      "source": "www.estadao.com.br",
+      "date": "29/12",
+      "url": "https://www.estadao.com.br/economia/taxa-de-desemprego-ibge-pnad-continua-novembro-2026/",
+      "youtube": [
+        "DESEMPREGO NO BRASIL CAI PARA CINCO POR CENTO NO MENOR NÍVEL DA SÉRIE HISTÓRICA"
+      ],
+      "thumbnail": [
+        "DESEMPREGO NO BRASIL CAI PARA CINCO POR CENTO NO MENOR NÍVEL DA SÉRIE HISTÓRICA"
+      ]
+    },
+    {
+      "id": "n-0ede1f8237604dbafe9a40fa",
+      "cat": "Brasil",
+      "type": "Política e instituições",
+      "title": "Onda de calor: governo de SP emite alerta e reforça mobilização da rede de saúde para enfrentar altas temperaturas",
       "source": "g1.globo.com",
       "date": "29/12",
-      "url": "https://g1.globo.com/economia/noticia/2026/12/29/acoes-do-magazine-luiza-despencam-mais-de-10percent-apos-empresa-negar-negociacoes-com-gigante-chinesa.ghtml",
+      "url": "https://g1.globo.com/sp/sao-paulo/noticia/2026/12/29/onda-de-calor-governo-de-sp-emite-alerta-e-reforca-mobilizacao-da-rede-de-saude-para-enfrentar-altas-temperaturas.ghtml",
       "youtube": [
-        "AÇÕES DO MAGAZINE LUIZA DESPENCAM MAIS DE 10% APÓS EMPRESA NEGAR NEGOCIAÇÕES COM GIGANTE CHINESA"
+        "GOVERNO DE SÃO PAULO ALERTA PARA ONDA DE CALOR E REFORÇA ATENDIMENTO NA REDE DE SAÚDE"
       ],
-      "thumbnail": []
+      "thumbnail": [
+        "GOVERNO DE SÃO PAULO ALERTA PARA ONDA DE CALOR E REFORÇA ATENDIMENTO NA REDE DE SAÚDE"
+      ]
     },
     {
-      "id": "n-bae44be06f39db331675ed8d",
+      "id": "n-109f93ab38fd59d02738c089",
       "cat": "Brasil",
-      "type": "Notícias",
-      "title": "Vigilância Sanitária interdita casa de repouso que pegou fogo na Zona Leste de SP e matou duas idosas",
+      "type": "Política e instituições",
+      "title": "Após falta de primeiras doses de vacina contra mpox, governo de SP libera 200 frascos para a capital",
       "source": "g1.globo.com",
       "date": "29/12",
-      "url": "https://g1.globo.com/sp/sao-paulo/noticia/2026/12/29/vigilancia-sanitaria-interdita-casa-de-repouso-que-pegou-fogo-na-zona-leste-de-sp-e-matou-duas-idosas.ghtml",
+      "url": "https://g1.globo.com/sp/sao-paulo/noticia/2026/12/29/apos-falta-de-primeiras-doses-de-vacina-contra-mpox-governo-de-sp-libera-200-frascos-para-a-capital.ghtml",
       "youtube": [
-        "INTERDIÇÃO APÓS INCÊNDIO EM SP"
+        "SÃO PAULO LIBERA DUZENTAS DOSES DE VACINA CONTRA MPOX APÓS FALTA DE IMUNIZANTES"
       ],
-      "thumbnail": []
+      "thumbnail": [
+        "SÃO PAULO LIBERA DUZENTAS DOSES DE VACINA CONTRA MPOX APÓS FALTA DE IMUNIZANTES"
+      ]
     },
     {
-      "id": "n-ec483ed3bd69902eb58f0f89",
+      "id": "n-238c34b189cdb0add7dc903f",
       "cat": "Brasil",
       "type": "Notícias",
-      "title": "Setor de IA enfrenta investidores em busca de novas oportunidades em 2027",
-      "source": "www.infomoney.com.br",
+      "title": "PF chama extradição de espião russo preso no Brasil de 'exfiltração'",
+      "source": "noticias.uol.com.br",
       "date": "29/12",
-      "url": "https://www.infomoney.com.br/mercados/setor-de-ia-enfrenta-investidores-em-busca-de-novas-oportunidades-em-2027/",
+      "url": "https://noticias.uol.com.br/politica/ultimas-noticias/2026/12/29/pf-chama-extradicao-de-russo-preso-no-brasil-de-exfiltracao.ghtm",
       "youtube": [
-        "SETOR DE IA ENFRENTA INVESTIDORES EM BUSCA DE NOVAS OPORTUNIDADES EM 2027"
+        "POLÍCIA FEDERAL CLASSIFICA EXTRAÇÃO DE ESPIÃO RUSSO DO TERRITÓRIO NACIONAL COMO EXFILTRAÇÃO"
       ],
-      "thumbnail": []
+      "thumbnail": [
+        "POLÍCIA FEDERAL CLASSIFICA EXTRAÇÃO DE ESPIÃO RUSSO DO TERRITÓRIO NACIONAL COMO EXFILTRAÇÃO"
+      ]
     },
     {
-      "id": "n-9dc32e14d183ffa7e8f7d6a0",
+      "id": "n-b1380de0e561f553b3f7770a",
       "cat": "Brasil",
       "type": "Notícias",
-      "title": "Rali ou montanha-russa? O que pode impulsionar ou derrubar as bolsas em 2027",
-      "source": "www.infomoney.com.br",
+      "title": "Lei mantém benefício social de trabalhador rural temporário durante safra",
+      "source": "noticias.uol.com.br",
       "date": "29/12",
-      "url": "https://www.infomoney.com.br/business/global/rali-ou-montanha-russa-o-que-pode-impulsionar-ou-derrubar-as-bolsas-em-2027/",
+      "url": "https://noticias.uol.com.br/politica/ultimas-noticias/2026/12/29/lei-mantem-beneficio-social-de-trabalhador-durante-safra.ghtm",
       "youtube": [
-        "RALI OU MONTANHA-RUSSA? O QUE PODE IMPULSIONAR OU DERRUBAR AS BOLSAS EM 2027"
+        "NOVA LEGISLAÇÃO GARANTE MANUTENÇÃO DE BENEFÍCIO SOCIAL PARA TRABALHADORES RURAIS NA SAFRA"
       ],
-      "thumbnail": []
+      "thumbnail": [
+        "NOVA LEGISLAÇÃO GARANTE MANUTENÇÃO DE BENEFÍCIO SOCIAL PARA TRABALHADORES RURAIS NA SAFRA"
+      ]
+    },
+    {
+      "id": "n-c8208521071abc76ecd10ea1",
+      "cat": "Mundo",
+      "type": "Política e instituições",
+      "title": "'Congress never authorized this war': Trump faces bipartisan backlash over Cuba strikes; GOP split!",
+      "source": "economictimes.indiatimes.com",
+      "date": "29/12",
+      "url": "https://economictimes.indiatimes.com/news/videos/congress-never-authorized-this-war-trump-faces-bipartisan-backlash-over-cuba-strikes-gop-split/videoshow/137142681.cms",
+      "youtube": [
+        "TRUMP ENFRENTA CRÍTICAS BIPARTIDÁRIAS APÓS ATAQUES A CUBA SEM AUTORIZAÇÃO DO CONGRESSO"
+      ],
+      "thumbnail": [
+        "TRUMP ENFRENTA CRÍTICAS BIPARTIDÁRIAS APÓS ATAQUES A CUBA SEM AUTORIZAÇÃO DO CONGRESSO"
+      ]
     },
     {
       "id": "n-a0539ce947a9b5a7478e47df",
       "cat": "Mundo",
       "type": "Crises e geopolítica",
-      "title": "O que motiva Marco Rubio, mentor do ataque dos EUA a Cuba?",
+      "title": "What’s driving Marco Rubio, mastermind behind US strike on Cuba?",
       "source": "www.aljazeera.com",
       "date": "29/12",
       "url": "https://www.aljazeera.com/news/2026/12/29/whats-driving-marco-rubio-mastermind-behind-us-strike-on-cuba?traffic_source=rss",
       "youtube": [
-        "O QUE MOTIVA MARCO RUBIO, MENTOR DO ATAQUE DOS EUA A CUBA?"
+        "OS MOTIVOS E A ESTRATÉGIA DE MARCO RUBIO NO PLANEJAMENTO DO ATAQUE AMERICANO A CUBA"
       ],
-      "thumbnail": []
+      "thumbnail": [
+        "OS MOTIVOS E A ESTRATÉGIA DE MARCO RUBIO NO PLANEJAMENTO DO ATAQUE AMERICANO A CUBA"
+      ]
     },
     {
-      "id": "n-99ca8b48cb9e836b5563c599",
-      "cat": "Mundo",
-      "type": "Notícias",
-      "title": "Putin fala com Diaz-Canel, 'dos EUA violação do direito internacional'",
-      "source": "www.ansa.it",
-      "date": "29/12",
-      "url": "https://www.ansa.it/sito/notizie/topnews/2026/12/29/putin-parla-con-diaz-canel-dagli-usa-violazione-del-diritto_8d789315-3a5e-4239-a547-8962e088f743.html",
-      "youtube": [
-        "PUTIN FALA COM DIAZ-CANEL, 'DOS EUA VIOLAÇÃO DO DIREITO INTERNACIONAL'"
-      ],
-      "thumbnail": []
-    },
-    {
-      "id": "n-766cd8e6106bf42d78b8d985",
+      "id": "n-31b3182d507de8c9950920d6",
       "cat": "Mundo",
       "type": "Crises e geopolítica",
-      "title": "Que laços Cuba tem com a Rússia e a China, e eles poderiam agir?",
-      "source": "www.aljazeera.com",
+      "title": "Filha de Fidel Castro fala em ‘esperança’ após ataque dos EUA a Cuba",
+      "source": "www.estadao.com.br",
       "date": "29/12",
-      "url": "https://www.aljazeera.com/news/2026/12/29/what-ties-does-cuba-have-to-russia-and-china-and-could-they-act?traffic_source=rss",
+      "url": "https://www.estadao.com.br/internacional/filha-de-fidel-castro-fala-em-esperanca-apos-ataque-dos-eua-a-cuba/",
       "youtube": [
-        "QUE LAÇOS CUBA TEM COM A RÚSSIA E A CHINA, E ELES PODERIAM AGIR?"
+        "FILHA DE FIDEL CASTRO COMENTA EXPECTATIVAS APÓS AÇÃO MILITAR DOS EUA EM CUBA"
       ],
-      "thumbnail": []
+      "thumbnail": [
+        "FILHA DE FIDEL CASTRO COMENTA EXPECTATIVAS APÓS AÇÃO MILITAR DOS EUA EM CUBA"
+      ]
     },
     {
-      "id": "n-2b2f71441efc02f7fb706e84",
-      "cat": "Mundo",
-      "type": "Protestos e conflitos sociais",
-      "title": "Residentes cubanos, 'forçados a participar do protesto anti-EUA'",
-      "source": "www.ansa.it",
-      "date": "29/12",
-      "url": "https://www.ansa.it/sito/notizie/mondo/americalatina/2026/12/29/residenti-cubani-costretti-a-partecipare-alla-protesta-anti-usa_f3043a6e-846e-44cc-8b18-9f95c52e7ba4.html",
-      "youtube": [
-        "RESIDENTES CUBANOS, 'FORÇADOS A PARTICIPAR DO PROTESTO ANTI-EUA'"
-      ],
-      "thumbnail": []
-    },
-    {
-      "id": "n-6af5c2a922b4bfa41d1e212c",
+      "id": "n-9868fc1e69a3f2379f319cb8",
       "cat": "Mundo",
       "type": "Crises e geopolítica",
-      "title": "Ataques russos matam três em Zaporizhzhia, na Ucrânia, antes de troca de prisioneiros",
-      "source": "www.aljazeera.com",
+      "title": "América Latina 'não é o quintal' dos EUA: Rússia condena ataques norte-americanos a Cuba na ONU",
+      "source": "www.terra.com.br",
       "date": "29/12",
-      "url": "https://www.aljazeera.com/news/2026/12/29/russian-attacks-kill-three-in-ukraines-zaporizhzhia-before-prisoner-swap?traffic_source=rss",
+      "url": "https://www.terra.com.br/noticias/mundo/america-latina/america-latina-nao-e-o-quintal-dos-eua-russia-condena-ataques-norte-americanos-a-cuba-na-onu,61850292120486b55fe352bbf4c21f17lbzggj90.html",
       "youtube": [
-        "ATAQUES RUSSOS MATAM TRÊS EM ZAPORIZHZHIA, NA UCRÂNIA, ANTES DE TROCA DE PRISIONEIROS"
+        "RÚSSIA CRITICA ATAQUES DOS EUA A CUBA NA ONU E DEFENDE SOBERANIA LATINO-AMERICANA"
       ],
-      "thumbnail": []
+      "thumbnail": [
+        "RÚSSIA CRITICA ATAQUES DOS EUA A CUBA NA ONU E DEFENDE SOBERANIA LATINO-AMERICANA"
+      ]
     },
     {
-      "id": "n-28b8362b9e64e73e541423b3",
-      "cat": "Mundo",
-      "type": "Política e instituições",
-      "title": "Espanha mais perto da investidura: Felipe VI encerra rodada de consultas e encarrega Alberto Núñez Feijóo de formar governo",
-      "source": "www.clarin.com",
-      "date": "29/12",
-      "url": "https://www.clarin.com/mundo/espana-cerca-investidura-felipe-vi-cierra-ronda-consultas-encarga-alberto-nunez-feijoo-formar-gobierno_0_e22gmp9ne3.html",
-      "youtube": [
-        "FEIJÓO DEVE FORMAR GOVERNO NA ESPANHA"
-      ],
-      "thumbnail": []
-    },
-    {
-      "id": "n-a6dbc462c3a85c40286bfbb9",
+      "id": "n-6191e7fa42d3c5d112a455e2",
       "cat": "Mundo",
       "type": "Notícias",
-      "title": "Mortes por agitação em Bangladesh sobre Hasina sobem para 17, ex-capitão de críquete entre os presos",
-      "source": "www.channelnewsasia.com",
-      "date": "29/12",
-      "url": "https://www.channelnewsasia.com/asia/bangladesh-unrest-17-deaths-sheikh-hasina-arrests-6741456",
-      "youtube": [
-        "MORTES POR AGITAÇÃO EM BANGLADESH SOBRE HASINA SOBEM PARA 17, EX-CAPITÃO DE CRÍQUETE ENTRE OS PRESOS"
-      ],
-      "thumbnail": []
-    },
-    {
-      "id": "n-1c625badba49530fda119729",
-      "cat": "Mundo",
-      "type": "Economia e impostos",
-      "title": "Economia global enfrenta choques de energia, alimentos e dívida em 2027",
+      "title": "UN-Sicherheitsrat befasst sich mit US-Angriff auf Kuba",
       "source": "www.dw.com",
       "date": "29/12",
-      "url": "https://www.dw.com/en/5-global-economic-risks-in-2027/a-80260692?maca=en-rss-en-top-1022-rdf",
+      "url": "https://www.dw.com/de/trump-nach-us-milit%C3%A4rschlag-gegen-kuba-unter-druck/a-80311906?maca=de-rss-de-top-1016-rdf",
       "youtube": [
-        "ECONOMIA GLOBAL ENFRENTA CHOQUES DE ENERGIA, ALIMENTOS E DÍVIDA EM 2027"
+        "CONSELHO DE SEGURANÇA DA ONU REÚNE-SE PARA DEBATER ATAQUES DOS ESTADOS UNIDOS A CUBA"
       ],
-      "thumbnail": []
+      "thumbnail": [
+        "CONSELHO DE SEGURANÇA DA ONU REÚNE-SE PARA DEBATER ATAQUES DOS ESTADOS UNIDOS A CUBA"
+      ]
     },
     {
-      "id": "n-5cbfd52fd3a82231264b1e85",
+      "id": "n-ef306ae6bfa1a38ad8435967",
       "cat": "Mundo",
-      "type": "Emergências e tragédias",
-      "title": "12 países, incluindo Canadá, Polônia e Reino Unido, pedem que famílias guardem dinheiro em espécie temendo ataque cibernético de IA",
-      "source": "economictimes.indiatimes.com",
+      "type": "Política e instituições",
+      "title": "Rei da Espanha indica líder da direita para formar novo governo",
+      "source": "g1.globo.com",
       "date": "29/12",
-      "url": "https://economictimes.indiatimes.com/world/us/12-countries-including-canada-poland-and-the-uk-urge-households-to-keep-emergency-cash-amid-ai-cyberattack-fears-which-essential-services-are-most-vulnerable-and-what-should-you-protect/articleshow/137143024.cms",
+      "url": "https://g1.globo.com/mundo/noticia/2026/12/29/rei-da-espanha-encarrega-lider-da-direita-nunez-feijoo-de-formar-governo.ghtml",
       "youtube": [
-        "AVISO SOBRE ATAQUE CIBERNÉTICO DE IA"
+        "MONARCA ESPANHOL INDICA LÍDER DA DIREITA PARA TENTATIVA DE FORMAÇÃO DE NOVO GOVERNO"
       ],
-      "thumbnail": []
+      "thumbnail": [
+        "MONARCA ESPANHOL INDICA LÍDER DA DIREITA PARA TENTATIVA DE FORMAÇÃO DE NOVO GOVERNO"
+      ]
     },
     {
-      "id": "n-e6950a4b609eddccdc200f77",
+      "id": "n-b3e22f09ca6b16ed5825d770",
       "cat": "Mundo",
       "type": "Crises e geopolítica",
-      "title": "Irã vê 'mal-entendidos' com Bagdá sobre controle de milícias",
+      "title": "Ukraine-Krieg: Tote in Saporischschja bei russischer Attacke",
+      "source": "www.dw.com",
+      "date": "29/12",
+      "url": "https://www.dw.com/de/ukraine-drei-tote-bei-russischer-attacke-auf-saporischschja/a-80312894?maca=de-rss-de-top-1016-rdf",
+      "youtube": [
+        "ATAQUE RUSSO DEIXA VÍTIMAS EM ZAPORÍZZHIA EM MEIO AO CONFLITO NA UCRÂNIA"
+      ],
+      "thumbnail": [
+        "ATAQUE RUSSO DEIXA VÍTIMAS EM ZAPORÍZZHIA EM MEIO AO CONFLITO NA UCRÂNIA"
+      ]
+    },
+    {
+      "id": "n-23b5786581d52034b4179f21",
+      "cat": "Mundo",
+      "type": "Crises e geopolítica",
+      "title": "Finland boosts air defences after shooting down Russian missile",
       "source": "www.aljazeera.com",
       "date": "29/12",
-      "url": "https://www.aljazeera.com/news/2026/12/29/iran-sees-misunderstandings-with-baghdad-on-militia-control?traffic_source=rss",
+      "url": "https://www.aljazeera.com/news/2026/12/29/finland-boosts-air-defences-after-shooting-down-russian-missile?traffic_source=rss",
       "youtube": [
-        "IRÃ VÊ 'MAL-ENTENDIDOS' COM BAGDÁ SOBRE CONTROLE DE MILÍCIAS"
+        "FINLÂNDIA REFORÇA DEFESA AÉREA APÓS ABATER MÍSSIL LANÇADO PELA RÚSSIA"
       ],
-      "thumbnail": []
+      "thumbnail": [
+        "FINLÂNDIA REFORÇA DEFESA AÉREA APÓS ABATER MÍSSIL LANÇADO PELA RÚSSIA"
+      ]
+    },
+    {
+      "id": "n-d4e9068b166b08a1a7ce0cfe",
+      "cat": "Mundo",
+      "type": "Política e instituições",
+      "title": "El rey propone a Feijóo candidato a la investidura como presidente del Gobierno",
+      "source": "efe.com",
+      "date": "29/12",
+      "url": "https://efe.com/espana/2026-12-29/rey-cierre-ronda-consultas-investidura/",
+      "youtube": [
+        "REI DA ESPANHA APRESENTA FEIJÓO COMO CANDIDATO À PRESIDÊNCIA DO GOVERNO NACIONAL"
+      ],
+      "thumbnail": [
+        "REI DA ESPANHA APRESENTA FEIJÓO COMO CANDIDATO À PRESIDÊNCIA DO GOVERNO NACIONAL"
+      ]
+    },
+    {
+      "id": "n-7743abec5f38cdb7af333b7f",
+      "cat": "Mundo",
+      "type": "Política e instituições",
+      "title": "Zuckerberg, Altman, Musk e outros executivos de IA comparecerão perante o Congresso dos EUA",
+      "source": "noticias.uol.com.br",
+      "date": "29/12",
+      "url": "https://noticias.uol.com.br/ultimas-noticias/afp/2026/12/29/zuckerberg-altman-musk-e-outros-executivos-de-ia-comparecerao-perante-o-congresso-dos-eua.htm",
+      "youtube": [
+        "EXECUTIVOS DE TECNOLOGIA E IA DEPOÕEM AO CONGRESSO AMERICANO SOBRE FUTURO DO SETOR"
+      ],
+      "thumbnail": [
+        "EXECUTIVOS DE TECNOLOGIA E IA DEPOÕEM AO CONGRESSO AMERICANO SOBRE FUTURO DO SETOR"
+      ]
     }
   ],
   "photos": {
-    "n-8577d674e89188877fc44fa5": {
+    "n-01d5abd6fd38b2ec612fa097": {
       "unavailable": true
     },
-    "n-7cfd77d7830a994af09fcd55": {
+    "n-685e66b7e0b9578045c589ad": {
       "unavailable": true
     },
-    "n-6d2a65e0506f7f80056ee6e3": {
+    "n-2caaf71171f3593ca3e4e7c3": {
       "unavailable": true
     },
-    "n-17775078bb45387b6fac9182": {
+    "n-a73c2b286e71221b200ba148": {
       "unavailable": true
     },
-    "n-d542d0c81b0cbd20f8c37ea3": {
+    "n-a6ba50f02324198912bbb71b": {
       "unavailable": true
     },
-    "n-78ec0c3759e8f91372641e2a": {
+    "n-ff88782b99de91f3232b950a": {
       "unavailable": true
     },
-    "n-7e8404e995c9c76f59802805": {
+    "n-67f4814b5bc37412c7cce6c0": {
       "unavailable": true
     },
-    "n-e904db3efb38673aae8b4112": {
+    "n-0ede1f8237604dbafe9a40fa": {
       "unavailable": true
     },
-    "n-bae44be06f39db331675ed8d": {
+    "n-109f93ab38fd59d02738c089": {
       "unavailable": true
     },
-    "n-ec483ed3bd69902eb58f0f89": {
+    "n-238c34b189cdb0add7dc903f": {
       "unavailable": true
     },
-    "n-9dc32e14d183ffa7e8f7d6a0": {
+    "n-b1380de0e561f553b3f7770a": {
+      "unavailable": true
+    },
+    "n-c8208521071abc76ecd10ea1": {
       "unavailable": true
     },
     "n-a0539ce947a9b5a7478e47df": {
       "unavailable": true
     },
-    "n-99ca8b48cb9e836b5563c599": {
+    "n-31b3182d507de8c9950920d6": {
       "unavailable": true
     },
-    "n-766cd8e6106bf42d78b8d985": {
+    "n-9868fc1e69a3f2379f319cb8": {
       "unavailable": true
     },
-    "n-2b2f71441efc02f7fb706e84": {
+    "n-6191e7fa42d3c5d112a455e2": {
       "unavailable": true
     },
-    "n-6af5c2a922b4bfa41d1e212c": {
+    "n-ef306ae6bfa1a38ad8435967": {
       "unavailable": true
     },
-    "n-28b8362b9e64e73e541423b3": {
+    "n-b3e22f09ca6b16ed5825d770": {
       "unavailable": true
     },
-    "n-a6dbc462c3a85c40286bfbb9": {
+    "n-23b5786581d52034b4179f21": {
       "unavailable": true
     },
-    "n-1c625badba49530fda119729": {
+    "n-d4e9068b166b08a1a7ce0cfe": {
       "unavailable": true
     },
-    "n-5cbfd52fd3a82231264b1e85": {
-      "unavailable": true
-    },
-    "n-e6950a4b609eddccdc200f77": {
+    "n-7743abec5f38cdb7af333b7f": {
       "unavailable": true
     }
   },
