@@ -1,97 +1,61 @@
 {
   "schema": 1,
-  "date": "2026-12-28",
-  "updatedAt": "2026-12-28T20:36:47.271342-03:00",
-  "editionSha": "0c97a146b961c1d6ab44b663c12b5a7feaff8c7e",
+  "date": "2026-12-29",
+  "updatedAt": "2026-12-29T10:17:36.796556-03:00",
+  "editionSha": "06f35243ffd1b77594458a480e07dac92c1082ca",
   "photos": {
-    "n-f3192228cb35c655ff1edae1": {
-      "src": "https://upload.wikimedia.org/wikipedia/commons/1/1c/Vladimir_Putin_%282026_02_23%29_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "n-9d919b10f2fe47e88be369a0": {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/0/03/Havana_skyline.jpg",
+      "credit": "Richard Bogle from Edinburgh, Scotland",
+      "license": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+      "url": "https://commons.wikimedia.org/wiki/File:Havana_skyline.jpg",
+      "desc": "Havana, 2006 — fotografia de arquivo relacionada ao assunto; não é registro confirmado do acontecimento.",
+      "archive": true
+    },
+    "n-2750fec11751f30a9e4606c8": {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/9/93/Reversa1.jpg",
+      "credit": "Carl Chun",
+      "license": "Public domain",
+      "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "url": "https://commons.wikimedia.org/wiki/File:Reversa1.jpg",
+      "desc": "Teuthida — fotografia de arquivo relacionada ao assunto; não é registro confirmado do acontecimento.",
+      "archive": true
+    },
+    "n-00aba16d67c76deff89e2709": {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/3/3a/Tehran_Skyline.jpg",
+      "credit": "Hamed Saber",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "url": "https://commons.wikimedia.org/wiki/File:Tehran_Skyline.jpg",
+      "desc": "Teerã, 2006 — fotografia de arquivo relacionada ao assunto; não é registro confirmado do acontecimento.",
+      "archive": true
+    },
+    "n-12c0fc33aa072c88af375b51": {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/1/1c/Vladimir_Putin_%282026_02_23%29_%28cropped%29.jpg",
       "credit": "Kremlin.ru",
       "license": "CC BY 4.0",
       "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
       "url": "https://commons.wikimedia.org/wiki/File:Vladimir_Putin_(2026_02_23)_(cropped).jpg",
-      "desc": "Vladimir Putin — fotografia de arquivo associada ao assunto; consulte a descrição da imagem na fonte.",
+      "desc": "Vladimir Putin — fotografia de arquivo relacionada ao assunto; não é registro confirmado do acontecimento.",
       "archive": true
     },
-    "n-319fe454d5efdcd25294bce0": {
-      "src": "https://imagens.ebc.com.br/KF3sXqVLM1AfmYn_QuA3t7wbJ54=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2026/12/24/1000017614_0.jpg?itok=XgFAs3S8",
-      "credit": "Fernando Frazão/Agência Brasil",
-      "license": "Política de reprodução da Agência Brasil",
-      "licenseUrl": "https://agenciabrasil.ebc.com.br/sobre",
-      "url": "https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-12/pais-tera-953-municipios-em-alerta-para-excesso-de-calor-nesta-semana",
-      "desc": "Fotografia publicada na reportagem original da Agência Brasil; consulte a legenda na fonte.",
-      "archive": false
-    },
-    "n-4b072a0cae9b771eb50c881a": {
-      "src": "https://imagens.ebc.com.br/048nmlAc32aZxwq3_I3qmIVAHJQ=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2026/12/15/sabesp5.jpg?itok=NrqxQJyp",
-      "credit": "Paulo Pinto/Agência Brasil",
-      "license": "Política de reprodução da Agência Brasil",
-      "licenseUrl": "https://agenciabrasil.ebc.com.br/sobre",
-      "url": "https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/demissoes-na-sabesp-apos-privatizacao-afetam-qualidade-da-agua",
-      "desc": "Fotografia publicada na reportagem original da Agência Brasil; consulte a legenda na fonte.",
-      "archive": false
-    },
-    "n-2423c74518745a4bc5774f46": {
-      "src": "https://upload.wikimedia.org/wikipedia/commons/0/0c/Lula_discursando_para_metal%C3%BArgicos_em_1979.jpg",
-      "credit": "Unknown author Unknown author",
+    "n-67f1c1d6a0860e471ed6cd6b": {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/1/16/Official_Presidential_Portrait_of_President_Donald_J._Trump_%282025%29.jpg",
+      "credit": "Daniel Torok",
       "license": "Public domain",
       "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
-      "url": "https://commons.wikimedia.org/wiki/File:Lula_discursando_para_metal%C3%BArgicos_em_1979.jpg",
-      "desc": "Lula — fotografia de arquivo relacionada ao assunto; não é registro confirmado do acontecimento.",
-      "archive": true
-    },
-    "n-d2839480937edda9522414fd": {
-      "src": "https://upload.wikimedia.org/wikipedia/commons/d/d5/Russia-Bangladeshi_talks_Moscow_2013-01-15_12.jpeg",
-      "credit": "Kremlin.ru",
-      "license": "CC BY 4.0",
-      "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
-      "url": "https://commons.wikimedia.org/wiki/File:Russia-Bangladeshi_talks_Moscow_2013-01-15_12.jpeg",
-      "desc": "Sheikh Hasina — fotografia de arquivo relacionada ao assunto; não é registro confirmado do acontecimento.",
-      "archive": true
-    },
-    "n-da0e1e83e33d49e4965833ac": {
-      "src": "https://upload.wikimedia.org/wikipedia/commons/0/0e/Donald_Trump_Pentagon_2017.jpg",
-      "credit": "DOD photo by U.S. Air Force Staff Sgt. Jette Carr",
-      "license": "Public domain",
-      "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
-      "url": "https://commons.wikimedia.org/wiki/File:Donald_Trump_Pentagon_2017.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Official_Presidential_Portrait_of_President_Donald_J._Trump_(2025).jpg",
       "desc": "Donald Trump — fotografia de arquivo relacionada ao assunto; não é registro confirmado do acontecimento.",
       "archive": true
     },
-    "n-2531d6ddf7d93574622022f8": {
-      "src": "https://upload.wikimedia.org/wikipedia/commons/9/95/Superior_Tribunal_de_Justi%C3%A7a_-_STJ.jpg",
-      "credit": "CNJ",
-      "license": "CC BY-SA 4.0",
-      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-      "url": "https://commons.wikimedia.org/wiki/File:Superior_Tribunal_de_Justi%C3%A7a_-_STJ.jpg",
-      "desc": "STJ — fotografia de arquivo relacionada ao assunto; não é registro confirmado do acontecimento.",
-      "archive": true
-    },
-    "n-b8fa3a0a377f078ded0da893": {
-      "src": "https://upload.wikimedia.org/wikipedia/commons/e/e9/NOAA_Nino.jpg",
-      "credit": "Content published by Rebecca Lindsey and reviewed by Tom Di Liberto. Image credit to NOAA Climate.gov",
-      "license": "Public domain",
-      "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
-      "url": "https://commons.wikimedia.org/wiki/File:NOAA_Nino.jpg",
-      "desc": "El Niño — fotografia de arquivo relacionada ao assunto; não é registro confirmado do acontecimento.",
-      "archive": true
-    },
-    "n-62aefb40cd04d47854d2842f": {
-      "src": "https://upload.wikimedia.org/wikipedia/commons/7/7e/Moscow_Kremlin_towers.jpg",
-      "credit": "Stan Shebs",
-      "license": "CC BY-SA 3.0",
-      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
-      "url": "https://commons.wikimedia.org/wiki/File:Moscow_Kremlin_towers.jpg",
-      "desc": "Kremlin — fotografia de arquivo relacionada ao assunto; não é registro confirmado do acontecimento.",
-      "archive": true
-    },
-    "n-b1a13c292d5c81ad800e53bf": {
-      "src": "https://upload.wikimedia.org/wikipedia/commons/9/94/Emblem_of_the_Rapid_Support_Forces.png",
-      "credit": "Rapid Support Forces (Sudan)",
-      "license": "Public domain",
-      "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
-      "url": "https://commons.wikimedia.org/wiki/File:Emblem_of_the_Rapid_Support_Forces.png",
-      "desc": "Forças de Suporte Rápido — fotografia de arquivo relacionada ao assunto; não é registro confirmado do acontecimento.",
+    "n-ab2e64d2c951215bf159db8b": {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/c/c1/Anwar_Ibrahim_in_June_2026.jpg",
+      "credit": "首相官邸ホームページ",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+      "url": "https://commons.wikimedia.org/wiki/File:Anwar_Ibrahim_in_June_2026.jpg",
+      "desc": "Anwar Ibrahim — fotografia de arquivo relacionada ao assunto; não é registro confirmado do acontecimento.",
       "archive": true
     }
   }
