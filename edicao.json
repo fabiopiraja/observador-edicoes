@@ -2,425 +2,424 @@
   "schema": 1,
   "status": "publicada",
   "date": "2026-12-29",
-  "updatedAt": "2026-12-29T17:29:58.507955-03:00",
-  "lead": "n-67f4814b5bc37412c7cce6c0",
+  "updatedAt": "2026-12-29T17:50:04.325791-03:00",
+  "lead": "n-21632c9fe4a4a74cfddb44b9",
   "cover": [
-    "n-7bbfc64b794405b16719e787",
-    "n-ac92d9abf31fa0567ccf8a54",
-    "n-01d5abd6fd38b2ec612fa097",
-    "n-0bc2331e49e04c709976c8bd",
-    "n-67f4814b5bc37412c7cce6c0",
-    "n-9e166472bd1000cce192fb8a",
-    "n-42f59d8a087cbf27408f7599",
-    "n-23b5786581d52034b4179f21",
-    "n-d4e9068b166b08a1a7ce0cfe"
+    "n-1442b68bcb751150fd1246b0",
+    "n-b119bcf96b0ee2e376cd605c",
+    "n-7da56134a868a1e7a417d190",
+    "n-19a50f8115f0312d7543dffd",
+    "n-21632c9fe4a4a74cfddb44b9",
+    "n-35a2ab71be541e714f147cd6",
+    "n-e1ce1902620f8b7eb8c476ce",
+    "n-9d3fa7ea7899f083fe78c543",
+    "n-d9475396a277b3412435671c"
   ],
   "daily": {
     "Brasil": [
-      "n-67f4814b5bc37412c7cce6c0",
-      "n-7bbfc64b794405b16719e787",
-      "n-ac92d9abf31fa0567ccf8a54",
-      "n-01d5abd6fd38b2ec612fa097",
-      "n-0bc2331e49e04c709976c8bd"
+      "n-21632c9fe4a4a74cfddb44b9",
+      "n-1442b68bcb751150fd1246b0",
+      "n-b119bcf96b0ee2e376cd605c",
+      "n-7da56134a868a1e7a417d190",
+      "n-19a50f8115f0312d7543dffd"
     ],
     "Mundo": [
-      "n-9e166472bd1000cce192fb8a",
-      "n-42f59d8a087cbf27408f7599",
-      "n-23b5786581d52034b4179f21",
-      "n-d4e9068b166b08a1a7ce0cfe",
-      "n-c4898c580aee4bf0d1f0358f"
+      "n-35a2ab71be541e714f147cd6",
+      "n-e1ce1902620f8b7eb8c476ce",
+      "n-9d3fa7ea7899f083fe78c543",
+      "n-d9475396a277b3412435671c",
+      "n-6aa5119c070613219785136f"
     ]
   },
   "videoTitles": [
-    "DESEMPREGO RECORDE NO BRASIL / CRISE DE SEGURANÇA EM CUBA E IMPACTO DOS EUA",
-    "NOVIDADES NO GOVERNO LULA E STF / FINLÂNDIA REFORÇA DEFESA APÓS MÍSSIL RUSSO",
-    "REFORMA NO GOVERNO ESPANHOL / DADOS FISCAIS E O EMPREGO NO BRASIL EM DEZEMBRO"
+    "LULA MUDA COMANDO DO BANCO DO BRASIL E BUSCA ALIANÇA COM PODEMOS NO CONGRESSO",
+    "DÉFICIT DO GOVERNO CAI E SENADO APROVA REAJUSTE DE AUXÍLIO-MORADIA DE NOVENTA POR CENTO",
+    "LULA INDICA NOVO PRESIDENTE DO BB E ALCOLUMBRE AUMENTA SALÁRIOS DE SERVIDORES FEDERAIS",
+    "GOVERNO LULA NEGOCIA SEBRAE E DÉFICIT CENTRAL REGISTRA QUEDA EXPRESSIVA EM NOVEMBRO"
   ],
   "coverThumbnails": [
-    "DESEMPREGO ATINGE O MENOR NÍVEL DA HISTÓRIA COM CINCO POR CENTO NO BRASIL",
-    "DEPUTADOS BRASILEIROS ENVIAM CARTA AO CONGRESSO AMERICANO CONTRA ATAQUES EM CUBA",
-    "TESOURO NACIONAL PREVÊ DÉFICIT DE ZERO VÍRGULA CINCO POR CENTO AO FINAL DE 2026",
-    "FINLÂNDIA FORTALECE DEFESA AÉREA APÓS INCIDENTE COM MÍSSIL DISPARADO PELA RÚSSIA"
+    "GOVERNO LULA OFERECE COMANDO DO SEBRAE AO PODEMOS PARA VIABILIZAR NOVA ALIANÇA POLÍTICA",
+    "GOVERNO CUBANO REALIZA PRISÃO DE OPOSITORES APÓS SOFRER ATAQUES DOS ESTADOS UNIDOS"
   ],
   "news": [
     {
-      "id": "n-67f4814b5bc37412c7cce6c0",
-      "cat": "Brasil",
-      "type": "Trabalho e empresas",
-      "title": "Taxa de desemprego fica em 5% no trimestre encerrado em novembro, menor nível da série histórica",
-      "source": "www.estadao.com.br",
-      "date": "29/12",
-      "url": "https://www.estadao.com.br/economia/taxa-de-desemprego-ibge-pnad-continua-novembro-2026/",
-      "youtube": [
-        "DESEMPREGO NO BRASIL ATINGE O MENOR PATAMAR DA SÉRIE HISTÓRICA COM APENAS CINCO POR CENTO"
-      ],
-      "thumbnail": [
-        "DESEMPREGO NO BRASIL ATINGE O MENOR PATAMAR DA SÉRIE HISTÓRICA COM APENAS CINCO POR CENTO"
-      ]
-    },
-    {
-      "id": "n-7bbfc64b794405b16719e787",
+      "id": "n-21632c9fe4a4a74cfddb44b9",
       "cat": "Brasil",
       "type": "Política e instituições",
-      "title": "Governo deve fechar 2026 com déficit primário de até 0,5% do PIB, diz Tesouro",
+      "title": "Lula indica Rossano Maranhão para presidir o BB (BBAS3) no lugar de Tarciana Medeiros",
       "source": "www.infomoney.com.br",
       "date": "29/12",
-      "url": "https://www.infomoney.com.br/economia/governo-deve-fechar-2026-com-deficit-primario-de-ate-05-do-pib-diz-tesouro/",
+      "url": "https://www.infomoney.com.br/mercados/banco-do-brasil-bbas3-anuncia-indicacao-de-rossano-maranhao-como-ceo/",
       "youtube": [
-        "TESOURO NACIONAL PROJETA DÉFICIT PRIMÁRIO DE ATÉ ZERO VÍRGULA CINCO POR CENTO DO PIB BRASILEIRO"
+        "LULA ESCOLHE ROSSANO MARANHÃO PARA COMANDAR O BANCO DO BRASIL NO LUGAR DE TARCIANA MEDEIROS"
       ],
       "thumbnail": [
-        "TESOURO NACIONAL PROJETA DÉFICIT PRIMÁRIO DE ATÉ ZERO VÍRGULA CINCO POR CENTO DO PIB BRASILEIRO"
+        "LULA ESCOLHE ROSSANO MARANHÃO PARA COMANDAR O BANCO DO BRASIL NO LUGAR DE TARCIANA MEDEIROS"
       ]
     },
     {
-      "id": "n-ac92d9abf31fa0567ccf8a54",
+      "id": "n-1442b68bcb751150fd1246b0",
       "cat": "Brasil",
       "type": "Política e instituições",
-      "title": "Déficit do governo central até novembro recua 43% e soma R$ 47 bilhões",
-      "source": "veja.abril.com.br",
+      "title": "Governo Lula oferece Sebrae ao Podemos e avalia mais espaços para fechar aliança",
+      "source": "www1.folha.uol.com.br",
       "date": "29/12",
-      "url": "https://veja.abril.com.br/economia/deficit-do-governo-central-ate-novembro-recua-43-e-soma-r-47-bilhoes/",
+      "url": "https://www1.folha.uol.com.br/poder/2026/12/governo-lula-oferece-sebrae-ao-podemos-e-avalia-mais-espacos-para-fechar-alianca.shtml",
       "youtube": [
-        "DÉFICIT DO GOVERNO CENTRAL APRESENTA QUEDA DE QUARENTA E TRÊS POR CENTO E SOMA BILHÕES"
+        "GOVERNO LULA OFERECE CARGO NO SEBRAE AO PODEMOS EM BUSCA DE UMA NOVA ALIANÇA POLÍTICA"
       ],
       "thumbnail": [
-        "DÉFICIT DO GOVERNO CENTRAL APRESENTA QUEDA DE QUARENTA E TRÊS POR CENTO E SOMA BILHÕES"
+        "GOVERNO LULA OFERECE CARGO NO SEBRAE AO PODEMOS EM BUSCA DE UMA NOVA ALIANÇA POLÍTICA"
       ]
     },
     {
-      "id": "n-01d5abd6fd38b2ec612fa097",
+      "id": "n-b119bcf96b0ee2e376cd605c",
       "cat": "Brasil",
       "type": "Política e instituições",
-      "title": "OAB manifesta apoio à proposta de Fachin contra ‘guerra de liminares’ no Supremo",
-      "source": "www.estadao.com.br",
+      "title": "Déficit do Governo Central cai 55% em novembro",
+      "source": "agenciabrasil.ebc.com.br",
       "date": "29/12",
-      "url": "https://www.estadao.com.br/politica/oab-manifesta-apoio-a-proposta-de-fachin-contra-guerra-de-liminares-no-supremo/",
+      "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/deficit-do-governo-central-cai-55-em-novembro",
       "youtube": [
-        "ORDEM DOS ADVOGADOS DO BRASIL APOIA MEDIDA DE FACHIN PARA FREAR GUERRA DE LIMINARES NO STF"
+        "DÉFICIT DO GOVERNO CENTRAL REGISTRA QUEDA DE CINQUENTA E CINCO POR CENTO EM NOVEMBRO"
       ],
       "thumbnail": [
-        "ORDEM DOS ADVOGADOS DO BRASIL APOIA MEDIDA DE FACHIN PARA FREAR GUERRA DE LIMINARES NO STF"
+        "DÉFICIT DO GOVERNO CENTRAL REGISTRA QUEDA DE CINQUENTA E CINCO POR CENTO EM NOVEMBRO"
       ]
     },
     {
-      "id": "n-0bc2331e49e04c709976c8bd",
-      "cat": "Brasil",
-      "type": "Escândalos e justiça",
-      "title": "Presidente escolhe advogado do grupo Prerrogativas para Ministério da Justiça",
-      "source": "www.campograndenews.com.br",
-      "date": "29/12",
-      "url": "https://www.campograndenews.com.br/politica/presidente-escolhe-advogado-do-grupo-prerrogativas-para-ministerio-da-justica",
-      "youtube": [
-        "PRESIDENTE NOMEIA MEMBRO DO GRUPO PRERROGATIVAS PARA COMANDAR O MINISTÉRIO DA JUSTIÇA NACIONAL"
-      ],
-      "thumbnail": [
-        "PRESIDENTE NOMEIA MEMBRO DO GRUPO PRERROGATIVAS PARA COMANDAR O MINISTÉRIO DA JUSTIÇA NACIONAL"
-      ]
-    },
-    {
-      "id": "n-e44a7dde6510513038e1525a",
-      "cat": "Brasil",
-      "type": "Política e instituições",
-      "title": "Braço direito de Lula, Gilberto Carvalho volta ao Planalto depois de uma década",
-      "source": "veja.abril.com.br",
-      "date": "29/12",
-      "url": "https://veja.abril.com.br/politica/braco-direito-de-lula-gilberto-carvalho-volta-ao-planalto-depois-de-uma-decada/",
-      "youtube": [
-        "GILBERTO CARVALHO RETORNA AO PALÁCIO DO PLANALTO COMO BRAÇO DIREITO DO GOVERNO LULA"
-      ],
-      "thumbnail": [
-        "GILBERTO CARVALHO RETORNA AO PALÁCIO DO PLANALTO COMO BRAÇO DIREITO DO GOVERNO LULA"
-      ]
-    },
-    {
-      "id": "n-685e66b7e0b9578045c589ad",
-      "cat": "Brasil",
-      "type": "Escândalos e justiça",
-      "title": "Gilmar dá 15 dias para Tribunal de Contas do DF explique pagamento de penduricalhos",
-      "source": "www.estadao.com.br",
-      "date": "29/12",
-      "url": "https://www.estadao.com.br/politica/gilmar-da-15-dias-para-tribunal-de-contas-do-df-explique-pagamento-de-penduricalhos-nprp/",
-      "youtube": [
-        "MINISTRO GILMAR MENDES COBRA EXPLICAÇÕES DO TCDF SOBRE PAGAMENTOS DE PENDURICALHOS A SERVIDORES"
-      ],
-      "thumbnail": [
-        "MINISTRO GILMAR MENDES COBRA EXPLICAÇÕES DO TCDF SOBRE PAGAMENTOS DE PENDURICALHOS A SERVIDORES"
-      ]
-    },
-    {
-      "id": "n-14e33605c2fcfc557995c273",
-      "cat": "Brasil",
-      "type": "Escândalos e justiça",
-      "title": "Justiça interdita Réveillon no Litoral Norte de SP por suspeita de irregularidades ambientais",
-      "source": "veja.abril.com.br",
-      "date": "29/12",
-      "url": "https://veja.abril.com.br/brasil/justica-interdita-reveillon-no-litoral-norte-de-sp-por-suspeita-de-irregularidades-ambientais/",
-      "youtube": [
-        "JUSTIÇA PROÍBE FESTAS DE RÉVEILLON NO LITORAL NORTE DE SÃO PAULO POR DANOS AMBIENTAIS"
-      ],
-      "thumbnail": [
-        "JUSTIÇA PROÍBE FESTAS DE RÉVEILLON NO LITORAL NORTE DE SÃO PAULO POR DANOS AMBIENTAIS"
-      ]
-    },
-    {
-      "id": "n-a73c2b286e71221b200ba148",
+      "id": "n-7da56134a868a1e7a417d190",
       "cat": "Brasil",
       "type": "Notícias",
-      "title": "Kassab anuncia equipe de ministério das Cidades com ex-prefeitos de Sorocaba e Ribeirão Preto",
-      "source": "www.estadao.com.br",
+      "title": "Alcolumbre aprova alta de quase 90% no auxílio-moradia dos senadores a partir de 2027",
+      "source": "www.infomoney.com.br",
       "date": "29/12",
-      "url": "https://www.estadao.com.br/politica/kassab-anuncia-equipe-de-ministerio-das-cidades-com-ex-prefeitos-de-sorocaba-e-ribeirao-preto/",
+      "url": "https://www.infomoney.com.br/politica/alcolumbre-aprova-alta-de-quase-90-no-auxilio-moradia-dos-senadores-a-partir-de-2027/",
       "youtube": [
-        "KASSAB DEFINE NOVA EQUIPE PARA O MINISTÉRIO DAS CIDADES COM EX-PREFEITOS DE SP"
+        "ALCOLUMBRE AUTORIZA AUMENTO DE QUASE NOVENTA POR CENTO NO AUXÍLIO-MORADIA DOS SENADORES"
       ],
       "thumbnail": [
-        "KASSAB DEFINE NOVA EQUIPE PARA O MINISTÉRIO DAS CIDADES COM EX-PREFEITOS DE SP"
+        "ALCOLUMBRE AUTORIZA AUMENTO DE QUASE NOVENTA POR CENTO NO AUXÍLIO-MORADIA DOS SENADORES"
       ]
     },
     {
-      "id": "n-ff88782b99de91f3232b950a",
-      "cat": "Brasil",
-      "type": "Economia e impostos",
-      "title": "Tesouro Direto hoje paga até 13,92% ao ano e IPCA + 7,42%",
-      "source": "www.estadao.com.br",
-      "date": "29/12",
-      "url": "https://www.estadao.com.br/einvestidor/cenarios-e-mercado/juro-de-quase-14-e-ipca-742-estao-na-vitrine-do-tesouro-na-reta-final-de-2026/",
-      "youtube": [
-        "TAXAS DO TESOURO DIRETO ALCANÇAM TREZE VÍRGULA NOVENTA E DOIS POR CENTO NESTA SEGUNDA"
-      ],
-      "thumbnail": [
-        "TAXAS DO TESOURO DIRETO ALCANÇAM TREZE VÍRGULA NOVENTA E DOIS POR CENTO NESTA SEGUNDA"
-      ]
-    },
-    {
-      "id": "n-fb236bf95bec202eebdee6da",
+      "id": "n-19a50f8115f0312d7543dffd",
       "cat": "Brasil",
       "type": "Notícias",
-      "title": "Após teste, CPTM mantém extensão do Expresso Linha 10 até o Brás em janeiro",
+      "title": "Alcolumbre promulga reajustes salariais para servidores do TCU, MPU, Judiciário e Senado",
       "source": "noticias.uol.com.br",
       "date": "29/12",
-      "url": "https://noticias.uol.com.br/cotidiano/ultimas-noticias/2026/12/29/cptm-decide-manter-extensao-do-expresso-linha-10-ate-o-bras-durante-janeiro.ghtm",
+      "url": "https://noticias.uol.com.br/ultimas-noticias/agencia-estado/2026/12/29/alcolumbre-promulga-reajustes-salariais-para-servidores-do-tcu-mpu-judiciario-e-senado.htm",
       "youtube": [
-        "CPTM MANTÉM EXTENSÃO DO EXPRESSO LINHA DEZ ATÉ O BRÁS APÓS PERÍODO DE TESTES"
+        "ALCOLUMBRE PROMULGA REAJUSTE SALARIAL PARA SERVIDORES DO JUDICIÁRIO, SENADO, TCU E MPU"
       ],
       "thumbnail": [
-        "CPTM MANTÉM EXTENSÃO DO EXPRESSO LINHA DEZ ATÉ O BRÁS APÓS PERÍODO DE TESTES"
+        "ALCOLUMBRE PROMULGA REAJUSTE SALARIAL PARA SERVIDORES DO JUDICIÁRIO, SENADO, TCU E MPU"
       ]
     },
     {
-      "id": "n-9e166472bd1000cce192fb8a",
+      "id": "n-d863f4ac639826536bc5759a",
+      "cat": "Brasil",
+      "type": "Economia e impostos",
+      "title": "Receitas extraordinárias com combustíveis somam R$ 79,315 bilhões até novembro, mostra Tesouro",
+      "source": "tnonline.uol.com.br",
+      "date": "29/12",
+      "url": "https://tnonline.uol.com.br/noticias/economia/receitas-extraordinarias-com-combustiveis-somam-r-79315-bilhoes-ate-novembro-mostra-tesouro-1185818",
+      "youtube": [
+        "RECEITAS EXTRAS COM COMBUSTÍVEIS ATINGEM QUASE OITENTA BILHÕES DE REAIS, APONTA TESOURO"
+      ],
+      "thumbnail": [
+        "RECEITAS EXTRAS COM COMBUSTÍVEIS ATINGEM QUASE OITENTA BILHÕES DE REAIS, APONTA TESOURO"
+      ]
+    },
+    {
+      "id": "n-48d765e745c07c99ed2c7292",
+      "cat": "Brasil",
+      "type": "Trabalho e empresas",
+      "title": "Indústria farmacêutica renova combate a canetas de farmácia de manipulação em 2027",
+      "source": "www1.folha.uol.com.br",
+      "date": "29/12",
+      "url": "https://www1.folha.uol.com.br/colunas/painelsa/2026/12/industria-farmaceutica-renova-combate-a-canetas-de-farmacia-de-manipulacao-em-2027.shtml",
+      "youtube": [
+        "INDÚSTRIA FARMACÊUTICA INTENSIFICA COMBATE ÀS CANETAS DE MANIPULAÇÃO NESTE ANO DE 2027"
+      ],
+      "thumbnail": [
+        "INDÚSTRIA FARMACÊUTICA INTENSIFICA COMBATE ÀS CANETAS DE MANIPULAÇÃO NESTE ANO DE 2027"
+      ]
+    },
+    {
+      "id": "n-3a0ed6636d3e7e8f73d2a9e5",
+      "cat": "Brasil",
+      "type": "Política e instituições",
+      "title": "Charleaux: Proximidade com Lula é ponto positivo e negativo de Marco Aurélio",
+      "source": "noticias.uol.com.br",
+      "date": "29/12",
+      "url": "https://noticias.uol.com.br/politica/ultimas-noticias/2026/12/29/charleaux-proximidade-com-lula-e-ponto-positivo-e-negativo-de-marco-aurelio.ghtm",
+      "youtube": [
+        "PROXIMIDADE COM LULA GERA DIVISÃO SOBRE A FIGURA DE MARCO AURÉLIO NA ANÁLISE POLÍTICA"
+      ],
+      "thumbnail": [
+        "PROXIMIDADE COM LULA GERA DIVISÃO SOBRE A FIGURA DE MARCO AURÉLIO NA ANÁLISE POLÍTICA"
+      ]
+    },
+    {
+      "id": "n-97b73391f049ab3c4a3cc9b3",
+      "cat": "Brasil",
+      "type": "Notícias",
+      "title": "TCE suspende licitação de R$ 32 mi para remédios em Ribeirão Preto",
+      "source": "g1.globo.com",
+      "date": "29/12",
+      "url": "https://g1.globo.com/sp/ribeirao-preto-franca/noticia/2026/12/29/tce-suspende-licitacao-de-r-32-milhoes-para-compra-de-medicamentos-em-ribeirao-preto-sp.ghtml",
+      "youtube": [
+        "TCE SUSPENDE LICITAÇÃO MILIONÁRIA PARA COMPRA DE MEDICAMENTOS EM RIBEIRÃO PRETO"
+      ],
+      "thumbnail": [
+        "TCE SUSPENDE LICITAÇÃO MILIONÁRIA PARA COMPRA DE MEDICAMENTOS EM RIBEIRÃO PRETO"
+      ]
+    },
+    {
+      "id": "n-aff39f0abd1e235d1ae84b30",
+      "cat": "Brasil",
+      "type": "Notícias",
+      "title": "Daniel Vorcaro deixa a prisão e é internado em Brasília após sentir dores abdominais",
+      "source": "www.terra.com.br",
+      "date": "29/12",
+      "url": "https://www.terra.com.br/noticias/brasil/politica/daniel-vorcaro-deixa-a-prisao-e-e-internado-em-brasilia-apos-sentir-dores-abdominais,024b15a09d6ecfafd80e43b425750559i7gkzcpf.html",
+      "youtube": [
+        "DANIEL VORCARO RECEBE ALTA DA PRISÃO E É INTERNADO EM BRASÍLIA APÓS SENTIR DORES"
+      ],
+      "thumbnail": [
+        "DANIEL VORCARO RECEBE ALTA DA PRISÃO E É INTERNADO EM BRASÍLIA APÓS SENTIR DORES"
+      ]
+    },
+    {
+      "id": "n-9b3def81f4e41c14d77d6b39",
+      "cat": "Brasil",
+      "type": "Emergências e tragédias",
+      "title": "Cidade de SC cancela festa de réveillon após incêndio que matou 14 idosos no Natal",
+      "source": "noticias.uol.com.br",
+      "date": "29/12",
+      "url": "https://noticias.uol.com.br/ultimas-noticias/agencia-estado/2026/12/29/cidade-de-sc-cancela-festa-de-reveillon-apos-incendio-que-matou-14-idosos-no-natal.htm",
+      "youtube": [
+        "CIDADE DE SANTA CATARINA CANCELA RÉVEILLON APÓS TRAGÉDIA COM MORTES DE IDOSOS NO NATAL"
+      ],
+      "thumbnail": [
+        "CIDADE DE SANTA CATARINA CANCELA RÉVEILLON APÓS TRAGÉDIA COM MORTES DE IDOSOS NO NATAL"
+      ]
+    },
+    {
+      "id": "n-35a2ab71be541e714f147cd6",
       "cat": "Mundo",
       "type": "Política e instituições",
-      "title": "Em carta, deputados do Brasil pedem que Congresso dos EUA barre ataques a Cuba",
-      "source": "jovempan.com.br",
+      "title": "Governo cubano detém opositores após ataques dos Estados Unidos",
+      "source": "g1.globo.com",
       "date": "29/12",
-      "url": "https://jovempan.com.br/brasil/em-carta-deputados-do-brasil-pedem-que-congresso-dos-eua-barre-ataques-a-cuba/",
+      "url": "https://g1.globo.com/mundo/noticia/2026/12/29/governo-cubano-detem-opositores-apos-ataques-dos-estados-unidos.ghtml",
       "youtube": [
-        "DEPUTADOS BRASILEIROS SOLICITAM AO CONGRESSO DOS ESTADOS UNIDOS O FIM DE ATAQUES A CUBA"
+        "GOVERNO CUBANO PRENDE OPOSITORES APÓS ATAQUES REALIZADOS PELOS ESTADOS UNIDOS"
       ],
       "thumbnail": [
-        "DEPUTADOS BRASILEIROS SOLICITAM AO CONGRESSO DOS ESTADOS UNIDOS O FIM DE ATAQUES A CUBA"
+        "GOVERNO CUBANO PRENDE OPOSITORES APÓS ATAQUES REALIZADOS PELOS ESTADOS UNIDOS"
       ]
     },
     {
-      "id": "n-42f59d8a087cbf27408f7599",
+      "id": "n-e1ce1902620f8b7eb8c476ce",
       "cat": "Mundo",
       "type": "Crises e geopolítica",
-      "title": "Why US strike on Cuba won't play out like its attack on Venezuela",
-      "source": "www.bbc.co.uk",
+      "title": "Ucrânia reduziu significativamente o uso militar da Crimeia pela Rússia, diz Kiev",
+      "source": "www.straitstimes.com",
       "date": "29/12",
-      "url": "https://www.bbc.co.uk/news/articles/c6p99y8k31xgo?at_medium=RSS&at_campaign=rss",
+      "url": "https://www.straitstimes.com/world/europe/ukraine-significantly-reduced-russian-military-use-of-crimea-kyiv-says",
       "youtube": [
-        "ANÁLISE APONTA DIFERENÇAS ESTRATÉGICAS ENTRE ATAQUES DOS ESTADOS UNIDOS A CUBA E VENEZUELA"
+        "UCRÂNIA DIZ TER REDUZIDO A CAPACIDADE DE USO MILITAR DA RÚSSIA NA REGIÃO DA CRIMÉIA"
       ],
       "thumbnail": [
-        "ANÁLISE APONTA DIFERENÇAS ESTRATÉGICAS ENTRE ATAQUES DOS ESTADOS UNIDOS A CUBA E VENEZUELA"
+        "UCRÂNIA DIZ TER REDUZIDO A CAPACIDADE DE USO MILITAR DA RÚSSIA NA REGIÃO DA CRIMÉIA"
       ]
     },
     {
-      "id": "n-23b5786581d52034b4179f21",
+      "id": "n-9d3fa7ea7899f083fe78c543",
       "cat": "Mundo",
       "type": "Crises e geopolítica",
-      "title": "Finland boosts air defences after shooting down Russian missile",
-      "source": "www.aljazeera.com",
+      "title": "Israel: Benjamin Netanyahu não pretende desocupar residência oficial para o sucessor Gadi Eisenkot por enquanto",
+      "source": "www.spiegel.de",
       "date": "29/12",
-      "url": "https://www.aljazeera.com/news/2026/12/29/finland-boosts-air-defences-after-shooting-down-russian-missile?traffic_source=rss",
+      "url": "https://www.spiegel.de/ausland/israel-benjamin-netanjahu-will-staatsresidenz-fuer-nachfolger-gadi-eisenkot-vorerst-nicht-raeumen-a-8b03e257-b613-4a0c-bdcb-d05db1633457#ref=rss",
       "youtube": [
-        "FINLÂNDIA REFORÇA DEFESA AÉREA APÓS ABATER MÍSSIL DISPARADO PELA RÚSSIA NO SEU ESPAÇO"
+        "NETANYAHU SE RECUSA A DEIXAR RESIDÊNCIA OFICIAL PARA O SUCESSOR GADI EISENKOT EM ISRAEL"
       ],
       "thumbnail": [
-        "FINLÂNDIA REFORÇA DEFESA AÉREA APÓS ABATER MÍSSIL DISPARADO PELA RÚSSIA NO SEU ESPAÇO"
+        "NETANYAHU SE RECUSA A DEIXAR RESIDÊNCIA OFICIAL PARA O SUCESSOR GADI EISENKOT EM ISRAEL"
       ]
     },
     {
-      "id": "n-d4e9068b166b08a1a7ce0cfe",
+      "id": "n-d9475396a277b3412435671c",
       "cat": "Mundo",
       "type": "Política e instituições",
-      "title": "El rey propone a Feijóo candidato a la investidura como presidente del Gobierno",
-      "source": "efe.com",
+      "title": "Rei da Espanha pede que Feijóo forme o próximo governo",
+      "source": "www.dw.com",
       "date": "29/12",
-      "url": "https://efe.com/espana/2026-12-29/rey-cierre-ronda-consultas-investidura/",
+      "url": "https://www.dw.com/en/spains-king-felipe-asks-conservative-leader-feijoo-to-form-government/a-80316036?maca=en-rss-en-all-1573-xml-atom",
       "youtube": [
-        "REI DA ESPANHA INDICA LÍDER DA DIREITA PARA TENTAR FORMAR NOVO GOVERNO NO PAÍS"
+        "REI DA ESPANHA INDICA FEIJÓO COMO RESPONSÁVEL PARA FORMAR O NOVO GOVERNO DO PAÍS"
       ],
       "thumbnail": [
-        "REI DA ESPANHA INDICA LÍDER DA DIREITA PARA TENTAR FORMAR NOVO GOVERNO NO PAÍS"
-      ]
-    },
-    {
-      "id": "n-c4898c580aee4bf0d1f0358f",
-      "cat": "Mundo",
-      "type": "Crises e geopolítica",
-      "title": "EE.UU. destruye un dron marítimo de Irán sospechoso de colocar minas en Ormuz",
-      "source": "efe.com",
-      "date": "29/12",
-      "url": "https://efe.com/mundo/2026-12-29/eeuu-destruye-dron-iran-minas-ormuz/",
-      "youtube": [
-        "ESTADOS UNIDOS NEUTRALIZAM DRON DO IRÃ SUSPEITO DE INSTALAR MINAS NO ESTREITO DE ORMUZ"
-      ],
-      "thumbnail": [
-        "ESTADOS UNIDOS NEUTRALIZAM DRON DO IRÃ SUSPEITO DE INSTALAR MINAS NO ESTREITO DE ORMUZ"
-      ]
-    },
-    {
-      "id": "n-76edc0ab9b3411f6eba089d6",
-      "cat": "Mundo",
-      "type": "Crises e geopolítica",
-      "title": "Trump expects POWs released by Russia, Ukraine to celebrate New Year at home",
-      "source": "tass.com",
-      "date": "29/12",
-      "url": "https://tass.com/world/2243001",
-      "youtube": [
-        "TRUMP PREVÊ LIBERAÇÃO DE PRISIONEIROS DE GUERRA PELA RÚSSIA E UCRÂNIA ANTES DO ANO NOVO"
-      ],
-      "thumbnail": [
-        "TRUMP PREVÊ LIBERAÇÃO DE PRISIONEIROS DE GUERRA PELA RÚSSIA E UCRÂNIA ANTES DO ANO NOVO"
+        "REI DA ESPANHA INDICA FEIJÓO COMO RESPONSÁVEL PARA FORMAR O NOVO GOVERNO DO PAÍS"
       ]
     },
     {
       "id": "n-6aa5119c070613219785136f",
       "cat": "Mundo",
       "type": "Crises e geopolítica",
-      "title": "At least 69 die in Sudan’s RSF-run prison in a week, doctors group says",
+      "title": "Pelo menos 69 morrem em prisão administrada pelas Forças de Apoio Rápido do Sudão em uma semana, diz grupo médico",
       "source": "www.aljazeera.com",
       "date": "29/12",
       "url": "https://www.aljazeera.com/news/2026/12/29/at-least-69-die-in-sudans-rsf-run-prison-in-a-week-doctors-group-says?traffic_source=rss",
       "youtube": [
-        "SESSENTA E NOVE PESSOAS MORREM EM PRISÃO SUDANESA SEGUNDO GRUPO MÉDICO INTERNACIONAL"
+        "AO MENOS SESSENTA E NOVE PESSOAS MORREM EM PRISÃO DO SUDÃO ADMINISTRADA POR MILÍCIA"
       ],
       "thumbnail": [
-        "SESSENTA E NOVE PESSOAS MORREM EM PRISÃO SUDANESA SEGUNDO GRUPO MÉDICO INTERNACIONAL"
+        "AO MENOS SESSENTA E NOVE PESSOAS MORREM EM PRISÃO DO SUDÃO ADMINISTRADA POR MILÍCIA"
       ]
     },
     {
-      "id": "n-656f4c3ed3f36a0e1265af9f",
+      "id": "n-40bafd8f26b7d72bb9895449",
+      "cat": "Mundo",
+      "type": "Política e instituições",
+      "title": "Irã aumenta apoio financeiro e militar a milícia aliada iraquiana que enfrenta pressão do governo",
+      "source": "www.straitstimes.com",
+      "date": "29/12",
+      "url": "https://www.straitstimes.com/world/middle-east/iran-boosts-arms-and-cash-to-iraqi-militia-ally-facing-government-pressure",
+      "youtube": [
+        "IRÃ AUMENTA ENVIO DE ARMAS E DINHEIRO PARA MILÍCIA ALIADA QUE ENFRENTA PRESSÃO NO IRAQUE"
+      ],
+      "thumbnail": [
+        "IRÃ AUMENTA ENVIO DE ARMAS E DINHEIRO PARA MILÍCIA ALIADA QUE ENFRENTA PRESSÃO NO IRAQUE"
+      ]
+    },
+    {
+      "id": "n-2000f4e12ce2e97b309a2df0",
       "cat": "Mundo",
       "type": "Notícias",
-      "title": "India says Bangladesh’s ousted PM Hasina wants to return voluntarily",
-      "source": "www.aljazeera.com",
+      "title": "Google diz que hacker roubou código de dois modelos de IA Gemini em violação de dados",
+      "source": "www.channelnewsasia.com",
       "date": "29/12",
-      "url": "https://www.aljazeera.com/news/2026/12/29/india-says-bangladeshs-ousted-pm-hasina-wants-to-return-voluntarily?traffic_source=rss",
+      "url": "https://www.channelnewsasia.com/business/google-says-hacker-stole-code-two-gemini-ai-models-in-data-breach-6741601",
       "youtube": [
-        "ÍNDIA INFORMA QUE PRIMEIRA-MINISTRA DESTITUÍDA DE BANGLADESH DESEJA RETORNAR AO PAÍS"
+        "GOOGLE CONFIRMA QUE HACKER ROUBOU CÓDIGOS DOS MODELOS DE INTELIGÊNCIA ARTIFICIAL GEMINI"
       ],
       "thumbnail": [
-        "ÍNDIA INFORMA QUE PRIMEIRA-MINISTRA DESTITUÍDA DE BANGLADESH DESEJA RETORNAR AO PAÍS"
+        "GOOGLE CONFIRMA QUE HACKER ROUBOU CÓDIGOS DOS MODELOS DE INTELIGÊNCIA ARTIFICIAL GEMINI"
       ]
     },
     {
-      "id": "n-209f0c0db226c8d7c4f1be28",
+      "id": "n-faf6437a4cbb673fdc771e9d",
       "cat": "Mundo",
-      "type": "Crises e geopolítica",
-      "title": "USA und China: Im Schatten seines Kuba-Angriffs verrät Trump Taiwan",
-      "source": "www.spiegel.de",
+      "type": "Notícias",
+      "title": "Preços do petróleo caem apesar dos ataques a petroleiros no Golfo",
+      "source": "www.channelnewsasia.com",
       "date": "29/12",
-      "url": "https://www.spiegel.de/ausland/usa-und-china-im-schatten-seines-kuba-angriffs-verraet-donald-trump-taiwan-a-f403dbf4-8061-4950-975d-eae94acac28a#ref=rss",
+      "url": "https://www.channelnewsasia.com/business/oil-prices-dip-despite-gulf-tanker-attacks-6740511",
       "youtube": [
-        "OBSERVADORES AVALIAM POSSÍVEL ABANDONO DE TAIWAN POR TRUMP DURANTE CRISE EM CUBA"
+        "PREÇO DO PETRÓLEO APRESENTA QUEDA MESMO COM ATAQUES A NAVIOS PETROLEIROS NO GOLFO"
       ],
       "thumbnail": [
-        "OBSERVADORES AVALIAM POSSÍVEL ABANDONO DE TAIWAN POR TRUMP DURANTE CRISE EM CUBA"
+        "PREÇO DO PETRÓLEO APRESENTA QUEDA MESMO COM ATAQUES A NAVIOS PETROLEIROS NO GOLFO"
       ]
     },
     {
-      "id": "n-c324f4808337d4d9c29178a6",
+      "id": "n-5597fe7a2085e569617f13d4",
       "cat": "Mundo",
-      "type": "Escândalos e justiça",
-      "title": "Megaspeed: Singapore becomes first country to charge firm in Nvidia scandal",
-      "source": "www.bbc.co.uk",
-      "date": "28/12",
-      "url": "https://www.bbc.co.uk/news/articles/c6wyy9080x2mo?at_medium=RSS&at_campaign=rss",
+      "type": "Economia e impostos",
+      "title": "Economia global enfrenta choques de energia, alimentos e dívidas em 2027",
+      "source": "www.dw.com",
+      "date": "29/12",
+      "url": "https://www.dw.com/en/5-global-economic-risks-in-2027/a-80260692?maca=en-rss-en-all-1573-xml-atom",
       "youtube": [
-        "CINGAPURA É O PRIMEIRO PAÍS A PROCESSAR EMPRESA ENVOLVIDA NO ESCÂNDALO DA NVIDIA"
+        "ECONOMIA MUNDIAL ENCARA DESAFIOS COM CHOQUES DE ENERGIA, ALIMENTOS E DÍVIDAS EM 2027"
       ],
       "thumbnail": [
-        "CINGAPURA É O PRIMEIRO PAÍS A PROCESSAR EMPRESA ENVOLVIDA NO ESCÂNDALO DA NVIDIA"
+        "ECONOMIA MUNDIAL ENCARA DESAFIOS COM CHOQUES DE ENERGIA, ALIMENTOS E DÍVIDAS EM 2027"
+      ]
+    },
+    {
+      "id": "n-0b8aea0a6e1016038baa723f",
+      "cat": "Mundo",
+      "type": "Notícias",
+      "title": "Justiça declarou abstrato o pleito das universidades após acordo sobre o Orçamento de 2027",
+      "source": "www.clarin.com",
+      "date": "29/12",
+      "url": "https://www.clarin.com/politica/justicia-declaro-abstracto-reclamo-universidades-luego-acuerdo-presupuesto-2027_0_2RnMn4i6Jt.html",
+      "youtube": [
+        "JUSTIÇA ENCERRA DISPUTA DAS UNIVERSIDADES APÓS ACORDO DEFINIDO PARA O ORÇAMENTO DE 2027"
+      ],
+      "thumbnail": [
+        "JUSTIÇA ENCERRA DISPUTA DAS UNIVERSIDADES APÓS ACORDO DEFINIDO PARA O ORÇAMENTO DE 2027"
       ]
     }
   ],
   "photos": {
-    "n-67f4814b5bc37412c7cce6c0": {
+    "n-21632c9fe4a4a74cfddb44b9": {
       "unavailable": true
     },
-    "n-7bbfc64b794405b16719e787": {
+    "n-1442b68bcb751150fd1246b0": {
       "unavailable": true
     },
-    "n-ac92d9abf31fa0567ccf8a54": {
+    "n-b119bcf96b0ee2e376cd605c": {
       "unavailable": true
     },
-    "n-01d5abd6fd38b2ec612fa097": {
+    "n-7da56134a868a1e7a417d190": {
       "unavailable": true
     },
-    "n-0bc2331e49e04c709976c8bd": {
+    "n-19a50f8115f0312d7543dffd": {
       "unavailable": true
     },
-    "n-e44a7dde6510513038e1525a": {
+    "n-d863f4ac639826536bc5759a": {
       "unavailable": true
     },
-    "n-685e66b7e0b9578045c589ad": {
+    "n-48d765e745c07c99ed2c7292": {
       "unavailable": true
     },
-    "n-14e33605c2fcfc557995c273": {
+    "n-3a0ed6636d3e7e8f73d2a9e5": {
       "unavailable": true
     },
-    "n-a73c2b286e71221b200ba148": {
+    "n-97b73391f049ab3c4a3cc9b3": {
       "unavailable": true
     },
-    "n-ff88782b99de91f3232b950a": {
+    "n-aff39f0abd1e235d1ae84b30": {
       "unavailable": true
     },
-    "n-fb236bf95bec202eebdee6da": {
+    "n-9b3def81f4e41c14d77d6b39": {
       "unavailable": true
     },
-    "n-9e166472bd1000cce192fb8a": {
+    "n-35a2ab71be541e714f147cd6": {
       "unavailable": true
     },
-    "n-42f59d8a087cbf27408f7599": {
+    "n-e1ce1902620f8b7eb8c476ce": {
       "unavailable": true
     },
-    "n-23b5786581d52034b4179f21": {
+    "n-9d3fa7ea7899f083fe78c543": {
       "unavailable": true
     },
-    "n-d4e9068b166b08a1a7ce0cfe": {
-      "unavailable": true
-    },
-    "n-c4898c580aee4bf0d1f0358f": {
-      "unavailable": true
-    },
-    "n-76edc0ab9b3411f6eba089d6": {
+    "n-d9475396a277b3412435671c": {
       "unavailable": true
     },
     "n-6aa5119c070613219785136f": {
       "unavailable": true
     },
-    "n-656f4c3ed3f36a0e1265af9f": {
+    "n-40bafd8f26b7d72bb9895449": {
       "unavailable": true
     },
-    "n-209f0c0db226c8d7c4f1be28": {
+    "n-2000f4e12ce2e97b309a2df0": {
       "unavailable": true
     },
-    "n-c324f4808337d4d9c29178a6": {
+    "n-faf6437a4cbb673fdc771e9d": {
+      "unavailable": true
+    },
+    "n-5597fe7a2085e569617f13d4": {
+      "unavailable": true
+    },
+    "n-0b8aea0a6e1016038baa723f": {
       "unavailable": true
     }
   },
