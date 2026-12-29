@@ -2,39 +2,92 @@
   "schema": 1,
   "status": "publicada",
   "date": "2026-12-29",
-  "updatedAt": "2026-12-29T17:14:27.704054-03:00",
-  "lead": "n-01d5abd6fd38b2ec612fa097",
+  "updatedAt": "2026-12-29T17:29:58.507955-03:00",
+  "lead": "n-67f4814b5bc37412c7cce6c0",
   "cover": [
-    "n-685e66b7e0b9578045c589ad",
-    "n-2caaf71171f3593ca3e4e7c3",
-    "n-a73c2b286e71221b200ba148",
-    "n-a6ba50f02324198912bbb71b",
+    "n-7bbfc64b794405b16719e787",
+    "n-ac92d9abf31fa0567ccf8a54",
     "n-01d5abd6fd38b2ec612fa097",
-    "n-c8208521071abc76ecd10ea1",
-    "n-a0539ce947a9b5a7478e47df",
-    "n-31b3182d507de8c9950920d6",
-    "n-9868fc1e69a3f2379f319cb8"
+    "n-0bc2331e49e04c709976c8bd",
+    "n-67f4814b5bc37412c7cce6c0",
+    "n-9e166472bd1000cce192fb8a",
+    "n-42f59d8a087cbf27408f7599",
+    "n-23b5786581d52034b4179f21",
+    "n-d4e9068b166b08a1a7ce0cfe"
   ],
   "daily": {
     "Brasil": [
+      "n-67f4814b5bc37412c7cce6c0",
+      "n-7bbfc64b794405b16719e787",
+      "n-ac92d9abf31fa0567ccf8a54",
       "n-01d5abd6fd38b2ec612fa097",
-      "n-685e66b7e0b9578045c589ad",
-      "n-2caaf71171f3593ca3e4e7c3",
-      "n-a73c2b286e71221b200ba148",
-      "n-a6ba50f02324198912bbb71b"
+      "n-0bc2331e49e04c709976c8bd"
     ],
     "Mundo": [
-      "n-c8208521071abc76ecd10ea1",
-      "n-a0539ce947a9b5a7478e47df",
-      "n-31b3182d507de8c9950920d6",
-      "n-9868fc1e69a3f2379f319cb8",
-      "n-6191e7fa42d3c5d112a455e2"
+      "n-9e166472bd1000cce192fb8a",
+      "n-42f59d8a087cbf27408f7599",
+      "n-23b5786581d52034b4179f21",
+      "n-d4e9068b166b08a1a7ce0cfe",
+      "n-c4898c580aee4bf0d1f0358f"
     ]
   },
   "videoTitles": [
-    "OAB APOIA MUDANÇA NO STF / SENADOR PROMETE AÇÃO CONTRA AUXÍLIOS E A CRISE EM CUBA"
+    "DESEMPREGO RECORDE NO BRASIL / CRISE DE SEGURANÇA EM CUBA E IMPACTO DOS EUA",
+    "NOVIDADES NO GOVERNO LULA E STF / FINLÂNDIA REFORÇA DEFESA APÓS MÍSSIL RUSSO",
+    "REFORMA NO GOVERNO ESPANHOL / DADOS FISCAIS E O EMPREGO NO BRASIL EM DEZEMBRO"
+  ],
+  "coverThumbnails": [
+    "DESEMPREGO ATINGE O MENOR NÍVEL DA HISTÓRIA COM CINCO POR CENTO NO BRASIL",
+    "DEPUTADOS BRASILEIROS ENVIAM CARTA AO CONGRESSO AMERICANO CONTRA ATAQUES EM CUBA",
+    "TESOURO NACIONAL PREVÊ DÉFICIT DE ZERO VÍRGULA CINCO POR CENTO AO FINAL DE 2026",
+    "FINLÂNDIA FORTALECE DEFESA AÉREA APÓS INCIDENTE COM MÍSSIL DISPARADO PELA RÚSSIA"
   ],
   "news": [
+    {
+      "id": "n-67f4814b5bc37412c7cce6c0",
+      "cat": "Brasil",
+      "type": "Trabalho e empresas",
+      "title": "Taxa de desemprego fica em 5% no trimestre encerrado em novembro, menor nível da série histórica",
+      "source": "www.estadao.com.br",
+      "date": "29/12",
+      "url": "https://www.estadao.com.br/economia/taxa-de-desemprego-ibge-pnad-continua-novembro-2026/",
+      "youtube": [
+        "DESEMPREGO NO BRASIL ATINGE O MENOR PATAMAR DA SÉRIE HISTÓRICA COM APENAS CINCO POR CENTO"
+      ],
+      "thumbnail": [
+        "DESEMPREGO NO BRASIL ATINGE O MENOR PATAMAR DA SÉRIE HISTÓRICA COM APENAS CINCO POR CENTO"
+      ]
+    },
+    {
+      "id": "n-7bbfc64b794405b16719e787",
+      "cat": "Brasil",
+      "type": "Política e instituições",
+      "title": "Governo deve fechar 2026 com déficit primário de até 0,5% do PIB, diz Tesouro",
+      "source": "www.infomoney.com.br",
+      "date": "29/12",
+      "url": "https://www.infomoney.com.br/economia/governo-deve-fechar-2026-com-deficit-primario-de-ate-05-do-pib-diz-tesouro/",
+      "youtube": [
+        "TESOURO NACIONAL PROJETA DÉFICIT PRIMÁRIO DE ATÉ ZERO VÍRGULA CINCO POR CENTO DO PIB BRASILEIRO"
+      ],
+      "thumbnail": [
+        "TESOURO NACIONAL PROJETA DÉFICIT PRIMÁRIO DE ATÉ ZERO VÍRGULA CINCO POR CENTO DO PIB BRASILEIRO"
+      ]
+    },
+    {
+      "id": "n-ac92d9abf31fa0567ccf8a54",
+      "cat": "Brasil",
+      "type": "Política e instituições",
+      "title": "Déficit do governo central até novembro recua 43% e soma R$ 47 bilhões",
+      "source": "veja.abril.com.br",
+      "date": "29/12",
+      "url": "https://veja.abril.com.br/economia/deficit-do-governo-central-ate-novembro-recua-43-e-soma-r-47-bilhoes/",
+      "youtube": [
+        "DÉFICIT DO GOVERNO CENTRAL APRESENTA QUEDA DE QUARENTA E TRÊS POR CENTO E SOMA BILHÕES"
+      ],
+      "thumbnail": [
+        "DÉFICIT DO GOVERNO CENTRAL APRESENTA QUEDA DE QUARENTA E TRÊS POR CENTO E SOMA BILHÕES"
+      ]
+    },
     {
       "id": "n-01d5abd6fd38b2ec612fa097",
       "cat": "Brasil",
@@ -44,10 +97,40 @@
       "date": "29/12",
       "url": "https://www.estadao.com.br/politica/oab-manifesta-apoio-a-proposta-de-fachin-contra-guerra-de-liminares-no-supremo/",
       "youtube": [
-        "OAB ENDOSSA PROPOSTA DE MINISTRO DO STF PARA CONTER GUERRA DE LIMINARES JUDICIAIS NO BRASIL"
+        "ORDEM DOS ADVOGADOS DO BRASIL APOIA MEDIDA DE FACHIN PARA FREAR GUERRA DE LIMINARES NO STF"
       ],
       "thumbnail": [
-        "OAB ENDOSSA PROPOSTA DE MINISTRO DO STF PARA CONTER GUERRA DE LIMINARES JUDICIAIS NO BRASIL"
+        "ORDEM DOS ADVOGADOS DO BRASIL APOIA MEDIDA DE FACHIN PARA FREAR GUERRA DE LIMINARES NO STF"
+      ]
+    },
+    {
+      "id": "n-0bc2331e49e04c709976c8bd",
+      "cat": "Brasil",
+      "type": "Escândalos e justiça",
+      "title": "Presidente escolhe advogado do grupo Prerrogativas para Ministério da Justiça",
+      "source": "www.campograndenews.com.br",
+      "date": "29/12",
+      "url": "https://www.campograndenews.com.br/politica/presidente-escolhe-advogado-do-grupo-prerrogativas-para-ministerio-da-justica",
+      "youtube": [
+        "PRESIDENTE NOMEIA MEMBRO DO GRUPO PRERROGATIVAS PARA COMANDAR O MINISTÉRIO DA JUSTIÇA NACIONAL"
+      ],
+      "thumbnail": [
+        "PRESIDENTE NOMEIA MEMBRO DO GRUPO PRERROGATIVAS PARA COMANDAR O MINISTÉRIO DA JUSTIÇA NACIONAL"
+      ]
+    },
+    {
+      "id": "n-e44a7dde6510513038e1525a",
+      "cat": "Brasil",
+      "type": "Política e instituições",
+      "title": "Braço direito de Lula, Gilberto Carvalho volta ao Planalto depois de uma década",
+      "source": "veja.abril.com.br",
+      "date": "29/12",
+      "url": "https://veja.abril.com.br/politica/braco-direito-de-lula-gilberto-carvalho-volta-ao-planalto-depois-de-uma-decada/",
+      "youtube": [
+        "GILBERTO CARVALHO RETORNA AO PALÁCIO DO PLANALTO COMO BRAÇO DIREITO DO GOVERNO LULA"
+      ],
+      "thumbnail": [
+        "GILBERTO CARVALHO RETORNA AO PALÁCIO DO PLANALTO COMO BRAÇO DIREITO DO GOVERNO LULA"
       ]
     },
     {
@@ -59,25 +142,25 @@
       "date": "29/12",
       "url": "https://www.estadao.com.br/politica/gilmar-da-15-dias-para-tribunal-de-contas-do-df-explique-pagamento-de-penduricalhos-nprp/",
       "youtube": [
-        "MINISTRO DO STF EXIGE EXPLICAÇÕES DO TRIBUNAL DE CONTAS DO DF SOBRE PAGAMENTOS DE PENDURICALHOS"
+        "MINISTRO GILMAR MENDES COBRA EXPLICAÇÕES DO TCDF SOBRE PAGAMENTOS DE PENDURICALHOS A SERVIDORES"
       ],
       "thumbnail": [
-        "MINISTRO DO STF EXIGE EXPLICAÇÕES DO TRIBUNAL DE CONTAS DO DF SOBRE PAGAMENTOS DE PENDURICALHOS"
+        "MINISTRO GILMAR MENDES COBRA EXPLICAÇÕES DO TCDF SOBRE PAGAMENTOS DE PENDURICALHOS A SERVIDORES"
       ]
     },
     {
-      "id": "n-2caaf71171f3593ca3e4e7c3",
+      "id": "n-14e33605c2fcfc557995c273",
       "cat": "Brasil",
       "type": "Escândalos e justiça",
-      "title": "Cleitinho diz que entrará na Justiça contra reajuste de auxílio: 'Escárnio'",
-      "source": "noticias.uol.com.br",
+      "title": "Justiça interdita Réveillon no Litoral Norte de SP por suspeita de irregularidades ambientais",
+      "source": "veja.abril.com.br",
       "date": "29/12",
-      "url": "https://noticias.uol.com.br/politica/ultimas-noticias/2026/12/29/cleitinho-diz-que-entrara-na-justica-contra-reajuste-de-auxilio-escarnio.ghtm",
+      "url": "https://veja.abril.com.br/brasil/justica-interdita-reveillon-no-litoral-norte-de-sp-por-suspeita-de-irregularidades-ambientais/",
       "youtube": [
-        "SENADOR PROMETE AÇÃO JUDICIAL CONTRA AUMENTO DE AUXÍLIO E CLASSIFICA REAJUSTE COMO ESCÁRNIO"
+        "JUSTIÇA PROÍBE FESTAS DE RÉVEILLON NO LITORAL NORTE DE SÃO PAULO POR DANOS AMBIENTAIS"
       ],
       "thumbnail": [
-        "SENADOR PROMETE AÇÃO JUDICIAL CONTRA AUMENTO DE AUXÍLIO E CLASSIFICA REAJUSTE COMO ESCÁRNIO"
+        "JUSTIÇA PROÍBE FESTAS DE RÉVEILLON NO LITORAL NORTE DE SÃO PAULO POR DANOS AMBIENTAIS"
       ]
     },
     {
@@ -89,25 +172,10 @@
       "date": "29/12",
       "url": "https://www.estadao.com.br/politica/kassab-anuncia-equipe-de-ministerio-das-cidades-com-ex-prefeitos-de-sorocaba-e-ribeirao-preto/",
       "youtube": [
-        "KASSAB DEFINE NOVA EQUIPE PARA O MINISTÉRIO DAS CIDADES COM EX-PREFEITOS PAULISTAS"
+        "KASSAB DEFINE NOVA EQUIPE PARA O MINISTÉRIO DAS CIDADES COM EX-PREFEITOS DE SP"
       ],
       "thumbnail": [
-        "KASSAB DEFINE NOVA EQUIPE PARA O MINISTÉRIO DAS CIDADES COM EX-PREFEITOS PAULISTAS"
-      ]
-    },
-    {
-      "id": "n-a6ba50f02324198912bbb71b",
-      "cat": "Brasil",
-      "type": "Notícias",
-      "title": "PF indicia quatro pessoas por agressão a vereadora do PT em Montes Claros",
-      "source": "g1.globo.com",
-      "date": "29/12",
-      "url": "https://g1.globo.com/mg/grande-minas/noticia/2026/12/29/pf-indicia-quatro-pessoas-por-agressao-a-vereadora-do-pt-em-montes-claros.ghtml",
-      "youtube": [
-        "POLÍCIA FEDERAL INDICIA QUATRO SUSPEITOS DE AGREDIREM VEREADORA PETISTA EM MINAS GERAIS"
-      ],
-      "thumbnail": [
-        "POLÍCIA FEDERAL INDICIA QUATRO SUSPEITOS DE AGREDIREM VEREADORA PETISTA EM MINAS GERAIS"
+        "KASSAB DEFINE NOVA EQUIPE PARA O MINISTÉRIO DAS CIDADES COM EX-PREFEITOS DE SP"
       ]
     },
     {
@@ -119,190 +187,55 @@
       "date": "29/12",
       "url": "https://www.estadao.com.br/einvestidor/cenarios-e-mercado/juro-de-quase-14-e-ipca-742-estao-na-vitrine-do-tesouro-na-reta-final-de-2026/",
       "youtube": [
-        "TAXAS DO TESOURO DIRETO ATINGEM ALTO RENDIMENTO COM IPCA MAIS SETE PONTO QUARENTA E DOIS"
+        "TAXAS DO TESOURO DIRETO ALCANÇAM TREZE VÍRGULA NOVENTA E DOIS POR CENTO NESTA SEGUNDA"
       ],
       "thumbnail": [
-        "TAXAS DO TESOURO DIRETO ATINGEM ALTO RENDIMENTO COM IPCA MAIS SETE PONTO QUARENTA E DOIS"
+        "TAXAS DO TESOURO DIRETO ALCANÇAM TREZE VÍRGULA NOVENTA E DOIS POR CENTO NESTA SEGUNDA"
       ]
     },
     {
-      "id": "n-67f4814b5bc37412c7cce6c0",
-      "cat": "Brasil",
-      "type": "Trabalho e empresas",
-      "title": "Taxa de desemprego fica em 5% no trimestre encerrado em novembro, menor nível da série histórica",
-      "source": "www.estadao.com.br",
-      "date": "29/12",
-      "url": "https://www.estadao.com.br/economia/taxa-de-desemprego-ibge-pnad-continua-novembro-2026/",
-      "youtube": [
-        "DESEMPREGO NO BRASIL CAI PARA CINCO POR CENTO NO MENOR NÍVEL DA SÉRIE HISTÓRICA"
-      ],
-      "thumbnail": [
-        "DESEMPREGO NO BRASIL CAI PARA CINCO POR CENTO NO MENOR NÍVEL DA SÉRIE HISTÓRICA"
-      ]
-    },
-    {
-      "id": "n-0ede1f8237604dbafe9a40fa",
-      "cat": "Brasil",
-      "type": "Política e instituições",
-      "title": "Onda de calor: governo de SP emite alerta e reforça mobilização da rede de saúde para enfrentar altas temperaturas",
-      "source": "g1.globo.com",
-      "date": "29/12",
-      "url": "https://g1.globo.com/sp/sao-paulo/noticia/2026/12/29/onda-de-calor-governo-de-sp-emite-alerta-e-reforca-mobilizacao-da-rede-de-saude-para-enfrentar-altas-temperaturas.ghtml",
-      "youtube": [
-        "GOVERNO DE SÃO PAULO ALERTA PARA ONDA DE CALOR E REFORÇA ATENDIMENTO NA REDE DE SAÚDE"
-      ],
-      "thumbnail": [
-        "GOVERNO DE SÃO PAULO ALERTA PARA ONDA DE CALOR E REFORÇA ATENDIMENTO NA REDE DE SAÚDE"
-      ]
-    },
-    {
-      "id": "n-109f93ab38fd59d02738c089",
-      "cat": "Brasil",
-      "type": "Política e instituições",
-      "title": "Após falta de primeiras doses de vacina contra mpox, governo de SP libera 200 frascos para a capital",
-      "source": "g1.globo.com",
-      "date": "29/12",
-      "url": "https://g1.globo.com/sp/sao-paulo/noticia/2026/12/29/apos-falta-de-primeiras-doses-de-vacina-contra-mpox-governo-de-sp-libera-200-frascos-para-a-capital.ghtml",
-      "youtube": [
-        "SÃO PAULO LIBERA DUZENTAS DOSES DE VACINA CONTRA MPOX APÓS FALTA DE IMUNIZANTES"
-      ],
-      "thumbnail": [
-        "SÃO PAULO LIBERA DUZENTAS DOSES DE VACINA CONTRA MPOX APÓS FALTA DE IMUNIZANTES"
-      ]
-    },
-    {
-      "id": "n-238c34b189cdb0add7dc903f",
+      "id": "n-fb236bf95bec202eebdee6da",
       "cat": "Brasil",
       "type": "Notícias",
-      "title": "PF chama extradição de espião russo preso no Brasil de 'exfiltração'",
+      "title": "Após teste, CPTM mantém extensão do Expresso Linha 10 até o Brás em janeiro",
       "source": "noticias.uol.com.br",
       "date": "29/12",
-      "url": "https://noticias.uol.com.br/politica/ultimas-noticias/2026/12/29/pf-chama-extradicao-de-russo-preso-no-brasil-de-exfiltracao.ghtm",
+      "url": "https://noticias.uol.com.br/cotidiano/ultimas-noticias/2026/12/29/cptm-decide-manter-extensao-do-expresso-linha-10-ate-o-bras-durante-janeiro.ghtm",
       "youtube": [
-        "POLÍCIA FEDERAL CLASSIFICA EXTRAÇÃO DE ESPIÃO RUSSO DO TERRITÓRIO NACIONAL COMO EXFILTRAÇÃO"
+        "CPTM MANTÉM EXTENSÃO DO EXPRESSO LINHA DEZ ATÉ O BRÁS APÓS PERÍODO DE TESTES"
       ],
       "thumbnail": [
-        "POLÍCIA FEDERAL CLASSIFICA EXTRAÇÃO DE ESPIÃO RUSSO DO TERRITÓRIO NACIONAL COMO EXFILTRAÇÃO"
+        "CPTM MANTÉM EXTENSÃO DO EXPRESSO LINHA DEZ ATÉ O BRÁS APÓS PERÍODO DE TESTES"
       ]
     },
     {
-      "id": "n-b1380de0e561f553b3f7770a",
-      "cat": "Brasil",
-      "type": "Notícias",
-      "title": "Lei mantém benefício social de trabalhador rural temporário durante safra",
-      "source": "noticias.uol.com.br",
-      "date": "29/12",
-      "url": "https://noticias.uol.com.br/politica/ultimas-noticias/2026/12/29/lei-mantem-beneficio-social-de-trabalhador-durante-safra.ghtm",
-      "youtube": [
-        "NOVA LEGISLAÇÃO GARANTE MANUTENÇÃO DE BENEFÍCIO SOCIAL PARA TRABALHADORES RURAIS NA SAFRA"
-      ],
-      "thumbnail": [
-        "NOVA LEGISLAÇÃO GARANTE MANUTENÇÃO DE BENEFÍCIO SOCIAL PARA TRABALHADORES RURAIS NA SAFRA"
-      ]
-    },
-    {
-      "id": "n-c8208521071abc76ecd10ea1",
+      "id": "n-9e166472bd1000cce192fb8a",
       "cat": "Mundo",
       "type": "Política e instituições",
-      "title": "'Congress never authorized this war': Trump faces bipartisan backlash over Cuba strikes; GOP split!",
-      "source": "economictimes.indiatimes.com",
+      "title": "Em carta, deputados do Brasil pedem que Congresso dos EUA barre ataques a Cuba",
+      "source": "jovempan.com.br",
       "date": "29/12",
-      "url": "https://economictimes.indiatimes.com/news/videos/congress-never-authorized-this-war-trump-faces-bipartisan-backlash-over-cuba-strikes-gop-split/videoshow/137142681.cms",
+      "url": "https://jovempan.com.br/brasil/em-carta-deputados-do-brasil-pedem-que-congresso-dos-eua-barre-ataques-a-cuba/",
       "youtube": [
-        "TRUMP ENFRENTA CRÍTICAS BIPARTIDÁRIAS APÓS ATAQUES A CUBA SEM AUTORIZAÇÃO DO CONGRESSO"
+        "DEPUTADOS BRASILEIROS SOLICITAM AO CONGRESSO DOS ESTADOS UNIDOS O FIM DE ATAQUES A CUBA"
       ],
       "thumbnail": [
-        "TRUMP ENFRENTA CRÍTICAS BIPARTIDÁRIAS APÓS ATAQUES A CUBA SEM AUTORIZAÇÃO DO CONGRESSO"
+        "DEPUTADOS BRASILEIROS SOLICITAM AO CONGRESSO DOS ESTADOS UNIDOS O FIM DE ATAQUES A CUBA"
       ]
     },
     {
-      "id": "n-a0539ce947a9b5a7478e47df",
+      "id": "n-42f59d8a087cbf27408f7599",
       "cat": "Mundo",
       "type": "Crises e geopolítica",
-      "title": "What’s driving Marco Rubio, mastermind behind US strike on Cuba?",
-      "source": "www.aljazeera.com",
+      "title": "Why US strike on Cuba won't play out like its attack on Venezuela",
+      "source": "www.bbc.co.uk",
       "date": "29/12",
-      "url": "https://www.aljazeera.com/news/2026/12/29/whats-driving-marco-rubio-mastermind-behind-us-strike-on-cuba?traffic_source=rss",
+      "url": "https://www.bbc.co.uk/news/articles/c6p99y8k31xgo?at_medium=RSS&at_campaign=rss",
       "youtube": [
-        "OS MOTIVOS E A ESTRATÉGIA DE MARCO RUBIO NO PLANEJAMENTO DO ATAQUE AMERICANO A CUBA"
+        "ANÁLISE APONTA DIFERENÇAS ESTRATÉGICAS ENTRE ATAQUES DOS ESTADOS UNIDOS A CUBA E VENEZUELA"
       ],
       "thumbnail": [
-        "OS MOTIVOS E A ESTRATÉGIA DE MARCO RUBIO NO PLANEJAMENTO DO ATAQUE AMERICANO A CUBA"
-      ]
-    },
-    {
-      "id": "n-31b3182d507de8c9950920d6",
-      "cat": "Mundo",
-      "type": "Crises e geopolítica",
-      "title": "Filha de Fidel Castro fala em ‘esperança’ após ataque dos EUA a Cuba",
-      "source": "www.estadao.com.br",
-      "date": "29/12",
-      "url": "https://www.estadao.com.br/internacional/filha-de-fidel-castro-fala-em-esperanca-apos-ataque-dos-eua-a-cuba/",
-      "youtube": [
-        "FILHA DE FIDEL CASTRO COMENTA EXPECTATIVAS APÓS AÇÃO MILITAR DOS EUA EM CUBA"
-      ],
-      "thumbnail": [
-        "FILHA DE FIDEL CASTRO COMENTA EXPECTATIVAS APÓS AÇÃO MILITAR DOS EUA EM CUBA"
-      ]
-    },
-    {
-      "id": "n-9868fc1e69a3f2379f319cb8",
-      "cat": "Mundo",
-      "type": "Crises e geopolítica",
-      "title": "América Latina 'não é o quintal' dos EUA: Rússia condena ataques norte-americanos a Cuba na ONU",
-      "source": "www.terra.com.br",
-      "date": "29/12",
-      "url": "https://www.terra.com.br/noticias/mundo/america-latina/america-latina-nao-e-o-quintal-dos-eua-russia-condena-ataques-norte-americanos-a-cuba-na-onu,61850292120486b55fe352bbf4c21f17lbzggj90.html",
-      "youtube": [
-        "RÚSSIA CRITICA ATAQUES DOS EUA A CUBA NA ONU E DEFENDE SOBERANIA LATINO-AMERICANA"
-      ],
-      "thumbnail": [
-        "RÚSSIA CRITICA ATAQUES DOS EUA A CUBA NA ONU E DEFENDE SOBERANIA LATINO-AMERICANA"
-      ]
-    },
-    {
-      "id": "n-6191e7fa42d3c5d112a455e2",
-      "cat": "Mundo",
-      "type": "Notícias",
-      "title": "UN-Sicherheitsrat befasst sich mit US-Angriff auf Kuba",
-      "source": "www.dw.com",
-      "date": "29/12",
-      "url": "https://www.dw.com/de/trump-nach-us-milit%C3%A4rschlag-gegen-kuba-unter-druck/a-80311906?maca=de-rss-de-top-1016-rdf",
-      "youtube": [
-        "CONSELHO DE SEGURANÇA DA ONU REÚNE-SE PARA DEBATER ATAQUES DOS ESTADOS UNIDOS A CUBA"
-      ],
-      "thumbnail": [
-        "CONSELHO DE SEGURANÇA DA ONU REÚNE-SE PARA DEBATER ATAQUES DOS ESTADOS UNIDOS A CUBA"
-      ]
-    },
-    {
-      "id": "n-ef306ae6bfa1a38ad8435967",
-      "cat": "Mundo",
-      "type": "Política e instituições",
-      "title": "Rei da Espanha indica líder da direita para formar novo governo",
-      "source": "g1.globo.com",
-      "date": "29/12",
-      "url": "https://g1.globo.com/mundo/noticia/2026/12/29/rei-da-espanha-encarrega-lider-da-direita-nunez-feijoo-de-formar-governo.ghtml",
-      "youtube": [
-        "MONARCA ESPANHOL INDICA LÍDER DA DIREITA PARA TENTATIVA DE FORMAÇÃO DE NOVO GOVERNO"
-      ],
-      "thumbnail": [
-        "MONARCA ESPANHOL INDICA LÍDER DA DIREITA PARA TENTATIVA DE FORMAÇÃO DE NOVO GOVERNO"
-      ]
-    },
-    {
-      "id": "n-b3e22f09ca6b16ed5825d770",
-      "cat": "Mundo",
-      "type": "Crises e geopolítica",
-      "title": "Ukraine-Krieg: Tote in Saporischschja bei russischer Attacke",
-      "source": "www.dw.com",
-      "date": "29/12",
-      "url": "https://www.dw.com/de/ukraine-drei-tote-bei-russischer-attacke-auf-saporischschja/a-80312894?maca=de-rss-de-top-1016-rdf",
-      "youtube": [
-        "ATAQUE RUSSO DEIXA VÍTIMAS EM ZAPORÍZZHIA EM MEIO AO CONFLITO NA UCRÂNIA"
-      ],
-      "thumbnail": [
-        "ATAQUE RUSSO DEIXA VÍTIMAS EM ZAPORÍZZHIA EM MEIO AO CONFLITO NA UCRÂNIA"
+        "ANÁLISE APONTA DIFERENÇAS ESTRATÉGICAS ENTRE ATAQUES DOS ESTADOS UNIDOS A CUBA E VENEZUELA"
       ]
     },
     {
@@ -314,10 +247,10 @@
       "date": "29/12",
       "url": "https://www.aljazeera.com/news/2026/12/29/finland-boosts-air-defences-after-shooting-down-russian-missile?traffic_source=rss",
       "youtube": [
-        "FINLÂNDIA REFORÇA DEFESA AÉREA APÓS ABATER MÍSSIL LANÇADO PELA RÚSSIA"
+        "FINLÂNDIA REFORÇA DEFESA AÉREA APÓS ABATER MÍSSIL DISPARADO PELA RÚSSIA NO SEU ESPAÇO"
       ],
       "thumbnail": [
-        "FINLÂNDIA REFORÇA DEFESA AÉREA APÓS ABATER MÍSSIL LANÇADO PELA RÚSSIA"
+        "FINLÂNDIA REFORÇA DEFESA AÉREA APÓS ABATER MÍSSIL DISPARADO PELA RÚSSIA NO SEU ESPAÇO"
       ]
     },
     {
@@ -329,81 +262,141 @@
       "date": "29/12",
       "url": "https://efe.com/espana/2026-12-29/rey-cierre-ronda-consultas-investidura/",
       "youtube": [
-        "REI DA ESPANHA APRESENTA FEIJÓO COMO CANDIDATO À PRESIDÊNCIA DO GOVERNO NACIONAL"
+        "REI DA ESPANHA INDICA LÍDER DA DIREITA PARA TENTAR FORMAR NOVO GOVERNO NO PAÍS"
       ],
       "thumbnail": [
-        "REI DA ESPANHA APRESENTA FEIJÓO COMO CANDIDATO À PRESIDÊNCIA DO GOVERNO NACIONAL"
+        "REI DA ESPANHA INDICA LÍDER DA DIREITA PARA TENTAR FORMAR NOVO GOVERNO NO PAÍS"
       ]
     },
     {
-      "id": "n-7743abec5f38cdb7af333b7f",
+      "id": "n-c4898c580aee4bf0d1f0358f",
       "cat": "Mundo",
-      "type": "Política e instituições",
-      "title": "Zuckerberg, Altman, Musk e outros executivos de IA comparecerão perante o Congresso dos EUA",
-      "source": "noticias.uol.com.br",
+      "type": "Crises e geopolítica",
+      "title": "EE.UU. destruye un dron marítimo de Irán sospechoso de colocar minas en Ormuz",
+      "source": "efe.com",
       "date": "29/12",
-      "url": "https://noticias.uol.com.br/ultimas-noticias/afp/2026/12/29/zuckerberg-altman-musk-e-outros-executivos-de-ia-comparecerao-perante-o-congresso-dos-eua.htm",
+      "url": "https://efe.com/mundo/2026-12-29/eeuu-destruye-dron-iran-minas-ormuz/",
       "youtube": [
-        "EXECUTIVOS DE TECNOLOGIA E IA DEPOÕEM AO CONGRESSO AMERICANO SOBRE FUTURO DO SETOR"
+        "ESTADOS UNIDOS NEUTRALIZAM DRON DO IRÃ SUSPEITO DE INSTALAR MINAS NO ESTREITO DE ORMUZ"
       ],
       "thumbnail": [
-        "EXECUTIVOS DE TECNOLOGIA E IA DEPOÕEM AO CONGRESSO AMERICANO SOBRE FUTURO DO SETOR"
+        "ESTADOS UNIDOS NEUTRALIZAM DRON DO IRÃ SUSPEITO DE INSTALAR MINAS NO ESTREITO DE ORMUZ"
+      ]
+    },
+    {
+      "id": "n-76edc0ab9b3411f6eba089d6",
+      "cat": "Mundo",
+      "type": "Crises e geopolítica",
+      "title": "Trump expects POWs released by Russia, Ukraine to celebrate New Year at home",
+      "source": "tass.com",
+      "date": "29/12",
+      "url": "https://tass.com/world/2243001",
+      "youtube": [
+        "TRUMP PREVÊ LIBERAÇÃO DE PRISIONEIROS DE GUERRA PELA RÚSSIA E UCRÂNIA ANTES DO ANO NOVO"
+      ],
+      "thumbnail": [
+        "TRUMP PREVÊ LIBERAÇÃO DE PRISIONEIROS DE GUERRA PELA RÚSSIA E UCRÂNIA ANTES DO ANO NOVO"
+      ]
+    },
+    {
+      "id": "n-6aa5119c070613219785136f",
+      "cat": "Mundo",
+      "type": "Crises e geopolítica",
+      "title": "At least 69 die in Sudan’s RSF-run prison in a week, doctors group says",
+      "source": "www.aljazeera.com",
+      "date": "29/12",
+      "url": "https://www.aljazeera.com/news/2026/12/29/at-least-69-die-in-sudans-rsf-run-prison-in-a-week-doctors-group-says?traffic_source=rss",
+      "youtube": [
+        "SESSENTA E NOVE PESSOAS MORREM EM PRISÃO SUDANESA SEGUNDO GRUPO MÉDICO INTERNACIONAL"
+      ],
+      "thumbnail": [
+        "SESSENTA E NOVE PESSOAS MORREM EM PRISÃO SUDANESA SEGUNDO GRUPO MÉDICO INTERNACIONAL"
+      ]
+    },
+    {
+      "id": "n-656f4c3ed3f36a0e1265af9f",
+      "cat": "Mundo",
+      "type": "Notícias",
+      "title": "India says Bangladesh’s ousted PM Hasina wants to return voluntarily",
+      "source": "www.aljazeera.com",
+      "date": "29/12",
+      "url": "https://www.aljazeera.com/news/2026/12/29/india-says-bangladeshs-ousted-pm-hasina-wants-to-return-voluntarily?traffic_source=rss",
+      "youtube": [
+        "ÍNDIA INFORMA QUE PRIMEIRA-MINISTRA DESTITUÍDA DE BANGLADESH DESEJA RETORNAR AO PAÍS"
+      ],
+      "thumbnail": [
+        "ÍNDIA INFORMA QUE PRIMEIRA-MINISTRA DESTITUÍDA DE BANGLADESH DESEJA RETORNAR AO PAÍS"
+      ]
+    },
+    {
+      "id": "n-209f0c0db226c8d7c4f1be28",
+      "cat": "Mundo",
+      "type": "Crises e geopolítica",
+      "title": "USA und China: Im Schatten seines Kuba-Angriffs verrät Trump Taiwan",
+      "source": "www.spiegel.de",
+      "date": "29/12",
+      "url": "https://www.spiegel.de/ausland/usa-und-china-im-schatten-seines-kuba-angriffs-verraet-donald-trump-taiwan-a-f403dbf4-8061-4950-975d-eae94acac28a#ref=rss",
+      "youtube": [
+        "OBSERVADORES AVALIAM POSSÍVEL ABANDONO DE TAIWAN POR TRUMP DURANTE CRISE EM CUBA"
+      ],
+      "thumbnail": [
+        "OBSERVADORES AVALIAM POSSÍVEL ABANDONO DE TAIWAN POR TRUMP DURANTE CRISE EM CUBA"
+      ]
+    },
+    {
+      "id": "n-c324f4808337d4d9c29178a6",
+      "cat": "Mundo",
+      "type": "Escândalos e justiça",
+      "title": "Megaspeed: Singapore becomes first country to charge firm in Nvidia scandal",
+      "source": "www.bbc.co.uk",
+      "date": "28/12",
+      "url": "https://www.bbc.co.uk/news/articles/c6wyy9080x2mo?at_medium=RSS&at_campaign=rss",
+      "youtube": [
+        "CINGAPURA É O PRIMEIRO PAÍS A PROCESSAR EMPRESA ENVOLVIDA NO ESCÂNDALO DA NVIDIA"
+      ],
+      "thumbnail": [
+        "CINGAPURA É O PRIMEIRO PAÍS A PROCESSAR EMPRESA ENVOLVIDA NO ESCÂNDALO DA NVIDIA"
       ]
     }
   ],
   "photos": {
+    "n-67f4814b5bc37412c7cce6c0": {
+      "unavailable": true
+    },
+    "n-7bbfc64b794405b16719e787": {
+      "unavailable": true
+    },
+    "n-ac92d9abf31fa0567ccf8a54": {
+      "unavailable": true
+    },
     "n-01d5abd6fd38b2ec612fa097": {
+      "unavailable": true
+    },
+    "n-0bc2331e49e04c709976c8bd": {
+      "unavailable": true
+    },
+    "n-e44a7dde6510513038e1525a": {
       "unavailable": true
     },
     "n-685e66b7e0b9578045c589ad": {
       "unavailable": true
     },
-    "n-2caaf71171f3593ca3e4e7c3": {
+    "n-14e33605c2fcfc557995c273": {
       "unavailable": true
     },
     "n-a73c2b286e71221b200ba148": {
       "unavailable": true
     },
-    "n-a6ba50f02324198912bbb71b": {
-      "unavailable": true
-    },
     "n-ff88782b99de91f3232b950a": {
       "unavailable": true
     },
-    "n-67f4814b5bc37412c7cce6c0": {
+    "n-fb236bf95bec202eebdee6da": {
       "unavailable": true
     },
-    "n-0ede1f8237604dbafe9a40fa": {
+    "n-9e166472bd1000cce192fb8a": {
       "unavailable": true
     },
-    "n-109f93ab38fd59d02738c089": {
-      "unavailable": true
-    },
-    "n-238c34b189cdb0add7dc903f": {
-      "unavailable": true
-    },
-    "n-b1380de0e561f553b3f7770a": {
-      "unavailable": true
-    },
-    "n-c8208521071abc76ecd10ea1": {
-      "unavailable": true
-    },
-    "n-a0539ce947a9b5a7478e47df": {
-      "unavailable": true
-    },
-    "n-31b3182d507de8c9950920d6": {
-      "unavailable": true
-    },
-    "n-9868fc1e69a3f2379f319cb8": {
-      "unavailable": true
-    },
-    "n-6191e7fa42d3c5d112a455e2": {
-      "unavailable": true
-    },
-    "n-ef306ae6bfa1a38ad8435967": {
-      "unavailable": true
-    },
-    "n-b3e22f09ca6b16ed5825d770": {
+    "n-42f59d8a087cbf27408f7599": {
       "unavailable": true
     },
     "n-23b5786581d52034b4179f21": {
@@ -412,7 +405,22 @@
     "n-d4e9068b166b08a1a7ce0cfe": {
       "unavailable": true
     },
-    "n-7743abec5f38cdb7af333b7f": {
+    "n-c4898c580aee4bf0d1f0358f": {
+      "unavailable": true
+    },
+    "n-76edc0ab9b3411f6eba089d6": {
+      "unavailable": true
+    },
+    "n-6aa5119c070613219785136f": {
+      "unavailable": true
+    },
+    "n-656f4c3ed3f36a0e1265af9f": {
+      "unavailable": true
+    },
+    "n-209f0c0db226c8d7c4f1be28": {
+      "unavailable": true
+    },
+    "n-c324f4808337d4d9c29178a6": {
       "unavailable": true
     }
   },
