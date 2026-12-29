@@ -1,357 +1,373 @@
 {
   "schema": 1,
   "status": "publicada",
-  "date": "2026-12-28",
-  "updatedAt": "2026-12-28T20:36:47.271342-03:00",
-  "lead": "n-ccdbbbb2952c019180d6ab01",
+  "date": "2026-12-29",
+  "updatedAt": "2026-12-29T10:17:36.796556-03:00",
+  "lead": "n-9d919b10f2fe47e88be369a0",
   "cover": [
-    "n-98d24842469194c123a6d10b",
-    "n-2423c74518745a4bc5774f46",
-    "n-a31e7f795e8f932472f79bec",
-    "n-10108e8af72aaaebcb3e090c",
-    "n-ccdbbbb2952c019180d6ab01",
-    "n-f3192228cb35c655ff1edae1",
-    "n-62aefb40cd04d47854d2842f",
-    "n-36de4c676e0af652b512785e",
-    "n-da0e1e83e33d49e4965833ac"
+    "n-2750fec11751f30a9e4606c8",
+    "n-0660796d52e805dc0f7cda2f",
+    "n-ac6281b735287f41d3e87194",
+    "n-a8acf0f967c4166ac0bee44e",
+    "n-9d919b10f2fe47e88be369a0",
+    "n-5a97be26c2d4ec5a1505ca51",
+    "n-addebc14608e3a651f1c39d3",
+    "n-00aba16d67c76deff89e2709",
+    "n-0571016868fca6dc6fedf64e"
   ],
   "daily": {
     "Brasil": [
-      "n-98d24842469194c123a6d10b",
-      "n-2423c74518745a4bc5774f46",
-      "n-a31e7f795e8f932472f79bec",
-      "n-10108e8af72aaaebcb3e090c",
-      "n-319fe454d5efdcd25294bce0"
+      "n-2750fec11751f30a9e4606c8",
+      "n-0660796d52e805dc0f7cda2f",
+      "n-ac6281b735287f41d3e87194",
+      "n-a8acf0f967c4166ac0bee44e",
+      "n-35915f0ea83e76449addfcdb"
     ],
     "Mundo": [
-      "n-ccdbbbb2952c019180d6ab01",
-      "n-f3192228cb35c655ff1edae1",
-      "n-62aefb40cd04d47854d2842f",
-      "n-36de4c676e0af652b512785e",
-      "n-da0e1e83e33d49e4965833ac"
+      "n-9d919b10f2fe47e88be369a0",
+      "n-5a97be26c2d4ec5a1505ca51",
+      "n-addebc14608e3a651f1c39d3",
+      "n-00aba16d67c76deff89e2709",
+      "n-0571016868fca6dc6fedf64e"
     ]
   },
   "news": [
     {
-      "id": "n-98d24842469194c123a6d10b",
-      "cat": "Brasil",
-      "type": "Economia e impostos",
-      "title": "Mercado eleva previsão de inflação para 5,21% em 2026",
-      "source": "www.gazetadopovo.com.br",
-      "date": "28/12",
-      "url": "https://www.gazetadopovo.com.br/economia/mercado-eleva-previsao-de-inflacao-para-521-em-2026-e-reduz-estimativa-do-pib/",
-      "youtube": [
-        "MERCADO ELEVA PREVISÃO DE INFLAÇÃO PARA 5,21% EM 2026"
-      ],
-      "thumbnail": []
-    },
-    {
-      "id": "n-2423c74518745a4bc5774f46",
+      "id": "n-2750fec11751f30a9e4606c8",
       "cat": "Brasil",
       "type": "Política e instituições",
-      "title": "Lula 4: Nogueira confirma convite de Kassab para equipe de Cidades",
-      "source": "g1.globo.com",
-      "date": "28/12",
-      "url": "https://g1.globo.com/sp/ribeirao-preto-franca/noticia/2026/12/28/ex-prefeito-de-ribeirao-preto-duarte-nogueira-confirma-convite-de-kassab-para-integrar-ministerio-das-cidades-no-governo-lula.ghtml",
+      "title": "Ataque a Cuba municia guinada ideológica no Itamaraty e retórica de Lula de olho no Nobel da Paz",
+      "source": "www.estadao.com.br",
+      "date": "29/12",
+      "url": "https://www.estadao.com.br/politica/coluna-do-estadao/ataque-a-cuba-reforca-guinada-ideologica-no-itamaraty-e-retorica-de-lula-de-olho-no-nobel-da-paz/",
       "youtube": [
-        "LULA 4: NOGUEIRA CONFIRMA CONVITE DE KASSAB PARA EQUIPE DE CIDADES"
+        "ATAQUE A CUBA MUNICIA GUINADA IDEOLÓGICA NO ITAMARATY E RETÓRICA DE LULA DE OLHO NO NOBEL DA PAZ"
       ],
       "thumbnail": []
     },
     {
-      "id": "n-a31e7f795e8f932472f79bec",
+      "id": "n-0660796d52e805dc0f7cda2f",
       "cat": "Brasil",
-      "type": "Economia e impostos",
-      "title": "Relatório de transição aponta equilíbrio fiscal como desafio para Cadu",
-      "source": "g1.globo.com",
-      "date": "28/12",
-      "url": "https://g1.globo.com/rn/rio-grande-do-norte/noticia/2026/12/28/relatorio-de-transicao-aponta-equilibrio-fiscal-como-desafio-para-novo-governo-do-rn.ghtml",
+      "type": "Política e instituições",
+      "title": "Fachin propõe impedir que ministros do STF derrubem decisões de colegas",
+      "source": "www.terra.com.br",
+      "date": "29/12",
+      "url": "https://www.terra.com.br/noticias/brasil/policia/fachin-propoe-impedir-que-ministros-do-stf-derrubem-decisoes-de-colegas,2ac3f24cdd79e4aed2f26ca83f807746qqy5moyr.html",
       "youtube": [
-        "RELATÓRIO DE TRANSIÇÃO APONTA EQUILÍBRIO FISCAL COMO DESAFIO PARA CADU"
+        "FACHIN PROPÕE IMPEDIR QUE MINISTROS DO STF DERRUBEM DECISÕES DE COLEGAS"
       ],
       "thumbnail": []
     },
     {
-      "id": "n-10108e8af72aaaebcb3e090c",
-      "cat": "Brasil",
-      "type": "Economia e impostos",
-      "title": "Tesouro projeta PIB de 2,6% ao ano e inflação na meta a partir de 2029",
-      "source": "economia.uol.com.br",
-      "date": "28/12",
-      "url": "https://economia.uol.com.br/noticias/redacao/2026/12/28/relatorio-de-projecoes-fiscais-9a-edicao-dezembro-26.htm",
-      "youtube": [
-        "TESOURO PROJETA PIB DE 2,6% AO ANO E INFLAÇÃO NA META A PARTIR DE 2029"
-      ],
-      "thumbnail": []
-    },
-    {
-      "id": "n-319fe454d5efdcd25294bce0",
-      "cat": "Brasil",
-      "type": "Notícias",
-      "title": "País terá 953 municípios em alerta para excesso de calor nesta semana",
-      "source": "agenciabrasil.ebc.com.br",
-      "date": "28/12",
-      "url": "https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-12/pais-tera-953-municipios-em-alerta-para-excesso-de-calor-nesta-semana",
-      "youtube": [
-        "PAÍS TERÁ 953 MUNICÍPIOS EM ALERTA PARA EXCESSO DE CALOR NESTA SEMANA"
-      ],
-      "thumbnail": []
-    },
-    {
-      "id": "n-4b072a0cae9b771eb50c881a",
+      "id": "n-ac6281b735287f41d3e87194",
       "cat": "Brasil",
       "type": "Trabalho e empresas",
-      "title": "Demissões na Sabesp após privatização afetam qualidade da água",
-      "source": "agenciabrasil.ebc.com.br",
-      "date": "28/12",
-      "url": "https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/demissoes-na-sabesp-apos-privatizacao-afetam-qualidade-da-agua",
-      "youtube": [
-        "DEMISSÕES NA SABESP APÓS PRIVATIZAÇÃO AFETAM QUALIDADE DA ÁGUA"
-      ],
-      "thumbnail": []
-    },
-    {
-      "id": "n-4a4ad6f5999c0038109eb3a5",
-      "cat": "Brasil",
-      "type": "Escândalos e justiça",
-      "title": "Alex Madureira é alvo de ação que investiga fraude em cotas raciais",
+      "title": "Desemprego fica em 5% no trimestre até novembro, menor taxa da série, e ocupação bate recorde",
       "source": "g1.globo.com",
-      "date": "28/12",
-      "url": "https://g1.globo.com/sp/piracicaba-regiao/noticia/2026/12/28/alex-madureira-e-alvo-de-acao-que-investiga-suposta-fraude-em-cotas-raciais-para-receber-verba-eleitoral.ghtml",
+      "date": "29/12",
+      "url": "https://g1.globo.com/economia/noticia/2026/12/29/desemprego-pnad-novembro.ghtml",
       "youtube": [
-        "ALEX MADUREIRA É ALVO DE AÇÃO QUE INVESTIGA FRAUDE EM COTAS RACIAIS"
+        "DESEMPREGO FICA EM 5% NO TRIMESTRE ATÉ NOVEMBRO, MENOR TAXA DA SÉRIE, E OCUPAÇÃO BATE RECORDE"
       ],
       "thumbnail": []
     },
     {
-      "id": "n-2531d6ddf7d93574622022f8",
+      "id": "n-a8acf0f967c4166ac0bee44e",
       "cat": "Brasil",
-      "type": "Política e instituições",
-      "title": "Desembargadores de Sergipe concorrem a vagas de ministro no STJ",
-      "source": "g1.globo.com",
-      "date": "28/12",
-      "url": "https://g1.globo.com/se/sergipe/noticia/2026/12/28/desembargadores-de-sergipe-vagas-stj.ghtml",
-      "youtube": [
-        "DESEMBARGADORES DE SERGIPE CONCORREM A VAGAS DE MINISTRO NO STJ"
-      ],
-      "thumbnail": []
-    },
-    {
-      "id": "n-23bfd4159d72df0a01888c37",
-      "cat": "Brasil",
-      "type": "Notícias",
-      "title": "Sérgio Reis perde processo milionário e recebe cobrança de R$ 560 mil",
-      "source": "www.correiobraziliense.com.br",
-      "date": "28/12",
-      "url": "https://www.correiobraziliense.com.br/diversao-e-arte/2026/12/7560479-sergio-reis-perde-processo-milionario-e-recebe-cobranca-de-rs-560-mil.html",
-      "youtube": [
-        "SÉRGIO REIS PERDE PROCESSO MILIONÁRIO E RECEBE COBRANÇA DE R$ 560 MIL"
-      ],
-      "thumbnail": []
-    },
-    {
-      "id": "n-f23fdabe80e15080a4ef11a6",
-      "cat": "Brasil",
-      "type": "Notícias",
-      "title": "Teste revela risco de vazamento de dados no assistente de saúde de IA da Amazon",
+      "type": "Economia e impostos",
+      "title": "Inadimplência em empresas atinge maior nível em uma década em meio a juros elevados",
       "source": "c-level.folha.uol.com.br",
-      "date": "28/12",
-      "url": "https://c-level.folha.uol.com.br/ia/2026/12/teste-revela-risco-de-vazamento-de-dados-no-assistente-de-saude-de-ia-da-amazon.shtml",
+      "date": "29/12",
+      "url": "https://c-level.folha.uol.com.br/negocios/2026/12/inadimplencia-em-empresas-atinge-maior-nivel-em-uma-decada-em-meio-a-juros-elevados.shtml",
       "youtube": [
-        "TESTE REVELA RISCO DE VAZAMENTO DE DADOS NO ASSISTENTE DE SAÚDE DE IA DA AMAZON"
+        "INADIMPLÊNCIA EM EMPRESAS ATINGE MAIOR NÍVEL EM UMA DÉCADA EM MEIO A JUROS ELEVADOS"
       ],
       "thumbnail": []
     },
     {
-      "id": "n-ccdbbbb2952c019180d6ab01",
-      "cat": "Mundo",
-      "type": "Protestos e conflitos sociais",
-      "title": "\"Aqui ninguém se rende, porra!\", diz presidente cubano em manifestação em frente à embaixada dos EUA em Cuba",
-      "source": "noticias.uol.com.br",
-      "date": "28/12",
-      "url": "https://noticias.uol.com.br/ultimas-noticias/afp/2026/12/28/aqui-ninguem-se-rende-porra-diz-presidente-cubano-em-manifestacao-em-frente-a-embaixada-dos-eua-em-cuba.htm",
+      "id": "n-35915f0ea83e76449addfcdb",
+      "cat": "Brasil",
+      "type": "Notícias",
+      "title": "Índice de Confiança de Serviços sobe 3,1 pontos em dezembro, para 87,4 pontos, diz FGV",
+      "source": "valor.globo.com",
+      "date": "29/12",
+      "url": "https://valor.globo.com/brasil/noticia/2026/12/29/indice-de-confianca-de-servicos-sobe-31-pontos-em-dezembro-para-874-pontos-diz-fgv.ghtml",
       "youtube": [
-        "PRESIDENTE CUBANO REAGE A ATAQUE DOS EUA"
+        "ÍNDICE DE CONFIANÇA DE SERVIÇOS SOBE 3,1 PONTOS EM DEZEMBRO, PARA 87,4 PONTOS, DIZ FGV"
       ],
       "thumbnail": []
     },
     {
-      "id": "n-f3192228cb35c655ff1edae1",
-      "cat": "Mundo",
-      "type": "Protestos e conflitos sociais",
-      "title": "Putin admite invasão do espaço aéreo da Finlândia por míssil russo",
-      "source": "g1.globo.com",
-      "date": "28/12",
-      "url": "https://g1.globo.com/mundo/noticia/2026/12/28/putin-admite-invasao-do-espaco-aereo-da-finlandia-por-missil-russo-artefato-foi-abatido.ghtml",
+      "id": "n-566ceb7ac70ad35677006b0e",
+      "cat": "Brasil",
+      "type": "Notícias",
+      "title": "Ciclone extratropical pode causar ventos de até 130 km/h no Sul antes do Ano Novo",
+      "source": "tnonline.uol.com.br",
+      "date": "29/12",
+      "url": "https://tnonline.uol.com.br/noticias/cotidiano/ciclone-extratropical-pode-causar-ventos-de-ate-130-kmh-no-sul-antes-do-ano-novo-1185732",
       "youtube": [
-        "PUTIN ADMITE INVASÃO DO ESPAÇO AÉREO DA FINLÂNDIA POR MÍSSIL RUSSO"
+        "CICLONE EXTRATROPICAL PODE CAUSAR VENTOS DE ATÉ 130 KM/H NO SUL ANTES DO ANO NOVO"
       ],
       "thumbnail": []
     },
     {
-      "id": "n-62aefb40cd04d47854d2842f",
-      "cat": "Mundo",
+      "id": "n-c2975b93dfe9cc4e74464fd3",
+      "cat": "Brasil",
       "type": "Crises e geopolítica",
-      "title": "Primeiro-ministro eslovaco se reúne com Putin no Kremlin e pede mais cessar-fogo na Ucrânia",
-      "source": "noticias.uol.com.br",
-      "date": "28/12",
-      "url": "https://noticias.uol.com.br/ultimas-noticias/reuters/2026/12/28/primeiro-ministro-eslovaco-se-reune-com-putin-no-kremlin-e-pede-mais-cessar-fogo-na-ucrania.htm",
+      "title": "Homem é preso após ataque a faca que matou criança e deixou mãe e irmão feridos em Igarassu",
+      "source": "www.terra.com.br",
+      "date": "29/12",
+      "url": "https://www.terra.com.br/noticias/brasil/policia/homem-e-preso-apos-ataque-a-faca-que-matou-crianca-e-deixou-mae-e-irmao-feridos-em-igarassu,01b6ccd7727b2a30592e2c2152e182fai0qt9yh7.html",
       "youtube": [
-        "PRIMEIRO-MINISTRO ESLOVACO SE REÚNE COM PUTIN NO KREMLIN E PEDE MAIS CESSAR-FOGO NA UCRÂNIA"
+        "HOMEM É PRESO APÓS ATAQUE A FACA QUE MATOU CRIANÇA E DEIXOU MÃE E IRMÃO FERIDOS EM IGARASSU"
       ],
       "thumbnail": []
     },
     {
-      "id": "n-36de4c676e0af652b512785e",
-      "cat": "Mundo",
-      "type": "Crises e geopolítica",
-      "title": "Especialistas dizem que ataque dos EUA a Cuba viola leis nacionais e internacionais",
-      "source": "www.aljazeera.com",
-      "date": "28/12",
-      "url": "https://www.aljazeera.com/news/2026/12/28/experts-say-us-strike-on-cuba-violates-domestic-and-international-law?traffic_source=rss",
-      "youtube": [
-        "ESPECIALISTAS DIZEM QUE ATAQUE DOS EUA A CUBA VIOLA LEIS NACIONAIS E INTERNACIONAIS"
-      ],
-      "thumbnail": []
-    },
-    {
-      "id": "n-da0e1e83e33d49e4965833ac",
-      "cat": "Mundo",
-      "type": "Crises e geopolítica",
-      "title": "Trump não vai assinar, nem vetar, projeto de lei sobre chips de IA da China",
-      "source": "www.bbc.co.uk",
-      "date": "28/12",
-      "url": "https://www.bbc.co.uk/programmes/p0pwc9wf",
-      "youtube": [
-        "TRUMP NÃO VAI ASSINAR, NEM VETAR, PROJETO DE LEI SOBRE CHIPS DE IA DA CHINA"
-      ],
-      "thumbnail": []
-    },
-    {
-      "id": "n-b1a13c292d5c81ad800e53bf",
-      "cat": "Mundo",
-      "type": "Crises e geopolítica",
-      "title": "Por que o Sudão está acusando a Etiópia de apoiar as Forças de Apoio Rápido?",
-      "source": "www.aljazeera.com",
-      "date": "28/12",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/28/why-is-sudan-accusing-ethiopia-of-supporting-the-rsf?traffic_source=rss",
-      "youtube": [
-        "POR QUE O SUDÃO ESTÁ ACUSANDO A ETIÓPIA DE APOIAR AS FORÇAS DE APOIO RÁPIDO?"
-      ],
-      "thumbnail": []
-    },
-    {
-      "id": "n-67136486e03e276f03deac38",
-      "cat": "Mundo",
+      "id": "n-2d9dba1d00c639eae95cc338",
+      "cat": "Brasil",
       "type": "Escândalos e justiça",
-      "title": "O ministro da Educação japonês renuncia por um escândalo de financiamento de seu partido",
-      "source": "efe.com",
-      "date": "28/12",
-      "url": "https://efe.com/mundo/2026-12-28/ministro-educacion-japones-dimite-escandalo-financiacion/",
+      "title": "Operação da PF em Aquidabã investiga fraude de R$ 4,8 milhões",
+      "source": "g1.globo.com",
+      "date": "29/12",
+      "url": "https://g1.globo.com/se/sergipe/noticia/2026/12/29/operacao-investiga-fraudes-em-licitacoes-em-aquidaba.ghtml",
       "youtube": [
-        "O MINISTRO DA EDUCAÇÃO JAPONÊS RENUNCIA POR UM ESCÂNDALO DE FINANCIAMENTO DE SEU PARTIDO"
+        "OPERAÇÃO DA PF EM AQUIDABÃ INVESTIGA FRAUDE DE R$ 4,8 MILHÕES"
       ],
       "thumbnail": []
     },
     {
-      "id": "n-b8fa3a0a377f078ded0da893",
+      "id": "n-947e98be8ac4907c44e2bd5c",
+      "cat": "Brasil",
+      "type": "Política e instituições",
+      "title": "Concurso Polícia Civil PB: Governo nomeia 240 novos aprovados",
+      "source": "g1.globo.com",
+      "date": "29/12",
+      "url": "https://g1.globo.com/pb/paraiba/noticia/2026/12/29/governo-da-paraiba-nomeia-240-aprovados-em-concurso-publico-para-policia-civil.ghtml",
+      "youtube": [
+        "CONCURSO POLÍCIA CIVIL PB: GOVERNO NOMEIA 240 NOVOS APROVADOS"
+      ],
+      "thumbnail": []
+    },
+    {
+      "id": "n-152c1cea6536215452ce78ac",
+      "cat": "Brasil",
+      "type": "Notícias",
+      "title": "Faep: falhas na Copel causam morte de 240 mil tilápias no oeste do Paraná",
+      "source": "noticias.uol.com.br",
+      "date": "29/12",
+      "url": "https://noticias.uol.com.br/ultimas-noticias/agencia-estado/2026/12/29/faep-falhas-na-copel-causam-morte-de-240-mil-tilapias-no-oeste-do-parana.htm",
+      "youtube": [
+        "FAEP: FALHAS NA COPEL CAUSAM MORTE DE 240 MIL TILÁPIAS NO OESTE DO PARANÁ"
+      ],
+      "thumbnail": []
+    },
+    {
+      "id": "n-9d919b10f2fe47e88be369a0",
       "cat": "Mundo",
-      "type": "Emergências e tragédias",
-      "title": "Perú declara emergência no sistema elétrico nacional devido às altas temperaturas de El Niño",
-      "source": "efe.com",
-      "date": "28/12",
-      "url": "https://efe.com/mundo/2026-12-28/peru-emergencia-sistema-electrico-el-nino/",
+      "type": "Crises e geopolítica",
+      "title": "AO VIVO | Conselho da ONU faz reunião de emergência após ataque dos EUA a Cuba; acompanhe",
+      "source": "www.bbc.com",
+      "date": "29/12",
+      "url": "https://www.bbc.com/portuguese/live/cmq55z4wwz06t",
       "youtube": [
-        "PERÚ DECLARA EMERGÊNCIA NO SISTEMA ELÉTRICO NACIONAL DEVIDO ÀS ALTAS TEMPERATURAS DE EL NIÑO"
+        "AO VIVO | CONSELHO DA ONU FAZ REUNIÃO DE EMERGÊNCIA APÓS ATAQUE DOS EUA A CUBA; ACOMPANHE"
       ],
       "thumbnail": []
     },
     {
-      "id": "n-d2839480937edda9522414fd",
+      "id": "n-5a97be26c2d4ec5a1505ca51",
       "cat": "Mundo",
       "type": "Política e instituições",
-      "title": "Governo Rahman nega documentos de viagem à ex-primeira-ministra; Bangladesh recusa entrada de Sheikh Hasina",
-      "source": "economictimes.indiatimes.com",
-      "date": "28/12",
-      "url": "https://economictimes.indiatimes.com/news/international/world-news/rahman-government-declines-travel-papers-to-ex-pm-bangladesh-refuses-entry-to-sheikh-hasina/articleshow/137119652.cms",
+      "title": "Ataque a Cuba pode minar paz na América Latina, diz governo chinês",
+      "source": "www.estadao.com.br",
+      "date": "29/12",
+      "url": "https://www.estadao.com.br/internacional/ataque-a-cuba-pode-minar-paz-na-america-latina-diz-governo-chines-npr/",
       "youtube": [
-        "BANGLADESH PROÍBE ENTRADA DE SHEIKH HASINA"
+        "ATAQUE A CUBA PODE MINAR PAZ NA AMÉRICA LATINA, DIZ GOVERNO CHINÊS"
       ],
       "thumbnail": []
     },
     {
-      "id": "n-774cb8d9178e9c4713ec83f9",
+      "id": "n-addebc14608e3a651f1c39d3",
+      "cat": "Mundo",
+      "type": "Crises e geopolítica",
+      "title": "Ucraina e Russia annunciano uno scambio di 700 prigionieri questa settimana",
+      "source": "www.ansa.it",
+      "date": "29/12",
+      "url": "https://www.ansa.it/sito/notizie/mondo/2026/12/29/ucraina-e-russia-annunciano-uno-scambio-di-700-prigionieri-questa-settimana_fb4a7756-2f86-4c2e-bdc3-87de1b9b99d5.html",
+      "youtube": [
+        "UCRAINA E RUSSIA ANNUNCIANO UNO SCAMBIO DI 700 PRIGIONIERI QUESTA SETTIMANA"
+      ],
+      "thumbnail": []
+    },
+    {
+      "id": "n-00aba16d67c76deff89e2709",
+      "cat": "Mundo",
+      "type": "Crises e geopolítica",
+      "title": "Irã, 'âncora três petroleiros em chamas por terem atingido minas em Ormuz'",
+      "source": "www.ansa.it",
+      "date": "29/12",
+      "url": "https://www.ansa.it/ansamed/it/notizie/rubriche/cronaca/2026/12/29/iran-ancora-tre-petroliere-in-fiamme-per-aver-urtato-mine-a-hormuz_f1b321f0-81c4-4bc5-af15-cf64c9873bf4.html",
+      "youtube": [
+        "IRÃ, 'ÂNCORA TRÊS PETROLEIROS EM CHAMAS POR TEREM ATINGIDO MINAS EM ORMUZ'"
+      ],
+      "thumbnail": []
+    },
+    {
+      "id": "n-0571016868fca6dc6fedf64e",
+      "cat": "Mundo",
+      "type": "Crises e geopolítica",
+      "title": "Hamas: 'Atingidos os 75 mil mortos em Gaza desde o início da guerra'",
+      "source": "www.ansa.it",
+      "date": "29/12",
+      "url": "https://www.ansa.it/ansamed/it/notizie/rubriche/cronaca/2026/12/29/hamas-a-gaza-raggiunti-75mila-morti-dallinizio-della-guerra_446c8dfb-63d5-4459-ac4c-ab22ebb21f4e.html",
+      "youtube": [
+        "HAMAS: 'ATINGIDOS OS 75 MIL MORTOS EM GAZA DESDE O INÍCIO DA GUERRA'"
+      ],
+      "thumbnail": []
+    },
+    {
+      "id": "n-12c0fc33aa072c88af375b51",
       "cat": "Mundo",
       "type": "Notícias",
-      "title": "Europa exige o respeito ao direito internacional em um consenso incomum que inclui a ultradireita de Le Pen",
-      "source": "elpais.com",
-      "date": "28/12",
-      "url": "https://elpais.com/internacional/2026-12-28/europa-exige-el-respeto-al-derecho-internacional-en-un-inusual-consenso-que-incluye-a-la-ultraderecha-de-le-pen.html",
+      "title": "Putin admite que míssil russo entrou no espaço aéreo finlandês",
+      "source": "www.terra.com.br",
+      "date": "29/12",
+      "url": "https://www.terra.com.br/noticias/putin-admite-que-missil-russo-entrou-no-espaco-aereo-finlandes,c3e5d413a8393d0d469ac0d647fad348fs3jl3qz.html",
       "youtube": [
-        "EUROPA EXIGE RESPEITO AO DIREITO INTERNACIONAL"
+        "PUTIN ADMITE QUE MÍSSIL RUSSO ENTROU NO ESPAÇO AÉREO FINLANDÊS"
+      ],
+      "thumbnail": []
+    },
+    {
+      "id": "n-34dbbdc56f5cb1313c2411aa",
+      "cat": "Mundo",
+      "type": "Crises e geopolítica",
+      "title": "Finlândia compra sistema de radar anti-drone de US$ 85 milhões após incursões no espaço aéreo",
+      "source": "www.straitstimes.com",
+      "date": "29/12",
+      "url": "https://www.straitstimes.com/world/europe/finland-buys-85-million-anti-drone-radar-system-after-airspace-incursions",
+      "youtube": [
+        "FINLÂNDIA COMPRA SISTEMA DE RADAR ANTI-DRONE DE US$ 85 MILHÕES APÓS INCURSÕES NO ESPAÇO AÉREO"
+      ],
+      "thumbnail": []
+    },
+    {
+      "id": "n-67f1c1d6a0860e471ed6cd6b",
+      "cat": "Mundo",
+      "type": "Crises e geopolítica",
+      "title": "Declarações de Trump geram preocupações em Taiwan sobre mudança na política dos EUA",
+      "source": "noticias.uol.com.br",
+      "date": "29/12",
+      "url": "https://noticias.uol.com.br/ultimas-noticias/reuters/2026/12/29/declaracoes-de-trump-geram-preocupacoes-em-taiwan-sobre-mudanca-na-politica-dos-eua.htm",
+      "youtube": [
+        "DECLARAÇÕES DE TRUMP GERAM PREOCUPAÇÕES EM TAIWAN SOBRE MUDANÇA NA POLÍTICA DOS EUA"
+      ],
+      "thumbnail": []
+    },
+    {
+      "id": "n-9f1854e38e11f09332fad0c4",
+      "cat": "Mundo",
+      "type": "Notícias",
+      "title": "ONU estima número de iemenitas deslocados desde agosto em quase 450 mil",
+      "source": "tass.com",
+      "date": "29/12",
+      "url": "https://tass.com/world/2242747",
+      "youtube": [
+        "ONU ESTIMA NÚMERO DE IEMENITAS DESLOCADOS DESDE AGOSTO EM QUASE 450 MIL"
+      ],
+      "thumbnail": []
+    },
+    {
+      "id": "n-76ebcdab9dcbb405df439136",
+      "cat": "Mundo",
+      "type": "Crises e geopolítica",
+      "title": "Camboja e Tailândia concordam em continuar esforços para resolver conflito de fronteira",
+      "source": "tass.com",
+      "date": "29/12",
+      "url": "https://tass.com/world/2242695",
+      "youtube": [
+        "CAMBOJA E TAILÂNDIA CONCORDAM EM CONTINUAR ESFORÇOS PARA RESOLVER CONFLITO DE FRONTEIRA"
+      ],
+      "thumbnail": []
+    },
+    {
+      "id": "n-ab2e64d2c951215bf159db8b",
+      "cat": "Mundo",
+      "type": "Notícias",
+      "title": "Anwar, da Malásia, descarta retorno de Zahid como vice-primeiro-ministro e oferece novo cargo",
+      "source": "www.aljazeera.com",
+      "date": "29/12",
+      "url": "https://www.aljazeera.com/news/2026/12/29/malaysias-anwar-rules-out-zahid-return-as-deputy-pm-offers-new-role?traffic_source=rss",
+      "youtube": [
+        "ANWAR, DA MALÁSIA, DESCARTA RETORNO DE ZAHID COMO VICE-PRIMEIRO-MINISTRO E OFERECE NOVO CARGO"
       ],
       "thumbnail": []
     }
   ],
   "photos": {
-    "n-98d24842469194c123a6d10b": {
+    "n-2750fec11751f30a9e4606c8": {
       "unavailable": true
     },
-    "n-2423c74518745a4bc5774f46": {
+    "n-0660796d52e805dc0f7cda2f": {
       "unavailable": true
     },
-    "n-a31e7f795e8f932472f79bec": {
+    "n-ac6281b735287f41d3e87194": {
       "unavailable": true
     },
-    "n-10108e8af72aaaebcb3e090c": {
+    "n-a8acf0f967c4166ac0bee44e": {
       "unavailable": true
     },
-    "n-319fe454d5efdcd25294bce0": {
+    "n-35915f0ea83e76449addfcdb": {
       "unavailable": true
     },
-    "n-4b072a0cae9b771eb50c881a": {
+    "n-566ceb7ac70ad35677006b0e": {
       "unavailable": true
     },
-    "n-4a4ad6f5999c0038109eb3a5": {
+    "n-c2975b93dfe9cc4e74464fd3": {
       "unavailable": true
     },
-    "n-2531d6ddf7d93574622022f8": {
+    "n-2d9dba1d00c639eae95cc338": {
       "unavailable": true
     },
-    "n-23bfd4159d72df0a01888c37": {
+    "n-947e98be8ac4907c44e2bd5c": {
       "unavailable": true
     },
-    "n-f23fdabe80e15080a4ef11a6": {
+    "n-152c1cea6536215452ce78ac": {
       "unavailable": true
     },
-    "n-ccdbbbb2952c019180d6ab01": {
+    "n-9d919b10f2fe47e88be369a0": {
       "unavailable": true
     },
-    "n-f3192228cb35c655ff1edae1": {
+    "n-5a97be26c2d4ec5a1505ca51": {
       "unavailable": true
     },
-    "n-62aefb40cd04d47854d2842f": {
+    "n-addebc14608e3a651f1c39d3": {
       "unavailable": true
     },
-    "n-36de4c676e0af652b512785e": {
+    "n-00aba16d67c76deff89e2709": {
       "unavailable": true
     },
-    "n-da0e1e83e33d49e4965833ac": {
+    "n-0571016868fca6dc6fedf64e": {
       "unavailable": true
     },
-    "n-b1a13c292d5c81ad800e53bf": {
+    "n-12c0fc33aa072c88af375b51": {
       "unavailable": true
     },
-    "n-67136486e03e276f03deac38": {
+    "n-34dbbdc56f5cb1313c2411aa": {
       "unavailable": true
     },
-    "n-b8fa3a0a377f078ded0da893": {
+    "n-67f1c1d6a0860e471ed6cd6b": {
       "unavailable": true
     },
-    "n-d2839480937edda9522414fd": {
+    "n-9f1854e38e11f09332fad0c4": {
       "unavailable": true
     },
-    "n-774cb8d9178e9c4713ec83f9": {
+    "n-76ebcdab9dcbb405df439136": {
+      "unavailable": true
+    },
+    "n-ab2e64d2c951215bf159db8b": {
       "unavailable": true
     }
   },
