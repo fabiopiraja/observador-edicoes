@@ -3,14 +3,15 @@
   "date": "2026-12-29",
   "updatedAt": "2026-12-29T11:38:07.536593-03:00",
   "editionSha": "8e811f9e68a0e577be495143afd82303d545ce82",
+  "generatedAt": "2026-12-29T12:16:27.588063-03:00",
   "photos": {
     "n-bdbac267447cdd606e786ce6": {
-      "src": "https://upload.wikimedia.org/wikipedia/commons/9/93/Reversa1.jpg",
-      "credit": "Carl Chun",
-      "license": "Public domain",
-      "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
-      "url": "https://commons.wikimedia.org/wiki/File:Reversa1.jpg",
-      "desc": "Teuthida — fotografia de arquivo relacionada ao assunto; não é registro confirmado do acontecimento.",
+      "src": "https://upload.wikimedia.org/wikipedia/commons/0/03/Havana_skyline.jpg",
+      "credit": "Richard Bogle from Edinburgh, Scotland",
+      "license": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+      "url": "https://commons.wikimedia.org/wiki/File:Havana_skyline.jpg",
+      "desc": "Havana, 2006 — fotografia de arquivo relacionada ao assunto; não é registro confirmado do acontecimento.",
       "archive": true
     },
     "n-addebc14608e3a651f1c39d3": {
@@ -22,15 +23,6 @@
       "desc": "Kyiv, 2010 — fotografia de arquivo relacionada ao assunto; não é registro confirmado do acontecimento.",
       "archive": true
     },
-    "n-e1db6ded7a5cd6bd93cbeff9": {
-      "src": "https://upload.wikimedia.org/wikipedia/commons/c/c8/Raul-castro-2015_%28cropped%29.jpg",
-      "credit": "Kremlin.ru",
-      "license": "CC BY 4.0",
-      "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
-      "url": "https://commons.wikimedia.org/wiki/File:Raul-castro-2015_(cropped).jpg",
-      "desc": "Raúl Castro — fotografia de arquivo relacionada ao assunto; não é registro confirmado do acontecimento.",
-      "archive": true
-    },
     "n-11713e21c2b27ef54f5e6029": {
       "src": "https://upload.wikimedia.org/wikipedia/commons/3/3a/Tehran_Skyline.jpg",
       "credit": "Hamed Saber",
@@ -38,24 +30,6 @@
       "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
       "url": "https://commons.wikimedia.org/wiki/File:Tehran_Skyline.jpg",
       "desc": "Teerã, 2006 — fotografia de arquivo relacionada ao assunto; não é registro confirmado do acontecimento.",
-      "archive": true
-    },
-    "n-4f5955220082e42677dfb0e6": {
-      "src": "https://upload.wikimedia.org/wikipedia/commons/3/35/Panic1837_crop.jpg",
-      "credit": "originally uploaded by User:Rjensen ; cropped by Beyond My Ken ( talk ) 22:44, 6 August 2010 (UTC) at en.wikipedia",
-      "license": "Public domain",
-      "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
-      "url": "https://commons.wikimedia.org/wiki/File:Panic1837_crop.jpg",
-      "desc": "Desemprego — fotografia de arquivo relacionada ao assunto; não é registro confirmado do acontecimento.",
-      "archive": true
-    },
-    "n-06b45cf2fc42eda3f20e5b7b": {
-      "src": "https://upload.wikimedia.org/wikipedia/commons/7/7e/Moscow_Kremlin_towers.jpg",
-      "credit": "Stan Shebs",
-      "license": "CC BY-SA 3.0",
-      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
-      "url": "https://commons.wikimedia.org/wiki/File:Moscow_Kremlin_towers.jpg",
-      "desc": "Kremlin — fotografia de arquivo relacionada ao assunto; não é registro confirmado do acontecimento.",
       "archive": true
     }
   }
