@@ -1,19 +1,10 @@
 {
   "schema": 1,
   "date": "2026-12-29",
-  "updatedAt": "2026-12-29T10:17:36.796556-03:00",
-  "editionSha": "06f35243ffd1b77594458a480e07dac92c1082ca",
+  "updatedAt": "2026-12-29T11:38:07.536593-03:00",
+  "editionSha": "8e811f9e68a0e577be495143afd82303d545ce82",
   "photos": {
-    "n-9d919b10f2fe47e88be369a0": {
-      "src": "https://upload.wikimedia.org/wikipedia/commons/0/03/Havana_skyline.jpg",
-      "credit": "Richard Bogle from Edinburgh, Scotland",
-      "license": "CC BY-SA 2.0",
-      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
-      "url": "https://commons.wikimedia.org/wiki/File:Havana_skyline.jpg",
-      "desc": "Havana, 2006 — fotografia de arquivo relacionada ao assunto; não é registro confirmado do acontecimento.",
-      "archive": true
-    },
-    "n-2750fec11751f30a9e4606c8": {
+    "n-bdbac267447cdd606e786ce6": {
       "src": "https://upload.wikimedia.org/wikipedia/commons/9/93/Reversa1.jpg",
       "credit": "Carl Chun",
       "license": "Public domain",
@@ -22,7 +13,25 @@
       "desc": "Teuthida — fotografia de arquivo relacionada ao assunto; não é registro confirmado do acontecimento.",
       "archive": true
     },
-    "n-00aba16d67c76deff89e2709": {
+    "n-addebc14608e3a651f1c39d3": {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/5/56/Panorama_Central_Kiev.JPG",
+      "credit": "Gnesener1900",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "url": "https://commons.wikimedia.org/wiki/File:Panorama_Central_Kiev.JPG",
+      "desc": "Kyiv, 2010 — fotografia de arquivo relacionada ao assunto; não é registro confirmado do acontecimento.",
+      "archive": true
+    },
+    "n-e1db6ded7a5cd6bd93cbeff9": {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/c/c8/Raul-castro-2015_%28cropped%29.jpg",
+      "credit": "Kremlin.ru",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+      "url": "https://commons.wikimedia.org/wiki/File:Raul-castro-2015_(cropped).jpg",
+      "desc": "Raúl Castro — fotografia de arquivo relacionada ao assunto; não é registro confirmado do acontecimento.",
+      "archive": true
+    },
+    "n-11713e21c2b27ef54f5e6029": {
       "src": "https://upload.wikimedia.org/wikipedia/commons/3/3a/Tehran_Skyline.jpg",
       "credit": "Hamed Saber",
       "license": "CC BY 2.0",
@@ -31,31 +40,22 @@
       "desc": "Teerã, 2006 — fotografia de arquivo relacionada ao assunto; não é registro confirmado do acontecimento.",
       "archive": true
     },
-    "n-12c0fc33aa072c88af375b51": {
-      "src": "https://upload.wikimedia.org/wikipedia/commons/1/1c/Vladimir_Putin_%282026_02_23%29_%28cropped%29.jpg",
-      "credit": "Kremlin.ru",
-      "license": "CC BY 4.0",
-      "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
-      "url": "https://commons.wikimedia.org/wiki/File:Vladimir_Putin_(2026_02_23)_(cropped).jpg",
-      "desc": "Vladimir Putin — fotografia de arquivo relacionada ao assunto; não é registro confirmado do acontecimento.",
-      "archive": true
-    },
-    "n-67f1c1d6a0860e471ed6cd6b": {
-      "src": "https://upload.wikimedia.org/wikipedia/commons/1/16/Official_Presidential_Portrait_of_President_Donald_J._Trump_%282025%29.jpg",
-      "credit": "Daniel Torok",
+    "n-4f5955220082e42677dfb0e6": {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/3/35/Panic1837_crop.jpg",
+      "credit": "originally uploaded by User:Rjensen ; cropped by Beyond My Ken ( talk ) 22:44, 6 August 2010 (UTC) at en.wikipedia",
       "license": "Public domain",
       "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
-      "url": "https://commons.wikimedia.org/wiki/File:Official_Presidential_Portrait_of_President_Donald_J._Trump_(2025).jpg",
-      "desc": "Donald Trump — fotografia de arquivo relacionada ao assunto; não é registro confirmado do acontecimento.",
+      "url": "https://commons.wikimedia.org/wiki/File:Panic1837_crop.jpg",
+      "desc": "Desemprego — fotografia de arquivo relacionada ao assunto; não é registro confirmado do acontecimento.",
       "archive": true
     },
-    "n-ab2e64d2c951215bf159db8b": {
-      "src": "https://upload.wikimedia.org/wikipedia/commons/c/c1/Anwar_Ibrahim_in_June_2026.jpg",
-      "credit": "首相官邸ホームページ",
-      "license": "CC BY 4.0",
-      "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
-      "url": "https://commons.wikimedia.org/wiki/File:Anwar_Ibrahim_in_June_2026.jpg",
-      "desc": "Anwar Ibrahim — fotografia de arquivo relacionada ao assunto; não é registro confirmado do acontecimento.",
+    "n-06b45cf2fc42eda3f20e5b7b": {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/7/7e/Moscow_Kremlin_towers.jpg",
+      "credit": "Stan Shebs",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "url": "https://commons.wikimedia.org/wiki/File:Moscow_Kremlin_towers.jpg",
+      "desc": "Kremlin — fotografia de arquivo relacionada ao assunto; não é registro confirmado do acontecimento.",
       "archive": true
     }
   }
