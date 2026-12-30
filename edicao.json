@@ -2,255 +2,255 @@
   "schema": 1,
   "status": "publicada",
   "date": "2026-12-30",
-  "updatedAt": "2026-12-30T19:03:20.029728-03:00",
-  "lead": "n-664071ce8301f08f8fd696f6",
+  "updatedAt": "2026-12-30T20:03:29.911476-03:00",
+  "lead": "n-0aa886737ee70e5420aa3665",
   "cover": [
-    "n-bdc016f6d650d21f0ccafad7",
-    "n-3098aced82b8e79559383836",
-    "n-193714b1281aac8cded2e23a",
-    "n-db3cf46a7045c22ebd3ecaa9",
-    "n-664071ce8301f08f8fd696f6",
-    "n-5c600a57ce0cda9fb2e7f9ee",
-    "n-c812d471ab77d5021007a337",
-    "n-7174243f5df92f754bbd1e5c",
+    "n-7e081bdfe721b59539ae2823",
+    "n-ee24ca7a314e054965b20922",
+    "n-374762884be562c13185662b",
+    "n-9d68d528111e5c6aaf4671bc",
+    "n-0aa886737ee70e5420aa3665",
+    "n-a04391c63a5af856ae92403b",
+    "n-4c42f51b4160faa30c172675",
+    "n-5128ebfbd311385aa8d276ec",
     "n-bd242ffb71a465a1ed97fe1d"
   ],
   "daily": {
     "Brasil": [
-      "n-664071ce8301f08f8fd696f6",
-      "n-bdc016f6d650d21f0ccafad7",
-      "n-3098aced82b8e79559383836",
-      "n-193714b1281aac8cded2e23a",
-      "n-db3cf46a7045c22ebd3ecaa9"
+      "n-0aa886737ee70e5420aa3665",
+      "n-7e081bdfe721b59539ae2823",
+      "n-ee24ca7a314e054965b20922",
+      "n-374762884be562c13185662b",
+      "n-9d68d528111e5c6aaf4671bc"
     ],
     "Mundo": [
-      "n-5c600a57ce0cda9fb2e7f9ee",
-      "n-c812d471ab77d5021007a337",
-      "n-7174243f5df92f754bbd1e5c",
+      "n-a04391c63a5af856ae92403b",
+      "n-4c42f51b4160faa30c172675",
+      "n-5128ebfbd311385aa8d276ec",
       "n-bd242ffb71a465a1ed97fe1d",
-      "n-74599b4b26b9d248c3478b84"
+      "n-5399b363a45e199b434423c1"
     ]
   },
   "videoTitles": [
-    "STF MANTÉM PENA DE BOLSONARO / GOVERNO LULA EXPLICARÁ TRANSMISSÃO DE SHOW",
-    "NETANYAHU DESAFIA ISRAEL / EUA ISOLADOS NA ONU SOBRE CUBA",
-    "REFORMA JUDICIÁRIA DE LULA / ATAQUES NO ESTREITO DE ORMUZ"
+    "SEGURANÇA NA POSSE DE LULA / STJ NEGOU PEDIDO DE ZEMA / TENSÃO NO MUNDO",
+    "POLÍTICA BRASILEIRA: POSSE DE LULA E DECISÃO NO STJ / CRISE CLIMÁTICA NO EQUADOR",
+    "ESTRATÉGIAS DO GOVERNO LULA: POSSE E SEGURANÇA / TARIFA DE TRUMP E MINHA CASA MINHA VIDA"
   ],
   "coverThumbnails": [
-    "MINISTRO ALEXANDRE DE MORAES NEGA PEDIDO DE DOSIMETRIA E CONFIRMA PENAS CONTRA BOLSONARO",
-    "EX-CHEFE DA POLÍCIA RODOVIÁRIA FEDERAL, SILVINEI VASQUES É PUNIDO COM CASSAÇÃO DA APOSENTADORIA",
-    "CRISE POLÍTICA EM ISRAEL: NETANYAHU SE NEGA A SAIR DA RESIDÊNCIA OFICIAL DO PRIMEIRO-MINISTRO",
-    "ESTADOS UNIDOS FICAM ISOLADOS DURANTE REUNIÃO DE EMERGÊNCIA NO CONSELHO DE SEGURANÇA DA ONU"
+    "PF REFORÇA SEGURANÇA COM EFETIVO NACIONAL PARA A POSSE DO PRESIDENTE LULA EM BRASÍLIA",
+    "STJ DECIDE MANTER CASO DE CALÚNIA CONTRA GILMAR MENDES FORA DA PRIMEIRA INSTÂNCIA",
+    "APÓS TROCA DE PRISIONEIROS, UCRÂNIA ANUNCIA TRÉGUA NO COMBATE DURANTE O ANO NOVO",
+    "EL NIÑO CAUSA DESTRUIÇÃO E MORTES EM DIVERSAS CIDADES DA COSTA DO EQUADOR"
   ],
   "news": [
     {
-      "id": "n-664071ce8301f08f8fd696f6",
+      "id": "n-0aa886737ee70e5420aa3665",
       "cat": "Brasil",
       "type": "Política e instituições",
-      "title": "Moraes nega aplicação da Lei da Dosimetria e mantém pena de Bolsonaro",
-      "source": "agenciabrasil.ebc.com.br",
+      "title": "PF mobiliza policiais de todo o país para reforçar segurança da posse de Lula",
+      "source": "veja.abril.com.br",
       "date": "30/12",
-      "url": "https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/moraes-nega-aplicacao-da-lei-da-dosimetria-e-mantem-pena-de-bolsonaro",
+      "url": "https://veja.abril.com.br/brasil/pf-mobiliza-policiais-de-todo-o-pais-para-reforcar-seguranca-da-posse-de-lula/",
       "youtube": [
-        "MORAES REJEITA APLICAÇÃO DE LEI DE DOSIMETRIA E MANTÉM PENAS IMPOSTAS A BOLSONARO"
+        "PF MOBILIZA EFETIVO NACIONAL PARA REFORÇAR A SEGURANÇA NA POSSE PRESIDENCIAL DE LULA"
       ],
       "thumbnail": [
-        "MORAES REJEITA APLICAÇÃO DE LEI DE DOSIMETRIA E MANTÉM PENAS IMPOSTAS A BOLSONARO"
+        "PF MOBILIZA EFETIVO NACIONAL PARA REFORÇAR A SEGURANÇA NA POSSE PRESIDENCIAL DE LULA"
       ]
     },
     {
-      "id": "n-bdc016f6d650d21f0ccafad7",
+      "id": "n-7e081bdfe721b59539ae2823",
       "cat": "Brasil",
       "type": "Política e instituições",
-      "title": "Governo cassa aposentadoria de Silvinei Vasques, condenado pelo STF",
-      "source": "agenciabrasil.ebc.com.br",
+      "title": "STJ nega pedido de Zema para denúncia por calúnia contra Gilmar ser julgada na primeira instância",
+      "source": "g1.globo.com",
       "date": "30/12",
-      "url": "https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/governo-cassa-aposentadoria-de-silvinei-vasques",
+      "url": "https://g1.globo.com/politica/noticia/2026/12/30/stj-nega-pedido-de-zema-para-denuncia-por-calunia-contra-gilmar-ser-julgada-na-primeira-instancia.ghtml",
       "youtube": [
-        "EX-DIRETOR DA PRF SILVINEI VASQUES TEM APOSENTADORIA CASSADA APÓS CONDENAÇÃO PELO STF"
+        "STJ REJEITA PEDIDO DE ZEMA PARA TRANSFERIR JULGAMENTO POR CALÚNIA CONTRA GILMAR MENDES"
       ],
       "thumbnail": [
-        "EX-DIRETOR DA PRF SILVINEI VASQUES TEM APOSENTADORIA CASSADA APÓS CONDENAÇÃO PELO STF"
+        "STJ REJEITA PEDIDO DE ZEMA PARA TRANSFERIR JULGAMENTO POR CALÚNIA CONTRA GILMAR MENDES"
       ]
     },
     {
-      "id": "n-3098aced82b8e79559383836",
+      "id": "n-ee24ca7a314e054965b20922",
       "cat": "Brasil",
       "type": "Política e instituições",
-      "title": "Juíza dá 48 horas para governo Lula explicar transmissão de Roger Waters na posse",
-      "source": "www.infomoney.com.br",
+      "title": "Brasil refuta tarifas sobre aviões e açúcar e cobra negociações do governo Trump",
+      "source": "valor.globo.com",
       "date": "30/12",
-      "url": "https://www.infomoney.com.br/politica/juiza-cobra-governo-lula-sobre-transmissao-de-roger-waters-na-posse/",
+      "url": "https://valor.globo.com/brasil/noticia/2026/12/30/brasil-refuta-tarifas-sobre-avioes-e-acucar-e-cobra-negociacoes-do-governo-trump.ghtml",
       "youtube": [
-        "JUSTIÇA COBRA EXPLICAÇÕES DO GOVERNO LULA SOBRE TRANSMISSÃO DE SHOW DE ROGER WATERS"
+        "BRASIL REJEITA SOBRETARIFA DE TRUMP SOBRE AÇÚCAR E AVIÕES E EXIGE NOVAS NEGOCIAÇÕES"
       ],
       "thumbnail": [
-        "JUSTIÇA COBRA EXPLICAÇÕES DO GOVERNO LULA SOBRE TRANSMISSÃO DE SHOW DE ROGER WATERS"
+        "BRASIL REJEITA SOBRETARIFA DE TRUMP SOBRE AÇÚCAR E AVIÕES E EXIGE NOVAS NEGOCIAÇÕES"
       ]
     },
     {
-      "id": "n-193714b1281aac8cded2e23a",
+      "id": "n-374762884be562c13185662b",
       "cat": "Brasil",
-      "type": "Política e instituições",
-      "title": "Moraes mantém penas de aliados de Bolsonaro por trama golpista",
-      "source": "agenciabrasil.ebc.com.br",
+      "type": "Economia e impostos",
+      "title": "Conselho Monetário reduz juros para parte do Minha Casa, Minha Vida",
+      "source": "www.terra.com.br",
       "date": "30/12",
-      "url": "https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/moraes-mantem-penas-de-aliados-de-bolsonaro-por-trama-golpista",
+      "url": "https://www.terra.com.br/economia/conselho-monetario-reduz-juros-para-parte-do-minha-casa-minha-vida,3fdbc5ee607d00488fb5d9d88f30217fjzzkrnbt.html",
       "youtube": [
-        "ALIADOS DE BOLSONARO TÊM PENAS MANTIDAS PELO STF EM INVESTIGAÇÃO SOBRE TENTATIVA DE GOLPE"
+        "CONSELHO MONETÁRIO ANUNCIA CORTE DE JUROS EM LINHA DE CRÉDITO DO MINHA CASA MINHA VIDA"
       ],
       "thumbnail": [
-        "ALIADOS DE BOLSONARO TÊM PENAS MANTIDAS PELO STF EM INVESTIGAÇÃO SOBRE TENTATIVA DE GOLPE"
+        "CONSELHO MONETÁRIO ANUNCIA CORTE DE JUROS EM LINHA DE CRÉDITO DO MINHA CASA MINHA VIDA"
       ]
     },
     {
-      "id": "n-db3cf46a7045c22ebd3ecaa9",
-      "cat": "Brasil",
-      "type": "Escândalos e justiça",
-      "title": "Futuro ministro da Justiça deve nomear advogado do Prerrogativas para discutir reforma do Judiciário",
-      "source": "www1.folha.uol.com.br",
-      "date": "30/12",
-      "url": "https://www1.folha.uol.com.br/poder/2026/12/futuro-ministro-da-justica-deve-nomear-advogado-do-prerrogativas-para-discutir-reforma-do-judiciario.shtml",
-      "youtube": [
-        "FUTURO MINISTRO DA JUSTIÇA ARTICULA REFORMA DO JUDICIÁRIO COM ADVOGADO DO GRUPO PRERROGATIVAS"
-      ],
-      "thumbnail": [
-        "FUTURO MINISTRO DA JUSTIÇA ARTICULA REFORMA DO JUDICIÁRIO COM ADVOGADO DO GRUPO PRERROGATIVAS"
-      ]
-    },
-    {
-      "id": "n-5da7597806fb04c0a43c475b",
-      "cat": "Brasil",
-      "type": "Política e instituições",
-      "title": "Moraes desrespeitou Congresso ao manter pena de Bolsonaro, diz Rogério Marinho",
-      "source": "www.infomoney.com.br",
-      "date": "30/12",
-      "url": "https://www.infomoney.com.br/politica/moraes-desrespeitou-congresso-ao-manter-pena-de-bolsonaro-diz-rogerio-marinho/",
-      "youtube": [
-        "ROGÉRIO MARINHO CRITICA MINISTRO ALEXANDRE DE MORAES POR DECISÃO SOBRE PENA DE BOLSONARO"
-      ],
-      "thumbnail": [
-        "ROGÉRIO MARINHO CRITICA MINISTRO ALEXANDRE DE MORAES POR DECISÃO SOBRE PENA DE BOLSONARO"
-      ]
-    },
-    {
-      "id": "n-0458e7d5beb76e8ab20e1b40",
+      "id": "n-9d68d528111e5c6aaf4671bc",
       "cat": "Brasil",
       "type": "Notícias",
       "title": "Prefeitura de SP reajusta cálculo do IPTU em 5% para 2027",
+      "source": "noticias.uol.com.br",
+      "date": "30/12",
+      "url": "https://noticias.uol.com.br/ultimas-noticias/agencia-estado/2026/12/30/prefeitura-de-sp-reajusta-calculo-do-iptu-em-5-para-2027.htm",
+      "youtube": [
+        "PREFEITURA DE SÃO PAULO APROVA REAJUSTE DE 5% NO CÁLCULO DO IPTU PARA O ANO DE 2027"
+      ],
+      "thumbnail": [
+        "PREFEITURA DE SÃO PAULO APROVA REAJUSTE DE 5% NO CÁLCULO DO IPTU PARA O ANO DE 2027"
+      ]
+    },
+    {
+      "id": "n-834c95a266845e6012cba2af",
+      "cat": "Brasil",
+      "type": "Trabalho e empresas",
+      "title": "CMN define regras de linha de crédito de até R$ 3 bilhões para empresas aéreas em 2027",
+      "source": "valor.globo.com",
+      "date": "30/12",
+      "url": "https://valor.globo.com/brasil/noticia/2026/12/30/cmn-define-regras-de-linha-de-crdito-de-at-r-3-bilhes-para-empresas-areas-em-2027.ghtml",
+      "youtube": [
+        "CMN ESTABELECE DIRETRIZES PARA CRÉDITO DE TRÊS BILHÕES DESTINADO ÀS EMPRESAS AÉREAS"
+      ],
+      "thumbnail": [
+        "CMN ESTABELECE DIRETRIZES PARA CRÉDITO DE TRÊS BILHÕES DESTINADO ÀS EMPRESAS AÉREAS"
+      ]
+    },
+    {
+      "id": "n-fae4b2de0201c31a3a6f0c83",
+      "cat": "Brasil",
+      "type": "Notícias",
+      "title": "Petrobras recebe R$14,86 bi de programa de suvbvenção ao diesel",
       "source": "www.terra.com.br",
       "date": "30/12",
-      "url": "https://www.terra.com.br/noticias/brasil/cidades/prefeitura-de-sp-reajusta-calculo-do-iptu-em-5-para-2027,0e13ef02c98def17a41b2e1e2481076dy43gzjtm.html",
+      "url": "https://www.terra.com.br/economia/petrobras-recebe-r1486-bi-de-programa-de-suvbvencao-ao-diesel,012c03c2e625d36ab5d82bf1c1037227l8ef47zc.html",
       "youtube": [
-        "PREFEITURA DE SÃO PAULO ANUNCIA REAJUSTE DE 5% NO CÁLCULO DO IPTU PARA O ANO DE 2027"
+        "PETROBRAS RECEBE QUASE QUINZE BILHÕES EM REPASSE DE PROGRAMA DE SUBVENÇÃO AO DIESEL"
       ],
       "thumbnail": [
-        "PREFEITURA DE SÃO PAULO ANUNCIA REAJUSTE DE 5% NO CÁLCULO DO IPTU PARA O ANO DE 2027"
+        "PETROBRAS RECEBE QUASE QUINZE BILHÕES EM REPASSE DE PROGRAMA DE SUBVENÇÃO AO DIESEL"
       ]
     },
     {
-      "id": "n-326e1195644f03d7cc5c3007",
+      "id": "n-8f0e357204de2107d28d1f50",
       "cat": "Brasil",
       "type": "Notícias",
-      "title": "Brasil fecha 12,7 mil vagas formais em novembro e tem o pior resultado para o mês desde 2020",
-      "source": "www.estadao.com.br",
+      "title": "Entra em vigor lei antidesmatamento da UE que afeta Brasil",
+      "source": "www.dw.com",
       "date": "30/12",
-      "url": "https://www.estadao.com.br/economia/brasil-fecha-127-mil-vagas-formais-em-novembro-e-tem-o-pior-resultado-para-o-mes-desde-2020/",
+      "url": "https://www.dw.com/pt-br/lei-antidesmatamento-da-ue-entra-em-vigor-ap%C3%B3s-dois-adiamentos/a-80320854?maca=bra-rss-br-br-1031-rdf",
       "youtube": [
-        "MERCADO DE TRABALHO BRASILEIRO FECHA 12,7 MIL VAGAS FORMAIS NO PIOR NOVEMBRO DESDE 2020"
+        "NOVA LEI DA UNIÃO EUROPEIA CONTRA O DESMATAMENTO JÁ AFETA EXPORTAÇÕES BRASILEIRAS"
       ],
       "thumbnail": [
-        "MERCADO DE TRABALHO BRASILEIRO FECHA 12,7 MIL VAGAS FORMAIS NO PIOR NOVEMBRO DESDE 2020"
+        "NOVA LEI DA UNIÃO EUROPEIA CONTRA O DESMATAMENTO JÁ AFETA EXPORTAÇÕES BRASILEIRAS"
       ]
     },
     {
-      "id": "n-0d49482f7b9baee57e7eb610",
+      "id": "n-62e3c9c884f8354bb48a4bd9",
       "cat": "Brasil",
       "type": "Notícias",
-      "title": "Lei antidesmatamento da UE entra em vigor e pressiona agro do Brasil",
-      "source": "tnonline.uol.com.br",
+      "title": "Depois de muito sobe e desce, dólar encerra 2026 com alta de 4,3%",
+      "source": "veja.abril.com.br",
       "date": "30/12",
-      "url": "https://tnonline.uol.com.br/noticias/cotidiano/lei-antidesmatamento-da-ue-entra-em-vigor-e-pressiona-agro-do-brasil-1186183",
+      "url": "https://veja.abril.com.br/economia/depois-de-muito-sobe-e-desce-dolar-encerra-2026-com-alta-de-43/",
       "youtube": [
-        "LEI ANTIDESMATAMENTO DA UNIÃO EUROPEIA ENTRA EM VIGOR E GERA PRESSÃO SOBRE O AGRONEGÓCIO"
+        "DÓLAR ENCERRA O ANO DE 2026 COM VALORIZAÇÃO DE MAIS DE QUATRO POR CENTO NO MERCADO"
       ],
       "thumbnail": [
-        "LEI ANTIDESMATAMENTO DA UNIÃO EUROPEIA ENTRA EM VIGOR E GERA PRESSÃO SOBRE O AGRONEGÓCIO"
+        "DÓLAR ENCERRA O ANO DE 2026 COM VALORIZAÇÃO DE MAIS DE QUATRO POR CENTO NO MERCADO"
       ]
     },
     {
-      "id": "n-529222ed0530eef75e053a2c",
+      "id": "n-19a2eacce7be517b11ae41bb",
+      "cat": "Brasil",
+      "type": "Política e instituições",
+      "title": "Governo adia por seis meses exigência de biometria para benefícios sociais",
+      "source": "www.campograndenews.com.br",
+      "date": "30/12",
+      "url": "https://www.campograndenews.com.br/economia/governo-adia-por-seis-meses-exigencia-de-biometria-para-beneficios-sociais",
+      "youtube": [
+        "GOVERNO ADIA EXIGÊNCIA DE BIOMETRIA PARA ACESSO A BENEFÍCIOS SOCIAIS POR SEIS MESES"
+      ],
+      "thumbnail": [
+        "GOVERNO ADIA EXIGÊNCIA DE BIOMETRIA PARA ACESSO A BENEFÍCIOS SOCIAIS POR SEIS MESES"
+      ]
+    },
+    {
+      "id": "n-5781ccd2fb7732685fee477a",
       "cat": "Brasil",
       "type": "Notícias",
-      "title": "Feriados de 2027: confira todos os feriados nacionais e pontos facultativos do ano",
-      "source": "www.gazetadopovo.com.br",
+      "title": "Light enfrenta primeiro teste pós-recuperação judicial com onda de calor no Rio",
+      "source": "valor.globo.com",
       "date": "30/12",
-      "url": "https://www.gazetadopovo.com.br/economia/feriados-de-2027-veja-as-datas-dos-feriados-nacionais/",
+      "url": "https://valor.globo.com/empresas/noticia/2026/12/30/light-enfrenta-primeiro-teste-pos-recuperacao-judicial-com-onda-de-calor-no-rio.ghtml",
       "youtube": [
-        "CALENDÁRIO NACIONAL DE 2027: VEJA A LISTA COMPLETA DE FERIADOS E PONTOS FACULTATIVOS"
+        "LIGHT ENFRENTA DESAFIO APÓS RECUPERAÇÃO JUDICIAL DURANTE ONDA DE CALOR NO RIO"
       ],
       "thumbnail": [
-        "CALENDÁRIO NACIONAL DE 2027: VEJA A LISTA COMPLETA DE FERIADOS E PONTOS FACULTATIVOS"
+        "LIGHT ENFRENTA DESAFIO APÓS RECUPERAÇÃO JUDICIAL DURANTE ONDA DE CALOR NO RIO"
       ]
     },
     {
-      "id": "n-504bbaeb467d2eda86facf13",
-      "cat": "Brasil",
-      "type": "Notícias",
-      "title": "Alta de preços e custo de vida são as principais preocupações dos brasileiros para 2027",
-      "source": "www.terra.com.br",
-      "date": "30/12",
-      "url": "https://www.terra.com.br/economia/alta-de-precos-e-custo-de-vida-sao-as-principais-preocupacoes-dos-brasileiros-para-2027,b927a974691788ba0c8a35f53edf8c53eiksc1g7.html",
-      "youtube": [
-        "INFLAÇÃO E CUSTO DE VIDA LIDERAM PREOCUPAÇÕES DOS BRASILEIROS PARA O NOVO ANO"
-      ],
-      "thumbnail": [
-        "INFLAÇÃO E CUSTO DE VIDA LIDERAM PREOCUPAÇÕES DOS BRASILEIROS PARA O NOVO ANO"
-      ]
-    },
-    {
-      "id": "n-5c600a57ce0cda9fb2e7f9ee",
+      "id": "n-a04391c63a5af856ae92403b",
       "cat": "Mundo",
       "type": "Crises e geopolítica",
-      "title": "Netanyahu se recusa a deixar residência oficial de Israel",
-      "source": "g1.globo.com",
+      "title": "Guerra na Ucrânia: cessar-fogo de Ano Novo começa após troca de prisioneiros",
+      "source": "www.dw.com",
       "date": "30/12",
-      "url": "https://g1.globo.com/mundo/noticia/2026/12/30/netanyahu-se-recusa-a-deixar-residencia-oficial-de-israel-e-novo-premie-se-abriga-em-hotel.ghtml",
+      "url": "https://www.dw.com/en/ukraine-war-new-year-ceasefire-begins-after-pow-swap/live-80321708?maca=en-rss-en-all-1573-rdf",
       "youtube": [
-        "NETANYAHU DESAFIA ORDENS E SE RECUSA A DESOCUPAR A RESIDÊNCIA OFICIAL EM ISRAEL"
+        "TRÉGUA DE ANO NOVO INICIA NA UCRÂNIA APÓS TROCA DE PRISIONEIROS ENTRE LADOS BELIGERANTES"
       ],
       "thumbnail": [
-        "NETANYAHU DESAFIA ORDENS E SE RECUSA A DESOCUPAR A RESIDÊNCIA OFICIAL EM ISRAEL"
+        "TRÉGUA DE ANO NOVO INICIA NA UCRÂNIA APÓS TROCA DE PRISIONEIROS ENTRE LADOS BELIGERANTES"
       ]
     },
     {
-      "id": "n-c812d471ab77d5021007a337",
-      "cat": "Mundo",
-      "type": "Emergências e tragédias",
-      "title": "EUA isolados em reunião de emergência da ONU sobre Cuba",
-      "source": "www.bbc.co.uk",
-      "date": "30/12",
-      "url": "https://www.bbc.co.uk/programmes/p0pwlkyn",
-      "youtube": [
-        "ESTADOS UNIDOS FICAM ISOLADOS DURANTE REUNIÃO DE EMERGÊNCIA DA ONU SOBRE SITUAÇÃO EM CUBA"
-      ],
-      "thumbnail": [
-        "ESTADOS UNIDOS FICAM ISOLADOS DURANTE REUNIÃO DE EMERGÊNCIA DA ONU SOBRE SITUAÇÃO EM CUBA"
-      ]
-    },
-    {
-      "id": "n-7174243f5df92f754bbd1e5c",
+      "id": "n-4c42f51b4160faa30c172675",
       "cat": "Mundo",
       "type": "Crises e geopolítica",
-      "title": "México busca rescindir contratos militares de recrutados para guerra na Rússia e Ucrânia",
-      "source": "elpais.com",
+      "title": "Novas conversas de paz na Ucrânia possíveis em janeiro, diz Kremlin",
+      "source": "www.aljazeera.com",
       "date": "30/12",
-      "url": "https://elpais.com/mexico/2026-12-30/mexico-busca-rescindir-los-contratos-militares-de-los-reclutados-a-la-guerra-en-rusia-y-ucrania.html",
+      "url": "https://www.aljazeera.com/news/2026/12/30/new-ukraine-peace-talks-possible-in-january-kremlin-says?traffic_source=rss",
       "youtube": [
-        "MÉXICO TENTA RESCINDIR CONTRATOS MILITARES DE RECRUTADOS PARA A GUERRA NA UCRÂNIA"
+        "KREMLIN SINALIZA POSSIBILIDADE DE NOVAS NEGOCIAÇÕES PARA A PAZ NA UCRÂNIA EM JANEIRO"
       ],
       "thumbnail": [
-        "MÉXICO TENTA RESCINDIR CONTRATOS MILITARES DE RECRUTADOS PARA A GUERRA NA UCRÂNIA"
+        "KREMLIN SINALIZA POSSIBILIDADE DE NOVAS NEGOCIAÇÕES PARA A PAZ NA UCRÂNIA EM JANEIRO"
+      ]
+    },
+    {
+      "id": "n-5128ebfbd311385aa8d276ec",
+      "cat": "Mundo",
+      "type": "Notícias",
+      "title": "A água enchia as casas até o teto: a destruição que o El Niño deixa na costa do Equador com dezenas de mortos e milhares de desabrigados",
+      "source": "www.bbc.com",
+      "date": "30/12",
+      "url": "https://www.bbc.com/mundo/articles/cx1llp0peeepo?at_medium=RSS&at_campaign=rss",
+      "youtube": [
+        "EL NIÑO CAUSA DESTRUIÇÃO NA COSTA DO EQUADOR COM DEZENAS DE MORTES E MILHARES DE AFETADOS"
+      ],
+      "thumbnail": [
+        "EL NIÑO CAUSA DESTRUIÇÃO NA COSTA DO EQUADOR COM DEZENAS DE MORTES E MILHARES DE AFETADOS"
       ]
     },
     {
@@ -262,165 +262,165 @@
       "date": "30/12",
       "url": "https://tass.com/world/2243447",
       "youtube": [
-        "ESTREITO DE ORMUZ REGISTRA NÚMERO RECORDE DE ATAQUES A NAVIOS DURANTE O MÊS DE DEZEMBRO"
+        "ATAQUES A NAVIOS NO ESTREITO DE ORMUZ ATINGEM NÍVEIS RECORDES DURANTE O MÊS DE DEZEMBRO"
       ],
       "thumbnail": [
-        "ESTREITO DE ORMUZ REGISTRA NÚMERO RECORDE DE ATAQUES A NAVIOS DURANTE O MÊS DE DEZEMBRO"
+        "ATAQUES A NAVIOS NO ESTREITO DE ORMUZ ATINGEM NÍVEIS RECORDES DURANTE O MÊS DE DEZEMBRO"
       ]
     },
     {
-      "id": "n-74599b4b26b9d248c3478b84",
+      "id": "n-5399b363a45e199b434423c1",
       "cat": "Mundo",
       "type": "Crises e geopolítica",
-      "title": "Sudão acusa Etiópia de apoiar as Forças de Apoio Rápido",
-      "source": "www.spiegel.de",
-      "date": "30/12",
-      "url": "https://www.spiegel.de/ausland/sudan-wirft-aethiopien-unterstuetzung-der-reitenden-teufel-rsf-vor-a-83da2e11-85cc-4164-b21a-1c179f19a7f8#ref=rss",
-      "youtube": [
-        "SUDÃO DENUNCIA SUPORTE DA ETIÓPIA AOS PARAMILITARES DAS FORÇAS DE APOIO RÁPIDO"
-      ],
-      "thumbnail": [
-        "SUDÃO DENUNCIA SUPORTE DA ETIÓPIA AOS PARAMILITARES DAS FORÇAS DE APOIO RÁPIDO"
-      ]
-    },
-    {
-      "id": "n-f7f79e59645c801203e750f7",
-      "cat": "Mundo",
-      "type": "Crises e geopolítica",
-      "title": "Google anuncia roubo de código de modelo de IA avançado após ataque hacker no Natal",
-      "source": "www.bbc.com",
-      "date": "30/12",
-      "url": "https://www.bbc.com/japanese/articles/cqgll03enl5wo?at_medium=RSS&at_campaign=rss",
-      "youtube": [
-        "GOOGLE CONFIRMA FURTO DE CÓDIGO DE INTELIGÊNCIA ARTIFICIAL APÓS ATAQUE HACKER NO NATAL"
-      ],
-      "thumbnail": [
-        "GOOGLE CONFIRMA FURTO DE CÓDIGO DE INTELIGÊNCIA ARTIFICIAL APÓS ATAQUE HACKER NO NATAL"
-      ]
-    },
-    {
-      "id": "n-436564db4bc269442367db05",
-      "cat": "Mundo",
-      "type": "Notícias",
-      "title": "‘Duna: Parte 3′ estreará na China, apesar de controvérsia ligada ao Dalai Lama",
-      "source": "www.estadao.com.br",
-      "date": "30/12",
-      "url": "https://www.estadao.com.br/minha-serie/radar-pop/duna-parte-3-estreara-na-china-apesar-de-controversia-ligada-ao-dalai-lama/",
-      "youtube": [
-        "FILME DUNA 3 TERÁ ESTREIA NA CHINA MESMO APÓS POLÊMICA ENVOLVENDO DALAI LAMA"
-      ],
-      "thumbnail": [
-        "FILME DUNA 3 TERÁ ESTREIA NA CHINA MESMO APÓS POLÊMICA ENVOLVENDO DALAI LAMA"
-      ]
-    },
-    {
-      "id": "n-2ab9f93400bc54ef332b10cf",
-      "cat": "Mundo",
-      "type": "Notícias",
-      "title": "Moçambique condena ataques enquanto bispo católico diz que 34 fiéis foram decapitados",
-      "source": "www.bbc.co.uk",
-      "date": "30/12",
-      "url": "https://www.bbc.co.uk/news/articles/cm3vvwq30vx2o?at_medium=RSS&at_campaign=rss",
-      "youtube": [
-        "BISPO RELATA DECAPITAÇÃO DE 34 FIÉIS EM ATAQUE VIOLENTO NO PAÍS DE MOÇAMBIQUE"
-      ],
-      "thumbnail": [
-        "BISPO RELATA DECAPITAÇÃO DE 34 FIÉIS EM ATAQUE VIOLENTO NO PAÍS DE MOÇAMBIQUE"
-      ]
-    },
-    {
-      "id": "n-51ec85fa943a96f1668ab139",
-      "cat": "Mundo",
-      "type": "Notícias",
-      "title": "Rei da Espanha nomeia líder de direita para votação parlamentar",
+      "title": "Ataque dos EUA em Cuba fortalecerá a reivindicação da China sobre Taiwan?",
       "source": "www.aljazeera.com",
       "date": "30/12",
-      "url": "https://www.aljazeera.com/news/2026/12/30/spains-king-nominates-right-wing-leader-to-face-parliamentary-pm-vote?traffic_source=rss",
+      "url": "https://www.aljazeera.com/video/inside-story/2026/12/30/will-the-us-strike-on-cuba-bolster-chinas-claim-on-taiwan?traffic_source=rss",
       "youtube": [
-        "REI DA ESPANHA INDICA LÍDER DE DIREITA PARA VOTAÇÃO PARLAMENTAR DE PRIMEIRO-MINISTRO"
+        "ATAQUE DOS ESTADOS UNIDOS A CUBA PODE IMPACTAR TENSÃO CHINESA SOBRE O TERRITÓRIO DE TAIWAN"
       ],
       "thumbnail": [
-        "REI DA ESPANHA INDICA LÍDER DE DIREITA PARA VOTAÇÃO PARLAMENTAR DE PRIMEIRO-MINISTRO"
+        "ATAQUE DOS ESTADOS UNIDOS A CUBA PODE IMPACTAR TENSÃO CHINESA SOBRE O TERRITÓRIO DE TAIWAN"
+      ]
+    },
+    {
+      "id": "n-8358898a2ada712574e86ba0",
+      "cat": "Mundo",
+      "type": "Crises e geopolítica",
+      "title": "Israel ataca suposto carregamento de armas do Hezbollah",
+      "source": "www.dw.com",
+      "date": "30/12",
+      "url": "https://www.dw.com/en/israel-strikes-northern-lebanon-over-alleged-hezbollah-weapons/a-80322804?maca=en-rss-en-all-1573-rdf",
+      "youtube": [
+        "ISRAEL REALIZA ATAQUE CONTRA SUPOSTA CARGA DE ARMAS LIGADA AO GRUPO MILICIANO HEZBOLLAH"
+      ],
+      "thumbnail": [
+        "ISRAEL REALIZA ATAQUE CONTRA SUPOSTA CARGA DE ARMAS LIGADA AO GRUPO MILICIANO HEZBOLLAH"
       ]
     },
     {
       "id": "n-803be3de7db83192d5616f50",
       "cat": "Mundo",
       "type": "Política e instituições",
-      "title": "Feijóo e Abascal garantem investidura sem confirmar entrada do Vox no governo",
+      "title": "Feijóo e Abascal garantem a investidura sem vincular a entrada do Vox no Governo",
       "source": "efe.com",
       "date": "30/12",
       "url": "https://efe.com/espana/2026-12-30/feijoo-abascal-aseguran-la-investidura/",
       "youtube": [
-        "FEIJÓO E ABASCAL GARANTEM INVESTIDURA NA ESPANHA SEM DEFINIR PAPEL DO VOX NO GOVERNO"
+        "LÍDERES CONSERVADORES GARANTEM INVESTIDURA NA ESPANHA SEM INCLUSÃO DO VOX NO GOVERNO"
       ],
       "thumbnail": [
-        "FEIJÓO E ABASCAL GARANTEM INVESTIDURA NA ESPANHA SEM DEFINIR PAPEL DO VOX NO GOVERNO"
+        "LÍDERES CONSERVADORES GARANTEM INVESTIDURA NA ESPANHA SEM INCLUSÃO DO VOX NO GOVERNO"
+      ]
+    },
+    {
+      "id": "n-3d1f5a5a5457f914493a1fab",
+      "cat": "Mundo",
+      "type": "Economia e impostos",
+      "title": "Por que a moeda da Bolívia foi a que mais se desvalorizou no mundo em 2026 (e o que revela sobre a economia do país)",
+      "source": "www.bbc.com",
+      "date": "30/12",
+      "url": "https://www.bbc.com/mundo/articles/cq0mmznynl1lo?at_medium=RSS&at_campaign=rss",
+      "youtube": [
+        "MOEDA DA BOLÍVIA REGISTRA A MAIOR DESVALORIZAÇÃO GLOBAL DURANTE O ANO DE 2026"
+      ],
+      "thumbnail": [
+        "MOEDA DA BOLÍVIA REGISTRA A MAIOR DESVALORIZAÇÃO GLOBAL DURANTE O ANO DE 2026"
+      ]
+    },
+    {
+      "id": "n-03af2dfeceb977faf7678d59",
+      "cat": "Mundo",
+      "type": "Economia e impostos",
+      "title": "Alemanha: Rede elétrica freia a economia",
+      "source": "www.dw.com",
+      "date": "30/12",
+      "url": "https://www.dw.com/ro/germania-re%C8%9Beaua-electric%C4%83-fr%C3%A2neaz%C4%83-economia/a-80316246?maca=rum-rss-rom-all-1493-rdf",
+      "youtube": [
+        "PROBLEMAS NA REDE ELÉTRICA DA ALEMANHA DIFICULTAM O DESENVOLVIMENTO ECONÔMICO DO PAÍS"
+      ],
+      "thumbnail": [
+        "PROBLEMAS NA REDE ELÉTRICA DA ALEMANHA DIFICULTAM O DESENVOLVIMENTO ECONÔMICO DO PAÍS"
+      ]
+    },
+    {
+      "id": "n-4407e32cb5d9ba0a25d45def",
+      "cat": "Mundo",
+      "type": "Escândalos e justiça",
+      "title": "Eleição na Nigéria 2027: O controverso slogan de mídia social 'fraudar e morrer' contra a fraude eleitoral",
+      "source": "www.bbc.co.uk",
+      "date": "30/12",
+      "url": "https://www.bbc.co.uk/news/articles/cq999vg4y8lpo?at_medium=RSS&at_campaign=rss",
+      "youtube": [
+        "SLOGAN POLÊMICO SOBRE FRAUDE ELEITORAL GERA DEBATE NA CORRIDA ELEITORAL DA NIGÉRIA"
+      ],
+      "thumbnail": [
+        "SLOGAN POLÊMICO SOBRE FRAUDE ELEITORAL GERA DEBATE NA CORRIDA ELEITORAL DA NIGÉRIA"
       ]
     }
   ],
   "photos": {
-    "n-664071ce8301f08f8fd696f6": {
+    "n-0aa886737ee70e5420aa3665": {
       "unavailable": true
     },
-    "n-bdc016f6d650d21f0ccafad7": {
+    "n-7e081bdfe721b59539ae2823": {
       "unavailable": true
     },
-    "n-3098aced82b8e79559383836": {
+    "n-ee24ca7a314e054965b20922": {
       "unavailable": true
     },
-    "n-193714b1281aac8cded2e23a": {
+    "n-374762884be562c13185662b": {
       "unavailable": true
     },
-    "n-db3cf46a7045c22ebd3ecaa9": {
+    "n-9d68d528111e5c6aaf4671bc": {
       "unavailable": true
     },
-    "n-5da7597806fb04c0a43c475b": {
+    "n-834c95a266845e6012cba2af": {
       "unavailable": true
     },
-    "n-0458e7d5beb76e8ab20e1b40": {
+    "n-fae4b2de0201c31a3a6f0c83": {
       "unavailable": true
     },
-    "n-326e1195644f03d7cc5c3007": {
+    "n-8f0e357204de2107d28d1f50": {
       "unavailable": true
     },
-    "n-0d49482f7b9baee57e7eb610": {
+    "n-62e3c9c884f8354bb48a4bd9": {
       "unavailable": true
     },
-    "n-529222ed0530eef75e053a2c": {
+    "n-19a2eacce7be517b11ae41bb": {
       "unavailable": true
     },
-    "n-504bbaeb467d2eda86facf13": {
+    "n-5781ccd2fb7732685fee477a": {
       "unavailable": true
     },
-    "n-5c600a57ce0cda9fb2e7f9ee": {
+    "n-a04391c63a5af856ae92403b": {
       "unavailable": true
     },
-    "n-c812d471ab77d5021007a337": {
+    "n-4c42f51b4160faa30c172675": {
       "unavailable": true
     },
-    "n-7174243f5df92f754bbd1e5c": {
+    "n-5128ebfbd311385aa8d276ec": {
       "unavailable": true
     },
     "n-bd242ffb71a465a1ed97fe1d": {
       "unavailable": true
     },
-    "n-74599b4b26b9d248c3478b84": {
+    "n-5399b363a45e199b434423c1": {
       "unavailable": true
     },
-    "n-f7f79e59645c801203e750f7": {
-      "unavailable": true
-    },
-    "n-436564db4bc269442367db05": {
-      "unavailable": true
-    },
-    "n-2ab9f93400bc54ef332b10cf": {
-      "unavailable": true
-    },
-    "n-51ec85fa943a96f1668ab139": {
+    "n-8358898a2ada712574e86ba0": {
       "unavailable": true
     },
     "n-803be3de7db83192d5616f50": {
+      "unavailable": true
+    },
+    "n-3d1f5a5a5457f914493a1fab": {
+      "unavailable": true
+    },
+    "n-03af2dfeceb977faf7678d59": {
+      "unavailable": true
+    },
+    "n-4407e32cb5d9ba0a25d45def": {
       "unavailable": true
     }
   },
