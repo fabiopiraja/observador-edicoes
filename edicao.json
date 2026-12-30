@@ -2,220 +2,256 @@
   "schema": 1,
   "status": "publicada",
   "date": "2026-12-30",
-  "updatedAt": "2026-12-30T14:03:38.887574-03:00",
-  "lead": "n-a0ed15cc44088d7a6bfedc48",
+  "updatedAt": "2026-12-30T15:03:25.619580-03:00",
+  "lead": "n-acb86a69cea0d39165fdb98a",
   "cover": [
-    "n-b005ce0a43ceec87aeb2bf45",
-    "n-b07b947a913b3e1fc0aadbf9",
-    "n-a9593671b277e43281bf6d92",
-    "n-ff128245841839b220d62d08",
-    "n-a0ed15cc44088d7a6bfedc48",
-    "n-93b82d9d27da5aa7c64234e6",
-    "n-9e9223e8bf0a0c5e07bfecfc",
-    "n-c61619867c2fbd0f03f086c4",
-    "n-c3a810b707000716b1450969"
+    "n-89c8fe5dbc60a0d24343405b",
+    "n-889e2a3422f3939691af765d",
+    "n-5be2bcd4e8319d274b7e401c",
+    "n-95d691c8d32840fe7b38f4ef",
+    "n-acb86a69cea0d39165fdb98a",
+    "n-5248dd4a279b2a3b7b890efc",
+    "n-ca822727a1acdf0d23e72e91",
+    "n-c4182ad92175fc991c906c3c",
+    "n-9e9223e8bf0a0c5e07bfecfc"
   ],
   "daily": {
     "Brasil": [
-      "n-a0ed15cc44088d7a6bfedc48",
-      "n-b005ce0a43ceec87aeb2bf45",
-      "n-b07b947a913b3e1fc0aadbf9",
-      "n-a9593671b277e43281bf6d92",
-      "n-ff128245841839b220d62d08"
+      "n-acb86a69cea0d39165fdb98a",
+      "n-89c8fe5dbc60a0d24343405b",
+      "n-889e2a3422f3939691af765d",
+      "n-5be2bcd4e8319d274b7e401c",
+      "n-95d691c8d32840fe7b38f4ef"
     ],
     "Mundo": [
-      "n-93b82d9d27da5aa7c64234e6",
+      "n-5248dd4a279b2a3b7b890efc",
+      "n-ca822727a1acdf0d23e72e91",
+      "n-c4182ad92175fc991c906c3c",
       "n-9e9223e8bf0a0c5e07bfecfc",
-      "n-c61619867c2fbd0f03f086c4",
-      "n-c3a810b707000716b1450969",
-      "n-baa802f33c4e5748fa760408"
+      "n-a0a37e4b21c17d63146cbde5"
     ]
   },
   "videoTitles": [
-    "REPERCUSSÃO DA POSSE DE LULA E VETOS | MERCADO FINANCEIRO E CRISE DOS JUROS",
-    "POSSE DE LULA E RELAÇÕES EXTERIORES | ECONOMIA E DÍVIDA PÚBLICA EM FOCO"
+    "TRUMP DEFINE POSSE DE LULA / STF ENFRENTA CRISE DE CONFIANÇA E ESCÂNDALOS",
+    "GUERRA EM CUBA E IMPACTO GLOBAL / UCRÂNIA E RÚSSIA TROCAM PRISIONEIROS",
+    "REPERCUSSÃO INTERNACIONAL: ATAQUE A CUBA / CRISE NA UNIÃO EUROPEIA E ECONOMIA",
+    "BRASIL NA POSSE DE LULA / CASSAÇÃO DE SILVINEI VASQUES PELO GOVERNO"
   ],
   "coverThumbnails": [
-    "LULA SANCIONA NOVA LEI DO STREAMING COM VETOS E GERA PROTESTOS ENTRE GRANDES PLATAFORMAS DIGITAIS",
-    "GOVERNO DOS ESTADOS UNIDOS CONFIRMA ENVIO DE REPRESENTANTE OFICIAL PARA A POSSE DE LULA",
-    "JANAÍNA REVELA QUE ISRAEL NÃO FOI INCLUÍDO NA LISTA OFICIAL DE CONVIDADOS PARA A POSSE DE LULA",
-    "RELATÓRIO ALERTA SOBRE AMEAÇA DE DRONES IRANIANOS EM CUBA CONTRA RESIDÊNCIA DE DONALD TRUMP"
+    "PRESIDENTE ELEITO LULA RECEBE REPRESENTANTE OFICIAL DE DONALD TRUMP NA POSSE",
+    "JUDICIÁRIO BRASILEIRO E STF ENCERRAM ANO SOB SOMBRA DE ESCÂNDALOS E DESCONFIANÇA",
+    "UNIÃO POLÍTICA EM CUBA É FORTALECIDA APÓS ATAQUES MILITARES DOS ESTADOS UNIDOS",
+    "ACORDO DE PAZ: UCRÂNIA E RÚSSIA CONCRETIZAM TROCA DE 500 SOLDADOS CADA"
   ],
   "news": [
     {
-      "id": "n-a0ed15cc44088d7a6bfedc48",
+      "id": "n-acb86a69cea0d39165fdb98a",
       "cat": "Brasil",
       "type": "Política e instituições",
-      "title": "Lula sanciona lei do streaming com vetos e desagrada às plataformas",
-      "source": "veja.abril.com.br",
-      "date": "30/12",
-      "url": "https://veja.abril.com.br/cultura/lula-sanciona-lei-do-streaming-com-vetos-e-desagrada-as-plataformas/",
-      "youtube": [
-        "LULA SANCIONA LEI DO STREAMING COM VETOS E GERA INSATISFAÇÃO ENTRE AS GRANDES PLATAFORMAS DIGITAIS"
-      ],
-      "thumbnail": [
-        "LULA SANCIONA LEI DO STREAMING COM VETOS E GERA INSATISFAÇÃO ENTRE AS GRANDES PLATAFORMAS DIGITAIS"
-      ]
-    },
-    {
-      "id": "n-b005ce0a43ceec87aeb2bf45",
-      "cat": "Brasil",
-      "type": "Política e instituições",
-      "title": "Trump decide enviar representante para posse de Lula",
-      "source": "g1.globo.com",
-      "date": "30/12",
-      "url": "https://g1.globo.com/politica/blog/valdo-cruz/post/2026/12/30/trump-decide-enviar-representante-para-posse-de-lula.ghtml",
-      "youtube": [
-        "GOVERNO TRUMP CONFIRMA ENVIO DE REPRESENTANTE OFICIAL PARA A CERIMÔNIA DE POSSE DE LULA"
-      ],
-      "thumbnail": [
-        "GOVERNO TRUMP CONFIRMA ENVIO DE REPRESENTANTE OFICIAL PARA A CERIMÔNIA DE POSSE DE LULA"
-      ]
-    },
-    {
-      "id": "n-b07b947a913b3e1fc0aadbf9",
-      "cat": "Brasil",
-      "type": "Política e instituições",
-      "title": "Janaína: Autoridades de Israel não foram convidadas para posse de Lula",
-      "source": "noticias.uol.com.br",
-      "date": "30/12",
-      "url": "https://noticias.uol.com.br/politica/ultimas-noticias/2026/12/30/janaina-autoridades-de-israel-nao-foram-convidadas-para-posse-de-lula.ghtm",
-      "youtube": [
-        "JANAÍNA APONTA QUE AUTORIDADES DE ISRAEL FORAM EXCLUÍDAS DA LISTA DE CONVIDADOS PARA POSSE DE LULA"
-      ],
-      "thumbnail": [
-        "JANAÍNA APONTA QUE AUTORIDADES DE ISRAEL FORAM EXCLUÍDAS DA LISTA DE CONVIDADOS PARA POSSE DE LULA"
-      ]
-    },
-    {
-      "id": "n-a9593671b277e43281bf6d92",
-      "cat": "Brasil",
-      "type": "Economia e impostos",
-      "title": "Impacto dos juros sobre a dívida pública cresce 18% em um ano",
-      "source": "veja.abril.com.br",
-      "date": "30/12",
-      "url": "https://veja.abril.com.br/economia/impacto-dos-juros-sobre-a-divida-publica-cresce-18-em-um-ano/",
-      "youtube": [
-        "ALTA DOS JUROS ELEVA IMPACTO SOBRE A DÍVIDA PÚBLICA EM 18% DURANTE O ÚLTIMO ANO"
-      ],
-      "thumbnail": [
-        "ALTA DOS JUROS ELEVA IMPACTO SOBRE A DÍVIDA PÚBLICA EM 18% DURANTE O ÚLTIMO ANO"
-      ]
-    },
-    {
-      "id": "n-ff128245841839b220d62d08",
-      "cat": "Brasil",
-      "type": "Notícias",
-      "title": "Brasil fecha 12,7 mil vagas formais em novembro e tem o pior resultado para o mês desde 2020",
+      "title": "Trump define representante oficial para a posse de Lula em Brasília",
       "source": "www.terra.com.br",
       "date": "30/12",
-      "url": "https://www.terra.com.br/economia/brasil-fecha-127-mil-vagas-formais-em-novembro-e-tem-o-pior-resultado-para-o-mes-desde-2020,57116445d1539efdc442bf292e004393675i1ka8.html",
+      "url": "https://www.terra.com.br/noticias/brasil/policia/trump-define-representante-oficial-para-a-posse-de-lula-em-brasilia,2de9b90522dbad1d19dd0884948c274fujbc50oe.html",
       "youtube": [
-        "ECONOMIA BRASILEIRA FECHA MAIS DE 12 MIL VAGAS FORMAIS EM NOVEMBRO NO PIOR CENÁRIO DESDE 2020"
+        "TRUMP ENVIA REPRESENTANTE OFICIAL PARA A CERIMÔNIA DE POSSE DO PRESIDENTE LULA EM BRASÍLIA"
       ],
       "thumbnail": [
-        "ECONOMIA BRASILEIRA FECHA MAIS DE 12 MIL VAGAS FORMAIS EM NOVEMBRO NO PIOR CENÁRIO DESDE 2020"
+        "TRUMP ENVIA REPRESENTANTE OFICIAL PARA A CERIMÔNIA DE POSSE DO PRESIDENTE LULA EM BRASÍLIA"
       ]
     },
     {
-      "id": "n-0a1cfcd6f64268f86f24895e",
+      "id": "n-89c8fe5dbc60a0d24343405b",
       "cat": "Brasil",
       "type": "Política e instituições",
-      "title": "Governo seleciona 33 aeroportos em plano para ampliar acesso a destinos turísticos do país",
-      "source": "c-level.folha.uol.com.br",
+      "title": "STF e Judiciário têm ano marcado por escândalos e perda de confiança; arrumação fica para 2027",
+      "source": "www1.folha.uol.com.br",
       "date": "30/12",
-      "url": "https://c-level.folha.uol.com.br/infraestrutura/2026/12/governo-seleciona-33-aeroportos-em-plano-para-ampliar-acesso-a-destinos-turisticos-do-pais.shtml",
+      "url": "https://www1.folha.uol.com.br/poder/2026/12/stf-e-judiciario-tem-ano-marcado-por-escandalos-e-perda-de-confianca-arrumacao-fica-para-2027.shtml",
       "youtube": [
-        "GOVERNO ESCOLHE 33 AEROPORTOS PARA AUMENTAR O FLUXO DE TURISMO EM DIVERSAS REGIÕES BRASILEIRAS"
+        "ESCÂNDALOS E CRISE DE CONFIANÇA MARCAM O ANO DO JUDICIÁRIO BRASILEIRO E DO STF"
       ],
       "thumbnail": [
-        "GOVERNO ESCOLHE 33 AEROPORTOS PARA AUMENTAR O FLUXO DE TURISMO EM DIVERSAS REGIÕES BRASILEIRAS"
+        "ESCÂNDALOS E CRISE DE CONFIANÇA MARCAM O ANO DO JUDICIÁRIO BRASILEIRO E DO STF"
       ]
     },
     {
-      "id": "n-590937be50dc3b1e75cae83a",
+      "id": "n-889e2a3422f3939691af765d",
+      "cat": "Brasil",
+      "type": "Escândalos e justiça",
+      "title": "Ministro da Justiça cassa aposentadoria de Silvinei, da PRF, que perde R$ 23 mil",
+      "source": "www.infomoney.com.br",
+      "date": "30/12",
+      "url": "https://www.infomoney.com.br/politica/ministro-da-justica-cassa-aposentadoria-de-silvinei-da-prf-que-perde-r-23-mil/",
+      "youtube": [
+        "JUSTIÇA CASSA APOSENTADORIA DE EX-DIRETOR DA PRF SILVINEI VASQUES APÓS DECISÃO MINISTERIAL"
+      ],
+      "thumbnail": [
+        "JUSTIÇA CASSA APOSENTADORIA DE EX-DIRETOR DA PRF SILVINEI VASQUES APÓS DECISÃO MINISTERIAL"
+      ]
+    },
+    {
+      "id": "n-5be2bcd4e8319d274b7e401c",
+      "cat": "Brasil",
+      "type": "Notícias",
+      "title": "Jean Oliveira é diplomado deputado estadual após decisão do TSE",
+      "source": "g1.globo.com",
+      "date": "30/12",
+      "url": "https://g1.globo.com/ro/rondonia/noticia/2026/12/30/jean-oliveira-e-diplomado.ghtml",
+      "youtube": [
+        "APÓS DETERMINAÇÃO DO TRIBUNAL SUPERIOR ELEITORAL JEAN OLIVEIRA É DIPLOMADO DEPUTADO"
+      ],
+      "thumbnail": [
+        "APÓS DETERMINAÇÃO DO TRIBUNAL SUPERIOR ELEITORAL JEAN OLIVEIRA É DIPLOMADO DEPUTADO"
+      ]
+    },
+    {
+      "id": "n-95d691c8d32840fe7b38f4ef",
       "cat": "Brasil",
       "type": "Trabalho e empresas",
-      "title": "Indústria celebra decisão da Câmara de adiar votação de projeto que regulamenta IA",
-      "source": "veja.abril.com.br",
+      "title": "Brasil perde 12 mil empregos em novembro; saldo do ano é positivo",
+      "source": "agenciabrasil.ebc.com.br",
       "date": "30/12",
-      "url": "https://veja.abril.com.br/brasil/industria-celebra-decisao-da-camara-de-adiar-votacao-de-projeto-que-regulamenta-ia/",
-      "youtube": [],
-      "thumbnail": []
-    },
-    {
-      "id": "n-450e293e0f20f9d2ab882899",
-      "cat": "Brasil",
-      "type": "Notícias",
-      "title": "Estado publica mapa interativo com 59 sistemas de proteção contra cheias no RS",
-      "source": "www.terra.com.br",
-      "date": "30/12",
-      "url": "https://www.terra.com.br/noticias/brasil/estado-publica-mapa-interativo-com-59-sistemas-de-protecao-contra-cheias-no-rs,9826a58c545dc5ae76c6319163c57460db228cpv.html",
+      "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/brasil-perde-12-mil-empregos-em-novembro-saldo-do-ano-e-positivo",
       "youtube": [
-        "RIO GRANDE DO SUL DIVULGA MAPA COM 59 SISTEMAS DE PROTEÇÃO CONTRA ENCHENTES NO ESTADO"
+        "MERCADO DE TRABALHO BRASILEIRO FECHA NOVEMBRO COM QUEDA NA CRIAÇÃO DE NOVAS VAGAS"
       ],
       "thumbnail": [
-        "RIO GRANDE DO SUL DIVULGA MAPA COM 59 SISTEMAS DE PROTEÇÃO CONTRA ENCHENTES NO ESTADO"
+        "MERCADO DE TRABALHO BRASILEIRO FECHA NOVEMBRO COM QUEDA NA CRIAÇÃO DE NOVAS VAGAS"
       ]
     },
     {
-      "id": "n-06eb225d0a07a3e64f4bb5a9",
+      "id": "n-9979c788e725a17ad67a615e",
       "cat": "Brasil",
-      "type": "Notícias",
-      "title": "Morte de Diógenes: o que se sabe e o que falta esclarecer sobre acidente em Búzios",
-      "source": "noticias.uol.com.br",
-      "date": "30/12",
-      "url": "https://noticias.uol.com.br/cotidiano/ultimas-noticias/2026/12/30/morte-de-diogenes-o-que-se-sabe-e-o-que-falta-esclarecer-sobre-acidente-em-buzios.ghtm",
-      "youtube": [
-        "INVESTIGAÇÕES SOBRE O ACIDENTE DE LANCHA QUE VITIMOU O GOLEIRO DIÓGENES EM BÚZIOS CONTINUAM"
-      ],
-      "thumbnail": [
-        "INVESTIGAÇÕES SOBRE O ACIDENTE DE LANCHA QUE VITIMOU O GOLEIRO DIÓGENES EM BÚZIOS CONTINUAM"
-      ]
-    },
-    {
-      "id": "n-66624adb7ce6c54499ee8a10",
-      "cat": "Brasil",
-      "type": "Notícias",
-      "title": "Ministério da Fazenda: Bráulio Borges desiste e Pessôa critica Dilma",
+      "type": "Escândalos e justiça",
+      "title": "Corrupção e lavagem de dinheiro: operação mira servidores de Ipojuca",
       "source": "g1.globo.com",
       "date": "30/12",
-      "url": "https://g1.globo.com/economia/noticia/2026/12/30/anunciado-para-a-equipe-da-fazenda-braulio-borges-desiste-do-cargo-samuel-pessoa-critica-gestao-de-dilma-na-economia-em-artigo.ghtml",
+      "url": "https://g1.globo.com/pe/pernambuco/noticia/2026/12/30/operacao-contra-servidores-que-exigiam-vantagens-para-emitir-licencas-imobiliarias-fraudulentas-cumpre-mandados-em-ipojuca.ghtml",
       "youtube": [
-        "FAZENDA ENFRENTA CRISE COM DESISTÊNCIA DE BRÁULIO BORGES E CRÍTICAS DE PESSÔA À DILMA"
+        "OPERAÇÃO POLICIAL INVESTIGA ESQUEMA DE CORRUPÇÃO E LAVAGEM DE DINHEIRO EM IPOJUCA"
       ],
       "thumbnail": [
-        "FAZENDA ENFRENTA CRISE COM DESISTÊNCIA DE BRÁULIO BORGES E CRÍTICAS DE PESSÔA À DILMA"
+        "OPERAÇÃO POLICIAL INVESTIGA ESQUEMA DE CORRUPÇÃO E LAVAGEM DE DINHEIRO EM IPOJUCA"
       ]
     },
     {
-      "id": "n-df070dea8c244e7034c27c7b",
+      "id": "n-48392f9974eb944efbbda662",
+      "cat": "Brasil",
+      "type": "Escândalos e justiça",
+      "title": "Justiça obriga Rio a oferecer água grátis em todos os polos da virada",
+      "source": "noticias.uol.com.br",
+      "date": "30/12",
+      "url": "https://noticias.uol.com.br/cotidiano/ultimas-noticias/2026/12/30/justica-obriga-rio-a-oferecer-agua-gratis-em-todos-os-polos-da-virada.ghtm",
+      "youtube": [
+        "JUSTIÇA DETERMINA QUE PREFEITURA DO RIO FORNEÇA ÁGUA GRATUITA EM FESTAS DE RÉVEILLON"
+      ],
+      "thumbnail": [
+        "JUSTIÇA DETERMINA QUE PREFEITURA DO RIO FORNEÇA ÁGUA GRATUITA EM FESTAS DE RÉVEILLON"
+      ]
+    },
+    {
+      "id": "n-be5f534588659bbee5095d79",
       "cat": "Brasil",
       "type": "Notícias",
-      "title": "Estado assina ordem de início da duplicação da Estrada Caminho do Meio em Alvorada",
-      "source": "www.terra.com.br",
+      "title": "Lei garante Bolsa Família a trabalhador rural contratado por safra",
+      "source": "agenciabrasil.ebc.com.br",
       "date": "30/12",
-      "url": "https://www.terra.com.br/noticias/brasil/estado-assina-ordem-de-inicio-da-duplicacao-da-estrada-caminho-do-meio-em-alvorada,1ff79402740ff620ede50e49dd3c6349tjnlm609.html",
+      "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/lei-garante-bolsa-familia-trabalhador-rural-contratado-por-safra",
       "youtube": [
-        "GOVERNO AUTORIZA INÍCIO DAS OBRAS DE DUPLICAÇÃO NA ESTRADA CAMINHO DO MEIO EM ALVORADA"
+        "NOVA LEGISLAÇÃO ASSEGURA BENEFÍCIO DO BOLSA FAMÍLIA PARA TRABALHADORES RURAIS TEMPORÁRIOS"
       ],
       "thumbnail": [
-        "GOVERNO AUTORIZA INÍCIO DAS OBRAS DE DUPLICAÇÃO NA ESTRADA CAMINHO DO MEIO EM ALVORADA"
+        "NOVA LEGISLAÇÃO ASSEGURA BENEFÍCIO DO BOLSA FAMÍLIA PARA TRABALHADORES RURAIS TEMPORÁRIOS"
       ]
     },
     {
-      "id": "n-93b82d9d27da5aa7c64234e6",
-      "cat": "Mundo",
-      "type": "Crises e geopolítica",
-      "title": "Drones entregues pelo Irã em Cuba prontos para atacar residência de Donald Trump em Mar-a-Lago?",
-      "source": "economictimes.indiatimes.com",
+      "id": "n-ca66fb67599657b985ff208a",
+      "cat": "Brasil",
+      "type": "Notícias",
+      "title": "Ibovespa oscila no último pregão do ano com pressão de Petrobras",
+      "source": "www.infomoney.com.br",
       "date": "30/12",
-      "url": "https://economictimes.indiatimes.com/world/us/iran-delivered-drones-in-cuba-poised-to-strike-donald-trump-mar-a-lago-residence-in-florida-report-makes-shocking-revelations/articleshow/137174589.cms",
+      "url": "https://www.infomoney.com.br/mercados/ibovespa-abertura-fechamento-30122026/",
       "youtube": [
-        "DRONES IRANIANOS EM CUBA PODEM TER COMO ALVO A RESIDÊNCIA DE TRUMP NA FLÓRIDA"
+        "BOLSA BRASILEIRA ENCERRA O ANO COM OSCILAÇÕES REFLETINDO PRESSÃO DAS AÇÕES DA PETROBRAS"
       ],
       "thumbnail": [
-        "DRONES IRANIANOS EM CUBA PODEM TER COMO ALVO A RESIDÊNCIA DE TRUMP NA FLÓRIDA"
+        "BOLSA BRASILEIRA ENCERRA O ANO COM OSCILAÇÕES REFLETINDO PRESSÃO DAS AÇÕES DA PETROBRAS"
+      ]
+    },
+    {
+      "id": "n-84ff4e6e4b2799dd4599208d",
+      "cat": "Brasil",
+      "type": "Notícias",
+      "title": "Simpar cai mais de 3% após corte de preço por JPMorgan",
+      "source": "www.infomoney.com.br",
+      "date": "30/12",
+      "url": "https://www.infomoney.com.br/mercados/simpar-cai-mais-de-3-apos-corte-de-preco-por-jpmorgan/",
+      "youtube": [
+        "AÇÕES DA SIMPAR REGISTRAM QUEDA NA BOLSA APÓS REVISÃO DE PREÇO PELO JPMORGAN"
+      ],
+      "thumbnail": [
+        "AÇÕES DA SIMPAR REGISTRAM QUEDA NA BOLSA APÓS REVISÃO DE PREÇO PELO JPMORGAN"
+      ]
+    },
+    {
+      "id": "n-c0e28528fe71fa40ca187103",
+      "cat": "Brasil",
+      "type": "Emergências e tragédias",
+      "title": "Incêndio em Porto Belo: vizinho que salvou idosos recebe alta da UTI",
+      "source": "g1.globo.com",
+      "date": "30/12",
+      "url": "https://g1.globo.com/sc/santa-catarina/noticia/2026/12/30/vizinho-que-sofreu-queimaduras-apos-salvar-idosos-de-incendio-que-matou-14-em-sc-deixa-uti.ghtml",
+      "youtube": [
+        "VIZINHO QUE RESGATOU IDOSOS EM INCÊNDIO EM PORTO BELO RECEBE ALTA MÉDICA DA UTI"
+      ],
+      "thumbnail": [
+        "VIZINHO QUE RESGATOU IDOSOS EM INCÊNDIO EM PORTO BELO RECEBE ALTA MÉDICA DA UTI"
+      ]
+    },
+    {
+      "id": "n-5248dd4a279b2a3b7b890efc",
+      "cat": "Mundo",
+      "type": "Crises e geopolítica",
+      "title": "Ataque dos EUA a Cuba apenas uniu a liderança do país, diz jornal",
+      "source": "tass.com",
+      "date": "30/12",
+      "url": "https://tass.com/world/2243227",
+      "youtube": [
+        "ATAQUE AMERICANO CONTRA CUBA FORTALECEU UNIÃO POLÍTICA NO PAÍS CARIBENHO SEGUNDO IMPRENSA"
+      ],
+      "thumbnail": [
+        "ATAQUE AMERICANO CONTRA CUBA FORTALECEU UNIÃO POLÍTICA NO PAÍS CARIBENHO SEGUNDO IMPRENSA"
+      ]
+    },
+    {
+      "id": "n-ca822727a1acdf0d23e72e91",
+      "cat": "Mundo",
+      "type": "Crises e geopolítica",
+      "title": "Ucrânia anuncia uma troca de prisioneiros adicional com a Rússia de 500 soldados para cada lado",
+      "source": "efe.com",
+      "date": "30/12",
+      "url": "https://efe.com/mundo/2026-12-30/ucrania-canje-prisioneros-rusia-adicional-enero/",
+      "youtube": [
+        "UCRÂNIA E RÚSSIA ANUNCIAM NOVA TROCA DE PRISIONEIROS COM 500 MILITARES DE CADA LADO"
+      ],
+      "thumbnail": [
+        "UCRÂNIA E RÚSSIA ANUNCIAM NOVA TROCA DE PRISIONEIROS COM 500 MILITARES DE CADA LADO"
+      ]
+    },
+    {
+      "id": "n-c4182ad92175fc991c906c3c",
+      "cat": "Mundo",
+      "type": "Economia e impostos",
+      "title": "Revisão de imprensa: UE evita condenar ataques dos EUA enquanto fechamento de Ormuz afeta a economia global",
+      "source": "tass.com",
+      "date": "30/12",
+      "url": "https://tass.com/pressreview/2243211",
+      "youtube": [
+        "UNIÃO EUROPEIA EVITA CONDENAR EUA ENQUANTO CRISE EM ORMUZ ABALA ECONOMIA GLOBAL"
+      ],
+      "thumbnail": [
+        "UNIÃO EUROPEIA EVITA CONDENAR EUA ENQUANTO CRISE EM ORMUZ ABALA ECONOMIA GLOBAL"
       ]
     },
     {
@@ -227,70 +263,25 @@
       "date": "30/12",
       "url": "https://www.aljazeera.com/video/newsfeed/2026/12/30/israel-joining-unicef-board-despite-killing-more-than-20000-children?traffic_source=rss",
       "youtube": [
-        "ISRAEL ENTRA NO CONSELHO DA UNICEF EM MEIO A DADOS DE MORTES DE CRIANÇAS NO CONFLITO"
+        "ISRAEL ENTRA NO CONSELHO DO UNICEF EM MEIO A DADOS DE MORTES DE CRIANÇAS NA REGIÃO"
       ],
       "thumbnail": [
-        "ISRAEL ENTRA NO CONSELHO DA UNICEF EM MEIO A DADOS DE MORTES DE CRIANÇAS NO CONFLITO"
+        "ISRAEL ENTRA NO CONSELHO DO UNICEF EM MEIO A DADOS DE MORTES DE CRIANÇAS NA REGIÃO"
       ]
     },
     {
-      "id": "n-c61619867c2fbd0f03f086c4",
-      "cat": "Mundo",
-      "type": "Crises e geopolítica",
-      "title": "Zelensky lutará até o fim, porque seu governo cairá quando a guerra acabar, diz Medvedev",
-      "source": "tass.com",
-      "date": "30/12",
-      "url": "https://tass.com/politics/2243345",
-      "youtube": [
-        "MEDVEDEV AFIRMA QUE ZELENSKY RESISTIRÁ NA GUERRA PARA MANTER SEU PODER NA UCRÂNIA"
-      ],
-      "thumbnail": [
-        "MEDVEDEV AFIRMA QUE ZELENSKY RESISTIRÁ NA GUERRA PARA MANTER SEU PODER NA UCRÂNIA"
-      ]
-    },
-    {
-      "id": "n-c3a810b707000716b1450969",
+      "id": "n-a0a37e4b21c17d63146cbde5",
       "cat": "Mundo",
       "type": "Notícias",
-      "title": "Oeste esgota seus estoques de mísseis antiaéreos devido aos envios para Kiev",
-      "source": "tass.com",
+      "title": "Dois ataques com drones do ELN deixam três soldados mortos em Antioquia e Catatumbo",
+      "source": "elpais.com",
       "date": "30/12",
-      "url": "https://tass.com/defense/2243225",
+      "url": "https://elpais.com/america-colombia/2026-12-30/dos-ataques-con-drones-del-eln-dejan-tres-soldados-muertos-en-antioquia-y-el-catatumbo.html",
       "youtube": [
-        "ESTOQUES DE MÍSSEIS DO OCIDENTE ESTÃO EM NÍVEIS CRÍTICOS APÓS SUPORTE MILITAR A KIEV"
+        "TRÊS SOLDADOS MORREM APÓS ATAQUES DE DRONES DO ELN NA COLÔMBIA"
       ],
       "thumbnail": [
-        "ESTOQUES DE MÍSSEIS DO OCIDENTE ESTÃO EM NÍVEIS CRÍTICOS APÓS SUPORTE MILITAR A KIEV"
-      ]
-    },
-    {
-      "id": "n-baa802f33c4e5748fa760408",
-      "cat": "Mundo",
-      "type": "Crises e geopolítica",
-      "title": "Em ascensão o embaixador da Ucrânia junto à Santa Sé",
-      "source": "www.ansa.it",
-      "date": "30/12",
-      "url": "https://www.ansa.it/campania/notizie/2026/12/30/a-scala-lambasciatore-dellucraina-presso-la-santa-sede_8b33e4dc-5615-483c-851c-b3c8a1a0bf48.html",
-      "youtube": [
-        "UCRÂNIA NOMEIA NOVO EMBAIXADOR PARA A SEDE DIPLOMÁTICA JUNTO AO VATICANO"
-      ],
-      "thumbnail": [
-        "UCRÂNIA NOMEIA NOVO EMBAIXADOR PARA A SEDE DIPLOMÁTICA JUNTO AO VATICANO"
-      ]
-    },
-    {
-      "id": "n-e037642f389279c28a6bfd7f",
-      "cat": "Mundo",
-      "type": "Crises e geopolítica",
-      "title": "Indonésia diz que não reexporta chips da Nvidia",
-      "source": "www.straitstimes.com",
-      "date": "30/12",
-      "url": "https://www.straitstimes.com/asia/indonesia-says-it-does-not-re-export-nvidia-chips",
-      "youtube": [
-        "INDONÉSIA NEGA ACUSAÇÕES SOBRE REEXPORTAÇÃO ILEGAL DE CHIPS AVANÇADOS DA NVIDIA"
-      ],
-      "thumbnail": [
-        "INDONÉSIA NEGA ACUSAÇÕES SOBRE REEXPORTAÇÃO ILEGAL DE CHIPS AVANÇADOS DA NVIDIA"
+        "TRÊS SOLDADOS MORREM APÓS ATAQUES DE DRONES DO ELN NA COLÔMBIA"
       ]
     },
     {
@@ -309,113 +300,128 @@
       ]
     },
     {
-      "id": "n-272b6edaaf5fb1094b2104ce",
+      "id": "n-d193d15286ac6367fa813af2",
       "cat": "Mundo",
-      "type": "Crises e geopolítica",
-      "title": "Líder norte-coreano diz que o mundo enfrenta sua maior crise desde a Segunda Guerra Mundial",
-      "source": "tass.com",
+      "type": "Notícias",
+      "title": "Como a China quer regulamentar a IA",
+      "source": "www1.folha.uol.com.br",
       "date": "30/12",
-      "url": "https://tass.com/world/2243231",
+      "url": "https://www1.folha.uol.com.br/mundo/2026/12/como-a-china-quer-regulamentar-a-ia.shtml",
       "youtube": [
-        "KIM JONG-UN ALERTA QUE MUNDO ENFRENTA A MAIOR CRISE DESDE A SEGUNDA GUERRA MUNDIAL"
+        "CHINA AVANÇA COM NOVAS MEDIDAS PARA REGULAMENTAR INTELIGÊNCIA ARTIFICIAL NO PAÍS"
       ],
       "thumbnail": [
-        "KIM JONG-UN ALERTA QUE MUNDO ENFRENTA A MAIOR CRISE DESDE A SEGUNDA GUERRA MUNDIAL"
+        "CHINA AVANÇA COM NOVAS MEDIDAS PARA REGULAMENTAR INTELIGÊNCIA ARTIFICIAL NO PAÍS"
       ]
     },
     {
-      "id": "n-9f88de8dd6419e15a98ca3f9",
+      "id": "n-909ffae43445ec313f76e6d1",
       "cat": "Mundo",
       "type": "Notícias",
-      "title": "Em Uvira, o preço dos alimentos dispara com os combates",
-      "source": "www.dw.com",
+      "title": "Itália relata aumento em ataques cibernéticos contra bancos, energia e empresas de TI",
+      "source": "www.channelnewsasia.com",
       "date": "30/12",
-      "url": "https://www.dw.com/fr/rdc-uvira-flambee-prix/a-80318838?maca=fra-rss-fre-all-1482-rdf",
+      "url": "https://www.channelnewsasia.com/business/italy-reports-surge-in-cyberattacks-banks-energy-and-it-firms-6743481",
       "youtube": [
-        "COMBATES EM UVIRA PROVOCAM DISPARADA NOS PREÇOS DE ALIMENTOS BÁSICOS PARA POPULAÇÃO"
+        "ITÁLIA ENFRENTA ONDA DE CIBERATAQUES CONTRA SETOR BANCÁRIO E INFRAESTRUTURA"
       ],
       "thumbnail": [
-        "COMBATES EM UVIRA PROVOCAM DISPARADA NOS PREÇOS DE ALIMENTOS BÁSICOS PARA POPULAÇÃO"
+        "ITÁLIA ENFRENTA ONDA DE CIBERATAQUES CONTRA SETOR BANCÁRIO E INFRAESTRUTURA"
       ]
     },
     {
-      "id": "n-31b0308c1b12e87cfd09b877",
+      "id": "n-ed608e848aa06e208d56641e",
       "cat": "Mundo",
       "type": "Notícias",
-      "title": "Os fundos de investimento registram seu pior ano de captação de dinheiro desde 2020",
-      "source": "cincodias.elpais.com",
+      "title": "O Papa aceita a renúncia do arcebispo de Rabat, investigado por abusos sexuais",
+      "source": "elpais.com",
       "date": "30/12",
-      "url": "https://cincodias.elpais.com/fondos-y-planes/2026-12-30/los-fondos-de-inversion-registran-su-peor-ano-de-captacion-de-dinero-desde-2020.html",
+      "url": "https://elpais.com/sociedad/2026-12-30/el-papa-acepta-la-renuncia-del-arzobispo-de-rabat-investigado-por-abusos-sexuales.html",
       "youtube": [
-        "FUNDOS DE INVESTIMENTO ENFRENTAM O PIOR DESEMPENHO EM CAPTAÇÃO DE CAPITAL DESDE 2020"
+        "PAPA ACEITA RENÚNCIA DE ARCEBISPO INVESTIGADO POR ABUSOS SEXUAIS EM RABAT"
       ],
       "thumbnail": [
-        "FUNDOS DE INVESTIMENTO ENFRENTAM O PIOR DESEMPENHO EM CAPTAÇÃO DE CAPITAL DESDE 2020"
+        "PAPA ACEITA RENÚNCIA DE ARCEBISPO INVESTIGADO POR ABUSOS SEXUAIS EM RABAT"
+      ]
+    },
+    {
+      "id": "n-5708a4a0cee4e5006eb0719c",
+      "cat": "Mundo",
+      "type": "Notícias",
+      "title": "O desemprego no Chile cai para 9,7% no trimestre de setembro a novembro, mas as mulheres seguem acima de 10%",
+      "source": "elpais.com",
+      "date": "30/12",
+      "url": "https://elpais.com/chile/2026-12-30/el-desempleo-en-chile-baja-al-97-en-el-trimestre-de-septiembre-noviembre-pero-las-mujeres-siguen-sobre-el-10.html",
+      "youtube": [
+        "DESEMPREGO NO CHILE CAI PARA 9,7% COM DESIGUALDADE PERSISTENTE PARA MULHERES"
+      ],
+      "thumbnail": [
+        "DESEMPREGO NO CHILE CAI PARA 9,7% COM DESIGUALDADE PERSISTENTE PARA MULHERES"
       ]
     }
   ],
   "photos": {
-    "n-a0ed15cc44088d7a6bfedc48": {
+    "n-acb86a69cea0d39165fdb98a": {
       "unavailable": true
     },
-    "n-b005ce0a43ceec87aeb2bf45": {
+    "n-89c8fe5dbc60a0d24343405b": {
       "unavailable": true
     },
-    "n-b07b947a913b3e1fc0aadbf9": {
+    "n-889e2a3422f3939691af765d": {
       "unavailable": true
     },
-    "n-a9593671b277e43281bf6d92": {
+    "n-5be2bcd4e8319d274b7e401c": {
       "unavailable": true
     },
-    "n-ff128245841839b220d62d08": {
+    "n-95d691c8d32840fe7b38f4ef": {
       "unavailable": true
     },
-    "n-0a1cfcd6f64268f86f24895e": {
+    "n-9979c788e725a17ad67a615e": {
       "unavailable": true
     },
-    "n-590937be50dc3b1e75cae83a": {
+    "n-48392f9974eb944efbbda662": {
       "unavailable": true
     },
-    "n-450e293e0f20f9d2ab882899": {
+    "n-be5f534588659bbee5095d79": {
       "unavailable": true
     },
-    "n-06eb225d0a07a3e64f4bb5a9": {
+    "n-ca66fb67599657b985ff208a": {
       "unavailable": true
     },
-    "n-66624adb7ce6c54499ee8a10": {
+    "n-84ff4e6e4b2799dd4599208d": {
       "unavailable": true
     },
-    "n-df070dea8c244e7034c27c7b": {
+    "n-c0e28528fe71fa40ca187103": {
       "unavailable": true
     },
-    "n-93b82d9d27da5aa7c64234e6": {
+    "n-5248dd4a279b2a3b7b890efc": {
+      "unavailable": true
+    },
+    "n-ca822727a1acdf0d23e72e91": {
+      "unavailable": true
+    },
+    "n-c4182ad92175fc991c906c3c": {
       "unavailable": true
     },
     "n-9e9223e8bf0a0c5e07bfecfc": {
       "unavailable": true
     },
-    "n-c61619867c2fbd0f03f086c4": {
-      "unavailable": true
-    },
-    "n-c3a810b707000716b1450969": {
-      "unavailable": true
-    },
-    "n-baa802f33c4e5748fa760408": {
-      "unavailable": true
-    },
-    "n-e037642f389279c28a6bfd7f": {
+    "n-a0a37e4b21c17d63146cbde5": {
       "unavailable": true
     },
     "n-b893f76ccccba76407ed877b": {
       "unavailable": true
     },
-    "n-272b6edaaf5fb1094b2104ce": {
+    "n-d193d15286ac6367fa813af2": {
       "unavailable": true
     },
-    "n-9f88de8dd6419e15a98ca3f9": {
+    "n-909ffae43445ec313f76e6d1": {
       "unavailable": true
     },
-    "n-31b0308c1b12e87cfd09b877": {
+    "n-ed608e848aa06e208d56641e": {
+      "unavailable": true
+    },
+    "n-5708a4a0cee4e5006eb0719c": {
       "unavailable": true
     }
   },
