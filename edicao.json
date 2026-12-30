@@ -1,299 +1,236 @@
 {
   "schema": 1,
   "status": "publicada",
-  "date": "2026-12-29",
-  "updatedAt": "2026-12-29T23:03:06.727658-03:00",
-  "lead": "n-39ba8a876e9a981310b510d2",
+  "date": "2026-12-30",
+  "updatedAt": "2026-12-30T00:03:34.940901-03:00",
+  "lead": "n-cd9cd827942c23e861625537",
   "cover": [
-    "n-bade957bf3a4f10c95783576",
-    "n-570b6c3686a6a39859618ae1",
-    "n-fbf5b26f3c859a30580e1936",
-    "n-e96a077ec20172392270cf18",
-    "n-39ba8a876e9a981310b510d2",
-    "n-0ef24844296726872d2afcf7",
+    "n-4531ebedd78e9e5f14113489",
+    "n-08389ca45846f95db1543933",
+    "n-9a37a34fc8ba68f375d7833f",
+    "n-d1383d5a91bad0bcede6f3b0",
+    "n-cd9cd827942c23e861625537",
+    "n-d1707b465ccfc07d2c527edd",
     "n-8c14c4c19216f66d3d33be8f",
-    "n-835eb8664a13d5557a003a3b",
-    "n-035fae413852c5db968fbd13"
+    "n-a1195f1a23a62f35b1c97831",
+    "n-e669afb6c9578767a3d4011e"
   ],
   "daily": {
     "Brasil": [
-      "n-39ba8a876e9a981310b510d2",
-      "n-bade957bf3a4f10c95783576",
-      "n-570b6c3686a6a39859618ae1",
-      "n-fbf5b26f3c859a30580e1936",
-      "n-e96a077ec20172392270cf18"
+      "n-cd9cd827942c23e861625537",
+      "n-4531ebedd78e9e5f14113489",
+      "n-08389ca45846f95db1543933",
+      "n-9a37a34fc8ba68f375d7833f",
+      "n-d1383d5a91bad0bcede6f3b0"
     ],
     "Mundo": [
-      "n-0ef24844296726872d2afcf7",
+      "n-d1707b465ccfc07d2c527edd",
       "n-8c14c4c19216f66d3d33be8f",
-      "n-835eb8664a13d5557a003a3b",
-      "n-035fae413852c5db968fbd13",
-      "n-6b1a4c5fbbdd9372f41a0925"
+      "n-a1195f1a23a62f35b1c97831",
+      "n-e669afb6c9578767a3d4011e",
+      "n-6246a5f38e8a8c0434057e4e"
     ]
   },
   "videoTitles": [
-    "BRASIL CRITICA ATAQUE DOS EUA A CUBA / LULA BUSCA APOIO DIPLOMÁTICO / AJUDA À UCRÂNIA É APROVADA"
+    "ONU DEBATE ATAQUES DOS EUA EM CUBA / DÉFICIT DO GOVERNO E TRAVA NO STF NO BRASIL",
+    "TENSÃO EM ORMUZ E AJUDA À UCRÂNIA / CRISE NAS CONTAS PÚBLICAS E POLÍTICA NO BRASIL"
   ],
   "coverThumbnails": [
-    "BRASIL E ONU DIPLOMATICAMENTE SE UNEM PARA CONDENAR ATAQUES AMERICANOS CONTRA O PAÍS CUBANO",
-    "LULA REFORÇA VÍNCULOS COM GOVERNO DE CUBA APÓS DISCUSSÃO URGENTE NO CONSELHO DE SEGURANÇA",
-    "ADMINISTRAÇÃO TRUMP ENFRENTA PRESSÃO INTERNACIONAL NA ONU POR VIOLAÇÕES DE ACORDOS GLOBAIS",
-    "GOVERNO APROVA NOVO DECRETO PARA REFORÇAR ENVIO DE SUPORTE MILITAR AO CONFLITO NA UCRÂNIA"
+    "CONSELHO DE SEGURANÇA DA ONU SE REÚNE EMERGENCIALMENTE PARA ANALISAR ATAQUES DOS EUA A CUBA",
+    "TESOURO NACIONAL CONFIRMA DÉFICIT DE NOVE BILHÕES DE REAIS NO GOVERNO CENTRAL EM NOVEMBRO",
+    "PARLAMENTO DA COREIA DO SUL AMPLIA PRESENÇA NAVAL EM ORMUZ E AUMENTA TENSÕES COM O IRÃ",
+    "PARALISIA NAS NOMEAÇÕES DE AGÊNCIAS APÓS ATRASO EM INDICAÇÃO PARA VAGA NO SUPREMO TRIBUNAL"
   ],
   "news": [
     {
-      "id": "n-39ba8a876e9a981310b510d2",
+      "id": "n-cd9cd827942c23e861625537",
       "cat": "Brasil",
-      "type": "Crises e geopolítica",
-      "title": "ONU condena ataque dos EUA a Cuba, e Brasil chama justificativa de 'ficção'; veja",
+      "type": "Emergências e tragédias",
+      "title": "Conselho de Segurança da ONU debate ataques dos EUA a Cuba em sessão de emergência",
+      "source": "www.gazetadopovo.com.br",
+      "date": "30/12",
+      "url": "https://www.gazetadopovo.com.br/mundo/conselho-de-seguranca-da-onu-encerra-debate-sobre-ataque-dos-eua-sem-consenso/",
+      "youtube": [
+        "CONSELHO DE SEGURANÇA DA ONU REÚNE-SE PARA DEBATER ATAQUES DOS EUA CONTRA CUBA EM SESSÃO URGENTE"
+      ],
+      "thumbnail": [
+        "CONSELHO DE SEGURANÇA DA ONU REÚNE-SE PARA DEBATER ATAQUES DOS EUA CONTRA CUBA EM SESSÃO URGENTE"
+      ]
+    },
+    {
+      "id": "n-4531ebedd78e9e5f14113489",
+      "cat": "Brasil",
+      "type": "Política e instituições",
+      "title": "Governo Central tem déficit primário de R$ 9 bi em novembro, revela Tesouro",
       "source": "www.correiobraziliense.com.br",
       "date": "29/12",
-      "url": "https://www.correiobraziliense.com.br/mundo/2026/12/7560933-onu-condena-ataque-dos-eua-a-cuba-brasil-chama-de-ficcao.html",
+      "url": "https://www.correiobraziliense.com.br/economia/2026/12/7560954-governo-central-tem-deficit-primario-de-rs-9-bi-em-novembro-revela-tesouro.html",
       "youtube": [
-        "ONU CONDENA ATAQUE DOS EUA A CUBA E BRASIL CLASSIFICA JUSTIFICATIVA COMO FICÇÃO DIPLOMÁTICA"
+        "TESOURO NACIONAL REVELA DÉFICIT PRIMÁRIO DE NOVE BILHÕES DE REAIS NO GOVERNO CENTRAL EM NOVEMBRO"
       ],
       "thumbnail": [
-        "ONU CONDENA ATAQUE DOS EUA A CUBA E BRASIL CLASSIFICA JUSTIFICATIVA COMO FICÇÃO DIPLOMÁTICA"
+        "TESOURO NACIONAL REVELA DÉFICIT PRIMÁRIO DE NOVE BILHÕES DE REAIS NO GOVERNO CENTRAL EM NOVEMBRO"
       ]
     },
     {
-      "id": "n-bade957bf3a4f10c95783576",
+      "id": "n-08389ca45846f95db1543933",
       "cat": "Brasil",
       "type": "Política e instituições",
-      "title": "Lula liga para Díaz-Canel após reunião do Conselho de Segurança da ONU",
-      "source": "noticias.uol.com.br",
+      "title": "Adiamento de indicação ao STF trava nomeações em 16 agências e deixa 43 vagas abertas",
+      "source": "www1.folha.uol.com.br",
       "date": "29/12",
-      "url": "https://noticias.uol.com.br/politica/ultimas-noticias/2026/12/29/lula-liga-para-diaz-canel-apos-reuniao-do-conselho-de-seguranca-da-onu.ghtm",
-      "youtube": [
-        "LULA CONVERSA COM DÍAZ-CANEL APÓS REUNIÃO NO CONSELHO DE SEGURANÇA DA ONU SOBRE CUBA"
-      ],
-      "thumbnail": [
-        "LULA CONVERSA COM DÍAZ-CANEL APÓS REUNIÃO NO CONSELHO DE SEGURANÇA DA ONU SOBRE CUBA"
-      ]
+      "url": "https://www1.folha.uol.com.br/poder/2026/12/adiamento-de-indicacao-ao-stf-trava-nomeacoes-em-16-agencias-e-deixa-43-vagas-abertas.shtml",
+      "youtube": [],
+      "thumbnail": []
     },
     {
-      "id": "n-570b6c3686a6a39859618ae1",
-      "cat": "Brasil",
-      "type": "Economia e impostos",
-      "title": "Vilma Pinto será subsecretária de Política Fiscal da Fazenda",
-      "source": "economia.uol.com.br",
-      "date": "29/12",
-      "url": "https://economia.uol.com.br/colunas/jessica-sant-ana/2026/12/29/vilma-pinto-sera-subsecretaria-de-politica-fiscal-da-fazenda.htm",
-      "youtube": [
-        "VILMA PINTO ASSUME SUBSECRETARIA DE POLÍTICA FISCAL NO MINISTÉRIO DA FAZENDA SOB TRABUCO"
-      ],
-      "thumbnail": [
-        "VILMA PINTO ASSUME SUBSECRETARIA DE POLÍTICA FISCAL NO MINISTÉRIO DA FAZENDA SOB TRABUCO"
-      ]
-    },
-    {
-      "id": "n-fbf5b26f3c859a30580e1936",
-      "cat": "Brasil",
-      "type": "Notícias",
-      "title": "Trabuco sofre a primeira baixa na Fazenda: Bráulio Borges desiste de ser secretário",
-      "source": "veja.abril.com.br",
-      "date": "29/12",
-      "url": "https://veja.abril.com.br/economia/trabuco-sofre-a-primeira-baixa-na-fazenda-braulio-borges-desiste-de-ser-secretario/",
-      "youtube": [
-        "PRIMEIRA BAIXA NA EQUIPE DE TRABUCO: BRÁULIO BORGES DESISTE DE CARGO NA FAZENDA NACIONAL"
-      ],
-      "thumbnail": [
-        "PRIMEIRA BAIXA NA EQUIPE DE TRABUCO: BRÁULIO BORGES DESISTE DE CARGO NA FAZENDA NACIONAL"
-      ]
-    },
-    {
-      "id": "n-e96a077ec20172392270cf18",
-      "cat": "Brasil",
-      "type": "Notícias",
-      "title": "Brasil aciona Lei da Reciprocidade contra União Europeia",
-      "source": "agenciabrasil.ebc.com.br",
-      "date": "29/12",
-      "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/brasil-aciona-lei-da-reciprocidade-contra-uniao-europeia",
-      "youtube": [
-        "BRASIL ACIONA LEI DE RECIPROCIDADE E ADOTA MEDIDAS CONTRA UNIÃO EUROPEIA APÓS DISPUTAS"
-      ],
-      "thumbnail": [
-        "BRASIL ACIONA LEI DE RECIPROCIDADE E ADOTA MEDIDAS CONTRA UNIÃO EUROPEIA APÓS DISPUTAS"
-      ]
-    },
-    {
-      "id": "n-58c3cdc0afc2a787468d33f8",
-      "cat": "Brasil",
-      "type": "Política e instituições",
-      "title": "STF acaba com auxílio-reforço escolar para servidores da Assembleia do Rio",
-      "source": "noticias.uol.com.br",
-      "date": "29/12",
-      "url": "https://noticias.uol.com.br/ultimas-noticias/agencia-estado/2026/12/29/stf-acaba-com-auxilio-reforco-escolar-para-servidores-da-assembleia-do-rio.htm",
-      "youtube": [
-        "STF DERRUBA AUXÍLIO-REFORÇO ESCOLAR PARA SERVIDORES DA ASSEMBLEIA LEGISLATIVA DO RIO"
-      ],
-      "thumbnail": [
-        "STF DERRUBA AUXÍLIO-REFORÇO ESCOLAR PARA SERVIDORES DA ASSEMBLEIA LEGISLATIVA DO RIO"
-      ]
-    },
-    {
-      "id": "n-e5777bb535ee7ea39105a846",
-      "cat": "Brasil",
-      "type": "Escândalos e justiça",
-      "title": "Mpox em Marabá: 6 casos confirmados e 4 suspeitos em investigação",
-      "source": "g1.globo.com",
-      "date": "29/12",
-      "url": "https://g1.globo.com/pa/para/noticia/2026/12/29/mpox-seis-casos-sao-confirmados-e-quatro-seguem-em-investigacao-em-maraba-no-pa.ghtml",
-      "youtube": [
-        "SURTO DE MPOX EM MARABÁ TEM SEIS CASOS CONFIRMADOS E QUATRO SOB INVESTIGAÇÃO MÉDICA"
-      ],
-      "thumbnail": [
-        "SURTO DE MPOX EM MARABÁ TEM SEIS CASOS CONFIRMADOS E QUATRO SOB INVESTIGAÇÃO MÉDICA"
-      ]
-    },
-    {
-      "id": "n-da314ef428e42a557d8d90af",
+      "id": "n-9a37a34fc8ba68f375d7833f",
       "cat": "Brasil",
       "type": "Trabalho e empresas",
-      "title": "Trabalhadores de empresas de ônibus encerram greve no Rio de Janeiro",
-      "source": "agenciabrasil.ebc.com.br",
+      "title": "Nova lei cria contrato de primeiro emprego",
+      "source": "www.correiobraziliense.com.br",
       "date": "29/12",
-      "url": "https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/trabalhadores-de-empresas-de-onibus-encerram-greve-no-rio-de-janeiro",
+      "url": "https://www.correiobraziliense.com.br/euestudante/trabalho-e-formacao/2026/12/7561053-nova-lei-cria-contrato-de-primeiro-emprego.html",
       "youtube": [
-        "GREVE DE TRABALHADORES DE ÔNIBUS NO RIO DE JANEIRO É ENCERRADA APÓS NEGOCIAÇÕES"
+        "NOVA LEGISLAÇÃO ESTABELECE REGRAS PARA CRIAÇÃO DE CONTRATOS DE PRIMEIRO EMPREGO NO PAÍS"
       ],
       "thumbnail": [
-        "GREVE DE TRABALHADORES DE ÔNIBUS NO RIO DE JANEIRO É ENCERRADA APÓS NEGOCIAÇÕES"
+        "NOVA LEGISLAÇÃO ESTABELECE REGRAS PARA CRIAÇÃO DE CONTRATOS DE PRIMEIRO EMPREGO NO PAÍS"
       ]
     },
     {
-      "id": "n-95bdd0b3e966d0ae1ceb1f7a",
+      "id": "n-d1383d5a91bad0bcede6f3b0",
       "cat": "Brasil",
-      "type": "Notícias",
-      "title": "Dólar fecha perto da estabilidade a R$ 5,68 no penúltimo pregão do ano",
-      "source": "www.campograndenews.com.br",
+      "type": "Crises e geopolítica",
+      "title": "Temor de retaliação dos EUA trava envio de ajuda pelo Brasil a Cuba",
+      "source": "www.correiobraziliense.com.br",
       "date": "29/12",
-      "url": "https://www.campograndenews.com.br/economia/dolar-fecha-perto-da-estabilidade-a-r-5-68-no-penultimo-pregao-do-ano",
+      "url": "https://www.correiobraziliense.com.br/politica/2026/12/7560946-temor-de-retaliacao-dos-eua-trava-envio-de-ajuda-pelo-brasil-a-cuba.html",
       "youtube": [
-        "DÓLAR ENCERRA PREGÃO PERTO DA ESTABILIDADE COTADO A CINCO REAIS E SESSENTA E OITO"
+        "MEDO DE RETALIAÇÕES AMERICANAS BLOQUEIA ENVIO DE AJUDA BRASILEIRA DESTINADA AO PAÍS CUBANO"
       ],
       "thumbnail": [
-        "DÓLAR ENCERRA PREGÃO PERTO DA ESTABILIDADE COTADO A CINCO REAIS E SESSENTA E OITO"
+        "MEDO DE RETALIAÇÕES AMERICANAS BLOQUEIA ENVIO DE AJUDA BRASILEIRA DESTINADA AO PAÍS CUBANO"
       ]
     },
     {
-      "id": "n-40cffe3a21f25515cd62c40f",
+      "id": "n-4353ba3db56147eeecb54b31",
       "cat": "Brasil",
-      "type": "Notícias",
-      "title": "Cidade do Rio vive mais um dia sem luz; Light admite falha",
-      "source": "agenciabrasil.ebc.com.br",
+      "type": "Crises e geopolítica",
+      "title": "Exportação brasileira a Cuba cai 28% em 2026 após EUA ampliarem sanções",
+      "source": "www1.folha.uol.com.br",
       "date": "29/12",
-      "url": "https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-12/rio-vive-mais-um-dia-sem-luz-light-admite-falta-de-preparo-para-calor",
+      "url": "https://www1.folha.uol.com.br/mercado/2026/12/exportacao-brasileira-a-cuba-cai-28-em-2026-apos-eua-ampliarem-sancoes.shtml",
       "youtube": [
-        "RIO DE JANEIRO SEGUE SEM ENERGIA E LIGHT ADMITE FALHAS NA DISTRIBUIÇÃO PELA CIDADE"
+        "EXPORTAÇÕES BRASILEIRAS PARA CUBA REGISTRAM QUEDA DE VINTE E OITO POR CENTO APÓS SANÇÕES DOS EUA"
       ],
       "thumbnail": [
-        "RIO DE JANEIRO SEGUE SEM ENERGIA E LIGHT ADMITE FALHAS NA DISTRIBUIÇÃO PELA CIDADE"
+        "EXPORTAÇÕES BRASILEIRAS PARA CUBA REGISTRAM QUEDA DE VINTE E OITO POR CENTO APÓS SANÇÕES DOS EUA"
       ]
     },
     {
-      "id": "n-e023c9447f3ed6839af451c9",
+      "id": "n-4d6e39d336a1e5fd52d977a9",
+      "cat": "Brasil",
+      "type": "Escândalos e justiça",
+      "title": "Nunes Marques autoriza diplomação de deputado de Rondônia condenado por corrupção",
+      "source": "www.terra.com.br",
+      "date": "30/12",
+      "url": "https://www.terra.com.br/noticias/brasil/politica/nunes-marques-autoriza-diplomacao-de-deputado-de-rondonia-condenado-por-corrupcao,2b90c775eb9358ff763be51d72bcc97dd1de1b7x.html",
+      "youtube": [
+        "MINISTRO NUNES MARQUES LIBERA DIPLOMAÇÃO DE DEPUTADO DE RONDÔNIA CONDENADO POR CORRUPÇÃO"
+      ],
+      "thumbnail": [
+        "MINISTRO NUNES MARQUES LIBERA DIPLOMAÇÃO DE DEPUTADO DE RONDÔNIA CONDENADO POR CORRUPÇÃO"
+      ]
+    },
+    {
+      "id": "n-9ccddf4d3d740f93ee3d8abe",
       "cat": "Brasil",
       "type": "Notícias",
-      "title": "Justa causa: trabalhador que agrediu chefe com frango perde ação",
+      "title": "Por que o Brasil quer construir um escudo antiaéreo?",
+      "source": "www.dw.com",
+      "date": "29/12",
+      "url": "https://www.dw.com/pt-br/por-que-o-brasil-quer-construir-um-escudo-antia%C3%A9reo/a-80313203?maca=bra-rss-br-top-1029-rdf",
+      "youtube": [
+        "ENTENDA OS MOTIVOS POR TRÁS DA ESTRATÉGIA DO BRASIL PARA CONSTRUIR UM NOVO ESCUDO ANTIAÉREO"
+      ],
+      "thumbnail": [
+        "ENTENDA OS MOTIVOS POR TRÁS DA ESTRATÉGIA DO BRASIL PARA CONSTRUIR UM NOVO ESCUDO ANTIAÉREO"
+      ]
+    },
+    {
+      "id": "n-7929e196924e1fbba9bd2161",
+      "cat": "Brasil",
+      "type": "Notícias",
+      "title": "Manchas de óleo atingem mais de 50 praias do Nordeste",
       "source": "g1.globo.com",
       "date": "29/12",
-      "url": "https://g1.globo.com/go/goias/noticia/2026/12/29/trabalhador-demitido-apos-agredir-chefe-com-frango-e-o-ameaca-lo-de-morte-tinha-pedido-indenizacao-de-r-81-mil.ghtml",
+      "url": "https://g1.globo.com/jornal-nacional/noticia/2026/12/29/manchas-oleo-praias-nordeste.ghtml",
       "youtube": [
-        "JUSTIÇA MANTÉM JUSTA CAUSA DE TRABALHADOR QUE AGREDIU SUPERIOR COM FRANGO EM DISPUTA"
+        "MANCHAS DE ÓLEO POLUEM MAIS DE CINQUENTA PRAIAS NA REGIÃO NORDESTE DO TERRITÓRIO BRASILEIRO"
       ],
       "thumbnail": [
-        "JUSTIÇA MANTÉM JUSTA CAUSA DE TRABALHADOR QUE AGREDIU SUPERIOR COM FRANGO EM DISPUTA"
+        "MANCHAS DE ÓLEO POLUEM MAIS DE CINQUENTA PRAIAS NA REGIÃO NORDESTE DO TERRITÓRIO BRASILEIRO"
       ]
     },
     {
-      "id": "n-0ef24844296726872d2afcf7",
-      "cat": "Mundo",
-      "type": "Crises e geopolítica",
-      "title": "EUA de Trump sob ataque na ONU: 'Violado o direito internacional'",
-      "source": "www.ansa.it",
+      "id": "n-d3eb902812d752555ad404e0",
+      "cat": "Brasil",
+      "type": "Notícias",
+      "title": "Abandono escolar no ensino médio público cai 61% entre 2022 e 2025",
+      "source": "www.correiobraziliense.com.br",
       "date": "29/12",
-      "url": "https://www.ansa.it/sito/notizie/mondo/2026/12/29/gli-usa-di-trump-sotto-attacco-allonu-violato-il-diritto-internazionale_1d9313da-f69f-4ae9-b8c8-4db7a6dc476e.html",
+      "url": "https://www.correiobraziliense.com.br/euestudante/educacao-basica/2026/12/7560991-abandono-escolar-no-ensino-medio-publico-cai-61-entre-2022-e-2025.html",
       "youtube": [
-        "ESTADOS UNIDOS DE TRUMP SÃO ALVO DE DURA CRÍTICA NA ONU POR VIOLAÇÃO INTERNACIONAL"
+        "TAXA DE ABANDONO ESCOLAR NO ENSINO MÉDIO PÚBLICO CAI SESSENTA E UM POR CENTO NO PERÍODO"
       ],
       "thumbnail": [
-        "ESTADOS UNIDOS DE TRUMP SÃO ALVO DE DURA CRÍTICA NA ONU POR VIOLAÇÃO INTERNACIONAL"
+        "TAXA DE ABANDONO ESCOLAR NO ENSINO MÉDIO PÚBLICO CAI SESSENTA E UM POR CENTO NO PERÍODO"
+      ]
+    },
+    {
+      "id": "n-f596609bf3462fa8920227d2",
+      "cat": "Brasil",
+      "type": "Notícias",
+      "title": "Indígenas bloqueiam BR-163 nas proximidades de fazenda em disputa",
+      "source": "www.campograndenews.com.br",
+      "date": "29/12",
+      "url": "https://www.campograndenews.com.br/cidades/interior/indigenas-bloqueiam-br-163-nas-proximidades-de-fazenda-em-disputa",
+      "youtube": [
+        "GRUPO INDÍGENA REALIZA BLOQUEIO NA RODOVIA BR-163 PRÓXIMO A UMA FAZENDA SOB DISPUTA JUDICIAL"
+      ],
+      "thumbnail": [
+        "GRUPO INDÍGENA REALIZA BLOQUEIO NA RODOVIA BR-163 PRÓXIMO A UMA FAZENDA SOB DISPUTA JUDICIAL"
+      ]
+    },
+    {
+      "id": "n-d1707b465ccfc07d2c527edd",
+      "cat": "Mundo",
+      "type": "Crises e geopolítica",
+      "title": "Parlamento da Coreia do Sul aprova expansão de missão naval perto de Ormuz, irritando o Irã",
+      "source": "www.channelnewsasia.com",
+      "date": "30/12",
+      "url": "https://www.channelnewsasia.com/east-asia/south-korea-approve-expanded-naval-mission-hormuz-6742151",
+      "youtube": [
+        "COREIA DO SUL AMPLIA MISSÃO NAVAL PERTO DE ORMUZ E GERA TENSÃO COM O GOVERNO IRANIANO"
+      ],
+      "thumbnail": [
+        "COREIA DO SUL AMPLIA MISSÃO NAVAL PERTO DE ORMUZ E GERA TENSÃO COM O GOVERNO IRANIANO"
       ]
     },
     {
       "id": "n-8c14c4c19216f66d3d33be8f",
       "cat": "Mundo",
       "type": "Crises e geopolítica",
-      "title": "Conselho de Ministros dá sinal verde para o novo decreto de ajuda à Ucrânia",
+      "title": "Conselho de Ministros italiano libera novo decreto-lei de ajuda à Ucrânia",
       "source": "www.ansa.it",
       "date": "29/12",
       "url": "https://www.ansa.it/sito/notizie/politica/2026/12/29/via-libera-del-cdm-al-nuovo-decreto-legge-per-gli-aiuti_d8f5801b-2a6b-4101-b89e-b1634078d6ab.html",
       "youtube": [
-        "CONSELHO DE MINISTROS APROVA NOVO DECRETO PARA ENVIO DE AJUDA MILITAR À UCRÂNIA"
+        "CONSELHO DE MINISTROS DA ITÁLIA APROVA NOVO PACOTE DE AJUDA FINANCEIRA E MILITAR À UCRÂNIA"
       ],
       "thumbnail": [
-        "CONSELHO DE MINISTROS APROVA NOVO DECRETO PARA ENVIO DE AJUDA MILITAR À UCRÂNIA"
-      ]
-    },
-    {
-      "id": "n-835eb8664a13d5557a003a3b",
-      "cat": "Mundo",
-      "type": "Notícias",
-      "title": "Medo, incerteza e lágrimas em Casablanca após o bombardeio de Trump",
-      "source": "elpais.com",
-      "date": "29/12",
-      "url": "https://elpais.com/america/2026-12-29/miedo-incertidumbre-y-lagrimas-en-casablanca-tras-el-bombardeo-de-trump.html",
-      "youtube": [
-        "PÂNICO E LÁGRIMAS EM CASABLANCA APÓS BOMBARDEIO ORDENADO PELO PRESIDENTE DONALD TRUMP"
-      ],
-      "thumbnail": [
-        "PÂNICO E LÁGRIMAS EM CASABLANCA APÓS BOMBARDEIO ORDENADO PELO PRESIDENTE DONALD TRUMP"
-      ]
-    },
-    {
-      "id": "n-035fae413852c5db968fbd13",
-      "cat": "Mundo",
-      "type": "Crises e geopolítica",
-      "title": "Israel se junta ao conselho do UNICEF apesar de matar mais de 20.000 crianças",
-      "source": "www.aljazeera.com",
-      "date": "29/12",
-      "url": "https://www.aljazeera.com/news/2026/12/29/israel-joining-unicef-board-despite-killing-over-20000-children?traffic_source=rss",
-      "youtube": [
-        "ISRAEL ENTRA NO CONSELHO DA UNICEF EM MEIO A CRÍTICAS POR MORTES EM CONFLITOS"
-      ],
-      "thumbnail": [
-        "ISRAEL ENTRA NO CONSELHO DA UNICEF EM MEIO A CRÍTICAS POR MORTES EM CONFLITOS"
-      ]
-    },
-    {
-      "id": "n-6b1a4c5fbbdd9372f41a0925",
-      "cat": "Mundo",
-      "type": "Crises e geopolítica",
-      "title": "Médicos Sem Fronteiras suspende clínicas no Sudão do Sul após ataques a funcionários",
-      "source": "www.aljazeera.com",
-      "date": "29/12",
-      "url": "https://www.aljazeera.com/news/2026/12/29/msf-suspends-south-sudan-clinics-after-staff-attacks?traffic_source=rss",
-      "youtube": [
-        "MÉDICOS SEM FRONTEIRAS SUSPENDE CLÍNICAS NO SUDÃO DO SUL POR ATAQUES A EQUIPES"
-      ],
-      "thumbnail": [
-        "MÉDICOS SEM FRONTEIRAS SUSPENDE CLÍNICAS NO SUDÃO DO SUL POR ATAQUES A EQUIPES"
-      ]
-    },
-    {
-      "id": "n-40bafd8f26b7d72bb9895449",
-      "cat": "Mundo",
-      "type": "Política e instituições",
-      "title": "Irã aumenta envio de armas e dinheiro para milícia aliada no Iraque sob pressão do governo",
-      "source": "www.straitstimes.com",
-      "date": "29/12",
-      "url": "https://www.straitstimes.com/world/middle-east/iran-boosts-arms-and-cash-to-iraqi-militia-ally-facing-government-pressure",
-      "youtube": [
-        "IRÃ INTENSIFICA APOIO MILITAR E FINANCEIRO A MILÍCIA ALIADA EM MEIO À PRESSÃO"
-      ],
-      "thumbnail": [
-        "IRÃ INTENSIFICA APOIO MILITAR E FINANCEIRO A MILÍCIA ALIADA EM MEIO À PRESSÃO"
+        "CONSELHO DE MINISTROS DA ITÁLIA APROVA NOVO PACOTE DE AJUDA FINANCEIRA E MILITAR À UCRÂNIA"
       ]
     },
     {
@@ -312,113 +249,173 @@
       ]
     },
     {
-      "id": "n-d53faab7eed10f19399f4d23",
+      "id": "n-e669afb6c9578767a3d4011e",
+      "cat": "Mundo",
+      "type": "Notícias",
+      "title": "Polônia alerta para tentativas russas de dividir a OTAN devido a incursões no espaço aéreo",
+      "source": "www.japantimes.co.jp",
+      "date": "30/12",
+      "url": "https://www.japantimes.co.jp/news/2026/12/30/world/politics/poland-russia-nato-airspace/",
+      "youtube": [
+        "POLÔNIA ALERTA SOBRE TENTATIVAS RUSSAS DE DIVIDIR OTAN APÓS INCURSÕES NO ESPAÇO AÉREO"
+      ],
+      "thumbnail": [
+        "POLÔNIA ALERTA SOBRE TENTATIVAS RUSSAS DE DIVIDIR OTAN APÓS INCURSÕES NO ESPAÇO AÉREO"
+      ]
+    },
+    {
+      "id": "n-6246a5f38e8a8c0434057e4e",
       "cat": "Mundo",
       "type": "Notícias",
       "title": "Alemanha bate recorde de exportações de armas em 2026",
       "source": "www.dw.com",
       "date": "29/12",
-      "url": "https://www.dw.com/pt-br/alemanha-quebra-recorde-de-exporta%C3%A7%C3%B5es-de-armas-em-2026/a-80316863?maca=bra-rss-br-ale-1155-rdf",
+      "url": "https://www.dw.com/pt-br/alemanha-quebra-recorde-de-exporta%C3%A7%C3%B5es-de-armas-em-2026/a-80316863?maca=bra-rss-br-top-1029-rdf",
       "youtube": [
-        "ALEMANHA REGISTRA VOLUME RECORDE EM EXPORTAÇÕES DE ARMAS DURANTE O ANO DE 2026"
+        "ALEMANHA ATINGE NÍVEL RECORDE NAS EXPORTAÇÕES DE ARMAMENTOS DURANTE O ANO DE DOIS MIL E VINTE SEIS"
       ],
       "thumbnail": [
-        "ALEMANHA REGISTRA VOLUME RECORDE EM EXPORTAÇÕES DE ARMAS DURANTE O ANO DE 2026"
+        "ALEMANHA ATINGE NÍVEL RECORDE NAS EXPORTAÇÕES DE ARMAMENTOS DURANTE O ANO DE DOIS MIL E VINTE SEIS"
       ]
     },
     {
-      "id": "n-f2b44bfed311019143d8a726",
+      "id": "n-fa615dc9587b7d154603bb9d",
       "cat": "Mundo",
       "type": "Notícias",
-      "title": "Mais de 5.700 pessoas morreram tentando chegar à Espanha este ano, diz grupo de ajuda",
-      "source": "www.aljazeera.com",
+      "title": "Trump anuncia troca de 1.400 prisioneiros em Belarus",
+      "source": "www.gazetadopovo.com.br",
       "date": "29/12",
-      "url": "https://www.aljazeera.com/news/2026/12/29/over-5700-people-died-trying-to-reach-spain-this-year-aid-group-says?traffic_source=rss",
+      "url": "https://www.gazetadopovo.com.br/mundo/1-400-presos-de-guerra-devem-voltar-para-casa-no-ano-novo-em-troca-entre-russia-e-ucrania-em-belarus/",
       "youtube": [
-        "MAIS DE CINCO MIL E SETECENTOS MIGRANTES MORRERAM NA ROTA PARA A ESPANHA ESTE ANO"
+        "TRUMP ANUNCIA ACORDO PARA TROCA DE MIL E QUATROCENTOS PRISIONEIROS EM TERRITÓRIO DE BELARUS"
       ],
       "thumbnail": [
-        "MAIS DE CINCO MIL E SETECENTOS MIGRANTES MORRERAM NA ROTA PARA A ESPANHA ESTE ANO"
+        "TRUMP ANUNCIA ACORDO PARA TROCA DE MIL E QUATROCENTOS PRISIONEIROS EM TERRITÓRIO DE BELARUS"
       ]
     },
     {
-      "id": "n-6aeb36e410667a5a9bf4b185",
+      "id": "n-8e700232917a34e4ae49418d",
       "cat": "Mundo",
-      "type": "Notícias",
-      "title": "Javier Milei reforça o airbag da classe média para o caso de colisão em 2027: cobertura cambial e mais subsídios",
-      "source": "www.clarin.com",
-      "date": "29/12",
-      "url": "https://www.clarin.com/economia/javier-milei-refuerza-airbag-clase-media-choca-2027-cobertura-cambiaria-subsidios_0_iS6JmKyidL.html",
+      "type": "Crises e geopolítica",
+      "title": "Sudão convoca embaixador na Etiópia por suposto apoio às RSF",
+      "source": "www.bbc.co.uk",
+      "date": "28/12",
+      "url": "https://www.bbc.co.uk/news/articles/crwyywj9gn5lo?at_medium=RSS&at_campaign=rss",
       "youtube": [
-        "JAVIER MILEI AMPLIA SUBSÍDIOS E PROTEÇÃO CAMBIAL PARA CLASSE MÉDIA NA ARGENTINA"
+        "SUDÃO CONVOCA SEU EMBAIXADOR NA ETIÓPIA SOB ACUSAÇÕES DE APOIO ÀS FORÇAS PARAMILITARES RSF"
       ],
       "thumbnail": [
-        "JAVIER MILEI AMPLIA SUBSÍDIOS E PROTEÇÃO CAMBIAL PARA CLASSE MÉDIA NA ARGENTINA"
+        "SUDÃO CONVOCA SEU EMBAIXADOR NA ETIÓPIA SOB ACUSAÇÕES DE APOIO ÀS FORÇAS PARAMILITARES RSF"
+      ]
+    },
+    {
+      "id": "n-f5ec88a824a62e07a38b891f",
+      "cat": "Mundo",
+      "type": "Crises e geopolítica",
+      "title": "Israel ativa unidade para proteger motoristas de ônibus",
+      "source": "www.gazetadopovo.com.br",
+      "date": "29/12",
+      "url": "https://www.gazetadopovo.com.br/mundo/israel-ativa-unidade-de-seguranca-para-proteger-motoristas-de-onibus-apos-ataques-a-arabes/",
+      "youtube": [
+        "ISRAEL CRIA UNIDADE ESPECIALIZADA PARA GARANTIR SEGURANÇA DE MOTORISTAS DO TRANSPORTE COLETIVO"
+      ],
+      "thumbnail": [
+        "ISRAEL CRIA UNIDADE ESPECIALIZADA PARA GARANTIR SEGURANÇA DE MOTORISTAS DO TRANSPORTE COLETIVO"
+      ]
+    },
+    {
+      "id": "n-b5e6e14dd5c8892ab90b617a",
+      "cat": "Mundo",
+      "type": "Notícias",
+      "title": "Mongólia entroniza menino como líder budista, arriscando ira da China",
+      "source": "www.japantimes.co.jp",
+      "date": "30/12",
+      "url": "https://www.japantimes.co.jp/news/2026/12/30/asia-pacific/politics/mongolia-buddhist-leader-china/",
+      "youtube": [
+        "MONGÓLIA NOMEIA NOVO LÍDER BUDISTA EM CERIMÔNIA E DESAFIA RELAÇÕES DIPLOMÁTICAS COM A CHINA"
+      ],
+      "thumbnail": [
+        "MONGÓLIA NOMEIA NOVO LÍDER BUDISTA EM CERIMÔNIA E DESAFIA RELAÇÕES DIPLOMÁTICAS COM A CHINA"
+      ]
+    },
+    {
+      "id": "n-fadc58678066830b5478c65e",
+      "cat": "Mundo",
+      "type": "Notícias",
+      "title": "SpiceJet da Índia estende suspensão de voos pela terceira vez enquanto busca por dinheiro",
+      "source": "www.channelnewsasia.com",
+      "date": "30/12",
+      "url": "https://www.channelnewsasia.com/asia/india-spicejet-extend-flight-suspension-third-time-6742131",
+      "youtube": [
+        "EMPRESA AÉREA INDIANA SPICEJET AMPLIA SUSPENSÃO DE VOOS EM MEIO À BUSCA POR FUNDOS"
+      ],
+      "thumbnail": [
+        "EMPRESA AÉREA INDIANA SPICEJET AMPLIA SUSPENSÃO DE VOOS EM MEIO À BUSCA POR FUNDOS"
       ]
     }
   ],
   "photos": {
-    "n-39ba8a876e9a981310b510d2": {
+    "n-cd9cd827942c23e861625537": {
       "unavailable": true
     },
-    "n-bade957bf3a4f10c95783576": {
+    "n-4531ebedd78e9e5f14113489": {
       "unavailable": true
     },
-    "n-570b6c3686a6a39859618ae1": {
+    "n-08389ca45846f95db1543933": {
       "unavailable": true
     },
-    "n-fbf5b26f3c859a30580e1936": {
+    "n-9a37a34fc8ba68f375d7833f": {
       "unavailable": true
     },
-    "n-e96a077ec20172392270cf18": {
+    "n-d1383d5a91bad0bcede6f3b0": {
       "unavailable": true
     },
-    "n-58c3cdc0afc2a787468d33f8": {
+    "n-4353ba3db56147eeecb54b31": {
       "unavailable": true
     },
-    "n-e5777bb535ee7ea39105a846": {
+    "n-4d6e39d336a1e5fd52d977a9": {
       "unavailable": true
     },
-    "n-da314ef428e42a557d8d90af": {
+    "n-9ccddf4d3d740f93ee3d8abe": {
       "unavailable": true
     },
-    "n-95bdd0b3e966d0ae1ceb1f7a": {
+    "n-7929e196924e1fbba9bd2161": {
       "unavailable": true
     },
-    "n-40cffe3a21f25515cd62c40f": {
+    "n-d3eb902812d752555ad404e0": {
       "unavailable": true
     },
-    "n-e023c9447f3ed6839af451c9": {
+    "n-f596609bf3462fa8920227d2": {
       "unavailable": true
     },
-    "n-0ef24844296726872d2afcf7": {
+    "n-d1707b465ccfc07d2c527edd": {
       "unavailable": true
     },
     "n-8c14c4c19216f66d3d33be8f": {
       "unavailable": true
     },
-    "n-835eb8664a13d5557a003a3b": {
-      "unavailable": true
-    },
-    "n-035fae413852c5db968fbd13": {
-      "unavailable": true
-    },
-    "n-6b1a4c5fbbdd9372f41a0925": {
-      "unavailable": true
-    },
-    "n-40bafd8f26b7d72bb9895449": {
-      "unavailable": true
-    },
     "n-a1195f1a23a62f35b1c97831": {
       "unavailable": true
     },
-    "n-d53faab7eed10f19399f4d23": {
+    "n-e669afb6c9578767a3d4011e": {
       "unavailable": true
     },
-    "n-f2b44bfed311019143d8a726": {
+    "n-6246a5f38e8a8c0434057e4e": {
       "unavailable": true
     },
-    "n-6aeb36e410667a5a9bf4b185": {
+    "n-fa615dc9587b7d154603bb9d": {
+      "unavailable": true
+    },
+    "n-8e700232917a34e4ae49418d": {
+      "unavailable": true
+    },
+    "n-f5ec88a824a62e07a38b891f": {
+      "unavailable": true
+    },
+    "n-b5e6e14dd5c8892ab90b617a": {
+      "unavailable": true
+    },
+    "n-fadc58678066830b5478c65e": {
       "unavailable": true
     }
   },
