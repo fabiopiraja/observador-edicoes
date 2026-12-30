@@ -2,329 +2,280 @@
   "schema": 1,
   "status": "publicada",
   "date": "2026-12-30",
-  "updatedAt": "2026-12-30T13:03:47.102611-03:00",
-  "lead": "n-435a8583509dbd2fe3bd157c",
+  "updatedAt": "2026-12-30T14:03:38.887574-03:00",
+  "lead": "n-a0ed15cc44088d7a6bfedc48",
   "cover": [
-    "n-9d18221763c42438fbb4cd50",
-    "n-28b38b2ccf661a9485ffd8f3",
-    "n-f8aba12d4d8bd2e43691443f",
-    "n-e7e7f708d1e9f11ff45f94a2",
-    "n-435a8583509dbd2fe3bd157c",
-    "n-7736ba1ab256fd208ad937ab",
-    "n-880d6db030ae02e93d148f79",
-    "n-3803e0d596bc91f62e53b71f",
-    "n-c4182ad92175fc991c906c3c"
+    "n-b005ce0a43ceec87aeb2bf45",
+    "n-b07b947a913b3e1fc0aadbf9",
+    "n-a9593671b277e43281bf6d92",
+    "n-ff128245841839b220d62d08",
+    "n-a0ed15cc44088d7a6bfedc48",
+    "n-93b82d9d27da5aa7c64234e6",
+    "n-9e9223e8bf0a0c5e07bfecfc",
+    "n-c61619867c2fbd0f03f086c4",
+    "n-c3a810b707000716b1450969"
   ],
   "daily": {
     "Brasil": [
-      "n-435a8583509dbd2fe3bd157c",
-      "n-9d18221763c42438fbb4cd50",
-      "n-28b38b2ccf661a9485ffd8f3",
-      "n-f8aba12d4d8bd2e43691443f",
-      "n-e7e7f708d1e9f11ff45f94a2"
+      "n-a0ed15cc44088d7a6bfedc48",
+      "n-b005ce0a43ceec87aeb2bf45",
+      "n-b07b947a913b3e1fc0aadbf9",
+      "n-a9593671b277e43281bf6d92",
+      "n-ff128245841839b220d62d08"
     ],
     "Mundo": [
-      "n-7736ba1ab256fd208ad937ab",
-      "n-880d6db030ae02e93d148f79",
-      "n-3803e0d596bc91f62e53b71f",
-      "n-c4182ad92175fc991c906c3c",
-      "n-bcb0d1f25e7246494d4971a5"
+      "n-93b82d9d27da5aa7c64234e6",
+      "n-9e9223e8bf0a0c5e07bfecfc",
+      "n-c61619867c2fbd0f03f086c4",
+      "n-c3a810b707000716b1450969",
+      "n-baa802f33c4e5748fa760408"
     ]
   },
   "videoTitles": [
-    "LULA ASSUME GOVERNO, DEFINE MINISTÉRIOS E CASSA SILVINEI VASQUES APÓS DECISÃO DO STF",
-    "ECONOMIA GLOBAL EM CRISE E BLOQUEIOS EM ORMUZ, LULA ANUNCIA PONTO FACULTATIVO NA POSSE"
+    "REPERCUSSÃO DA POSSE DE LULA E VETOS | MERCADO FINANCEIRO E CRISE DOS JUROS",
+    "POSSE DE LULA E RELAÇÕES EXTERIORES | ECONOMIA E DÍVIDA PÚBLICA EM FOCO"
   ],
   "coverThumbnails": [
-    "LULA MANTÉM ALINHAMENTO INTERNACIONAL E EXPRESSA SOLIDARIEDADE AO GOVERNO CUBANO",
-    "NOVO GOVERNO LULA: LISTA DE MINISTROS CONSOLIDA 23 NOMES PARA A ESPLANADA",
-    "STF DERRUBA APOSENTADORIA DE SILVINEI VASQUES EM DECISÃO FINAL DE CUMPRIMENTO",
-    "OS SEGREDOS DO PODEROSO CONGLOMERADO QUE CONTROLA TODA A ESTRUTURA ECONÔMICA CUBANA"
+    "LULA SANCIONA NOVA LEI DO STREAMING COM VETOS E GERA PROTESTOS ENTRE GRANDES PLATAFORMAS DIGITAIS",
+    "GOVERNO DOS ESTADOS UNIDOS CONFIRMA ENVIO DE REPRESENTANTE OFICIAL PARA A POSSE DE LULA",
+    "JANAÍNA REVELA QUE ISRAEL NÃO FOI INCLUÍDO NA LISTA OFICIAL DE CONVIDADOS PARA A POSSE DE LULA",
+    "RELATÓRIO ALERTA SOBRE AMEAÇA DE DRONES IRANIANOS EM CUBA CONTRA RESIDÊNCIA DE DONALD TRUMP"
   ],
   "news": [
     {
-      "id": "n-435a8583509dbd2fe3bd157c",
+      "id": "n-a0ed15cc44088d7a6bfedc48",
       "cat": "Brasil",
       "type": "Política e instituições",
-      "title": "Lula expressa solidariedade aos cubanos em ligação a Miguel Díaz-Canel",
-      "source": "agenciabrasil.ebc.com.br",
-      "date": "30/12",
-      "url": "https://agenciabrasil.ebc.com.br/radioagencia-nacional/internacional/audio/2026-12/lula-expressa-solidariedade-aos-cubanos-em-ligacao-a-miguel-diaz-canel",
-      "youtube": [
-        "LULA REFORÇA APOIO A DÍAZ-CANEL APÓS LIGAÇÃO TELEFÔNICA A PRESIDENTE DE CUBA"
-      ],
-      "thumbnail": [
-        "LULA REFORÇA APOIO A DÍAZ-CANEL APÓS LIGAÇÃO TELEFÔNICA A PRESIDENTE DE CUBA"
-      ]
-    },
-    {
-      "id": "n-9d18221763c42438fbb4cd50",
-      "cat": "Brasil",
-      "type": "Política e instituições",
-      "title": "Lula já tem definido ao menos 23 ministros para novo governo; saiba quem são",
+      "title": "Lula sanciona lei do streaming com vetos e desagrada às plataformas",
       "source": "veja.abril.com.br",
       "date": "30/12",
-      "url": "https://veja.abril.com.br/politica/lula-ja-tem-definido-ao-menos-23-ministros-para-seu-novo-governo-saiba-quem-sao/",
+      "url": "https://veja.abril.com.br/cultura/lula-sanciona-lei-do-streaming-com-vetos-e-desagrada-as-plataformas/",
       "youtube": [
-        "LULA CONSOLIDA LISTA DE MINISTROS PARA NOVO GOVERNO COM 23 NOMES DEFINIDOS"
+        "LULA SANCIONA LEI DO STREAMING COM VETOS E GERA INSATISFAÇÃO ENTRE AS GRANDES PLATAFORMAS DIGITAIS"
       ],
       "thumbnail": [
-        "LULA CONSOLIDA LISTA DE MINISTROS PARA NOVO GOVERNO COM 23 NOMES DEFINIDOS"
+        "LULA SANCIONA LEI DO STREAMING COM VETOS E GERA INSATISFAÇÃO ENTRE AS GRANDES PLATAFORMAS DIGITAIS"
       ]
     },
     {
-      "id": "n-28b38b2ccf661a9485ffd8f3",
+      "id": "n-b005ce0a43ceec87aeb2bf45",
       "cat": "Brasil",
       "type": "Política e instituições",
-      "title": "Esplanada terá dois dias de ponto facultativo na posse de Lula",
-      "source": "agenciabrasil.ebc.com.br",
+      "title": "Trump decide enviar representante para posse de Lula",
+      "source": "g1.globo.com",
       "date": "30/12",
-      "url": "https://agenciabrasil.ebc.com.br/radioagencia-nacional/geral/audio/2026-12/esplanada-tera-dois-dias-de-ponto-facultativo-na-posse-de-lula",
+      "url": "https://g1.globo.com/politica/blog/valdo-cruz/post/2026/12/30/trump-decide-enviar-representante-para-posse-de-lula.ghtml",
       "youtube": [
-        "ESPLANADA TERÁ PONTO FACULTATIVO DE DOIS DIAS DURANTE A POSSE DO PRESIDENTE LULA"
+        "GOVERNO TRUMP CONFIRMA ENVIO DE REPRESENTANTE OFICIAL PARA A CERIMÔNIA DE POSSE DE LULA"
       ],
       "thumbnail": [
-        "ESPLANADA TERÁ PONTO FACULTATIVO DE DOIS DIAS DURANTE A POSSE DO PRESIDENTE LULA"
+        "GOVERNO TRUMP CONFIRMA ENVIO DE REPRESENTANTE OFICIAL PARA A CERIMÔNIA DE POSSE DE LULA"
       ]
     },
     {
-      "id": "n-f8aba12d4d8bd2e43691443f",
+      "id": "n-b07b947a913b3e1fc0aadbf9",
       "cat": "Brasil",
       "type": "Política e instituições",
-      "title": "Governo cassa aposentadoria de Silvinei em cumprimento a decisão do STF",
+      "title": "Janaína: Autoridades de Israel não foram convidadas para posse de Lula",
+      "source": "noticias.uol.com.br",
+      "date": "30/12",
+      "url": "https://noticias.uol.com.br/politica/ultimas-noticias/2026/12/30/janaina-autoridades-de-israel-nao-foram-convidadas-para-posse-de-lula.ghtm",
+      "youtube": [
+        "JANAÍNA APONTA QUE AUTORIDADES DE ISRAEL FORAM EXCLUÍDAS DA LISTA DE CONVIDADOS PARA POSSE DE LULA"
+      ],
+      "thumbnail": [
+        "JANAÍNA APONTA QUE AUTORIDADES DE ISRAEL FORAM EXCLUÍDAS DA LISTA DE CONVIDADOS PARA POSSE DE LULA"
+      ]
+    },
+    {
+      "id": "n-a9593671b277e43281bf6d92",
+      "cat": "Brasil",
+      "type": "Economia e impostos",
+      "title": "Impacto dos juros sobre a dívida pública cresce 18% em um ano",
       "source": "veja.abril.com.br",
       "date": "30/12",
-      "url": "https://veja.abril.com.br/brasil/governo-cassa-aposentadoria-de-silvinei-em-cumprimento-a-decisao-do-stf/",
+      "url": "https://veja.abril.com.br/economia/impacto-dos-juros-sobre-a-divida-publica-cresce-18-em-um-ano/",
       "youtube": [
-        "GOVERNO CASSA APOSENTADORIA DE SILVINEI VASQUES APÓS DETERMINAÇÃO DO SUPREMO"
+        "ALTA DOS JUROS ELEVA IMPACTO SOBRE A DÍVIDA PÚBLICA EM 18% DURANTE O ÚLTIMO ANO"
       ],
       "thumbnail": [
-        "GOVERNO CASSA APOSENTADORIA DE SILVINEI VASQUES APÓS DETERMINAÇÃO DO SUPREMO"
+        "ALTA DOS JUROS ELEVA IMPACTO SOBRE A DÍVIDA PÚBLICA EM 18% DURANTE O ÚLTIMO ANO"
       ]
     },
     {
-      "id": "n-e7e7f708d1e9f11ff45f94a2",
+      "id": "n-ff128245841839b220d62d08",
       "cat": "Brasil",
-      "type": "Política e instituições",
-      "title": "Lula se reúne com Camilo Santana na Granja do Torto",
+      "type": "Notícias",
+      "title": "Brasil fecha 12,7 mil vagas formais em novembro e tem o pior resultado para o mês desde 2020",
       "source": "www.terra.com.br",
       "date": "30/12",
-      "url": "https://www.terra.com.br/noticias/brasil/politica/lula-se-reune-com-camilo-santana-na-granja-do-torto,20ad56263ed7e1f6fe7313b82d63e2d3wc0pjma8.html",
+      "url": "https://www.terra.com.br/economia/brasil-fecha-127-mil-vagas-formais-em-novembro-e-tem-o-pior-resultado-para-o-mes-desde-2020,57116445d1539efdc442bf292e004393675i1ka8.html",
       "youtube": [
-        "LULA E CAMILO SANTANA REALIZAM REUNIÃO DE TRABALHO NA GRANJA DO TORTO"
+        "ECONOMIA BRASILEIRA FECHA MAIS DE 12 MIL VAGAS FORMAIS EM NOVEMBRO NO PIOR CENÁRIO DESDE 2020"
       ],
       "thumbnail": [
-        "LULA E CAMILO SANTANA REALIZAM REUNIÃO DE TRABALHO NA GRANJA DO TORTO"
+        "ECONOMIA BRASILEIRA FECHA MAIS DE 12 MIL VAGAS FORMAIS EM NOVEMBRO NO PIOR CENÁRIO DESDE 2020"
       ]
     },
     {
-      "id": "n-d4bc8cbbbd8c807811bf9382",
-      "cat": "Brasil",
-      "type": "Notícias",
-      "title": "Brasil fecha 12,7 mil vagas formais em novembro, pior resultado para o mês desde 2016",
-      "source": "www.infomoney.com.br",
-      "date": "30/12",
-      "url": "https://www.infomoney.com.br/economia/brasil-fecha-12-751-vagas-formais-em-novembro-resultado-pior-que-o-esperado/",
-      "youtube": [
-        "BRASIL REGISTRA FECHAMENTO DE 12,7 MIL VAGAS FORMAIS EM NOVEMBRO NO CAGED"
-      ],
-      "thumbnail": [
-        "BRASIL REGISTRA FECHAMENTO DE 12,7 MIL VAGAS FORMAIS EM NOVEMBRO NO CAGED"
-      ]
-    },
-    {
-      "id": "n-5279461f6b1628cd58b98cd3",
-      "cat": "Brasil",
-      "type": "Notícias",
-      "title": "Rombo das estatais federais salta 130% e soma quase R$ 12 bilhões até novembro",
-      "source": "veja.abril.com.br",
-      "date": "30/12",
-      "url": "https://veja.abril.com.br/economia/rombo-das-estatais-federais-salta-130-e-soma-quase-r-12-bilhoes-ate-novembro/",
-      "youtube": [
-        "ROMBO DE ESTATAIS FEDERAIS DISPARA E ATINGE MARCA DE 12 BILHÕES EM NOVEMBRO"
-      ],
-      "thumbnail": [
-        "ROMBO DE ESTATAIS FEDERAIS DISPARA E ATINGE MARCA DE 12 BILHÕES EM NOVEMBRO"
-      ]
-    },
-    {
-      "id": "n-38f26721017f770d31d2ff29",
-      "cat": "Brasil",
-      "type": "Economia e impostos",
-      "title": "Tesouro Direto hoje paga 13,79% ao ano e IPCA + 7,35%",
-      "source": "www.estadao.com.br",
-      "date": "30/12",
-      "url": "https://www.estadao.com.br/einvestidor/cenarios-e-mercado/tesouro-ainda-paga-1379-ao-ano-e-ipca-735-no-ultimo-pregao-de-2026/",
-      "youtube": [
-        "TESOURO DIRETO ATUALIZA TAXAS COM JUROS ANUAIS DE 13,79% NESTA DATA"
-      ],
-      "thumbnail": [
-        "TESOURO DIRETO ATUALIZA TAXAS COM JUROS ANUAIS DE 13,79% NESTA DATA"
-      ]
-    },
-    {
-      "id": "n-9e16443c4168ccfecba4e9ef",
-      "cat": "Brasil",
-      "type": "Notícias",
-      "title": "Sem nova licitação, gestão Nunes libera R$ 1,4 bilhão e detalha Bonde São Paulo com 37 estações",
-      "source": "www.redetv.uol.com.br",
-      "date": "30/12",
-      "url": "https://www.redetv.uol.com.br/sem-nova-licitacao-gestao-nunes-libera-r-14-bilhao-e-detalha-bonde-sao-paulo-com-37-estacoes/",
-      "youtube": [
-        "GESTÃO NUNES LIBERA 1,4 BILHÃO PARA PROJETO BONDE SÃO PAULO SEM LICITAÇÃO"
-      ],
-      "thumbnail": [
-        "GESTÃO NUNES LIBERA 1,4 BILHÃO PARA PROJETO BONDE SÃO PAULO SEM LICITAÇÃO"
-      ]
-    },
-    {
-      "id": "n-fd65cb04509caccc467d1989",
-      "cat": "Brasil",
-      "type": "Protestos e conflitos sociais",
-      "title": "Contra limitações de tribunais, nova lei abre à defesa direito de manifestação oral em habeas corpus",
-      "source": "www.estadao.com.br",
-      "date": "30/12",
-      "url": "https://www.estadao.com.br/politica/blog-do-fausto-macedo/contra-limitacoes-de-tribunais-nova-lei-abre-a-defesa-direito-de-manifestacao-oral-em-habeas-corpus/",
-      "youtube": [
-        "NOVA LEI GARANTE DIREITO DE MANIFESTAÇÃO ORAL DA DEFESA EM HABEAS CORPUS"
-      ],
-      "thumbnail": [
-        "NOVA LEI GARANTE DIREITO DE MANIFESTAÇÃO ORAL DA DEFESA EM HABEAS CORPUS"
-      ]
-    },
-    {
-      "id": "n-3b1cab59a11b5d2884d60daf",
+      "id": "n-0a1cfcd6f64268f86f24895e",
       "cat": "Brasil",
       "type": "Política e instituições",
-      "title": "As ressalvas de ministros do STF a Marco Aurélio de Carvalho, futuro ministro da Justiça",
+      "title": "Governo seleciona 33 aeroportos em plano para ampliar acesso a destinos turísticos do país",
+      "source": "c-level.folha.uol.com.br",
+      "date": "30/12",
+      "url": "https://c-level.folha.uol.com.br/infraestrutura/2026/12/governo-seleciona-33-aeroportos-em-plano-para-ampliar-acesso-a-destinos-turisticos-do-pais.shtml",
+      "youtube": [
+        "GOVERNO ESCOLHE 33 AEROPORTOS PARA AUMENTAR O FLUXO DE TURISMO EM DIVERSAS REGIÕES BRASILEIRAS"
+      ],
+      "thumbnail": [
+        "GOVERNO ESCOLHE 33 AEROPORTOS PARA AUMENTAR O FLUXO DE TURISMO EM DIVERSAS REGIÕES BRASILEIRAS"
+      ]
+    },
+    {
+      "id": "n-590937be50dc3b1e75cae83a",
+      "cat": "Brasil",
+      "type": "Trabalho e empresas",
+      "title": "Indústria celebra decisão da Câmara de adiar votação de projeto que regulamenta IA",
       "source": "veja.abril.com.br",
       "date": "30/12",
-      "url": "https://veja.abril.com.br/politica/as-ressalvas-de-ministros-do-stf-a-marco-aurelio-de-carvalho-futuro-ministro-da-justica/",
-      "youtube": [
-        "MINISTROS DO STF APRESENTAM RESSALVAS SOBRE INDICAÇÃO DE MARCO AURÉLIO CARVALHO"
-      ],
-      "thumbnail": [
-        "MINISTROS DO STF APRESENTAM RESSALVAS SOBRE INDICAÇÃO DE MARCO AURÉLIO CARVALHO"
-      ]
+      "url": "https://veja.abril.com.br/brasil/industria-celebra-decisao-da-camara-de-adiar-votacao-de-projeto-que-regulamenta-ia/",
+      "youtube": [],
+      "thumbnail": []
     },
     {
-      "id": "n-7736ba1ab256fd208ad937ab",
-      "cat": "Mundo",
-      "type": "Economia e impostos",
-      "title": "O grupo empresarial oculto que controla o setor econômico em Cuba",
-      "source": "www.bbc.com",
-      "date": "30/12",
-      "url": "https://www.bbc.com/portuguese/articles/cmn889x61ldqo?at_medium=RSS&at_campaign=rss",
-      "youtube": [
-        "CONGLOMERADO SECRETO DE CUBA DOMINA ECONOMIA NACIONAL E ESTRUTURA ESTATAL"
-      ],
-      "thumbnail": [
-        "CONGLOMERADO SECRETO DE CUBA DOMINA ECONOMIA NACIONAL E ESTRUTURA ESTATAL"
-      ]
-    },
-    {
-      "id": "n-880d6db030ae02e93d148f79",
-      "cat": "Mundo",
+      "id": "n-450e293e0f20f9d2ab882899",
+      "cat": "Brasil",
       "type": "Notícias",
-      "title": "Pelo menos 16 mortos em uma troca de ataques russos e ucranianos horas antes do início da trégua",
-      "source": "elpais.com",
+      "title": "Estado publica mapa interativo com 59 sistemas de proteção contra cheias no RS",
+      "source": "www.terra.com.br",
       "date": "30/12",
-      "url": "https://elpais.com/internacional/2026-12-30/varios-muertos-en-un-intercambio-de-ataques-rusos-y-ucranios-horas-antes-del-inicio-de-la-tregua.html",
+      "url": "https://www.terra.com.br/noticias/brasil/estado-publica-mapa-interativo-com-59-sistemas-de-protecao-contra-cheias-no-rs,9826a58c545dc5ae76c6319163c57460db228cpv.html",
       "youtube": [
-        "ATAQUES ENTRE RÚSSIA E UCRÂNIA DEIXAM 16 MORTOS POUCO ANTES DA TRÉGUA"
+        "RIO GRANDE DO SUL DIVULGA MAPA COM 59 SISTEMAS DE PROTEÇÃO CONTRA ENCHENTES NO ESTADO"
       ],
       "thumbnail": [
-        "ATAQUES ENTRE RÚSSIA E UCRÂNIA DEIXAM 16 MORTOS POUCO ANTES DA TRÉGUA"
+        "RIO GRANDE DO SUL DIVULGA MAPA COM 59 SISTEMAS DE PROTEÇÃO CONTRA ENCHENTES NO ESTADO"
       ]
     },
     {
-      "id": "n-3803e0d596bc91f62e53b71f",
+      "id": "n-06eb225d0a07a3e64f4bb5a9",
+      "cat": "Brasil",
+      "type": "Notícias",
+      "title": "Morte de Diógenes: o que se sabe e o que falta esclarecer sobre acidente em Búzios",
+      "source": "noticias.uol.com.br",
+      "date": "30/12",
+      "url": "https://noticias.uol.com.br/cotidiano/ultimas-noticias/2026/12/30/morte-de-diogenes-o-que-se-sabe-e-o-que-falta-esclarecer-sobre-acidente-em-buzios.ghtm",
+      "youtube": [
+        "INVESTIGAÇÕES SOBRE O ACIDENTE DE LANCHA QUE VITIMOU O GOLEIRO DIÓGENES EM BÚZIOS CONTINUAM"
+      ],
+      "thumbnail": [
+        "INVESTIGAÇÕES SOBRE O ACIDENTE DE LANCHA QUE VITIMOU O GOLEIRO DIÓGENES EM BÚZIOS CONTINUAM"
+      ]
+    },
+    {
+      "id": "n-66624adb7ce6c54499ee8a10",
+      "cat": "Brasil",
+      "type": "Notícias",
+      "title": "Ministério da Fazenda: Bráulio Borges desiste e Pessôa critica Dilma",
+      "source": "g1.globo.com",
+      "date": "30/12",
+      "url": "https://g1.globo.com/economia/noticia/2026/12/30/anunciado-para-a-equipe-da-fazenda-braulio-borges-desiste-do-cargo-samuel-pessoa-critica-gestao-de-dilma-na-economia-em-artigo.ghtml",
+      "youtube": [
+        "FAZENDA ENFRENTA CRISE COM DESISTÊNCIA DE BRÁULIO BORGES E CRÍTICAS DE PESSÔA À DILMA"
+      ],
+      "thumbnail": [
+        "FAZENDA ENFRENTA CRISE COM DESISTÊNCIA DE BRÁULIO BORGES E CRÍTICAS DE PESSÔA À DILMA"
+      ]
+    },
+    {
+      "id": "n-df070dea8c244e7034c27c7b",
+      "cat": "Brasil",
+      "type": "Notícias",
+      "title": "Estado assina ordem de início da duplicação da Estrada Caminho do Meio em Alvorada",
+      "source": "www.terra.com.br",
+      "date": "30/12",
+      "url": "https://www.terra.com.br/noticias/brasil/estado-assina-ordem-de-inicio-da-duplicacao-da-estrada-caminho-do-meio-em-alvorada,1ff79402740ff620ede50e49dd3c6349tjnlm609.html",
+      "youtube": [
+        "GOVERNO AUTORIZA INÍCIO DAS OBRAS DE DUPLICAÇÃO NA ESTRADA CAMINHO DO MEIO EM ALVORADA"
+      ],
+      "thumbnail": [
+        "GOVERNO AUTORIZA INÍCIO DAS OBRAS DE DUPLICAÇÃO NA ESTRADA CAMINHO DO MEIO EM ALVORADA"
+      ]
+    },
+    {
+      "id": "n-93b82d9d27da5aa7c64234e6",
       "cat": "Mundo",
       "type": "Crises e geopolítica",
-      "title": "Maior troca de prisioneiros entre Rússia e Ucrânia na reta final",
-      "source": "www.spiegel.de",
+      "title": "Drones entregues pelo Irã em Cuba prontos para atacar residência de Donald Trump em Mar-a-Lago?",
+      "source": "economictimes.indiatimes.com",
       "date": "30/12",
-      "url": "https://www.spiegel.de/ausland/russland-ukraine-krieg-groesster-gefangenenaustausch-zwischen-russland-und-ukraine-auf-der-zielgeraden-a-257cd4af-2156-4465-ad21-820253552a4c",
+      "url": "https://economictimes.indiatimes.com/world/us/iran-delivered-drones-in-cuba-poised-to-strike-donald-trump-mar-a-lago-residence-in-florida-report-makes-shocking-revelations/articleshow/137174589.cms",
       "youtube": [
-        "RÚSSIA E UCRÂNIA AVANÇAM PARA REALIZAR A MAIOR TROCA DE PRISIONEIROS DO CONFLITO"
+        "DRONES IRANIANOS EM CUBA PODEM TER COMO ALVO A RESIDÊNCIA DE TRUMP NA FLÓRIDA"
       ],
       "thumbnail": [
-        "RÚSSIA E UCRÂNIA AVANÇAM PARA REALIZAR A MAIOR TROCA DE PRISIONEIROS DO CONFLITO"
+        "DRONES IRANIANOS EM CUBA PODEM TER COMO ALVO A RESIDÊNCIA DE TRUMP NA FLÓRIDA"
       ]
     },
     {
-      "id": "n-c4182ad92175fc991c906c3c",
+      "id": "n-9e9223e8bf0a0c5e07bfecfc",
       "cat": "Mundo",
-      "type": "Economia e impostos",
-      "title": "Análise de imprensa: UE evita condenar ataques dos EUA enquanto fechamento de Ormuz afeta a economia global",
-      "source": "tass.com",
-      "date": "30/12",
-      "url": "https://tass.com/pressreview/2243211",
-      "youtube": [
-        "FECHAMENTO DO ESTREITO DE ORMUZ GERA IMPACTO GLOBAL SOB SILÊNCIO DA UNIÃO EUROPEIA"
-      ],
-      "thumbnail": [
-        "FECHAMENTO DO ESTREITO DE ORMUZ GERA IMPACTO GLOBAL SOB SILÊNCIO DA UNIÃO EUROPEIA"
-      ]
-    },
-    {
-      "id": "n-bcb0d1f25e7246494d4971a5",
-      "cat": "Mundo",
-      "type": "Notícias",
-      "title": "França enfrenta onda de ataques cibernéticos de intensidade sem precedentes, diz ministro Lecornu",
-      "source": "www.channelnewsasia.com",
-      "date": "30/12",
-      "url": "https://www.channelnewsasia.com/business/france-facing-wave-cyberattacks-unprecedented-intensity-pm-lecornu-says-6743171",
-      "youtube": [
-        "FRANÇA É ALVO DE ONDA SEM PRECEDENTES DE ATAQUES CIBERNÉTICOS SEGUNDO MINISTRO"
-      ],
-      "thumbnail": [
-        "FRANÇA É ALVO DE ONDA SEM PRECEDENTES DE ATAQUES CIBERNÉTICOS SEGUNDO MINISTRO"
-      ]
-    },
-    {
-      "id": "n-d1ba18f752fa675734f72bf6",
-      "cat": "Mundo",
-      "type": "Notícias",
-      "title": "Ataque aéreo saudita mata 12 pessoas no Iêmen, diz ministério da saúde Houthi",
-      "source": "www.straitstimes.com",
-      "date": "30/12",
-      "url": "https://www.straitstimes.com/world/middle-east/saudi-airstrike-kills-12-people-in-yemen-houthi-health-ministry-says",
-      "youtube": [
-        "ATAQUE AÉREO SAUDITA NO IÊMEN RESULTA NA MORTE DE 12 PESSOAS SEGUNDO HOUTHIS"
-      ],
-      "thumbnail": [
-        "ATAQUE AÉREO SAUDITA NO IÊMEN RESULTA NA MORTE DE 12 PESSOAS SEGUNDO HOUTHIS"
-      ]
-    },
-    {
-      "id": "n-4eff5fcd0b4b6f69dcb6d109",
-      "cat": "Mundo",
-      "type": "Escândalos e justiça",
-      "title": "O escândalo dos \"contratos sexuais\" abala a Colômbia e o ex-presidente Gustavo Petro",
-      "source": "www.clarin.com",
-      "date": "30/12",
-      "url": "https://www.clarin.com/new-york-times-international-weekly/escandalo-contratos-sexuales-sacude-colombia-expresidente-gustavo-petro_0_F2uZLvdsyH.html",
-      "youtube": [
-        "ESCÂNDALO DE CONTRATOS SEXUAIS IMPACTA GOVERNO E EX-PRESIDENTE DA COLÔMBIA"
-      ],
-      "thumbnail": [
-        "ESCÂNDALO DE CONTRATOS SEXUAIS IMPACTA GOVERNO E EX-PRESIDENTE DA COLÔMBIA"
-      ]
-    },
-    {
-      "id": "n-4be619f802a14a93043e8711",
-      "cat": "Mundo",
-      "type": "Notícias",
-      "title": "Bangladesh inicia repressão de segurança após fracassado retorno de Sheikh Hasina",
+      "type": "Crises e geopolítica",
+      "title": "Israel se junta ao conselho do UNICEF apesar de ter matado mais de 20 mil crianças",
       "source": "www.aljazeera.com",
       "date": "30/12",
-      "url": "https://www.aljazeera.com/news/2026/12/30/bangladesh-launches-security-crackdown-after-sheikh-hasinas-failed-return?traffic_source=rss",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/30/israel-joining-unicef-board-despite-killing-more-than-20000-children?traffic_source=rss",
       "youtube": [
-        "BANGLADESH INICIA REPRESSÃO APÓS FALHA NO RETORNO DA LÍDER SHEIKH HASINA"
+        "ISRAEL ENTRA NO CONSELHO DA UNICEF EM MEIO A DADOS DE MORTES DE CRIANÇAS NO CONFLITO"
       ],
       "thumbnail": [
-        "BANGLADESH INICIA REPRESSÃO APÓS FALHA NO RETORNO DA LÍDER SHEIKH HASINA"
+        "ISRAEL ENTRA NO CONSELHO DA UNICEF EM MEIO A DADOS DE MORTES DE CRIANÇAS NO CONFLITO"
+      ]
+    },
+    {
+      "id": "n-c61619867c2fbd0f03f086c4",
+      "cat": "Mundo",
+      "type": "Crises e geopolítica",
+      "title": "Zelensky lutará até o fim, porque seu governo cairá quando a guerra acabar, diz Medvedev",
+      "source": "tass.com",
+      "date": "30/12",
+      "url": "https://tass.com/politics/2243345",
+      "youtube": [
+        "MEDVEDEV AFIRMA QUE ZELENSKY RESISTIRÁ NA GUERRA PARA MANTER SEU PODER NA UCRÂNIA"
+      ],
+      "thumbnail": [
+        "MEDVEDEV AFIRMA QUE ZELENSKY RESISTIRÁ NA GUERRA PARA MANTER SEU PODER NA UCRÂNIA"
+      ]
+    },
+    {
+      "id": "n-c3a810b707000716b1450969",
+      "cat": "Mundo",
+      "type": "Notícias",
+      "title": "Oeste esgota seus estoques de mísseis antiaéreos devido aos envios para Kiev",
+      "source": "tass.com",
+      "date": "30/12",
+      "url": "https://tass.com/defense/2243225",
+      "youtube": [
+        "ESTOQUES DE MÍSSEIS DO OCIDENTE ESTÃO EM NÍVEIS CRÍTICOS APÓS SUPORTE MILITAR A KIEV"
+      ],
+      "thumbnail": [
+        "ESTOQUES DE MÍSSEIS DO OCIDENTE ESTÃO EM NÍVEIS CRÍTICOS APÓS SUPORTE MILITAR A KIEV"
+      ]
+    },
+    {
+      "id": "n-baa802f33c4e5748fa760408",
+      "cat": "Mundo",
+      "type": "Crises e geopolítica",
+      "title": "Em ascensão o embaixador da Ucrânia junto à Santa Sé",
+      "source": "www.ansa.it",
+      "date": "30/12",
+      "url": "https://www.ansa.it/campania/notizie/2026/12/30/a-scala-lambasciatore-dellucraina-presso-la-santa-sede_8b33e4dc-5615-483c-851c-b3c8a1a0bf48.html",
+      "youtube": [
+        "UCRÂNIA NOMEIA NOVO EMBAIXADOR PARA A SEDE DIPLOMÁTICA JUNTO AO VATICANO"
+      ],
+      "thumbnail": [
+        "UCRÂNIA NOMEIA NOVO EMBAIXADOR PARA A SEDE DIPLOMÁTICA JUNTO AO VATICANO"
       ]
     },
     {
@@ -336,90 +287,135 @@
       "date": "30/12",
       "url": "https://www.straitstimes.com/asia/indonesia-says-it-does-not-re-export-nvidia-chips",
       "youtube": [
-        "INDONÉSIA NEGA ENVOLVIMENTO NA REEXPORTAÇÃO DE CHIPS DE TECNOLOGIA NVIDIA"
+        "INDONÉSIA NEGA ACUSAÇÕES SOBRE REEXPORTAÇÃO ILEGAL DE CHIPS AVANÇADOS DA NVIDIA"
       ],
       "thumbnail": [
-        "INDONÉSIA NEGA ENVOLVIMENTO NA REEXPORTAÇÃO DE CHIPS DE TECNOLOGIA NVIDIA"
+        "INDONÉSIA NEGA ACUSAÇÕES SOBRE REEXPORTAÇÃO ILEGAL DE CHIPS AVANÇADOS DA NVIDIA"
       ]
     },
     {
-      "id": "n-2620f97baf092867fd0aacf4",
+      "id": "n-b893f76ccccba76407ed877b",
       "cat": "Mundo",
-      "type": "Notícias",
-      "title": "A Euribor fecha 2026 com sua maior alta em quatro anos e encarece mais as hipotecas variáveis",
-      "source": "elpais.com",
+      "type": "Crises e geopolítica",
+      "title": "Chanceler do Sudão: Etiópia permitiu que seu território fosse usado por grupos rebeldes",
+      "source": "www.aljazeera.com",
       "date": "30/12",
-      "url": "https://elpais.com/economia/2026-12-30/el-euribor-cierra-2026-con-su-mayor-subida-en-cuatro-anos-y-encarece-mas-las-hipotecas-variables.html",
+      "url": "https://www.aljazeera.com/news/2026/12/30/sudans-fm-ethiopia-has-allowed-its-territory-to-be-used-by-rebel-groups?traffic_source=rss",
       "youtube": [
-        "TAXA EURIBOR ATINGE MÁXIMA EM QUATRO ANOS E ELEVA CUSTOS DE HIPOTECAS VARIÁVEIS"
+        "SUDÃO ACUSA ETIÓPIA DE FACILITAR USO DE SEU TERRITÓRIO POR GRUPOS REBELDES"
       ],
       "thumbnail": [
-        "TAXA EURIBOR ATINGE MÁXIMA EM QUATRO ANOS E ELEVA CUSTOS DE HIPOTECAS VARIÁVEIS"
+        "SUDÃO ACUSA ETIÓPIA DE FACILITAR USO DE SEU TERRITÓRIO POR GRUPOS REBELDES"
+      ]
+    },
+    {
+      "id": "n-272b6edaaf5fb1094b2104ce",
+      "cat": "Mundo",
+      "type": "Crises e geopolítica",
+      "title": "Líder norte-coreano diz que o mundo enfrenta sua maior crise desde a Segunda Guerra Mundial",
+      "source": "tass.com",
+      "date": "30/12",
+      "url": "https://tass.com/world/2243231",
+      "youtube": [
+        "KIM JONG-UN ALERTA QUE MUNDO ENFRENTA A MAIOR CRISE DESDE A SEGUNDA GUERRA MUNDIAL"
+      ],
+      "thumbnail": [
+        "KIM JONG-UN ALERTA QUE MUNDO ENFRENTA A MAIOR CRISE DESDE A SEGUNDA GUERRA MUNDIAL"
+      ]
+    },
+    {
+      "id": "n-9f88de8dd6419e15a98ca3f9",
+      "cat": "Mundo",
+      "type": "Notícias",
+      "title": "Em Uvira, o preço dos alimentos dispara com os combates",
+      "source": "www.dw.com",
+      "date": "30/12",
+      "url": "https://www.dw.com/fr/rdc-uvira-flambee-prix/a-80318838?maca=fra-rss-fre-all-1482-rdf",
+      "youtube": [
+        "COMBATES EM UVIRA PROVOCAM DISPARADA NOS PREÇOS DE ALIMENTOS BÁSICOS PARA POPULAÇÃO"
+      ],
+      "thumbnail": [
+        "COMBATES EM UVIRA PROVOCAM DISPARADA NOS PREÇOS DE ALIMENTOS BÁSICOS PARA POPULAÇÃO"
+      ]
+    },
+    {
+      "id": "n-31b0308c1b12e87cfd09b877",
+      "cat": "Mundo",
+      "type": "Notícias",
+      "title": "Os fundos de investimento registram seu pior ano de captação de dinheiro desde 2020",
+      "source": "cincodias.elpais.com",
+      "date": "30/12",
+      "url": "https://cincodias.elpais.com/fondos-y-planes/2026-12-30/los-fondos-de-inversion-registran-su-peor-ano-de-captacion-de-dinero-desde-2020.html",
+      "youtube": [
+        "FUNDOS DE INVESTIMENTO ENFRENTAM O PIOR DESEMPENHO EM CAPTAÇÃO DE CAPITAL DESDE 2020"
+      ],
+      "thumbnail": [
+        "FUNDOS DE INVESTIMENTO ENFRENTAM O PIOR DESEMPENHO EM CAPTAÇÃO DE CAPITAL DESDE 2020"
       ]
     }
   ],
   "photos": {
-    "n-435a8583509dbd2fe3bd157c": {
+    "n-a0ed15cc44088d7a6bfedc48": {
       "unavailable": true
     },
-    "n-9d18221763c42438fbb4cd50": {
+    "n-b005ce0a43ceec87aeb2bf45": {
       "unavailable": true
     },
-    "n-28b38b2ccf661a9485ffd8f3": {
+    "n-b07b947a913b3e1fc0aadbf9": {
       "unavailable": true
     },
-    "n-f8aba12d4d8bd2e43691443f": {
+    "n-a9593671b277e43281bf6d92": {
       "unavailable": true
     },
-    "n-e7e7f708d1e9f11ff45f94a2": {
+    "n-ff128245841839b220d62d08": {
       "unavailable": true
     },
-    "n-d4bc8cbbbd8c807811bf9382": {
+    "n-0a1cfcd6f64268f86f24895e": {
       "unavailable": true
     },
-    "n-5279461f6b1628cd58b98cd3": {
+    "n-590937be50dc3b1e75cae83a": {
       "unavailable": true
     },
-    "n-38f26721017f770d31d2ff29": {
+    "n-450e293e0f20f9d2ab882899": {
       "unavailable": true
     },
-    "n-9e16443c4168ccfecba4e9ef": {
+    "n-06eb225d0a07a3e64f4bb5a9": {
       "unavailable": true
     },
-    "n-fd65cb04509caccc467d1989": {
+    "n-66624adb7ce6c54499ee8a10": {
       "unavailable": true
     },
-    "n-3b1cab59a11b5d2884d60daf": {
+    "n-df070dea8c244e7034c27c7b": {
       "unavailable": true
     },
-    "n-7736ba1ab256fd208ad937ab": {
+    "n-93b82d9d27da5aa7c64234e6": {
       "unavailable": true
     },
-    "n-880d6db030ae02e93d148f79": {
+    "n-9e9223e8bf0a0c5e07bfecfc": {
       "unavailable": true
     },
-    "n-3803e0d596bc91f62e53b71f": {
+    "n-c61619867c2fbd0f03f086c4": {
       "unavailable": true
     },
-    "n-c4182ad92175fc991c906c3c": {
+    "n-c3a810b707000716b1450969": {
       "unavailable": true
     },
-    "n-bcb0d1f25e7246494d4971a5": {
-      "unavailable": true
-    },
-    "n-d1ba18f752fa675734f72bf6": {
-      "unavailable": true
-    },
-    "n-4eff5fcd0b4b6f69dcb6d109": {
-      "unavailable": true
-    },
-    "n-4be619f802a14a93043e8711": {
+    "n-baa802f33c4e5748fa760408": {
       "unavailable": true
     },
     "n-e037642f389279c28a6bfd7f": {
       "unavailable": true
     },
-    "n-2620f97baf092867fd0aacf4": {
+    "n-b893f76ccccba76407ed877b": {
+      "unavailable": true
+    },
+    "n-272b6edaaf5fb1094b2104ce": {
+      "unavailable": true
+    },
+    "n-9f88de8dd6419e15a98ca3f9": {
+      "unavailable": true
+    },
+    "n-31b0308c1b12e87cfd09b877": {
       "unavailable": true
     }
   },
