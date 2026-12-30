@@ -2,407 +2,410 @@
   "schema": 1,
   "status": "publicada",
   "date": "2026-12-29",
-  "updatedAt": "2026-12-29T21:03:05.386361-03:00",
-  "lead": "n-efff12bcd2484db5377c0342",
+  "updatedAt": "2026-12-29T22:03:04.899755-03:00",
+  "lead": "n-39ba8a876e9a981310b510d2",
   "cover": [
-    "n-08fc23b7eb1738468f20771e",
-    "n-de487e929fdff5d624713bcb",
-    "n-61724173545ec8b4b9d9f46d",
-    "n-576df3462245f0d03adcb7ea",
-    "n-efff12bcd2484db5377c0342",
-    "n-bd2982694290745bceb426c6",
-    "n-40bafd8f26b7d72bb9895449",
-    "n-e1ce1902620f8b7eb8c476ce",
+    "n-2eb7ac696d55e02ca3c6db71",
+    "n-c637a0942ce27a5bcc8f6172",
+    "n-22208606b9f27b0c48515ac6",
+    "n-e96a077ec20172392270cf18",
+    "n-39ba8a876e9a981310b510d2",
+    "n-a5722555b597341e9d3dc676",
+    "n-835eb8664a13d5557a003a3b",
+    "n-274bf9122257c995e537837e",
     "n-a1195f1a23a62f35b1c97831"
   ],
   "daily": {
     "Brasil": [
-      "n-efff12bcd2484db5377c0342",
-      "n-08fc23b7eb1738468f20771e",
-      "n-de487e929fdff5d624713bcb",
-      "n-61724173545ec8b4b9d9f46d",
-      "n-576df3462245f0d03adcb7ea"
+      "n-39ba8a876e9a981310b510d2",
+      "n-2eb7ac696d55e02ca3c6db71",
+      "n-c637a0942ce27a5bcc8f6172",
+      "n-22208606b9f27b0c48515ac6",
+      "n-e96a077ec20172392270cf18"
     ],
     "Mundo": [
-      "n-bd2982694290745bceb426c6",
-      "n-40bafd8f26b7d72bb9895449",
-      "n-e1ce1902620f8b7eb8c476ce",
+      "n-a5722555b597341e9d3dc676",
+      "n-835eb8664a13d5557a003a3b",
+      "n-274bf9122257c995e537837e",
       "n-a1195f1a23a62f35b1c97831",
-      "n-035fae413852c5db968fbd13"
+      "n-40bafd8f26b7d72bb9895449"
     ]
   },
   "videoTitles": [
-    "JORGE VIANA NO MEIO AMBIENTE | REAJUSTES DO SENADO E ONU DEBATE CUBA",
-    "LULA E A EQUIPE MINISTERIAL | ATAQUES NO IÊMEN E REAJUSTES DE SALÁRIOS",
-    "CENÁRIO POLÍTICO BRASILEIRO | AUMENTO DE SALÁRIOS NO SENADO E CRISE NO IRAQUE",
-    "NOVO MINISTRO DO MEIO AMBIENTE | SITUAÇÃO NA CRIMEIA E GASTOS DO GOVERNO"
+    "ATAQUE A CUBA E POSSE NO BANCO DO BRASIL | BRASIL CRITICA EUA E ANUNCIA MUDANÇAS ECONÔMICAS"
   ],
   "coverThumbnails": [
-    "ONU DISCUTE ATAQUE DOS EUA A CUBA SOB TENSÃO GLOBAL E DIREITO INTERNACIONAL",
-    "ALCOLUMBRE PROMULGA AUMENTOS SALARIAIS PARA O JUDICIÁRIO E O SENADO",
-    "ENTREGA DE CASAS POPULARES PELO GOVERNO LULA GERA CRÍTICAS SOBRE GASTOS"
+    "ONU REPUDIA INVESTIDA MILITAR AMERICANA CONTRA CUBA E BRASIL CLASSIFICA A JUSTIFICATIVA COMO FICÇÃO",
+    "MANIFESTANTES BRASILEIROS PROTESTAM CONTRA ATAQUE DOS ESTADOS UNIDOS E DECLARAM APOIO A CUBA",
+    "ROSSANO MARANHÃO É OFICIALMENTE NOMEADO COMO O NOVO PRESIDENTE DO BANCO DO BRASIL NO GOVERNO",
+    "POBLAÇÃO VIVE CLIMA DE TERROR E INCERTEZA EM CASABLANCA APÓS BOMBARDEIO ORDENADO POR DONALD TRUMP"
   ],
   "news": [
     {
-      "id": "n-efff12bcd2484db5377c0342",
+      "id": "n-39ba8a876e9a981310b510d2",
       "cat": "Brasil",
-      "type": "Política e instituições",
-      "title": "Lula define petista Jorge Viana no Meio Ambiente, e PC do B ficará com Empreendedorismo",
-      "source": "www1.folha.uol.com.br",
+      "type": "Crises e geopolítica",
+      "title": "ONU condena ataque dos EUA a Cuba, e Brasil chama justificativa de 'ficção'; veja",
+      "source": "www.correiobraziliense.com.br",
       "date": "29/12",
-      "url": "https://www1.folha.uol.com.br/poder/2026/12/lula-define-petista-jorge-viana-no-meio-ambiente-e-pc-do-b-ficara-com-empreendedorismo.shtml",
+      "url": "https://www.correiobraziliense.com.br/mundo/2026/12/7560933-onu-condena-ataque-dos-eua-a-cuba-brasil-chama-de-ficcao.html",
       "youtube": [
-        "LULA ANUNCIA JORGE VIANA NO MEIO AMBIENTE E PC DO B NO EMPREENDEDORISMO"
+        "ONU REPUDIA INVESTIDA MILITAR AMERICANA CONTRA CUBA E BRASIL CLASSIFICA ARGUMENTO COMO FICÇÃO"
       ],
       "thumbnail": [
-        "LULA ANUNCIA JORGE VIANA NO MEIO AMBIENTE E PC DO B NO EMPREENDEDORISMO"
+        "ONU REPUDIA INVESTIDA MILITAR AMERICANA CONTRA CUBA E BRASIL CLASSIFICA ARGUMENTO COMO FICÇÃO"
       ]
     },
     {
-      "id": "n-08fc23b7eb1738468f20771e",
+      "id": "n-2eb7ac696d55e02ca3c6db71",
       "cat": "Brasil",
       "type": "Política e instituições",
-      "title": "Jorge Viana será o novo ministro do Meio Ambiente no quarto mandato de Lula",
-      "source": "www.campograndenews.com.br",
+      "title": "Quem é Rossano Maranhão, que assumirá o Banco do Brasil no governo Lula 4",
+      "source": "veja.abril.com.br",
       "date": "29/12",
-      "url": "https://www.campograndenews.com.br/politica/jorge-viana-sera-o-novo-ministro-do-meio-ambiente-no-quarto-mandato-de-lula",
+      "url": "https://veja.abril.com.br/economia/quem-e-rossano-maranhao-que-assumira-o-banco-do-brasil-no-governo-lula-4/",
       "youtube": [
-        "JORGE VIANA É CONFIRMADO COMO O NOVO MINISTRO DO MEIO AMBIENTE NO GOVERNO LULA"
+        "ROSSANO MARANHÃO É ESCOLHIDO PARA PRESIDIR O BANCO DO BRASIL NO NOVO GOVERNO LULA"
       ],
       "thumbnail": [
-        "JORGE VIANA É CONFIRMADO COMO O NOVO MINISTRO DO MEIO AMBIENTE NO GOVERNO LULA"
+        "ROSSANO MARANHÃO É ESCOLHIDO PARA PRESIDIR O BANCO DO BRASIL NO NOVO GOVERNO LULA"
       ]
     },
     {
-      "id": "n-de487e929fdff5d624713bcb",
-      "cat": "Brasil",
-      "type": "Política e instituições",
-      "title": "Governo Lula entrega casas populares e enfrenta críticas sobre promessas e gastos",
-      "source": "www.gazetadopovo.com.br",
-      "date": "29/12",
-      "url": "https://www.gazetadopovo.com.br/ideias/lula-entrega-residencias-populares-mas-mantem-promessa-da-picanha-em-espera/",
-      "youtube": [
-        "GOVERNO LULA ENTREGA UNIDADES HABITACIONAIS E ENFRENTA CRÍTICAS SOBRE GASTOS"
-      ],
-      "thumbnail": [
-        "GOVERNO LULA ENTREGA UNIDADES HABITACIONAIS E ENFRENTA CRÍTICAS SOBRE GASTOS"
-      ]
-    },
-    {
-      "id": "n-61724173545ec8b4b9d9f46d",
+      "id": "n-c637a0942ce27a5bcc8f6172",
       "cat": "Brasil",
       "type": "Notícias",
-      "title": "Alcolumbre autoriza aumento do auxílio-moradia e da cota parlamentar dos senadores",
-      "source": "valor.globo.com",
+      "title": "Ações do Banco do Brasil sobem 2,5% com Rossano Maranhão confirmado como presidente",
+      "source": "veja.abril.com.br",
       "date": "29/12",
-      "url": "https://valor.globo.com/politica/noticia/2026/12/29/alcolumbre-autoriza-aumento-do-auxilio-moradia-e-da-cota-parlamentar-dos-senadores.ghtml",
+      "url": "https://veja.abril.com.br/economia/acoes-do-banco-do-brasil-sobem-25-com-rossano-maranhao-confirmado-como-presidente/",
       "youtube": [
-        "ALCOLUMBRE AUTORIZA REAJUSTE DE AUXÍLIO-MORADIA E COTA PARLAMENTAR NO SENADO"
+        "MERCADO FINANCEIRO REAGE POSITIVAMENTE À NOMEAÇÃO E AÇÕES DO BANCO DO BRASIL SOBEM"
       ],
       "thumbnail": [
-        "ALCOLUMBRE AUTORIZA REAJUSTE DE AUXÍLIO-MORADIA E COTA PARLAMENTAR NO SENADO"
+        "MERCADO FINANCEIRO REAGE POSITIVAMENTE À NOMEAÇÃO E AÇÕES DO BANCO DO BRASIL SOBEM"
       ]
     },
     {
-      "id": "n-576df3462245f0d03adcb7ea",
+      "id": "n-22208606b9f27b0c48515ac6",
       "cat": "Brasil",
       "type": "Notícias",
-      "title": "Alcolumbre promulga reajustes salariais para Judiciário e Senado; veja valores",
-      "source": "jovempan.com.br",
+      "title": "Auxílio-moradia de senadores pode ter aumento de até 90%",
+      "source": "agenciabrasil.ebc.com.br",
       "date": "29/12",
-      "url": "https://jovempan.com.br/politica/alcolumbre-promulga-reajustes-salariais-para-judiciario-e-senado-veja-valores/",
+      "url": "https://agenciabrasil.ebc.com.br/radioagencia-nacional/politica/audio/2026-12/auxilio-moradia-de-senadores-pode-ter-aumento-de-at%C3%A9-90",
       "youtube": [
-        "REAJUSTES SALARIAIS PARA JUDICIÁRIO E SENADO SÃO PROMULGADOS POR ALCOLUMBRE"
+        "SENADO FEDERAL DEBATE PROPOSTA DE AUMENTO DE ATÉ NOVENTA POR CENTO EM AUXÍLIO-MORADIA"
       ],
       "thumbnail": [
-        "REAJUSTES SALARIAIS PARA JUDICIÁRIO E SENADO SÃO PROMULGADOS POR ALCOLUMBRE"
+        "SENADO FEDERAL DEBATE PROPOSTA DE AUMENTO DE ATÉ NOVENTA POR CENTO EM AUXÍLIO-MORADIA"
       ]
     },
     {
-      "id": "n-68cc4f4e4400cd9bace8e42b",
+      "id": "n-e96a077ec20172392270cf18",
+      "cat": "Brasil",
+      "type": "Notícias",
+      "title": "Brasil aciona Lei da Reciprocidade contra União Europeia",
+      "source": "agenciabrasil.ebc.com.br",
+      "date": "29/12",
+      "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/brasil-aciona-lei-da-reciprocidade-contra-uniao-europeia",
+      "youtube": [
+        "GOVERNO FEDERAL RESPONDE E ACIONA LEI DA RECIPROCIDADE CONTRA PAÍSES DA UNIÃO EUROPEIA"
+      ],
+      "thumbnail": [
+        "GOVERNO FEDERAL RESPONDE E ACIONA LEI DA RECIPROCIDADE CONTRA PAÍSES DA UNIÃO EUROPEIA"
+      ]
+    },
+    {
+      "id": "n-e5777bb535ee7ea39105a846",
       "cat": "Brasil",
       "type": "Escândalos e justiça",
-      "title": "Justiça suspende horário reduzido em shoppings de MT",
+      "title": "Mpox em Marabá: 6 casos confirmados e 4 suspeitos em investigação",
       "source": "g1.globo.com",
       "date": "29/12",
-      "url": "https://g1.globo.com/mt/mato-grosso/noticia/2026/12/29/justica-suspende-reducao-do-horario-de-lojas-em-shoppings-de-cuiaba-e-varzea-grande.ghtml",
+      "url": "https://g1.globo.com/pa/para/noticia/2026/12/29/mpox-seis-casos-sao-confirmados-e-quatro-seguem-em-investigacao-em-maraba-no-pa.ghtml",
       "youtube": [
-        "JUSTIÇA SUSPENDE REDUÇÃO DE HORÁRIO DE FUNCIONAMENTO EM SHOPPINGS DE MATO GROSSO"
+        "SECRETARIA DE SAÚDE CONFIRMA SURTO DE MPOX COM SEIS CASOS REGISTRADOS NA CIDADE DE MARABÁ"
       ],
       "thumbnail": [
-        "JUSTIÇA SUSPENDE REDUÇÃO DE HORÁRIO DE FUNCIONAMENTO EM SHOPPINGS DE MATO GROSSO"
+        "SECRETARIA DE SAÚDE CONFIRMA SURTO DE MPOX COM SEIS CASOS REGISTRADOS NA CIDADE DE MARABÁ"
       ]
     },
     {
-      "id": "n-a61a8b1668900bdd239d01ac",
+      "id": "n-da314ef428e42a557d8d90af",
       "cat": "Brasil",
-      "type": "Notícias",
-      "title": "Dono do 1º CNPJ do Brasil, BB recebe também o primeiro código alfanumérico",
-      "source": "valor.globo.com",
+      "type": "Trabalho e empresas",
+      "title": "Trabalhadores de empresas de ônibus encerram greve no Rio de Janeiro",
+      "source": "agenciabrasil.ebc.com.br",
       "date": "29/12",
-      "url": "https://valor.globo.com/financas/noticia/2026/12/29/dono-do-1-cnpj-do-brasil-bb-recebe-tambm-o-primeiro-cdigo-alfanumrico.ghtml",
+      "url": "https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/trabalhadores-de-empresas-de-onibus-encerram-greve-no-rio-de-janeiro",
       "youtube": [
-        "BANCO DO BRASIL RECEBE PRIMEIRO CÓDIGO ALFANUMÉRICO APÓS TER O 1º CNPJ"
+        "GREVE DE MOTORISTAS E COBRADORES DE ÔNIBUS CHEGA AO FIM APÓS ACORDO NO RIO"
       ],
       "thumbnail": [
-        "BANCO DO BRASIL RECEBE PRIMEIRO CÓDIGO ALFANUMÉRICO APÓS TER O 1º CNPJ"
+        "GREVE DE MOTORISTAS E COBRADORES DE ÔNIBUS CHEGA AO FIM APÓS ACORDO NO RIO"
       ]
     },
     {
-      "id": "n-60e4855d3957729c3ccb4982",
+      "id": "n-90bbbff8d51b5236051359bf",
       "cat": "Brasil",
       "type": "Notícias",
-      "title": "Nunes sanciona orçamento de R$ 147,2 bilhões para SP em 2027 e veta Secretaria da Pessoa Idosa",
-      "source": "www.terra.com.br",
+      "title": "Em meio a uma onda de calor, Rio sofre cortes de energia antes do Réveillon",
+      "source": "noticias.uol.com.br",
       "date": "29/12",
-      "url": "https://www.terra.com.br/noticias/brasil/politica/nunes-sanciona-orcamento-de-r-1472-bilhoes-para-sp-em-2027-e-veta-secretaria-da-pessoa-idosa,65949c43eec79a22cad07f573a8810b4fgigst3v.html",
+      "url": "https://noticias.uol.com.br/ultimas-noticias/afp/2026/12/29/em-meio-a-uma-onda-de-calor-rio-sofre-cortes-de-energia-antes-do-reveillon.htm",
       "youtube": [
-        "PREFEITO NUNES SANCIONA ORÇAMENTO BILIONÁRIO PARA SÃO PAULO COM VETOS"
+        "RIO DE JANEIRO ENFRENTA ONDA DE CALOR E SUCESSIVAS FALHAS NO FORNECIMENTO DE ENERGIA"
       ],
       "thumbnail": [
-        "PREFEITO NUNES SANCIONA ORÇAMENTO BILIONÁRIO PARA SÃO PAULO COM VETOS"
+        "RIO DE JANEIRO ENFRENTA ONDA DE CALOR E SUCESSIVAS FALHAS NO FORNECIMENTO DE ENERGIA"
       ]
     },
     {
-      "id": "n-8f6457f8bccdfa8bc07f20af",
+      "id": "n-840ef30f8e472632fe49b0b5",
       "cat": "Brasil",
       "type": "Notícias",
-      "title": "Até quando vai a onda de calor? Veja previsão do tempo para o país",
-      "source": "jovempan.com.br",
+      "title": "Conselhos aprovam aumento da passagem de ônibus para R$ 6 e enviam proposta ao prefeito de Boa Vista",
+      "source": "g1.globo.com",
       "date": "29/12",
-      "url": "https://jovempan.com.br/brasil/ate-quando-vai-a-onda-de-calor-veja-previsao-do-tempo-para-o-pais/",
+      "url": "https://g1.globo.com/rr/roraima/noticia/2026/12/29/conselhos-aprovam-aumento-da-passagem-de-onibus-para-r-6-e-enviam-proposta-ao-prefeito-de-boa-vista.ghtml",
       "youtube": [
-        "ONDA DE CALOR: SAIBA QUANDO AS ALTAS TEMPERATURAS DEVEM DIMINUIR NO PAÍS"
+        "CONSELHO MUNICIPAL APROVA TARIFA DE SEIS REAIS PARA TRANSPORTE PÚBLICO EM BOA VISTA"
       ],
       "thumbnail": [
-        "ONDA DE CALOR: SAIBA QUANDO AS ALTAS TEMPERATURAS DEVEM DIMINUIR NO PAÍS"
+        "CONSELHO MUNICIPAL APROVA TARIFA DE SEIS REAIS PARA TRANSPORTE PÚBLICO EM BOA VISTA"
       ]
     },
     {
-      "id": "n-aed22fd84d5ab44c6ca64b28",
+      "id": "n-263366f49725b89c4a9db45c",
       "cat": "Brasil",
       "type": "Notícias",
-      "title": "Falta de energia no Rio de Janeiro: Light admite falha em planejamento na onda de calor",
-      "source": "www.terra.com.br",
+      "title": "Lei fixa 35 anos como idade máxima para ingresso na PM e nos bombeiros",
+      "source": "noticias.uol.com.br",
       "date": "29/12",
-      "url": "https://www.terra.com.br/noticias/brasil/cidades/falta-de-energia-no-rio-de-janeiro-light-admite-falha-em-planejamento-na-onda-de-calor,1cbbc84dc24cb53a8fb4211c36f3c8b33qbq04f3.html",
+      "url": "https://noticias.uol.com.br/ultimas-noticias/agencia-estado/2026/12/29/lei-fixa-35-anos-como-idade-maxima-para-ingresso-na-pm-e-nos-bombeiros.htm",
       "youtube": [
-        "LIGHT ADMITE FALHAS NO PLANEJAMENTO APÓS APAGÕES NO RIO DURANTE ONDA DE CALOR"
+        "NOVA LEGISLAÇÃO ESTABELECE LIMITE DE TRINTA E CINCO ANOS PARA INGRESSO EM POLÍCIA E BOMBEIROS"
       ],
       "thumbnail": [
-        "LIGHT ADMITE FALHAS NO PLANEJAMENTO APÓS APAGÕES NO RIO DURANTE ONDA DE CALOR"
+        "NOVA LEGISLAÇÃO ESTABELECE LIMITE DE TRINTA E CINCO ANOS PARA INGRESSO EM POLÍCIA E BOMBEIROS"
       ]
     },
     {
-      "id": "n-013f7092bfcb86ce758527ba",
+      "id": "n-5fd11376fec28922bb14fdd9",
       "cat": "Brasil",
       "type": "Notícias",
-      "title": "Liderança do PCC em Dourados é incluída na lista da Interpol",
+      "title": "Furto na Papuda: terceirizado é preso por roubar policiais penais",
+      "source": "g1.globo.com",
+      "date": "29/12",
+      "url": "https://g1.globo.com/df/distrito-federal/noticia/2026/12/29/policia-prende-suspeito-de-furtar-cartoes-bancarios-de-policiais-dentro-da-papuda-no-df.ghtml",
+      "youtube": [
+        "FUNCIONÁRIO TERCEIRIZADO É PRESO APÓS FURTAR OBJETOS DE POLICIAIS PENAIS NO COMPLEXO DA PAPUDA"
+      ],
+      "thumbnail": [
+        "FUNCIONÁRIO TERCEIRIZADO É PRESO APÓS FURTAR OBJETOS DE POLICIAIS PENAIS NO COMPLEXO DA PAPUDA"
+      ]
+    },
+    {
+      "id": "n-a5722555b597341e9d3dc676",
+      "cat": "Mundo",
+      "type": "Protestos e conflitos sociais",
+      "title": "Grupo protesta contra ofensiva dos EUA e manifesta apoio a Cuba em Campo Grande",
       "source": "www.campograndenews.com.br",
       "date": "29/12",
-      "url": "https://www.campograndenews.com.br/cidades/interior/lideranca-do-pcc-em-dourados-e-incluida-na-lista-da-interpol",
+      "url": "https://www.campograndenews.com.br/politica/grupo-protesta-contra-ofensiva-dos-eua-e-manifesta-apoio-a-cuba-em-campo-grande",
       "youtube": [
-        "LÍDER DO PCC EM DOURADOS É INCLUÍDO NA LISTA DE PROCURADOS DA INTERPOL"
+        "MANIFESTANTES PROTESTAM CONTRA ATAQUE DOS EUA E DECLARAM APOIO A CUBA NO BRASIL"
       ],
       "thumbnail": [
-        "LÍDER DO PCC EM DOURADOS É INCLUÍDO NA LISTA DE PROCURADOS DA INTERPOL"
+        "MANIFESTANTES PROTESTAM CONTRA ATAQUE DOS EUA E DECLARAM APOIO A CUBA NO BRASIL"
       ]
     },
     {
-      "id": "n-bd2982694290745bceb426c6",
+      "id": "n-835eb8664a13d5557a003a3b",
+      "cat": "Mundo",
+      "type": "Notícias",
+      "title": "Medo, incerteza e lágrimas em Casablanca após o bombardeio de Trump",
+      "source": "elpais.com",
+      "date": "29/12",
+      "url": "https://elpais.com/america/2026-12-29/miedo-incertidumbre-y-lagrimas-en-casablanca-tras-el-bombardeo-de-trump.html",
+      "youtube": [
+        "POBLAÇÃO VIVE CLIMA DE TERROR EM CASABLANCA APÓS NOVO BOMBARDEIO ORDENADO POR TRUMP"
+      ],
+      "thumbnail": [
+        "POBLAÇÃO VIVE CLIMA DE TERROR EM CASABLANCA APÓS NOVO BOMBARDEIO ORDENADO POR TRUMP"
+      ]
+    },
+    {
+      "id": "n-274bf9122257c995e537837e",
       "cat": "Mundo",
       "type": "Crises e geopolítica",
-      "title": "Membros do Conselho de Segurança da ONU divergem sobre ataque dos EUA a Cuba e direito internacional",
-      "source": "www.aljazeera.com",
+      "title": "Ucrânia alocará 1 bilhão de euros de empréstimo da UE para produção de armas, diz primeiro-ministro",
+      "source": "tass.com",
       "date": "29/12",
-      "url": "https://www.aljazeera.com/news/2026/12/29/un-security-council-members-spar-over-us-strike-on-cuba-international-law?traffic_source=rss",
+      "url": "https://tass.com/world/2243139",
       "youtube": [
-        "ONU DEBATE ATAQUE DOS EUA A CUBA EM MEIO A DIVERGÊNCIAS SOBRE DIREITO INTERNACIONAL"
+        "GOVERNO DA UCRÂNIA VAI INVESTIR UM BILHÃO DE EUROS NA PRODUÇÃO LOCAL DE ARMAMENTOS"
       ],
       "thumbnail": [
-        "ONU DEBATE ATAQUE DOS EUA A CUBA EM MEIO A DIVERGÊNCIAS SOBRE DIREITO INTERNACIONAL"
-      ]
-    },
-    {
-      "id": "n-40bafd8f26b7d72bb9895449",
-      "cat": "Mundo",
-      "type": "Política e instituições",
-      "title": "Irã aumenta envio de armas e dinheiro para milícia aliada no Iraque sob pressão do governo",
-      "source": "www.straitstimes.com",
-      "date": "29/12",
-      "url": "https://www.straitstimes.com/world/middle-east/iran-boosts-arms-and-cash-to-iraqi-militia-ally-facing-government-pressure",
-      "youtube": [
-        "IRÃ AUMENTA APOIO FINANCEIRO E MILITAR A MILÍCIA ALIADA NO IRAQUE"
-      ],
-      "thumbnail": [
-        "IRÃ AUMENTA APOIO FINANCEIRO E MILITAR A MILÍCIA ALIADA NO IRAQUE"
-      ]
-    },
-    {
-      "id": "n-e1ce1902620f8b7eb8c476ce",
-      "cat": "Mundo",
-      "type": "Crises e geopolítica",
-      "title": "Ucrânia reduziu significativamente o uso militar da Crimeia pela Rússia, diz Kiev",
-      "source": "www.straitstimes.com",
-      "date": "29/12",
-      "url": "https://www.straitstimes.com/world/europe/ukraine-significantly-reduced-russian-military-use-of-crimea-kyiv-says",
-      "youtube": [
-        "KIEV AFIRMA QUE UCRÂNIA REDUZIU CAPACIDADE MILITAR RUSSA NA CRIMEIA"
-      ],
-      "thumbnail": [
-        "KIEV AFIRMA QUE UCRÂNIA REDUZIU CAPACIDADE MILITAR RUSSA NA CRIMEIA"
+        "GOVERNO DA UCRÂNIA VAI INVESTIR UM BILHÃO DE EUROS NA PRODUÇÃO LOCAL DE ARMAMENTOS"
       ]
     },
     {
       "id": "n-a1195f1a23a62f35b1c97831",
       "cat": "Mundo",
       "type": "Crises e geopolítica",
-      "title": "26 mortos em ataques perto do porto de Mocha, no Iêmen",
+      "title": "26 mortos em ataques perto do Porto de Mocha, no Iêmen",
       "source": "efe.com",
       "date": "29/12",
       "url": "https://efe.com/english/latest-news/2026-12-29/saudi-airstrikes-yemen-mocha-port/",
       "youtube": [
-        "ATAQUES PRÓXIMOS AO PORTO DE MOCHA NO IÊMEN DEIXAM 26 PESSOAS MORTAS"
+        "ATAQUES NO IÊMEN DEIXAM VINTE E SEIS MORTOS NAS PROXIMIDADES DO PORTO DE MOCHA"
       ],
       "thumbnail": [
-        "ATAQUES PRÓXIMOS AO PORTO DE MOCHA NO IÊMEN DEIXAM 26 PESSOAS MORTAS"
+        "ATAQUES NO IÊMEN DEIXAM VINTE E SEIS MORTOS NAS PROXIMIDADES DO PORTO DE MOCHA"
+      ]
+    },
+    {
+      "id": "n-40bafd8f26b7d72bb9895449",
+      "cat": "Mundo",
+      "type": "Política e instituições",
+      "title": "Irã aumenta envio de armas e dinheiro para milícia aliada no Iraque, que enfrenta pressão do governo",
+      "source": "www.straitstimes.com",
+      "date": "29/12",
+      "url": "https://www.straitstimes.com/world/middle-east/iran-boosts-arms-and-cash-to-iraqi-militia-ally-facing-government-pressure",
+      "youtube": [
+        "IRÃ INTENSIFICA APOIO MILITAR E FINANCEIRO A GRUPOS ALIADOS EM MEIO À CRISE NO IRAQUE"
+      ],
+      "thumbnail": [
+        "IRÃ INTENSIFICA APOIO MILITAR E FINANCEIRO A GRUPOS ALIADOS EM MEIO À CRISE NO IRAQUE"
+      ]
+    },
+    {
+      "id": "n-d53faab7eed10f19399f4d23",
+      "cat": "Mundo",
+      "type": "Notícias",
+      "title": "Alemanha bate recorde de exportações de armas em 2026",
+      "source": "www.dw.com",
+      "date": "29/12",
+      "url": "https://www.dw.com/pt-br/alemanha-quebra-recorde-de-exporta%C3%A7%C3%B5es-de-armas-em-2026/a-80316863?maca=bra-rss-br-ale-1155-rdf",
+      "youtube": [
+        "ALEMANHA ALCANÇA MARCA HISTÓRICA E REGISTRA RECORDE NAS EXPORTAÇÕES DE ARMAS DURANTE 2026"
+      ],
+      "thumbnail": [
+        "ALEMANHA ALCANÇA MARCA HISTÓRICA E REGISTRA RECORDE NAS EXPORTAÇÕES DE ARMAS DURANTE 2026"
+      ]
+    },
+    {
+      "id": "n-5ae22155fd9510e5b7ae21c6",
+      "cat": "Mundo",
+      "type": "Notícias",
+      "title": "Juiz argentino decreta o bloqueio de bens de Manuel Adorni e o proíbe de sair do país",
+      "source": "elpais.com",
+      "date": "29/12",
+      "url": "https://elpais.com/argentina/2026-12-29/un-juez-argentino-dicta-la-inhibicion-de-bienes-de-manuel-adorni-y-le-impide-salir-del-pais.html",
+      "youtube": [
+        "JUSTIÇA ARGENTINA DETERMINA BLOQUEIO DE BENS E PROÍBE SAÍDA DE MANUEL ADORNI DO PAÍS"
+      ],
+      "thumbnail": [
+        "JUSTIÇA ARGENTINA DETERMINA BLOQUEIO DE BENS E PROÍBE SAÍDA DE MANUEL ADORNI DO PAÍS"
       ]
     },
     {
       "id": "n-035fae413852c5db968fbd13",
       "cat": "Mundo",
       "type": "Crises e geopolítica",
-      "title": "Israel entra no conselho do UNICEF apesar de ter matado mais de 20 mil crianças",
+      "title": "Israel ingressa no conselho do UNICEF apesar de matar mais de 20 mil crianças",
       "source": "www.aljazeera.com",
       "date": "29/12",
       "url": "https://www.aljazeera.com/news/2026/12/29/israel-joining-unicef-board-despite-killing-over-20000-children?traffic_source=rss",
       "youtube": [
-        "ISRAEL ENTRA NO CONSELHO DO UNICEF EM MEIO A CRÍTICAS POR MORTES EM GAZA"
+        "ISRAEL ENTRA NO CONSELHO DO UNICEF SOB INTENSAS CRÍTICAS PELA MORTE DE MILHARES DE CRIANÇAS"
       ],
       "thumbnail": [
-        "ISRAEL ENTRA NO CONSELHO DO UNICEF EM MEIO A CRÍTICAS POR MORTES EM GAZA"
+        "ISRAEL ENTRA NO CONSELHO DO UNICEF SOB INTENSAS CRÍTICAS PELA MORTE DE MILHARES DE CRIANÇAS"
       ]
     },
     {
       "id": "n-6b1a4c5fbbdd9372f41a0925",
       "cat": "Mundo",
       "type": "Crises e geopolítica",
-      "title": "Médicos Sem Fronteiras suspende clínicas no Sudão do Sul após ataques a funcionários",
+      "title": "Médicos Sem Fronteiras suspende clínicas no Sudão do Sul após ataques contra equipe",
       "source": "www.aljazeera.com",
       "date": "29/12",
       "url": "https://www.aljazeera.com/news/2026/12/29/msf-suspends-south-sudan-clinics-after-staff-attacks?traffic_source=rss",
       "youtube": [
-        "MÉDICOS SEM FRONTEIRAS SUSPENDE ATIVIDADES NO SUDÃO DO SUL APÓS VIOLÊNCIA"
+        "MÉDICOS SEM FRONTEIRAS SUSPENDE ATIVIDADES NO SUDÃO DO SUL APÓS ATAQUES AOS PROFISSIONAIS"
       ],
       "thumbnail": [
-        "MÉDICOS SEM FRONTEIRAS SUSPENDE ATIVIDADES NO SUDÃO DO SUL APÓS VIOLÊNCIA"
+        "MÉDICOS SEM FRONTEIRAS SUSPENDE ATIVIDADES NO SUDÃO DO SUL APÓS ATAQUES AOS PROFISSIONAIS"
       ]
     },
     {
-      "id": "n-cd778e7812f1a5733934a332",
+      "id": "n-478601f415d5eeddd7323cc9",
       "cat": "Mundo",
       "type": "Notícias",
-      "title": "Índia rejeita reivindicações de Daca sobre o retorno de Hasina e alerta Bangladesh contra 'aventuras'",
-      "source": "timesofindia.indiatimes.com",
+      "title": "Ministério da Segurança Pública emite 7 medidas para combater ataques cibernéticos por IA",
+      "source": "www.dw.com",
       "date": "29/12",
-      "url": "https://timesofindia.indiatimes.com/short-videos/briefs/india-rejects-dhakas-claims-on-hasinas-return-warns-bangladesh-against-misadventure/shorttakes/137146741.cms",
-      "youtube": [
-        "ÍNDIA REJEITA PEDIDO DE DACA SOBRE RETORNO DE HASINA E ALERTA BANGLADESH"
-      ],
-      "thumbnail": [
-        "ÍNDIA REJEITA PEDIDO DE DACA SOBRE RETORNO DE HASINA E ALERTA BANGLADESH"
-      ]
-    },
-    {
-      "id": "n-2000f4e12ce2e97b309a2df0",
-      "cat": "Mundo",
-      "type": "Notícias",
-      "title": "Google diz que hacker roubou código de dois modelos de IA Gemini em violação de dados",
-      "source": "www.channelnewsasia.com",
-      "date": "29/12",
-      "url": "https://www.channelnewsasia.com/business/google-says-hacker-stole-code-two-gemini-ai-models-in-data-breach-6741601",
-      "youtube": [
-        "HACKER ROUBA CÓDIGO FONTE DE DOIS MODELOS DE INTELIGÊNCIA ARTIFICIAL DO GOOGLE"
-      ],
-      "thumbnail": [
-        "HACKER ROUBA CÓDIGO FONTE DE DOIS MODELOS DE INTELIGÊNCIA ARTIFICIAL DO GOOGLE"
-      ]
-    },
-    {
-      "id": "n-faf6437a4cbb673fdc771e9d",
-      "cat": "Mundo",
-      "type": "Notícias",
-      "title": "Preços do petróleo caem apesar dos ataques a petroleiros no Golfo",
-      "source": "www.channelnewsasia.com",
-      "date": "29/12",
-      "url": "https://www.channelnewsasia.com/business/oil-prices-dip-despite-gulf-tanker-attacks-6740511",
-      "youtube": [
-        "PREÇO DO PETRÓLEO QUEDA APÓS ATAQUES A NAVIOS PETROLEIROS NO GOLFO"
-      ],
-      "thumbnail": [
-        "PREÇO DO PETRÓLEO QUEDA APÓS ATAQUES A NAVIOS PETROLEIROS NO GOLFO"
-      ]
-    },
-    {
-      "id": "n-04c89849d2db66b317021fff",
-      "cat": "Mundo",
-      "type": "Notícias",
-      "title": "Parlamento aprova emendas à Lei Ferroviária, preparando caminho para operações de trem-bala na Índia",
-      "source": "economictimes.indiatimes.com",
-      "date": "29/12",
-      "url": "https://economictimes.indiatimes.com/industry/transportation/railways/parliament-approves-amendments-to-the-railways-act-paving-the-way-for-indias-bullet-train-operations/articleshow/137149616.cms",
-      "youtube": [
-        "PARLAMENTO INDIANO APROVA LEI QUE VIABILIZA OPERAÇÃO DE TREM-BALA NO PAÍS"
-      ],
-      "thumbnail": [
-        "PARLAMENTO INDIANO APROVA LEI QUE VIABILIZA OPERAÇÃO DE TREM-BALA NO PAÍS"
-      ]
+      "url": "https://www.dw.com/zh/ai%E9%BB%91%E5%AE%A2%E6%94%BB%E5%87%BB%E5%90%8E-%E4%B8%AD%E5%9B%BD%E6%94%BF%E5%BA%9C%E8%A6%81%E6%B1%82%E4%BC%81%E4%B8%9A%E6%8F%90%E5%8D%87%E7%BD%91%E7%BB%9C%E5%AE%89%E5%85%A8/a-80316023?maca=chi-rss-chi-sci-1050-rdf",
+      "youtube": [],
+      "thumbnail": []
     }
   ],
   "photos": {
-    "n-efff12bcd2484db5377c0342": {
+    "n-39ba8a876e9a981310b510d2": {
       "unavailable": true
     },
-    "n-08fc23b7eb1738468f20771e": {
+    "n-2eb7ac696d55e02ca3c6db71": {
       "unavailable": true
     },
-    "n-de487e929fdff5d624713bcb": {
+    "n-c637a0942ce27a5bcc8f6172": {
       "unavailable": true
     },
-    "n-61724173545ec8b4b9d9f46d": {
+    "n-22208606b9f27b0c48515ac6": {
       "unavailable": true
     },
-    "n-576df3462245f0d03adcb7ea": {
+    "n-e96a077ec20172392270cf18": {
       "unavailable": true
     },
-    "n-68cc4f4e4400cd9bace8e42b": {
+    "n-e5777bb535ee7ea39105a846": {
       "unavailable": true
     },
-    "n-a61a8b1668900bdd239d01ac": {
+    "n-da314ef428e42a557d8d90af": {
       "unavailable": true
     },
-    "n-60e4855d3957729c3ccb4982": {
+    "n-90bbbff8d51b5236051359bf": {
       "unavailable": true
     },
-    "n-8f6457f8bccdfa8bc07f20af": {
+    "n-840ef30f8e472632fe49b0b5": {
       "unavailable": true
     },
-    "n-aed22fd84d5ab44c6ca64b28": {
+    "n-263366f49725b89c4a9db45c": {
       "unavailable": true
     },
-    "n-013f7092bfcb86ce758527ba": {
+    "n-5fd11376fec28922bb14fdd9": {
       "unavailable": true
     },
-    "n-bd2982694290745bceb426c6": {
+    "n-a5722555b597341e9d3dc676": {
+      "unavailable": true
+    },
+    "n-835eb8664a13d5557a003a3b": {
+      "unavailable": true
+    },
+    "n-274bf9122257c995e537837e": {
+      "unavailable": true
+    },
+    "n-a1195f1a23a62f35b1c97831": {
       "unavailable": true
     },
     "n-40bafd8f26b7d72bb9895449": {
       "unavailable": true
     },
-    "n-e1ce1902620f8b7eb8c476ce": {
+    "n-d53faab7eed10f19399f4d23": {
       "unavailable": true
     },
-    "n-a1195f1a23a62f35b1c97831": {
+    "n-5ae22155fd9510e5b7ae21c6": {
       "unavailable": true
     },
     "n-035fae413852c5db968fbd13": {
@@ -411,16 +414,7 @@
     "n-6b1a4c5fbbdd9372f41a0925": {
       "unavailable": true
     },
-    "n-cd778e7812f1a5733934a332": {
-      "unavailable": true
-    },
-    "n-2000f4e12ce2e97b309a2df0": {
-      "unavailable": true
-    },
-    "n-faf6437a4cbb673fdc771e9d": {
-      "unavailable": true
-    },
-    "n-04c89849d2db66b317021fff": {
+    "n-478601f415d5eeddd7323cc9": {
       "unavailable": true
     }
   },
