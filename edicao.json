@@ -2,43 +2,43 @@
   "schema": 1,
   "status": "publicada",
   "date": "2026-12-29",
-  "updatedAt": "2026-12-29T22:03:04.899755-03:00",
+  "updatedAt": "2026-12-29T23:03:06.727658-03:00",
   "lead": "n-39ba8a876e9a981310b510d2",
   "cover": [
-    "n-2eb7ac696d55e02ca3c6db71",
-    "n-c637a0942ce27a5bcc8f6172",
-    "n-22208606b9f27b0c48515ac6",
+    "n-bade957bf3a4f10c95783576",
+    "n-570b6c3686a6a39859618ae1",
+    "n-fbf5b26f3c859a30580e1936",
     "n-e96a077ec20172392270cf18",
     "n-39ba8a876e9a981310b510d2",
-    "n-a5722555b597341e9d3dc676",
+    "n-0ef24844296726872d2afcf7",
+    "n-8c14c4c19216f66d3d33be8f",
     "n-835eb8664a13d5557a003a3b",
-    "n-274bf9122257c995e537837e",
-    "n-a1195f1a23a62f35b1c97831"
+    "n-035fae413852c5db968fbd13"
   ],
   "daily": {
     "Brasil": [
       "n-39ba8a876e9a981310b510d2",
-      "n-2eb7ac696d55e02ca3c6db71",
-      "n-c637a0942ce27a5bcc8f6172",
-      "n-22208606b9f27b0c48515ac6",
+      "n-bade957bf3a4f10c95783576",
+      "n-570b6c3686a6a39859618ae1",
+      "n-fbf5b26f3c859a30580e1936",
       "n-e96a077ec20172392270cf18"
     ],
     "Mundo": [
-      "n-a5722555b597341e9d3dc676",
+      "n-0ef24844296726872d2afcf7",
+      "n-8c14c4c19216f66d3d33be8f",
       "n-835eb8664a13d5557a003a3b",
-      "n-274bf9122257c995e537837e",
-      "n-a1195f1a23a62f35b1c97831",
-      "n-40bafd8f26b7d72bb9895449"
+      "n-035fae413852c5db968fbd13",
+      "n-6b1a4c5fbbdd9372f41a0925"
     ]
   },
   "videoTitles": [
-    "ATAQUE A CUBA E POSSE NO BANCO DO BRASIL | BRASIL CRITICA EUA E ANUNCIA MUDANÇAS ECONÔMICAS"
+    "BRASIL CRITICA ATAQUE DOS EUA A CUBA / LULA BUSCA APOIO DIPLOMÁTICO / AJUDA À UCRÂNIA É APROVADA"
   ],
   "coverThumbnails": [
-    "ONU REPUDIA INVESTIDA MILITAR AMERICANA CONTRA CUBA E BRASIL CLASSIFICA A JUSTIFICATIVA COMO FICÇÃO",
-    "MANIFESTANTES BRASILEIROS PROTESTAM CONTRA ATAQUE DOS ESTADOS UNIDOS E DECLARAM APOIO A CUBA",
-    "ROSSANO MARANHÃO É OFICIALMENTE NOMEADO COMO O NOVO PRESIDENTE DO BANCO DO BRASIL NO GOVERNO",
-    "POBLAÇÃO VIVE CLIMA DE TERROR E INCERTEZA EM CASABLANCA APÓS BOMBARDEIO ORDENADO POR DONALD TRUMP"
+    "BRASIL E ONU DIPLOMATICAMENTE SE UNEM PARA CONDENAR ATAQUES AMERICANOS CONTRA O PAÍS CUBANO",
+    "LULA REFORÇA VÍNCULOS COM GOVERNO DE CUBA APÓS DISCUSSÃO URGENTE NO CONSELHO DE SEGURANÇA",
+    "ADMINISTRAÇÃO TRUMP ENFRENTA PRESSÃO INTERNACIONAL NA ONU POR VIOLAÇÕES DE ACORDOS GLOBAIS",
+    "GOVERNO APROVA NOVO DECRETO PARA REFORÇAR ENVIO DE SUPORTE MILITAR AO CONFLITO NA UCRÂNIA"
   ],
   "news": [
     {
@@ -50,55 +50,55 @@
       "date": "29/12",
       "url": "https://www.correiobraziliense.com.br/mundo/2026/12/7560933-onu-condena-ataque-dos-eua-a-cuba-brasil-chama-de-ficcao.html",
       "youtube": [
-        "ONU REPUDIA INVESTIDA MILITAR AMERICANA CONTRA CUBA E BRASIL CLASSIFICA ARGUMENTO COMO FICÇÃO"
+        "ONU CONDENA ATAQUE DOS EUA A CUBA E BRASIL CLASSIFICA JUSTIFICATIVA COMO FICÇÃO DIPLOMÁTICA"
       ],
       "thumbnail": [
-        "ONU REPUDIA INVESTIDA MILITAR AMERICANA CONTRA CUBA E BRASIL CLASSIFICA ARGUMENTO COMO FICÇÃO"
+        "ONU CONDENA ATAQUE DOS EUA A CUBA E BRASIL CLASSIFICA JUSTIFICATIVA COMO FICÇÃO DIPLOMÁTICA"
       ]
     },
     {
-      "id": "n-2eb7ac696d55e02ca3c6db71",
+      "id": "n-bade957bf3a4f10c95783576",
       "cat": "Brasil",
       "type": "Política e instituições",
-      "title": "Quem é Rossano Maranhão, que assumirá o Banco do Brasil no governo Lula 4",
-      "source": "veja.abril.com.br",
+      "title": "Lula liga para Díaz-Canel após reunião do Conselho de Segurança da ONU",
+      "source": "noticias.uol.com.br",
       "date": "29/12",
-      "url": "https://veja.abril.com.br/economia/quem-e-rossano-maranhao-que-assumira-o-banco-do-brasil-no-governo-lula-4/",
+      "url": "https://noticias.uol.com.br/politica/ultimas-noticias/2026/12/29/lula-liga-para-diaz-canel-apos-reuniao-do-conselho-de-seguranca-da-onu.ghtm",
       "youtube": [
-        "ROSSANO MARANHÃO É ESCOLHIDO PARA PRESIDIR O BANCO DO BRASIL NO NOVO GOVERNO LULA"
+        "LULA CONVERSA COM DÍAZ-CANEL APÓS REUNIÃO NO CONSELHO DE SEGURANÇA DA ONU SOBRE CUBA"
       ],
       "thumbnail": [
-        "ROSSANO MARANHÃO É ESCOLHIDO PARA PRESIDIR O BANCO DO BRASIL NO NOVO GOVERNO LULA"
+        "LULA CONVERSA COM DÍAZ-CANEL APÓS REUNIÃO NO CONSELHO DE SEGURANÇA DA ONU SOBRE CUBA"
       ]
     },
     {
-      "id": "n-c637a0942ce27a5bcc8f6172",
+      "id": "n-570b6c3686a6a39859618ae1",
       "cat": "Brasil",
-      "type": "Notícias",
-      "title": "Ações do Banco do Brasil sobem 2,5% com Rossano Maranhão confirmado como presidente",
-      "source": "veja.abril.com.br",
+      "type": "Economia e impostos",
+      "title": "Vilma Pinto será subsecretária de Política Fiscal da Fazenda",
+      "source": "economia.uol.com.br",
       "date": "29/12",
-      "url": "https://veja.abril.com.br/economia/acoes-do-banco-do-brasil-sobem-25-com-rossano-maranhao-confirmado-como-presidente/",
+      "url": "https://economia.uol.com.br/colunas/jessica-sant-ana/2026/12/29/vilma-pinto-sera-subsecretaria-de-politica-fiscal-da-fazenda.htm",
       "youtube": [
-        "MERCADO FINANCEIRO REAGE POSITIVAMENTE À NOMEAÇÃO E AÇÕES DO BANCO DO BRASIL SOBEM"
+        "VILMA PINTO ASSUME SUBSECRETARIA DE POLÍTICA FISCAL NO MINISTÉRIO DA FAZENDA SOB TRABUCO"
       ],
       "thumbnail": [
-        "MERCADO FINANCEIRO REAGE POSITIVAMENTE À NOMEAÇÃO E AÇÕES DO BANCO DO BRASIL SOBEM"
+        "VILMA PINTO ASSUME SUBSECRETARIA DE POLÍTICA FISCAL NO MINISTÉRIO DA FAZENDA SOB TRABUCO"
       ]
     },
     {
-      "id": "n-22208606b9f27b0c48515ac6",
+      "id": "n-fbf5b26f3c859a30580e1936",
       "cat": "Brasil",
       "type": "Notícias",
-      "title": "Auxílio-moradia de senadores pode ter aumento de até 90%",
-      "source": "agenciabrasil.ebc.com.br",
+      "title": "Trabuco sofre a primeira baixa na Fazenda: Bráulio Borges desiste de ser secretário",
+      "source": "veja.abril.com.br",
       "date": "29/12",
-      "url": "https://agenciabrasil.ebc.com.br/radioagencia-nacional/politica/audio/2026-12/auxilio-moradia-de-senadores-pode-ter-aumento-de-at%C3%A9-90",
+      "url": "https://veja.abril.com.br/economia/trabuco-sofre-a-primeira-baixa-na-fazenda-braulio-borges-desiste-de-ser-secretario/",
       "youtube": [
-        "SENADO FEDERAL DEBATE PROPOSTA DE AUMENTO DE ATÉ NOVENTA POR CENTO EM AUXÍLIO-MORADIA"
+        "PRIMEIRA BAIXA NA EQUIPE DE TRABUCO: BRÁULIO BORGES DESISTE DE CARGO NA FAZENDA NACIONAL"
       ],
       "thumbnail": [
-        "SENADO FEDERAL DEBATE PROPOSTA DE AUMENTO DE ATÉ NOVENTA POR CENTO EM AUXÍLIO-MORADIA"
+        "PRIMEIRA BAIXA NA EQUIPE DE TRABUCO: BRÁULIO BORGES DESISTE DE CARGO NA FAZENDA NACIONAL"
       ]
     },
     {
@@ -110,10 +110,25 @@
       "date": "29/12",
       "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/brasil-aciona-lei-da-reciprocidade-contra-uniao-europeia",
       "youtube": [
-        "GOVERNO FEDERAL RESPONDE E ACIONA LEI DA RECIPROCIDADE CONTRA PAÍSES DA UNIÃO EUROPEIA"
+        "BRASIL ACIONA LEI DE RECIPROCIDADE E ADOTA MEDIDAS CONTRA UNIÃO EUROPEIA APÓS DISPUTAS"
       ],
       "thumbnail": [
-        "GOVERNO FEDERAL RESPONDE E ACIONA LEI DA RECIPROCIDADE CONTRA PAÍSES DA UNIÃO EUROPEIA"
+        "BRASIL ACIONA LEI DE RECIPROCIDADE E ADOTA MEDIDAS CONTRA UNIÃO EUROPEIA APÓS DISPUTAS"
+      ]
+    },
+    {
+      "id": "n-58c3cdc0afc2a787468d33f8",
+      "cat": "Brasil",
+      "type": "Política e instituições",
+      "title": "STF acaba com auxílio-reforço escolar para servidores da Assembleia do Rio",
+      "source": "noticias.uol.com.br",
+      "date": "29/12",
+      "url": "https://noticias.uol.com.br/ultimas-noticias/agencia-estado/2026/12/29/stf-acaba-com-auxilio-reforco-escolar-para-servidores-da-assembleia-do-rio.htm",
+      "youtube": [
+        "STF DERRUBA AUXÍLIO-REFORÇO ESCOLAR PARA SERVIDORES DA ASSEMBLEIA LEGISLATIVA DO RIO"
+      ],
+      "thumbnail": [
+        "STF DERRUBA AUXÍLIO-REFORÇO ESCOLAR PARA SERVIDORES DA ASSEMBLEIA LEGISLATIVA DO RIO"
       ]
     },
     {
@@ -125,10 +140,10 @@
       "date": "29/12",
       "url": "https://g1.globo.com/pa/para/noticia/2026/12/29/mpox-seis-casos-sao-confirmados-e-quatro-seguem-em-investigacao-em-maraba-no-pa.ghtml",
       "youtube": [
-        "SECRETARIA DE SAÚDE CONFIRMA SURTO DE MPOX COM SEIS CASOS REGISTRADOS NA CIDADE DE MARABÁ"
+        "SURTO DE MPOX EM MARABÁ TEM SEIS CASOS CONFIRMADOS E QUATRO SOB INVESTIGAÇÃO MÉDICA"
       ],
       "thumbnail": [
-        "SECRETARIA DE SAÚDE CONFIRMA SURTO DE MPOX COM SEIS CASOS REGISTRADOS NA CIDADE DE MARABÁ"
+        "SURTO DE MPOX EM MARABÁ TEM SEIS CASOS CONFIRMADOS E QUATRO SOB INVESTIGAÇÃO MÉDICA"
       ]
     },
     {
@@ -140,85 +155,85 @@
       "date": "29/12",
       "url": "https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/trabalhadores-de-empresas-de-onibus-encerram-greve-no-rio-de-janeiro",
       "youtube": [
-        "GREVE DE MOTORISTAS E COBRADORES DE ÔNIBUS CHEGA AO FIM APÓS ACORDO NO RIO"
+        "GREVE DE TRABALHADORES DE ÔNIBUS NO RIO DE JANEIRO É ENCERRADA APÓS NEGOCIAÇÕES"
       ],
       "thumbnail": [
-        "GREVE DE MOTORISTAS E COBRADORES DE ÔNIBUS CHEGA AO FIM APÓS ACORDO NO RIO"
+        "GREVE DE TRABALHADORES DE ÔNIBUS NO RIO DE JANEIRO É ENCERRADA APÓS NEGOCIAÇÕES"
       ]
     },
     {
-      "id": "n-90bbbff8d51b5236051359bf",
+      "id": "n-95bdd0b3e966d0ae1ceb1f7a",
       "cat": "Brasil",
       "type": "Notícias",
-      "title": "Em meio a uma onda de calor, Rio sofre cortes de energia antes do Réveillon",
-      "source": "noticias.uol.com.br",
-      "date": "29/12",
-      "url": "https://noticias.uol.com.br/ultimas-noticias/afp/2026/12/29/em-meio-a-uma-onda-de-calor-rio-sofre-cortes-de-energia-antes-do-reveillon.htm",
-      "youtube": [
-        "RIO DE JANEIRO ENFRENTA ONDA DE CALOR E SUCESSIVAS FALHAS NO FORNECIMENTO DE ENERGIA"
-      ],
-      "thumbnail": [
-        "RIO DE JANEIRO ENFRENTA ONDA DE CALOR E SUCESSIVAS FALHAS NO FORNECIMENTO DE ENERGIA"
-      ]
-    },
-    {
-      "id": "n-840ef30f8e472632fe49b0b5",
-      "cat": "Brasil",
-      "type": "Notícias",
-      "title": "Conselhos aprovam aumento da passagem de ônibus para R$ 6 e enviam proposta ao prefeito de Boa Vista",
-      "source": "g1.globo.com",
-      "date": "29/12",
-      "url": "https://g1.globo.com/rr/roraima/noticia/2026/12/29/conselhos-aprovam-aumento-da-passagem-de-onibus-para-r-6-e-enviam-proposta-ao-prefeito-de-boa-vista.ghtml",
-      "youtube": [
-        "CONSELHO MUNICIPAL APROVA TARIFA DE SEIS REAIS PARA TRANSPORTE PÚBLICO EM BOA VISTA"
-      ],
-      "thumbnail": [
-        "CONSELHO MUNICIPAL APROVA TARIFA DE SEIS REAIS PARA TRANSPORTE PÚBLICO EM BOA VISTA"
-      ]
-    },
-    {
-      "id": "n-263366f49725b89c4a9db45c",
-      "cat": "Brasil",
-      "type": "Notícias",
-      "title": "Lei fixa 35 anos como idade máxima para ingresso na PM e nos bombeiros",
-      "source": "noticias.uol.com.br",
-      "date": "29/12",
-      "url": "https://noticias.uol.com.br/ultimas-noticias/agencia-estado/2026/12/29/lei-fixa-35-anos-como-idade-maxima-para-ingresso-na-pm-e-nos-bombeiros.htm",
-      "youtube": [
-        "NOVA LEGISLAÇÃO ESTABELECE LIMITE DE TRINTA E CINCO ANOS PARA INGRESSO EM POLÍCIA E BOMBEIROS"
-      ],
-      "thumbnail": [
-        "NOVA LEGISLAÇÃO ESTABELECE LIMITE DE TRINTA E CINCO ANOS PARA INGRESSO EM POLÍCIA E BOMBEIROS"
-      ]
-    },
-    {
-      "id": "n-5fd11376fec28922bb14fdd9",
-      "cat": "Brasil",
-      "type": "Notícias",
-      "title": "Furto na Papuda: terceirizado é preso por roubar policiais penais",
-      "source": "g1.globo.com",
-      "date": "29/12",
-      "url": "https://g1.globo.com/df/distrito-federal/noticia/2026/12/29/policia-prende-suspeito-de-furtar-cartoes-bancarios-de-policiais-dentro-da-papuda-no-df.ghtml",
-      "youtube": [
-        "FUNCIONÁRIO TERCEIRIZADO É PRESO APÓS FURTAR OBJETOS DE POLICIAIS PENAIS NO COMPLEXO DA PAPUDA"
-      ],
-      "thumbnail": [
-        "FUNCIONÁRIO TERCEIRIZADO É PRESO APÓS FURTAR OBJETOS DE POLICIAIS PENAIS NO COMPLEXO DA PAPUDA"
-      ]
-    },
-    {
-      "id": "n-a5722555b597341e9d3dc676",
-      "cat": "Mundo",
-      "type": "Protestos e conflitos sociais",
-      "title": "Grupo protesta contra ofensiva dos EUA e manifesta apoio a Cuba em Campo Grande",
+      "title": "Dólar fecha perto da estabilidade a R$ 5,68 no penúltimo pregão do ano",
       "source": "www.campograndenews.com.br",
       "date": "29/12",
-      "url": "https://www.campograndenews.com.br/politica/grupo-protesta-contra-ofensiva-dos-eua-e-manifesta-apoio-a-cuba-em-campo-grande",
+      "url": "https://www.campograndenews.com.br/economia/dolar-fecha-perto-da-estabilidade-a-r-5-68-no-penultimo-pregao-do-ano",
       "youtube": [
-        "MANIFESTANTES PROTESTAM CONTRA ATAQUE DOS EUA E DECLARAM APOIO A CUBA NO BRASIL"
+        "DÓLAR ENCERRA PREGÃO PERTO DA ESTABILIDADE COTADO A CINCO REAIS E SESSENTA E OITO"
       ],
       "thumbnail": [
-        "MANIFESTANTES PROTESTAM CONTRA ATAQUE DOS EUA E DECLARAM APOIO A CUBA NO BRASIL"
+        "DÓLAR ENCERRA PREGÃO PERTO DA ESTABILIDADE COTADO A CINCO REAIS E SESSENTA E OITO"
+      ]
+    },
+    {
+      "id": "n-40cffe3a21f25515cd62c40f",
+      "cat": "Brasil",
+      "type": "Notícias",
+      "title": "Cidade do Rio vive mais um dia sem luz; Light admite falha",
+      "source": "agenciabrasil.ebc.com.br",
+      "date": "29/12",
+      "url": "https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-12/rio-vive-mais-um-dia-sem-luz-light-admite-falta-de-preparo-para-calor",
+      "youtube": [
+        "RIO DE JANEIRO SEGUE SEM ENERGIA E LIGHT ADMITE FALHAS NA DISTRIBUIÇÃO PELA CIDADE"
+      ],
+      "thumbnail": [
+        "RIO DE JANEIRO SEGUE SEM ENERGIA E LIGHT ADMITE FALHAS NA DISTRIBUIÇÃO PELA CIDADE"
+      ]
+    },
+    {
+      "id": "n-e023c9447f3ed6839af451c9",
+      "cat": "Brasil",
+      "type": "Notícias",
+      "title": "Justa causa: trabalhador que agrediu chefe com frango perde ação",
+      "source": "g1.globo.com",
+      "date": "29/12",
+      "url": "https://g1.globo.com/go/goias/noticia/2026/12/29/trabalhador-demitido-apos-agredir-chefe-com-frango-e-o-ameaca-lo-de-morte-tinha-pedido-indenizacao-de-r-81-mil.ghtml",
+      "youtube": [
+        "JUSTIÇA MANTÉM JUSTA CAUSA DE TRABALHADOR QUE AGREDIU SUPERIOR COM FRANGO EM DISPUTA"
+      ],
+      "thumbnail": [
+        "JUSTIÇA MANTÉM JUSTA CAUSA DE TRABALHADOR QUE AGREDIU SUPERIOR COM FRANGO EM DISPUTA"
+      ]
+    },
+    {
+      "id": "n-0ef24844296726872d2afcf7",
+      "cat": "Mundo",
+      "type": "Crises e geopolítica",
+      "title": "EUA de Trump sob ataque na ONU: 'Violado o direito internacional'",
+      "source": "www.ansa.it",
+      "date": "29/12",
+      "url": "https://www.ansa.it/sito/notizie/mondo/2026/12/29/gli-usa-di-trump-sotto-attacco-allonu-violato-il-diritto-internazionale_1d9313da-f69f-4ae9-b8c8-4db7a6dc476e.html",
+      "youtube": [
+        "ESTADOS UNIDOS DE TRUMP SÃO ALVO DE DURA CRÍTICA NA ONU POR VIOLAÇÃO INTERNACIONAL"
+      ],
+      "thumbnail": [
+        "ESTADOS UNIDOS DE TRUMP SÃO ALVO DE DURA CRÍTICA NA ONU POR VIOLAÇÃO INTERNACIONAL"
+      ]
+    },
+    {
+      "id": "n-8c14c4c19216f66d3d33be8f",
+      "cat": "Mundo",
+      "type": "Crises e geopolítica",
+      "title": "Conselho de Ministros dá sinal verde para o novo decreto de ajuda à Ucrânia",
+      "source": "www.ansa.it",
+      "date": "29/12",
+      "url": "https://www.ansa.it/sito/notizie/politica/2026/12/29/via-libera-del-cdm-al-nuovo-decreto-legge-per-gli-aiuti_d8f5801b-2a6b-4101-b89e-b1634078d6ab.html",
+      "youtube": [
+        "CONSELHO DE MINISTROS APROVA NOVO DECRETO PARA ENVIO DE AJUDA MILITAR À UCRÂNIA"
+      ],
+      "thumbnail": [
+        "CONSELHO DE MINISTROS APROVA NOVO DECRETO PARA ENVIO DE AJUDA MILITAR À UCRÂNIA"
       ]
     },
     {
@@ -230,25 +245,55 @@
       "date": "29/12",
       "url": "https://elpais.com/america/2026-12-29/miedo-incertidumbre-y-lagrimas-en-casablanca-tras-el-bombardeo-de-trump.html",
       "youtube": [
-        "POBLAÇÃO VIVE CLIMA DE TERROR EM CASABLANCA APÓS NOVO BOMBARDEIO ORDENADO POR TRUMP"
+        "PÂNICO E LÁGRIMAS EM CASABLANCA APÓS BOMBARDEIO ORDENADO PELO PRESIDENTE DONALD TRUMP"
       ],
       "thumbnail": [
-        "POBLAÇÃO VIVE CLIMA DE TERROR EM CASABLANCA APÓS NOVO BOMBARDEIO ORDENADO POR TRUMP"
+        "PÂNICO E LÁGRIMAS EM CASABLANCA APÓS BOMBARDEIO ORDENADO PELO PRESIDENTE DONALD TRUMP"
       ]
     },
     {
-      "id": "n-274bf9122257c995e537837e",
+      "id": "n-035fae413852c5db968fbd13",
       "cat": "Mundo",
       "type": "Crises e geopolítica",
-      "title": "Ucrânia alocará 1 bilhão de euros de empréstimo da UE para produção de armas, diz primeiro-ministro",
-      "source": "tass.com",
+      "title": "Israel se junta ao conselho do UNICEF apesar de matar mais de 20.000 crianças",
+      "source": "www.aljazeera.com",
       "date": "29/12",
-      "url": "https://tass.com/world/2243139",
+      "url": "https://www.aljazeera.com/news/2026/12/29/israel-joining-unicef-board-despite-killing-over-20000-children?traffic_source=rss",
       "youtube": [
-        "GOVERNO DA UCRÂNIA VAI INVESTIR UM BILHÃO DE EUROS NA PRODUÇÃO LOCAL DE ARMAMENTOS"
+        "ISRAEL ENTRA NO CONSELHO DA UNICEF EM MEIO A CRÍTICAS POR MORTES EM CONFLITOS"
       ],
       "thumbnail": [
-        "GOVERNO DA UCRÂNIA VAI INVESTIR UM BILHÃO DE EUROS NA PRODUÇÃO LOCAL DE ARMAMENTOS"
+        "ISRAEL ENTRA NO CONSELHO DA UNICEF EM MEIO A CRÍTICAS POR MORTES EM CONFLITOS"
+      ]
+    },
+    {
+      "id": "n-6b1a4c5fbbdd9372f41a0925",
+      "cat": "Mundo",
+      "type": "Crises e geopolítica",
+      "title": "Médicos Sem Fronteiras suspende clínicas no Sudão do Sul após ataques a funcionários",
+      "source": "www.aljazeera.com",
+      "date": "29/12",
+      "url": "https://www.aljazeera.com/news/2026/12/29/msf-suspends-south-sudan-clinics-after-staff-attacks?traffic_source=rss",
+      "youtube": [
+        "MÉDICOS SEM FRONTEIRAS SUSPENDE CLÍNICAS NO SUDÃO DO SUL POR ATAQUES A EQUIPES"
+      ],
+      "thumbnail": [
+        "MÉDICOS SEM FRONTEIRAS SUSPENDE CLÍNICAS NO SUDÃO DO SUL POR ATAQUES A EQUIPES"
+      ]
+    },
+    {
+      "id": "n-40bafd8f26b7d72bb9895449",
+      "cat": "Mundo",
+      "type": "Política e instituições",
+      "title": "Irã aumenta envio de armas e dinheiro para milícia aliada no Iraque sob pressão do governo",
+      "source": "www.straitstimes.com",
+      "date": "29/12",
+      "url": "https://www.straitstimes.com/world/middle-east/iran-boosts-arms-and-cash-to-iraqi-militia-ally-facing-government-pressure",
+      "youtube": [
+        "IRÃ INTENSIFICA APOIO MILITAR E FINANCEIRO A MILÍCIA ALIADA EM MEIO À PRESSÃO"
+      ],
+      "thumbnail": [
+        "IRÃ INTENSIFICA APOIO MILITAR E FINANCEIRO A MILÍCIA ALIADA EM MEIO À PRESSÃO"
       ]
     },
     {
@@ -260,25 +305,10 @@
       "date": "29/12",
       "url": "https://efe.com/english/latest-news/2026-12-29/saudi-airstrikes-yemen-mocha-port/",
       "youtube": [
-        "ATAQUES NO IÊMEN DEIXAM VINTE E SEIS MORTOS NAS PROXIMIDADES DO PORTO DE MOCHA"
+        "ATAQUES PRÓXIMOS AO PORTO DE MOCHA NO IÊMEN DEIXAM VINTE E SEIS PESSOAS MORTAS"
       ],
       "thumbnail": [
-        "ATAQUES NO IÊMEN DEIXAM VINTE E SEIS MORTOS NAS PROXIMIDADES DO PORTO DE MOCHA"
-      ]
-    },
-    {
-      "id": "n-40bafd8f26b7d72bb9895449",
-      "cat": "Mundo",
-      "type": "Política e instituições",
-      "title": "Irã aumenta envio de armas e dinheiro para milícia aliada no Iraque, que enfrenta pressão do governo",
-      "source": "www.straitstimes.com",
-      "date": "29/12",
-      "url": "https://www.straitstimes.com/world/middle-east/iran-boosts-arms-and-cash-to-iraqi-militia-ally-facing-government-pressure",
-      "youtube": [
-        "IRÃ INTENSIFICA APOIO MILITAR E FINANCEIRO A GRUPOS ALIADOS EM MEIO À CRISE NO IRAQUE"
-      ],
-      "thumbnail": [
-        "IRÃ INTENSIFICA APOIO MILITAR E FINANCEIRO A GRUPOS ALIADOS EM MEIO À CRISE NO IRAQUE"
+        "ATAQUES PRÓXIMOS AO PORTO DE MOCHA NO IÊMEN DEIXAM VINTE E SEIS PESSOAS MORTAS"
       ]
     },
     {
@@ -290,83 +320,60 @@
       "date": "29/12",
       "url": "https://www.dw.com/pt-br/alemanha-quebra-recorde-de-exporta%C3%A7%C3%B5es-de-armas-em-2026/a-80316863?maca=bra-rss-br-ale-1155-rdf",
       "youtube": [
-        "ALEMANHA ALCANÇA MARCA HISTÓRICA E REGISTRA RECORDE NAS EXPORTAÇÕES DE ARMAS DURANTE 2026"
+        "ALEMANHA REGISTRA VOLUME RECORDE EM EXPORTAÇÕES DE ARMAS DURANTE O ANO DE 2026"
       ],
       "thumbnail": [
-        "ALEMANHA ALCANÇA MARCA HISTÓRICA E REGISTRA RECORDE NAS EXPORTAÇÕES DE ARMAS DURANTE 2026"
+        "ALEMANHA REGISTRA VOLUME RECORDE EM EXPORTAÇÕES DE ARMAS DURANTE O ANO DE 2026"
       ]
     },
     {
-      "id": "n-5ae22155fd9510e5b7ae21c6",
+      "id": "n-f2b44bfed311019143d8a726",
       "cat": "Mundo",
       "type": "Notícias",
-      "title": "Juiz argentino decreta o bloqueio de bens de Manuel Adorni e o proíbe de sair do país",
-      "source": "elpais.com",
-      "date": "29/12",
-      "url": "https://elpais.com/argentina/2026-12-29/un-juez-argentino-dicta-la-inhibicion-de-bienes-de-manuel-adorni-y-le-impide-salir-del-pais.html",
-      "youtube": [
-        "JUSTIÇA ARGENTINA DETERMINA BLOQUEIO DE BENS E PROÍBE SAÍDA DE MANUEL ADORNI DO PAÍS"
-      ],
-      "thumbnail": [
-        "JUSTIÇA ARGENTINA DETERMINA BLOQUEIO DE BENS E PROÍBE SAÍDA DE MANUEL ADORNI DO PAÍS"
-      ]
-    },
-    {
-      "id": "n-035fae413852c5db968fbd13",
-      "cat": "Mundo",
-      "type": "Crises e geopolítica",
-      "title": "Israel ingressa no conselho do UNICEF apesar de matar mais de 20 mil crianças",
+      "title": "Mais de 5.700 pessoas morreram tentando chegar à Espanha este ano, diz grupo de ajuda",
       "source": "www.aljazeera.com",
       "date": "29/12",
-      "url": "https://www.aljazeera.com/news/2026/12/29/israel-joining-unicef-board-despite-killing-over-20000-children?traffic_source=rss",
+      "url": "https://www.aljazeera.com/news/2026/12/29/over-5700-people-died-trying-to-reach-spain-this-year-aid-group-says?traffic_source=rss",
       "youtube": [
-        "ISRAEL ENTRA NO CONSELHO DO UNICEF SOB INTENSAS CRÍTICAS PELA MORTE DE MILHARES DE CRIANÇAS"
+        "MAIS DE CINCO MIL E SETECENTOS MIGRANTES MORRERAM NA ROTA PARA A ESPANHA ESTE ANO"
       ],
       "thumbnail": [
-        "ISRAEL ENTRA NO CONSELHO DO UNICEF SOB INTENSAS CRÍTICAS PELA MORTE DE MILHARES DE CRIANÇAS"
+        "MAIS DE CINCO MIL E SETECENTOS MIGRANTES MORRERAM NA ROTA PARA A ESPANHA ESTE ANO"
       ]
     },
     {
-      "id": "n-6b1a4c5fbbdd9372f41a0925",
-      "cat": "Mundo",
-      "type": "Crises e geopolítica",
-      "title": "Médicos Sem Fronteiras suspende clínicas no Sudão do Sul após ataques contra equipe",
-      "source": "www.aljazeera.com",
-      "date": "29/12",
-      "url": "https://www.aljazeera.com/news/2026/12/29/msf-suspends-south-sudan-clinics-after-staff-attacks?traffic_source=rss",
-      "youtube": [
-        "MÉDICOS SEM FRONTEIRAS SUSPENDE ATIVIDADES NO SUDÃO DO SUL APÓS ATAQUES AOS PROFISSIONAIS"
-      ],
-      "thumbnail": [
-        "MÉDICOS SEM FRONTEIRAS SUSPENDE ATIVIDADES NO SUDÃO DO SUL APÓS ATAQUES AOS PROFISSIONAIS"
-      ]
-    },
-    {
-      "id": "n-478601f415d5eeddd7323cc9",
+      "id": "n-6aeb36e410667a5a9bf4b185",
       "cat": "Mundo",
       "type": "Notícias",
-      "title": "Ministério da Segurança Pública emite 7 medidas para combater ataques cibernéticos por IA",
-      "source": "www.dw.com",
+      "title": "Javier Milei reforça o airbag da classe média para o caso de colisão em 2027: cobertura cambial e mais subsídios",
+      "source": "www.clarin.com",
       "date": "29/12",
-      "url": "https://www.dw.com/zh/ai%E9%BB%91%E5%AE%A2%E6%94%BB%E5%87%BB%E5%90%8E-%E4%B8%AD%E5%9B%BD%E6%94%BF%E5%BA%9C%E8%A6%81%E6%B1%82%E4%BC%81%E4%B8%9A%E6%8F%90%E5%8D%87%E7%BD%91%E7%BB%9C%E5%AE%89%E5%85%A8/a-80316023?maca=chi-rss-chi-sci-1050-rdf",
-      "youtube": [],
-      "thumbnail": []
+      "url": "https://www.clarin.com/economia/javier-milei-refuerza-airbag-clase-media-choca-2027-cobertura-cambiaria-subsidios_0_iS6JmKyidL.html",
+      "youtube": [
+        "JAVIER MILEI AMPLIA SUBSÍDIOS E PROTEÇÃO CAMBIAL PARA CLASSE MÉDIA NA ARGENTINA"
+      ],
+      "thumbnail": [
+        "JAVIER MILEI AMPLIA SUBSÍDIOS E PROTEÇÃO CAMBIAL PARA CLASSE MÉDIA NA ARGENTINA"
+      ]
     }
   ],
   "photos": {
     "n-39ba8a876e9a981310b510d2": {
       "unavailable": true
     },
-    "n-2eb7ac696d55e02ca3c6db71": {
+    "n-bade957bf3a4f10c95783576": {
       "unavailable": true
     },
-    "n-c637a0942ce27a5bcc8f6172": {
+    "n-570b6c3686a6a39859618ae1": {
       "unavailable": true
     },
-    "n-22208606b9f27b0c48515ac6": {
+    "n-fbf5b26f3c859a30580e1936": {
       "unavailable": true
     },
     "n-e96a077ec20172392270cf18": {
+      "unavailable": true
+    },
+    "n-58c3cdc0afc2a787468d33f8": {
       "unavailable": true
     },
     "n-e5777bb535ee7ea39105a846": {
@@ -375,37 +382,22 @@
     "n-da314ef428e42a557d8d90af": {
       "unavailable": true
     },
-    "n-90bbbff8d51b5236051359bf": {
+    "n-95bdd0b3e966d0ae1ceb1f7a": {
       "unavailable": true
     },
-    "n-840ef30f8e472632fe49b0b5": {
+    "n-40cffe3a21f25515cd62c40f": {
       "unavailable": true
     },
-    "n-263366f49725b89c4a9db45c": {
+    "n-e023c9447f3ed6839af451c9": {
       "unavailable": true
     },
-    "n-5fd11376fec28922bb14fdd9": {
+    "n-0ef24844296726872d2afcf7": {
       "unavailable": true
     },
-    "n-a5722555b597341e9d3dc676": {
+    "n-8c14c4c19216f66d3d33be8f": {
       "unavailable": true
     },
     "n-835eb8664a13d5557a003a3b": {
-      "unavailable": true
-    },
-    "n-274bf9122257c995e537837e": {
-      "unavailable": true
-    },
-    "n-a1195f1a23a62f35b1c97831": {
-      "unavailable": true
-    },
-    "n-40bafd8f26b7d72bb9895449": {
-      "unavailable": true
-    },
-    "n-d53faab7eed10f19399f4d23": {
-      "unavailable": true
-    },
-    "n-5ae22155fd9510e5b7ae21c6": {
       "unavailable": true
     },
     "n-035fae413852c5db968fbd13": {
@@ -414,7 +406,19 @@
     "n-6b1a4c5fbbdd9372f41a0925": {
       "unavailable": true
     },
-    "n-478601f415d5eeddd7323cc9": {
+    "n-40bafd8f26b7d72bb9895449": {
+      "unavailable": true
+    },
+    "n-a1195f1a23a62f35b1c97831": {
+      "unavailable": true
+    },
+    "n-d53faab7eed10f19399f4d23": {
+      "unavailable": true
+    },
+    "n-f2b44bfed311019143d8a726": {
+      "unavailable": true
+    },
+    "n-6aeb36e410667a5a9bf4b185": {
       "unavailable": true
     }
   },
