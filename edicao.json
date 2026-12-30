@@ -2,45 +2,46 @@
   "schema": 1,
   "status": "publicada",
   "date": "2026-12-30",
-  "updatedAt": "2026-12-30T04:03:10.175569-03:00",
+  "updatedAt": "2026-12-30T05:03:40.216070-03:00",
   "lead": "n-d868808e365c06bd8005d768",
   "cover": [
-    "n-ef583c4bfbe34a10aab01eb4",
-    "n-35b0a2ad0ecb2bdaa404c861",
-    "n-0a22cd7da3e947341a71373d",
-    "n-8fc38db106eff6c67292228f",
+    "n-d725d1015048c490527fb8ab",
+    "n-4f1e5b7aaee9cd25c9cbce57",
+    "n-79d50c6784f00f169d43d0da",
+    "n-f83c4a274d8e75a3fbde85af",
     "n-d868808e365c06bd8005d768",
-    "n-f66944e8801767089ab1ec38",
-    "n-0430c975001ef412025461da",
+    "n-d3690679c9384b98ff48731c",
+    "n-afeba4f6a30d3d89e3e90832",
     "n-3a6db92bd588a33f787fd38a",
-    "n-490dcbcd267677f5f18b9623"
+    "n-3ea90c8600f2d19a415d4ae4"
   ],
   "daily": {
     "Brasil": [
       "n-d868808e365c06bd8005d768",
-      "n-ef583c4bfbe34a10aab01eb4",
-      "n-35b0a2ad0ecb2bdaa404c861",
-      "n-0a22cd7da3e947341a71373d",
-      "n-8fc38db106eff6c67292228f"
+      "n-d725d1015048c490527fb8ab",
+      "n-4f1e5b7aaee9cd25c9cbce57",
+      "n-79d50c6784f00f169d43d0da",
+      "n-f83c4a274d8e75a3fbde85af"
     ],
     "Mundo": [
-      "n-f66944e8801767089ab1ec38",
-      "n-0430c975001ef412025461da",
+      "n-d3690679c9384b98ff48731c",
+      "n-afeba4f6a30d3d89e3e90832",
       "n-3a6db92bd588a33f787fd38a",
-      "n-490dcbcd267677f5f18b9623",
-      "n-61c281fda061f7e60550ccfa"
+      "n-3ea90c8600f2d19a415d4ae4",
+      "n-c28432f95a27cbed567df3e4"
     ]
   },
   "videoTitles": [
-    "BRASIL E CUBA / STF NO RIO / HACKERS NO GOOGLE / MILEI E PASSAPORTE",
-    "LULA E CUBA / CALENDÁRIO 2027 / ATENTADO EM CUBA / DERRUBADA DE MÍSSIL",
-    "STF E ALERJ / EMBARGO EUROPEU / ATAQUE HACKER NO GOOGLE / MILEI"
+    "LULA E A CRISE EM CUBA / APAGÃO E ALERTA DE SEGURANÇA NO RIO DE JANEIRO",
+    "CHINA E RÚSSIA CONDENAM AÇÃO DOS EUA / TRAGÉDIA NO LITORAL E APAGÃO NO RIO",
+    "RÚSSIA E CHINA CRITICAM EUA NA ONU / APOIO DE LULA A CUBA / CRISE ENERGÉTICA NO RIO",
+    "LULA E DÍAZ-CANEL SOBRE TENSÃO EM CUBA / SEGURANÇA NO RÉVEILLON DO RIO E APAGÃO"
   ],
   "coverThumbnails": [
-    "LULA REFORÇA APOIO AO GOVERNO CUBANO APÓS ATAQUE MILITAR DOS EUA",
-    "STF PROÍBE AUXÍLIO REFORÇO ESCOLAR PARA SERVIDORES NO RIO DE JANEIRO",
-    "JURISTAS INTERNACIONAIS CONDENAM ATAQUE DOS EUA A CUBA COMO ILEGAL",
-    "MILEI ADOTA MEDIDA DE TRUMP E CRIA PASSAPORTE DOURADO NA ARGENTINA"
+    "PRESIDENTE LULA PRESTA SOLIDARIEDADE A CUBA APÓS ATAQUE MILITAR DOS ESTADOS UNIDOS",
+    "MUNDO REAGE: CHINA E RÚSSIA CRITICAM ATAQUE DOS EUA A CUBA DURANTE SESSÃO NA ONU",
+    "FALTA DE ENERGIA ELÉTRICA FECHA BARES NO RIO E GERA PREJUÍZO MILIONÁRIO NO VERÃO",
+    "LITORAL DE BÚZIOS REGISTRA TRAGÉDIA: FAMÍLIA DE GOLEIRO E BABÁ MORREM APÓS ACIDENTE"
   ],
   "news": [
     {
@@ -52,85 +53,40 @@
       "date": "30/12",
       "url": "https://operamundi.uol.com.br/america-latina/lula-liga-para-diaz-canel-e-presta-solidariedade-apos-agressao-dos-eua-a-cuba/",
       "youtube": [
-        "LULA PRESTA APOIO A CUBA APÓS ATAQUE DOS ESTADOS UNIDOS AO PAÍS CARIBENHO"
+        "LULA REAFIRMA APOIO A CUBA APÓS ATAQUE DOS ESTADOS UNIDOS EM CONVERSA COM DÍAZ-CANEL"
       ],
       "thumbnail": [
-        "LULA PRESTA APOIO A CUBA APÓS ATAQUE DOS ESTADOS UNIDOS AO PAÍS CARIBENHO"
+        "LULA REAFIRMA APOIO A CUBA APÓS ATAQUE DOS ESTADOS UNIDOS EM CONVERSA COM DÍAZ-CANEL"
       ]
     },
     {
-      "id": "n-ef583c4bfbe34a10aab01eb4",
-      "cat": "Brasil",
-      "type": "Crises e geopolítica",
-      "title": "Ataque a cuba põe a diplomacia brasileira à prova",
-      "source": "www.otempo.com.br",
-      "date": "29/12",
-      "url": "https://www.otempo.com.br/opiniao/editorial/2026/12/29/ataque-a-cuba-poe-a-diplomacia-brasileira-a-prova",
-      "youtube": [
-        "ATAQUE DOS EUA A CUBA GERA CRISE E TESTA A DIPLOMACIA DO GOVERNO BRASILEIRO"
-      ],
-      "thumbnail": [
-        "ATAQUE DOS EUA A CUBA GERA CRISE E TESTA A DIPLOMACIA DO GOVERNO BRASILEIRO"
-      ]
-    },
-    {
-      "id": "n-35b0a2ad0ecb2bdaa404c861",
-      "cat": "Brasil",
-      "type": "Política e instituições",
-      "title": "STF acaba com auxílio-reforço escolar para servidores da Assembleia do Rio",
-      "source": "tnonline.uol.com.br",
-      "date": "29/12",
-      "url": "https://tnonline.uol.com.br/noticias/politica/stf-acaba-com-auxilio-reforco-escolar-para-servidores-da-assembleia-do-rio-1185904",
-      "youtube": [
-        "STF DERRUBA AUXÍLIO REFORÇO ESCOLAR PARA SERVIDORES DA ASSEMBLEIA LEGISLATIVA DO RIO"
-      ],
-      "thumbnail": [
-        "STF DERRUBA AUXÍLIO REFORÇO ESCOLAR PARA SERVIDORES DA ASSEMBLEIA LEGISLATIVA DO RIO"
-      ]
-    },
-    {
-      "id": "n-0a22cd7da3e947341a71373d",
+      "id": "n-d725d1015048c490527fb8ab",
       "cat": "Brasil",
       "type": "Notícias",
-      "title": "Brasil recorre à Lei da Reciprocidade por embargo europeu a frango",
-      "source": "www.campograndenews.com.br",
-      "date": "29/12",
-      "url": "https://www.campograndenews.com.br/lado-rural/brasil-recorre-a-lei-da-reciprocidade-por-embargo-europeu-a-frango",
-      "youtube": [
-        "BRASIL ADOTA LEI DE RECIPROCIDADE APÓS EMBARGO DA UNIÃO EUROPEIA AO FRANGO NACIONAL"
-      ],
-      "thumbnail": [
-        "BRASIL ADOTA LEI DE RECIPROCIDADE APÓS EMBARGO DA UNIÃO EUROPEIA AO FRANGO NACIONAL"
-      ]
-    },
-    {
-      "id": "n-8fc38db106eff6c67292228f",
-      "cat": "Brasil",
-      "type": "Política e instituições",
-      "title": "Calendário 2027: governo divulga lista de feriados e pontos facultativos; veja datas",
+      "title": "Falta de luz fecha bares no Rio e provoca prejuízo milionário",
       "source": "g1.globo.com",
       "date": "30/12",
-      "url": "https://g1.globo.com/trabalho-e-carreira/noticia/2026/12/30/calendario-2027-governo-divulga-lista-de-feriados-e-pontos-facultativos-veja-datas.ghtml",
+      "url": "https://g1.globo.com/rj/rio-de-janeiro/noticia/2026/12/30/falta-de-luz-fecha-bares-no-rio-provoca-prejuizo-milionario.ghtml",
       "youtube": [
-        "GOVERNO FEDERAL PUBLICA CALENDÁRIO COMPLETO COM FERIADOS E PONTOS FACULTATIVOS DE 2027"
+        "APAGÃO NO RIO DE JANEIRO CAUSA PREJUÍZO MILIONÁRIO E FORÇA FECHAMENTO DE ESTABELECIMENTOS"
       ],
       "thumbnail": [
-        "GOVERNO FEDERAL PUBLICA CALENDÁRIO COMPLETO COM FERIADOS E PONTOS FACULTATIVOS DE 2027"
+        "APAGÃO NO RIO DE JANEIRO CAUSA PREJUÍZO MILIONÁRIO E FORÇA FECHAMENTO DE ESTABELECIMENTOS"
       ]
     },
     {
-      "id": "n-f83c4a274d8e75a3fbde85af",
+      "id": "n-4f1e5b7aaee9cd25c9cbce57",
       "cat": "Brasil",
-      "type": "Notícias",
-      "title": "Apagão no Rio: mais de 33 mil imóveis estão sem luz em meio a onda de calor",
-      "source": "noticias.uol.com.br",
+      "type": "Política e instituições",
+      "title": "Governo dos EUA emite alerta de segurança para o réveillon no Rio",
+      "source": "g1.globo.com",
       "date": "30/12",
-      "url": "https://noticias.uol.com.br/cotidiano/ultimas-noticias/2026/12/30/apagao-no-rio-onda-de-calor.ghtm",
+      "url": "https://g1.globo.com/rj/rio-de-janeiro/noticia/2026/12/30/governo-dos-eua-emite-alerta-de-seguranca-para-o-reveillon-de-copacabana.ghtml",
       "youtube": [
-        "RIO DE JANEIRO ENFRENTA APAGÃO COM MAIS DE 33 MIL IMÓVEIS SEM LUZ NO CALOR"
+        "ESTADOS UNIDOS EMITEM ALERTA DE SEGURANÇA PARA AS FESTIVIDADES DE RÉVEILLON NO RIO"
       ],
       "thumbnail": [
-        "RIO DE JANEIRO ENFRENTA APAGÃO COM MAIS DE 33 MIL IMÓVEIS SEM LUZ NO CALOR"
+        "ESTADOS UNIDOS EMITEM ALERTA DE SEGURANÇA PARA AS FESTIVIDADES DE RÉVEILLON NO RIO"
       ]
     },
     {
@@ -142,55 +98,25 @@
       "date": "30/12",
       "url": "https://jovempan.com.br/brasil/mae-filho-do-goleiro-diogenes-e-baba-morrem-em-acidente-em-buzios-no-rj/",
       "youtube": [
-        "ACIDENTE DE LANCHA EM BÚZIOS MATA FAMILIARES DO GOLEIRO DIÓGENES DO SANTOS"
+        "FAMÍLIA DE GOLEIRO E BABÁ MORREM APÓS ACIDENTE GRAVE COM LANCHA NO LITORAL DE BÚZIOS"
       ],
       "thumbnail": [
-        "ACIDENTE DE LANCHA EM BÚZIOS MATA FAMILIARES DO GOLEIRO DIÓGENES DO SANTOS"
+        "FAMÍLIA DE GOLEIRO E BABÁ MORREM APÓS ACIDENTE GRAVE COM LANCHA NO LITORAL DE BÚZIOS"
       ]
     },
     {
-      "id": "n-c9815cc4edfef7f51523f052",
+      "id": "n-f83c4a274d8e75a3fbde85af",
       "cat": "Brasil",
       "type": "Notícias",
-      "title": "Santos e Neymar pressionam por continuidade das buscas por Diógenes",
-      "source": "www.terra.com.br",
+      "title": "Apagão no Rio: mais de 33 mil imóveis estão sem luz em meio a onda de calor",
+      "source": "noticias.uol.com.br",
       "date": "30/12",
-      "url": "https://www.terra.com.br/esportes/santos/santos-e-neymar-pressionam-por-continuidade-das-buscas-por-diogenes,c5a94c489f720b80929888c83617baea6j4a0ve2.html",
+      "url": "https://noticias.uol.com.br/cotidiano/ultimas-noticias/2026/12/30/apagao-no-rio-onda-de-calor.ghtm",
       "youtube": [
-        "SANTOS E NEYMAR COBRAM POR CONTINUAÇÃO NAS BUSCAS PELO GOLEIRO DESAPARECIDO NO RIO"
+        "MAIS DE 33 MIL IMÓVEIS FICAM SEM ENERGIA NO RIO DURANTE INTENSA ONDA DE CALOR"
       ],
       "thumbnail": [
-        "SANTOS E NEYMAR COBRAM POR CONTINUAÇÃO NAS BUSCAS PELO GOLEIRO DESAPARECIDO NO RIO"
-      ]
-    },
-    {
-      "id": "n-0e7e15a49f2651e1b77a2039",
-      "cat": "Brasil",
-      "type": "Política e instituições",
-      "title": "Governo corta a fatia dos prêmios com a Mega da Virada já aberta, e a estimativa de R$ 1 bilhão segue a mesma",
-      "source": "www.otempo.com.br",
-      "date": "29/12",
-      "url": "https://www.otempo.com.br/loterias/2026/12/29/governo-corta-a-fatia-dos-premios-com-a-mega-da-virada-ja-aberta-e-a-estimativa-de-r-1",
-      "youtube": [
-        "GOVERNO MUDA FATIA DOS PRÊMIOS DA MEGA DA VIRADA MAS MANTÉM ESTIMATIVA BILIONÁRIA"
-      ],
-      "thumbnail": [
-        "GOVERNO MUDA FATIA DOS PRÊMIOS DA MEGA DA VIRADA MAS MANTÉM ESTIMATIVA BILIONÁRIA"
-      ]
-    },
-    {
-      "id": "n-f45cd8433fbfca4a08a2fe4e",
-      "cat": "Brasil",
-      "type": "Política e instituições",
-      "title": "Governo federal autoriza repasses de emendas parlamentares para custeio da saúde",
-      "source": "www.otempo.com.br",
-      "date": "29/12",
-      "url": "https://www.otempo.com.br/politica/2026/12/29/governo-federal-autoriza-repasses-de-emendas-parlamentares-para-custeio-da-saude",
-      "youtube": [
-        "GOVERNO FEDERAL LIBERA REPASSES DE EMENDAS PARLAMENTARES DESTINADAS AO CUSTEIO DA SAÚDE"
-      ],
-      "thumbnail": [
-        "GOVERNO FEDERAL LIBERA REPASSES DE EMENDAS PARLAMENTARES DESTINADAS AO CUSTEIO DA SAÚDE"
+        "MAIS DE 33 MIL IMÓVEIS FICAM SEM ENERGIA NO RIO DURANTE INTENSA ONDA DE CALOR"
       ]
     },
     {
@@ -202,40 +128,115 @@
       "date": "29/12",
       "url": "https://tnonline.uol.com.br/noticias/politica/quem-e-o-padre-de-goias-autorizado-a-visitar-bolsonaro-apos-veto-a-malafaia-1185905",
       "youtube": [
-        "PADRE DE GOIÁS É AUTORIZADO A VISITAR BOLSONARO APÓS VETO AO PASTOR MALAFAIA"
+        "PADRE DE GOIÁS CONSEGUE AUTORIZAÇÃO PARA VISITAR BOLSONARO APÓS VETO A SILAS MALAFAIA"
       ],
       "thumbnail": [
-        "PADRE DE GOIÁS É AUTORIZADO A VISITAR BOLSONARO APÓS VETO AO PASTOR MALAFAIA"
+        "PADRE DE GOIÁS CONSEGUE AUTORIZAÇÃO PARA VISITAR BOLSONARO APÓS VETO A SILAS MALAFAIA"
       ]
     },
     {
-      "id": "n-f66944e8801767089ab1ec38",
-      "cat": "Mundo",
-      "type": "Crises e geopolítica",
-      "title": "Mais de 100 especialistas em direito internacional dizem que ataque dos EUA a Cuba foi 'manifestamente ilegal'",
-      "source": "www.straitstimes.com",
-      "date": "30/12",
-      "url": "https://www.straitstimes.com/world/united-states/more-than-100-law-experts-say-in-letter-us-attack-on-cuba-was-manifestly-unlawful",
-      "youtube": [
-        "JURISTAS INTERNACIONAIS CLASSIFICAM ATAQUE DOS EUA A CUBA COMO MANIFESTAMENTE ILEGAL"
-      ],
-      "thumbnail": [
-        "JURISTAS INTERNACIONAIS CLASSIFICAM ATAQUE DOS EUA A CUBA COMO MANIFESTAMENTE ILEGAL"
-      ]
-    },
-    {
-      "id": "n-0430c975001ef412025461da",
-      "cat": "Mundo",
-      "type": "Crises e geopolítica",
-      "title": "Finlândia reforça defesas aéreas após derrubar míssil russo",
-      "source": "www.aljazeera.com",
+      "id": "n-35b0a2ad0ecb2bdaa404c861",
+      "cat": "Brasil",
+      "type": "Política e instituições",
+      "title": "STF acaba com auxílio-reforço escolar para servidores da Assembleia do Rio",
+      "source": "tnonline.uol.com.br",
       "date": "29/12",
-      "url": "https://www.aljazeera.com/news/2026/12/29/finland-boosts-air-defences-after-shooting-down-russian-missile",
+      "url": "https://tnonline.uol.com.br/noticias/politica/stf-acaba-com-auxilio-reforco-escolar-para-servidores-da-assembleia-do-rio-1185904",
       "youtube": [
-        "FINLÂNDIA REFORÇA DEFESA AÉREA APÓS INTERCEPTAR E DERRUBAR MÍSSIL DA RÚSSIA"
+        "SUPREMO TRIBUNAL FEDERAL CANCELA AUXÍLIO ESCOLAR PARA SERVIDORES DA ASSEMBLEIA DO RIO"
       ],
       "thumbnail": [
-        "FINLÂNDIA REFORÇA DEFESA AÉREA APÓS INTERCEPTAR E DERRUBAR MÍSSIL DA RÚSSIA"
+        "SUPREMO TRIBUNAL FEDERAL CANCELA AUXÍLIO ESCOLAR PARA SERVIDORES DA ASSEMBLEIA DO RIO"
+      ]
+    },
+    {
+      "id": "n-0e7e15a49f2651e1b77a2039",
+      "cat": "Brasil",
+      "type": "Política e instituições",
+      "title": "Governo corta a fatia dos prêmios com a Mega da Virada já aberta, e a estimativa de R$ 1 bilhão segue a mesma",
+      "source": "www.otempo.com.br",
+      "date": "29/12",
+      "url": "https://www.otempo.com.br/loterias/2026/12/29/governo-corta-a-fatia-dos-premios-com-a-mega-da-virada-ja-aberta-e-a-estimativa-de-r-1",
+      "youtube": [
+        "GOVERNO REDUZ FATIA DOS PRÊMIOS NA MEGA DA VIRADA COM APOSTAS JÁ EM ANDAMENTO"
+      ],
+      "thumbnail": [
+        "GOVERNO REDUZ FATIA DOS PRÊMIOS NA MEGA DA VIRADA COM APOSTAS JÁ EM ANDAMENTO"
+      ]
+    },
+    {
+      "id": "n-620843c2466b1374e870803c",
+      "cat": "Brasil",
+      "type": "Economia e impostos",
+      "title": "Nota fiscal de aluguel fica para março de 2027, e nem quem recebe R$ 30 mil por mês é obrigado se faltar uma condição",
+      "source": "www.otempo.com.br",
+      "date": "29/12",
+      "url": "https://www.otempo.com.br/economia/2026/12/29/nota-fiscal-de-aluguel-fica-para-marco-de-2027-e-nem-quem-recebe-r-30-mil-por-mes-e",
+      "youtube": [
+        "NOTA FISCAL DE ALUGUEL É ADIADA E REGRAS DE OBRIGATORIEDADE SÃO ESCLARECIDAS PELO GOVERNO"
+      ],
+      "thumbnail": [
+        "NOTA FISCAL DE ALUGUEL É ADIADA E REGRAS DE OBRIGATORIEDADE SÃO ESCLARECIDAS PELO GOVERNO"
+      ]
+    },
+    {
+      "id": "n-0a22cd7da3e947341a71373d",
+      "cat": "Brasil",
+      "type": "Notícias",
+      "title": "Brasil recorre à Lei da Reciprocidade por embargo europeu a frango",
+      "source": "www.campograndenews.com.br",
+      "date": "29/12",
+      "url": "https://www.campograndenews.com.br/lado-rural/brasil-recorre-a-lei-da-reciprocidade-por-embargo-europeu-a-frango",
+      "youtube": [
+        "BRASIL APELA PARA LEI DA RECIPROCIDADE APÓS EMBARGO EUROPEU À EXPORTAÇÃO DE FRANGO"
+      ],
+      "thumbnail": [
+        "BRASIL APELA PARA LEI DA RECIPROCIDADE APÓS EMBARGO EUROPEU À EXPORTAÇÃO DE FRANGO"
+      ]
+    },
+    {
+      "id": "n-37bd02c4edfafe7ffe2eec76",
+      "cat": "Brasil",
+      "type": "Notícias",
+      "title": "SG/Cade dá aval a blocos para transmissão de campeonatos de futebol, com restrição",
+      "source": "tnonline.uol.com.br",
+      "date": "29/12",
+      "url": "https://tnonline.uol.com.br/noticias/economia/sgcade-da-aval-a-blocos-para-transmissao-de-campeonatos-de-futebol-com-restricao-1185906",
+      "youtube": [
+        "CADE APROVA COM RESTRIÇÕES A VENDA DE PACOTES PARA TRANSMISSÃO DE JOGOS DE FUTEBOL"
+      ],
+      "thumbnail": [
+        "CADE APROVA COM RESTRIÇÕES A VENDA DE PACOTES PARA TRANSMISSÃO DE JOGOS DE FUTEBOL"
+      ]
+    },
+    {
+      "id": "n-d3690679c9384b98ff48731c",
+      "cat": "Mundo",
+      "type": "Crises e geopolítica",
+      "title": "China e Rússia condenam na ONU o ataque aéreo dos EUA a Cuba, enquanto americanos defendem a ação",
+      "source": "www.bbc.com",
+      "date": "30/12",
+      "url": "https://www.bbc.com/zhongwen/articles/cmvggezz7wn5o/simp",
+      "youtube": [
+        "CHINA E RÚSSIA CONDENAM ATAQUE DOS EUA A CUBA NA ONU SOBRE TENSÃO GEOPOLÍTICA GLOBAL"
+      ],
+      "thumbnail": [
+        "CHINA E RÚSSIA CONDENAM ATAQUE DOS EUA A CUBA NA ONU SOBRE TENSÃO GEOPOLÍTICA GLOBAL"
+      ]
+    },
+    {
+      "id": "n-afeba4f6a30d3d89e3e90832",
+      "cat": "Mundo",
+      "type": "Crises e geopolítica",
+      "title": "Conselho de Ministros aprova novo decreto sobre ajuda à Ucrânia",
+      "source": "www.ansa.it",
+      "date": "29/12",
+      "url": "https://www.ansa.it/english/news/politics/2026/12/29/cabinet-gives-green-light-to-new-decree-on-aid-to-ukraine_2f0df165-ac8f-4d5f-8ca3-932959f93a06.html",
+      "youtube": [
+        "GOVERNO APROVA NOVO DECRETO PARA GARANTIR ASSISTÊNCIA E AJUDA MILITAR À UCRÂNIA"
+      ],
+      "thumbnail": [
+        "GOVERNO APROVA NOVO DECRETO PARA GARANTIR ASSISTÊNCIA E AJUDA MILITAR À UCRÂNIA"
       ]
     },
     {
@@ -247,115 +248,115 @@
       "date": "29/12",
       "url": "https://www.otempo.com.br/mundo/2026/12/29/milei-espelha-trump-com-passaporte-dourado-de-us-500-mil",
       "youtube": [
-        "MILEI ADOTA MEDIDA DE TRUMP E CRIA PASSAPORTE DOURADO DE MEIO MILHÃO DE DÓLARES"
+        "JAVIER MILEI CRIA PASSAPORTE DOURADO DE MEIO MILHÃO DE DÓLARES INSPIRADO EM DONALD TRUMP"
       ],
       "thumbnail": [
-        "MILEI ADOTA MEDIDA DE TRUMP E CRIA PASSAPORTE DOURADO DE MEIO MILHÃO DE DÓLARES"
+        "JAVIER MILEI CRIA PASSAPORTE DOURADO DE MEIO MILHÃO DE DÓLARES INSPIRADO EM DONALD TRUMP"
       ]
     },
     {
-      "id": "n-490dcbcd267677f5f18b9623",
+      "id": "n-3ea90c8600f2d19a415d4ae4",
       "cat": "Mundo",
       "type": "Notícias",
-      "title": "Google diz que código de IA de ponta foi roubado em ataque hacker no Natal",
-      "source": "www.bbc.com",
-      "date": "30/12",
-      "url": "https://www.bbc.com/news/articles/cw3dd82971jgo",
-      "youtube": [
-        "GOOGLE CONFIRMA ROUBO DE CÓDIGO DE INTELIGÊNCIA ARTIFICIAL DURANTE ATAQUE HACKER"
-      ],
-      "thumbnail": [
-        "GOOGLE CONFIRMA ROUBO DE CÓDIGO DE INTELIGÊNCIA ARTIFICIAL DURANTE ATAQUE HACKER"
-      ]
-    },
-    {
-      "id": "n-61c281fda061f7e60550ccfa",
-      "cat": "Mundo",
-      "type": "Notícias",
-      "title": "Bombas em Havana: Qual o objetivo do ataque dos EUA a Cuba?",
-      "source": "www.dw.com",
-      "date": "29/12",
-      "url": "https://www.dw.com/de/von-sanktionen-zu-bomben-was-bezweckt-trump-mit-dem-angriff-auf-kuba/a-80316232?maca=de-rss-de-top-1016-rdf",
-      "youtube": [
-        "BOMBARDEIO EM HAVANA COLOCA OBJETIVOS DOS EUA EM CUBA SOB INVESTIGAÇÃO INTERNACIONAL"
-      ],
-      "thumbnail": [
-        "BOMBARDEIO EM HAVANA COLOCA OBJETIVOS DOS EUA EM CUBA SOB INVESTIGAÇÃO INTERNACIONAL"
-      ]
-    },
-    {
-      "id": "n-967f80bf681ad487b1597674",
-      "cat": "Mundo",
-      "type": "Crises e geopolítica",
-      "title": "Pelo menos 69 morrem em prisão controlada pela RSF no Sudão em uma semana, diz grupo médico",
-      "source": "www.aljazeera.com",
-      "date": "29/12",
-      "url": "https://www.aljazeera.com/news/2026/12/29/at-least-69-die-in-sudans-rsf-run-prison-in-a-week-doctors-group-says",
-      "youtube": [
-        "SUDÃO REGISTRA 69 MORTES EM PRESÍDIO GERIDO PELA MILÍCIA RSF EM APENAS UMA SEMANA"
-      ],
-      "thumbnail": [
-        "SUDÃO REGISTRA 69 MORTES EM PRESÍDIO GERIDO PELA MILÍCIA RSF EM APENAS UMA SEMANA"
-      ]
-    },
-    {
-      "id": "n-afeba4f6a30d3d89e3e90832",
-      "cat": "Mundo",
-      "type": "Crises e geopolítica",
-      "title": "Gabinete dá sinal verde para novo decreto de ajuda à Ucrânia",
+      "title": "Fixada para 12 e 13 de janeiro a votação de confiança para Feijóo",
       "source": "www.ansa.it",
       "date": "29/12",
-      "url": "https://www.ansa.it/english/news/politics/2026/12/29/cabinet-gives-green-light-to-new-decree-on-aid-to-ukraine_2f0df165-ac8f-4d5f-8ca3-932959f93a06.html",
+      "url": "https://www.ansa.it/sito/notizie/mondo/europa/2026/12/29/fissato-per-il-12-e-13-gennaio-il-voto-di-fiducia-per-feijoo_13306735-5fe1-41bc-8bf2-9bd48c3993e1.html",
       "youtube": [
-        "GABINETE APROVA NOVO DECRETO PARA ENVIO DE AJUDA MILITAR E HUMANITÁRIA À UCRÂNIA"
+        "VOTAÇÃO DE CONFIANÇA PARA NÚÑEZ FEIJÓO NA ESPANHA É AGENDADA PARA JANEIRO"
       ],
       "thumbnail": [
-        "GABINETE APROVA NOVO DECRETO PARA ENVIO DE AJUDA MILITAR E HUMANITÁRIA À UCRÂNIA"
+        "VOTAÇÃO DE CONFIANÇA PARA NÚÑEZ FEIJÓO NA ESPANHA É AGENDADA PARA JANEIRO"
       ]
     },
     {
-      "id": "n-57bcb7ed8ca9822da7ec2b0f",
+      "id": "n-c28432f95a27cbed567df3e4",
+      "cat": "Mundo",
+      "type": "Crises e geopolítica",
+      "title": "O ano de guerra no Sudão em números: drones, deslocamento e fome",
+      "source": "www.aljazeera.com",
+      "date": "30/12",
+      "url": "https://www.aljazeera.com/news/2026/12/30/sudans-year-of-war-in-numbers-drones-displacement-and-hunger?traffic_source=rss",
+      "youtube": [
+        "CONFLITO NO SUDÃO COMPLETA UM ANO COM ALTA FOME E DESLOCAMENTO FORÇADO DE POPULAÇÃO"
+      ],
+      "thumbnail": [
+        "CONFLITO NO SUDÃO COMPLETA UM ANO COM ALTA FOME E DESLOCAMENTO FORÇADO DE POPULAÇÃO"
+      ]
+    },
+    {
+      "id": "n-a1195f1a23a62f35b1c97831",
+      "cat": "Mundo",
+      "type": "Crises e geopolítica",
+      "title": "26 mortos em ataques perto do porto de Mocha, no Iêmen",
+      "source": "efe.com",
+      "date": "29/12",
+      "url": "https://efe.com/english/latest-news/2026-12-29/saudi-airstrikes-yemen-mocha-port/",
+      "youtube": [
+        "ATAQUES AÉREOS PRÓXIMOS AO PORTO DE MOCHA NO IÊMEN DEIXAM 26 PESSOAS MORTAS"
+      ],
+      "thumbnail": [
+        "ATAQUES AÉREOS PRÓXIMOS AO PORTO DE MOCHA NO IÊMEN DEIXAM 26 PESSOAS MORTAS"
+      ]
+    },
+    {
+      "id": "n-97df14325b013ceebc5cd03d",
       "cat": "Mundo",
       "type": "Notícias",
-      "title": "Houthis do Iêmen dizem ter atacado instalações de energia na Arábia Saudita",
-      "source": "www.straitstimes.com",
+      "title": "Coreia do Norte roubou recorde de US$ 7 bilhões em criptomoedas em 2026, diz agência de espionagem de Seul",
+      "source": "www.aljazeera.com",
       "date": "30/12",
-      "url": "https://www.straitstimes.com/world/middle-east/yemens-houthis-say-they-attacked-energy-facilities-across-saudi-arabia",
+      "url": "https://www.aljazeera.com/news/2026/12/30/north-korea-stole-record-7bn-in-crypto-in-2026-seoul-spy-agency-says?traffic_source=rss",
       "youtube": [
-        "REBELDES HOUTHIS DO IÊMEN AFIRMAM TER ATACADO ESTRUTURAS DE ENERGIA DA ARÁBIA SAUDITA"
+        "COREIA DO NORTE ROUBA RECORDES EM CRIPTOMOEDAS DURANTE O ANO DE 2026 SEGUNDO SEUL"
       ],
       "thumbnail": [
-        "REBELDES HOUTHIS DO IÊMEN AFIRMAM TER ATACADO ESTRUTURAS DE ENERGIA DA ARÁBIA SAUDITA"
+        "COREIA DO NORTE ROUBA RECORDES EM CRIPTOMOEDAS DURANTE O ANO DE 2026 SEGUNDO SEUL"
       ]
     },
     {
-      "id": "n-937b203bc1153f4f3901cd1c",
+      "id": "n-bdd4e27cc7d8349d7461c6ea",
+      "cat": "Mundo",
+      "type": "Crises e geopolítica",
+      "title": "Por que Israel deve apoiar Biafra para parar o Irã na África",
+      "source": "blogs.timesofisrael.com",
+      "date": "30/12",
+      "url": "https://blogs.timesofisrael.com/why-israel-must-back-biafra-to-stop-iran-in-africa/",
+      "youtube": [
+        "ARTIGO DEFENDE QUE ISRAEL APOIE BIAFRA COMO FORMA DE DERRUBAR INFLUÊNCIA DO IRÃ NA ÁFRICA"
+      ],
+      "thumbnail": [
+        "ARTIGO DEFENDE QUE ISRAEL APOIE BIAFRA COMO FORMA DE DERRUBAR INFLUÊNCIA DO IRÃ NA ÁFRICA"
+      ]
+    },
+    {
+      "id": "n-a14078c049442096760407ef",
       "cat": "Mundo",
       "type": "Notícias",
-      "title": "Yuan atinge máxima de três semanas após China fixar ponto médio acima do nível chave de 6,7",
-      "source": "economictimes.indiatimes.com",
+      "title": "Ataques aéreos e com drones já representam quatro em cada dez episódios de violência política no mundo",
+      "source": "elpais.com",
       "date": "30/12",
-      "url": "https://economictimes.indiatimes.com/markets/us-stocks/news/yuan-hits-three-week-high-after-china-sets-midpoint-above-key-6-7-level/articleshow/137158709.cms",
+      "url": "https://elpais.com/internacional/2026-12-30/los-ataques-aereos-y-con-drones-ya-suponen-cuatro-de-cada-diez-episodios-de-violencia-politica-en-el-mundo.html",
       "youtube": [
-        "YUAN CHINÊS ATINGE VALORIZAÇÃO MÁXIMA APÓS DEFINIÇÃO DE TAXA PELO BANCO CENTRAL"
+        "ATAQUES AÉREOS E DRONES DOMINAM CENÁRIO DE VIOLÊNCIA POLÍTICA NO MUNDO ATUAL"
       ],
       "thumbnail": [
-        "YUAN CHINÊS ATINGE VALORIZAÇÃO MÁXIMA APÓS DEFINIÇÃO DE TAXA PELO BANCO CENTRAL"
+        "ATAQUES AÉREOS E DRONES DOMINAM CENÁRIO DE VIOLÊNCIA POLÍTICA NO MUNDO ATUAL"
       ]
     },
     {
-      "id": "n-17fb374351c010ea315150de",
+      "id": "n-04f415fbd23045cc7422b196",
       "cat": "Mundo",
-      "type": "Economia e impostos",
-      "title": "Rendimentos dos títulos japoneses terminarão 2026 perto de máximas de décadas devido a preocupações fiscais e aperto do BOJ",
-      "source": "economictimes.indiatimes.com",
-      "date": "30/12",
-      "url": "https://economictimes.indiatimes.com/markets/us-stocks/news/japan-bond-yields-to-end-2026-near-multi-decade-highs-amid-fiscal-concerns-boj-tightening/articleshow/137158464.cms",
+      "type": "Notícias",
+      "title": "Diplomata russo de alto escalão fala sobre o sistema de mísseis Sarmat e controle de armas",
+      "source": "tass.com",
+      "date": "29/12",
+      "url": "https://tass.com/politics/2242803",
       "youtube": [
-        "TÍTULOS DO JAPÃO ATINGEM MÁXIMAS HISTÓRICAS COM PRESSÃO FISCAL E MUDANÇA NO BANCO CENTRAL"
+        "DIPLOMATA RUSSO COMENTA CAPACIDADE DOS MÍSSEIS SARMAT E NEGOCIAÇÕES DE ARMAS"
       ],
       "thumbnail": [
-        "TÍTULOS DO JAPÃO ATINGEM MÁXIMAS HISTÓRICAS COM PRESSÃO FISCAL E MUDANÇA NO BANCO CENTRAL"
+        "DIPLOMATA RUSSO COMENTA CAPACIDADE DOS MÍSSEIS SARMAT E NEGOCIAÇÕES DE ARMAS"
       ]
     }
   ],
@@ -363,64 +364,64 @@
     "n-d868808e365c06bd8005d768": {
       "unavailable": true
     },
-    "n-ef583c4bfbe34a10aab01eb4": {
+    "n-d725d1015048c490527fb8ab": {
       "unavailable": true
     },
-    "n-35b0a2ad0ecb2bdaa404c861": {
-      "unavailable": true
-    },
-    "n-0a22cd7da3e947341a71373d": {
-      "unavailable": true
-    },
-    "n-8fc38db106eff6c67292228f": {
-      "unavailable": true
-    },
-    "n-f83c4a274d8e75a3fbde85af": {
+    "n-4f1e5b7aaee9cd25c9cbce57": {
       "unavailable": true
     },
     "n-79d50c6784f00f169d43d0da": {
       "unavailable": true
     },
-    "n-c9815cc4edfef7f51523f052": {
-      "unavailable": true
-    },
-    "n-0e7e15a49f2651e1b77a2039": {
-      "unavailable": true
-    },
-    "n-f45cd8433fbfca4a08a2fe4e": {
+    "n-f83c4a274d8e75a3fbde85af": {
       "unavailable": true
     },
     "n-0b4d801814ec0563a5a324a1": {
       "unavailable": true
     },
-    "n-f66944e8801767089ab1ec38": {
+    "n-35b0a2ad0ecb2bdaa404c861": {
       "unavailable": true
     },
-    "n-0430c975001ef412025461da": {
+    "n-0e7e15a49f2651e1b77a2039": {
       "unavailable": true
     },
-    "n-3a6db92bd588a33f787fd38a": {
+    "n-620843c2466b1374e870803c": {
       "unavailable": true
     },
-    "n-490dcbcd267677f5f18b9623": {
+    "n-0a22cd7da3e947341a71373d": {
       "unavailable": true
     },
-    "n-61c281fda061f7e60550ccfa": {
+    "n-37bd02c4edfafe7ffe2eec76": {
       "unavailable": true
     },
-    "n-967f80bf681ad487b1597674": {
+    "n-d3690679c9384b98ff48731c": {
       "unavailable": true
     },
     "n-afeba4f6a30d3d89e3e90832": {
       "unavailable": true
     },
-    "n-57bcb7ed8ca9822da7ec2b0f": {
+    "n-3a6db92bd588a33f787fd38a": {
       "unavailable": true
     },
-    "n-937b203bc1153f4f3901cd1c": {
+    "n-3ea90c8600f2d19a415d4ae4": {
       "unavailable": true
     },
-    "n-17fb374351c010ea315150de": {
+    "n-c28432f95a27cbed567df3e4": {
+      "unavailable": true
+    },
+    "n-a1195f1a23a62f35b1c97831": {
+      "unavailable": true
+    },
+    "n-97df14325b013ceebc5cd03d": {
+      "unavailable": true
+    },
+    "n-bdd4e27cc7d8349d7461c6ea": {
+      "unavailable": true
+    },
+    "n-a14078c049442096760407ef": {
+      "unavailable": true
+    },
+    "n-04f415fbd23045cc7422b196": {
       "unavailable": true
     }
   },
