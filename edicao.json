@@ -2,46 +2,60 @@
   "schema": 1,
   "status": "publicada",
   "date": "2026-12-30",
-  "updatedAt": "2026-12-30T02:03:20.961548-03:00",
-  "lead": "n-ef583c4bfbe34a10aab01eb4",
+  "updatedAt": "2026-12-30T03:04:09.600348-03:00",
+  "lead": "n-d868808e365c06bd8005d768",
   "cover": [
-    "n-aec0c1d8f85517435c4c2242",
-    "n-35b0a2ad0ecb2bdaa404c861",
-    "n-f45cd8433fbfca4a08a2fe4e",
-    "n-0a22cd7da3e947341a71373d",
     "n-ef583c4bfbe34a10aab01eb4",
-    "n-1a4e5c49063db9db1d18a0ed",
-    "n-8c14c4c19216f66d3d33be8f",
-    "n-0ef24844296726872d2afcf7",
-    "n-a54046da9ee6f369a6f431b0"
+    "n-aec0c1d8f85517435c4c2242",
+    "n-84dc5f6ba0aac2eee00d7928",
+    "n-0a22cd7da3e947341a71373d",
+    "n-d868808e365c06bd8005d768",
+    "n-61c281fda061f7e60550ccfa",
+    "n-270e0b3441e76255e242a4eb",
+    "n-0430c975001ef412025461da",
+    "n-241b6cf159b692688cb448c5"
   ],
   "daily": {
     "Brasil": [
+      "n-d868808e365c06bd8005d768",
       "n-ef583c4bfbe34a10aab01eb4",
       "n-aec0c1d8f85517435c4c2242",
-      "n-35b0a2ad0ecb2bdaa404c861",
-      "n-f45cd8433fbfca4a08a2fe4e",
+      "n-84dc5f6ba0aac2eee00d7928",
       "n-0a22cd7da3e947341a71373d"
     ],
     "Mundo": [
-      "n-1a4e5c49063db9db1d18a0ed",
-      "n-8c14c4c19216f66d3d33be8f",
-      "n-0ef24844296726872d2afcf7",
-      "n-a54046da9ee6f369a6f431b0",
-      "n-4ca3168f6f893ac744a3203f"
+      "n-61c281fda061f7e60550ccfa",
+      "n-270e0b3441e76255e242a4eb",
+      "n-0430c975001ef412025461da",
+      "n-241b6cf159b692688cb448c5",
+      "n-a54046da9ee6f369a6f431b0"
     ]
   },
   "videoTitles": [
-    "SUPREMO CORTA AUXÍLIO ESCOLAR NO RIO / ALEMANHA BATE RECORDE EM VENDAS DE ARMAS",
-    "GOVERNO LIBERA EMENDAS PARA SAÚDE / REAÇÃO DIPLOMÁTICA SOBRE EMBARGO DO FRANGO"
+    "BRASIL E O ATAQUE A CUBA | TENSIONAMENTO DIPLOMATICO | AUMENTO DO ESCUDO DE DEFESA NACIONAL",
+    "LULA DIALOGA COM CUBA APOS ATAQUES | AMEAÇA DE MISSEIS RUSSOS NA VIRADA DO ANO"
   ],
   "coverThumbnails": [
-    "DIPLOMACIA BRASILEIRA ENFRENTA CRISE APÓS ATAQUE A CUBA",
-    "KIM JONG-UN REAGE A ATAQUE AMERICANO E MANTÉM APOIO A TRUMP",
-    "BRASIL AVALIA CONSTRUÇÃO DE ESCUDO DE DEFESA ANTIAÉREA",
-    "ITÁLIA LIBERA PACOTE URGENTE DE AJUDA PARA UCRÂNIA"
+    "LULA MANTEM CONTATO COM DIAZ-CANEL E REFORÇA APOIO APOS ATAQUE DOS EUA A TERRITORIO CUBANO",
+    "ATAQUE A CUBA GERA DESAFIO DIPLOMATICO E COLOCA GOVERNO BRASILEIRO EM POSICAO DELICADA",
+    "ZELENSKY ALERTA QUE RUSSIA PODE LANÇAR ATAQUE MASSIVO DE MISSEIS NO DIA DA VIRADA DO ANO"
   ],
   "news": [
+    {
+      "id": "n-d868808e365c06bd8005d768",
+      "cat": "Brasil",
+      "type": "Política e instituições",
+      "title": "Lula liga para Díaz-Canel e presta solidariedade após agressão dos EUA a Cuba",
+      "source": "operamundi.uol.com.br",
+      "date": "30/12",
+      "url": "https://operamundi.uol.com.br/america-latina/lula-liga-para-diaz-canel-e-presta-solidariedade-apos-agressao-dos-eua-a-cuba/",
+      "youtube": [
+        "LULA TELEFONA PARA DIAZ-CANEL E PRESTA SOLIDARIEDADE APOS ATAQUE DOS EUA A CUBA"
+      ],
+      "thumbnail": [
+        "LULA TELEFONA PARA DIAZ-CANEL E PRESTA SOLIDARIEDADE APOS ATAQUE DOS EUA A CUBA"
+      ]
+    },
     {
       "id": "n-ef583c4bfbe34a10aab01eb4",
       "cat": "Brasil",
@@ -51,10 +65,10 @@
       "date": "29/12",
       "url": "https://www.otempo.com.br/opiniao/editorial/2026/12/29/ataque-a-cuba-poe-a-diplomacia-brasileira-a-prova",
       "youtube": [
-        "ATAQUE A CUBA GERA CRISE E DESAFIA A DIPLOMACIA EXTERIOR DO BRASIL"
+        "ATAQUE A CUBA GERA PRESSAO NA DIPLOMACIA BRASILEIRA E COLOCA GOVERNO EM NOVO DESAFIO"
       ],
       "thumbnail": [
-        "ATAQUE A CUBA GERA CRISE E DESAFIA A DIPLOMACIA EXTERIOR DO BRASIL"
+        "ATAQUE A CUBA GERA PRESSAO NA DIPLOMACIA BRASILEIRA E COLOCA GOVERNO EM NOVO DESAFIO"
       ]
     },
     {
@@ -66,40 +80,25 @@
       "date": "29/12",
       "url": "https://www.dw.com/pt-br/por-que-o-brasil-quer-construir-um-escudo-antia%C3%A9reo/a-80313203?maca=bra-rss-br-all-1030-rdf",
       "youtube": [
-        "GOVERNO FEDERAL INVESTIGA A CRIAÇÃO DE ESCUDO ANTIAÉREO PARA DEFESA NACIONAL"
+        "GOVERNO FEDERAL ESTUDA CONSTRUCAO DE ESCUDO ANTIAEREO PARA DEFESA DO TERRITORIO NACIONAL"
       ],
       "thumbnail": [
-        "GOVERNO FEDERAL INVESTIGA A CRIAÇÃO DE ESCUDO ANTIAÉREO PARA DEFESA NACIONAL"
+        "GOVERNO FEDERAL ESTUDA CONSTRUCAO DE ESCUDO ANTIAEREO PARA DEFESA DO TERRITORIO NACIONAL"
       ]
     },
     {
-      "id": "n-35b0a2ad0ecb2bdaa404c861",
+      "id": "n-84dc5f6ba0aac2eee00d7928",
       "cat": "Brasil",
-      "type": "Política e instituições",
-      "title": "STF acaba com auxílio-reforço escolar para servidores da Assembleia do Rio",
-      "source": "tnonline.uol.com.br",
-      "date": "29/12",
-      "url": "https://tnonline.uol.com.br/noticias/politica/stf-acaba-com-auxilio-reforco-escolar-para-servidores-da-assembleia-do-rio-1185904",
+      "type": "Notícias",
+      "title": "Lei antidesmatamento da UE: o que muda na exportação de soja e café",
+      "source": "g1.globo.com",
+      "date": "30/12",
+      "url": "https://g1.globo.com/economia/agronegocios/noticia/2026/12/30/lei-antidesmatamento-da-ue-comeca-a-valer-nesta-quarta-veja-o-que-muda-para-o-agro-brasileiro.ghtml",
       "youtube": [
-        "SUPREMO TRIBUNAL FEDERAL ANULA AUXÍLIO ESCOLAR PARA SERVIDORES DO RIO DE JANEIRO"
+        "NOVA LEI DA UNIAO EUROPEIA ALTERA REGRAS PARA EXPORTACOES DE SOJA E CAFE BRASILEIROS"
       ],
       "thumbnail": [
-        "SUPREMO TRIBUNAL FEDERAL ANULA AUXÍLIO ESCOLAR PARA SERVIDORES DO RIO DE JANEIRO"
-      ]
-    },
-    {
-      "id": "n-f45cd8433fbfca4a08a2fe4e",
-      "cat": "Brasil",
-      "type": "Política e instituições",
-      "title": "Governo federal autoriza repasses de emendas parlamentares para custeio da saúde",
-      "source": "www.otempo.com.br",
-      "date": "29/12",
-      "url": "https://www.otempo.com.br/politica/2026/12/29/governo-federal-autoriza-repasses-de-emendas-parlamentares-para-custeio-da-saude",
-      "youtube": [
-        "EXECUTIVO LIBERA REPASSES DE EMENDAS PARLAMENTARES PARA O FINANCIAMENTO DA SAÚDE"
-      ],
-      "thumbnail": [
-        "EXECUTIVO LIBERA REPASSES DE EMENDAS PARLAMENTARES PARA O FINANCIAMENTO DA SAÚDE"
+        "NOVA LEI DA UNIAO EUROPEIA ALTERA REGRAS PARA EXPORTACOES DE SOJA E CAFE BRASILEIROS"
       ]
     },
     {
@@ -111,10 +110,10 @@
       "date": "29/12",
       "url": "https://www.campograndenews.com.br/lado-rural/brasil-recorre-a-lei-da-reciprocidade-por-embargo-europeu-a-frango",
       "youtube": [
-        "BRASIL ADOTA LEI DE RECIPROCIDADE APÓS EMBARGO DA UNIÃO EUROPEIA AO FRANGO"
+        "BRASIL ACIONA LEI DE RECIPROCIDADE APOS EMBARGO EUROPEU CONTRA EXPORTACAO DE FRANGO"
       ],
       "thumbnail": [
-        "BRASIL ADOTA LEI DE RECIPROCIDADE APÓS EMBARGO DA UNIÃO EUROPEIA AO FRANGO"
+        "BRASIL ACIONA LEI DE RECIPROCIDADE APOS EMBARGO EUROPEU CONTRA EXPORTACAO DE FRANGO"
       ]
     },
     {
@@ -126,25 +125,25 @@
       "date": "30/12",
       "url": "https://g1.globo.com/trabalho-e-carreira/noticia/2026/12/30/calendario-2027-governo-divulga-lista-de-feriados-e-pontos-facultativos-veja-datas.ghtml",
       "youtube": [
-        "GOVERNO DIVULGA CALENDÁRIO OFICIAL DE FERIADOS E PONTOS FACULTATIVOS PARA 2027"
+        "GOVERNO FEDERAL DIVULGA CALENDARIO OFICIAL DE FERIADOS E PONTOS FACULTATIVOS PARA 2027"
       ],
       "thumbnail": [
-        "GOVERNO DIVULGA CALENDÁRIO OFICIAL DE FERIADOS E PONTOS FACULTATIVOS PARA 2027"
+        "GOVERNO FEDERAL DIVULGA CALENDARIO OFICIAL DE FERIADOS E PONTOS FACULTATIVOS PARA 2027"
       ]
     },
     {
-      "id": "n-0e7e15a49f2651e1b77a2039",
+      "id": "n-35b0a2ad0ecb2bdaa404c861",
       "cat": "Brasil",
       "type": "Política e instituições",
-      "title": "Governo corta a fatia dos prêmios com a Mega da Virada já aberta, e a estimativa de R$ 1 bilhão segue a mesma",
-      "source": "www.otempo.com.br",
+      "title": "STF acaba com auxílio-reforço escolar para servidores da Assembleia do Rio",
+      "source": "tnonline.uol.com.br",
       "date": "29/12",
-      "url": "https://www.otempo.com.br/loterias/2026/12/29/governo-corta-a-fatia-dos-premios-com-a-mega-da-virada-ja-aberta-e-a-estimativa-de-r-1",
+      "url": "https://tnonline.uol.com.br/noticias/politica/stf-acaba-com-auxilio-reforco-escolar-para-servidores-da-assembleia-do-rio-1185904",
       "youtube": [
-        "GOVERNO REDUZ FATIA DE PRÊMIOS DA MEGA DA VIRADA MANTENDO EXPECTATIVA DE BILHÃO"
+        "SUPREMO TRIBUNAL FEDERAL CANCELA AUXILIO ESCOLAR PARA SERVIDORES DA ASSEMBLEIA LEGISLATIVA DO RIO"
       ],
       "thumbnail": [
-        "GOVERNO REDUZ FATIA DE PRÊMIOS DA MEGA DA VIRADA MANTENDO EXPECTATIVA DE BILHÃO"
+        "SUPREMO TRIBUNAL FEDERAL CANCELA AUXILIO ESCOLAR PARA SERVIDORES DA ASSEMBLEIA LEGISLATIVA DO RIO"
       ]
     },
     {
@@ -156,36 +155,40 @@
       "date": "29/12",
       "url": "https://www.otempo.com.br/economia/2026/12/29/nota-fiscal-de-aluguel-fica-para-marco-de-2027-e-nem-quem-recebe-r-30-mil-por-mes-e",
       "youtube": [
-        "NOTA FISCAL PARA ALUGUÉIS É ADIADA PARA MARÇO DE 2027 COM NOVAS REGRAS"
+        "RECEITA FEDERAL ADIA OBRIGATORIEDADE DE NOTA FISCAL DE ALUGUEIS PARA MARCO DE 2027"
       ],
       "thumbnail": [
-        "NOTA FISCAL PARA ALUGUÉIS É ADIADA PARA MARÇO DE 2027 COM NOVAS REGRAS"
+        "RECEITA FEDERAL ADIA OBRIGATORIEDADE DE NOTA FISCAL DE ALUGUEIS PARA MARCO DE 2027"
       ]
     },
     {
-      "id": "n-e3d5208db91c8aa7958b15ab",
+      "id": "n-0e7e15a49f2651e1b77a2039",
       "cat": "Brasil",
-      "type": "Trabalho e empresas",
-      "title": "Receita Federal libera importação de veículo e habilita empresas em regime especial",
+      "type": "Política e instituições",
+      "title": "Governo corta a fatia dos prêmios com a Mega da Virada já aberta, e a estimativa de R$ 1 bilhão segue a mesma",
       "source": "www.otempo.com.br",
       "date": "29/12",
-      "url": "https://www.otempo.com.br/politica/2026/12/29/receita-federal-libera-importacao-de-veiculo-e-habilita-empresas-em-regime-especial",
-      "youtube": [],
-      "thumbnail": []
-    },
-    {
-      "id": "n-f83c4a274d8e75a3fbde85af",
-      "cat": "Brasil",
-      "type": "Notícias",
-      "title": "Apagão no Rio: mais de 33 mil imóveis estão sem luz em meio a onda de calor",
-      "source": "noticias.uol.com.br",
-      "date": "30/12",
-      "url": "https://noticias.uol.com.br/cotidiano/ultimas-noticias/2026/12/30/apagao-no-rio-onda-de-calor.ghtm",
+      "url": "https://www.otempo.com.br/loterias/2026/12/29/governo-corta-a-fatia-dos-premios-com-a-mega-da-virada-ja-aberta-e-a-estimativa-de-r-1",
       "youtube": [
-        "APAGÃO NO RIO DE JANEIRO DEIXA MIHARES SEM ENERGIA DURANTE ONDA DE CALOR"
+        "GOVERNO REDUZ FATIA DE PREMIOS DA MEGA DA VIRADA MAS MANTEM ESTIMATIVA DE BILHAO"
       ],
       "thumbnail": [
-        "APAGÃO NO RIO DE JANEIRO DEIXA MIHARES SEM ENERGIA DURANTE ONDA DE CALOR"
+        "GOVERNO REDUZ FATIA DE PREMIOS DA MEGA DA VIRADA MAS MANTEM ESTIMATIVA DE BILHAO"
+      ]
+    },
+    {
+      "id": "n-f45cd8433fbfca4a08a2fe4e",
+      "cat": "Brasil",
+      "type": "Política e instituições",
+      "title": "Governo federal autoriza repasses de emendas parlamentares para custeio da saúde",
+      "source": "www.otempo.com.br",
+      "date": "29/12",
+      "url": "https://www.otempo.com.br/politica/2026/12/29/governo-federal-autoriza-repasses-de-emendas-parlamentares-para-custeio-da-saude",
+      "youtube": [
+        "EXECUTIVO FEDERAL LIBERA REPASSES DE EMENDAS PARLAMENTARES PARA O CUSTEIO DO SETOR DA SAUDE"
+      ],
+      "thumbnail": [
+        "EXECUTIVO FEDERAL LIBERA REPASSES DE EMENDAS PARLAMENTARES PARA O CUSTEIO DO SETOR DA SAUDE"
       ]
     },
     {
@@ -197,55 +200,70 @@
       "date": "29/12",
       "url": "https://tnonline.uol.com.br/noticias/economia/sgcade-da-aval-a-blocos-para-transmissao-de-campeonatos-de-futebol-com-restricao-1185906",
       "youtube": [
-        "CADE APROVA TRANSMISSÃO DE CAMPEONATOS POR BLOCOS COM NOVA RESTRIÇÃO IMPOSTA"
+        "CADE APROVA COM RESTRICOES MODELO DE TRANSMISSAO DE CAMPEONATOS DE FUTEBOL EM BLOCOS"
       ],
       "thumbnail": [
-        "CADE APROVA TRANSMISSÃO DE CAMPEONATOS POR BLOCOS COM NOVA RESTRIÇÃO IMPOSTA"
+        "CADE APROVA COM RESTRICOES MODELO DE TRANSMISSAO DE CAMPEONATOS DE FUTEBOL EM BLOCOS"
       ]
     },
     {
-      "id": "n-1a4e5c49063db9db1d18a0ed",
+      "id": "n-61c281fda061f7e60550ccfa",
+      "cat": "Mundo",
+      "type": "Notícias",
+      "title": "Bombas em Havana: qual o objetivo do ataque dos EUA a Cuba?",
+      "source": "www.dw.com",
+      "date": "29/12",
+      "url": "https://www.dw.com/de/von-sanktionen-zu-bomben-was-bezweckt-trump-mit-dem-angriff-auf-kuba/a-80316232?maca=de-rss-de-top-1016-rdf",
+      "youtube": [
+        "ATAQUE COM BOMBAS A HAVANA LEVANTA QUESTIONAMENTOS SOBRE AS INTENCOES DOS ESTADOS UNIDOS"
+      ],
+      "thumbnail": [
+        "ATAQUE COM BOMBAS A HAVANA LEVANTA QUESTIONAMENTOS SOBRE AS INTENCOES DOS ESTADOS UNIDOS"
+      ]
+    },
+    {
+      "id": "n-270e0b3441e76255e242a4eb",
       "cat": "Mundo",
       "type": "Crises e geopolítica",
-      "title": "Kim Jong-un chama ataque dos EUA a Cuba de 'bárbaro', mas diz ter 'bons sentimentos' por Trump",
-      "source": "www.channelnewsasia.com",
+      "title": "Zelensky alerta que a Rússia planeja um ataque significativo de mísseis na véspera de Ano Novo",
+      "source": "www.aljazeera.com",
+      "date": "29/12",
+      "url": "https://www.aljazeera.com/news/2026/12/29/zelenskyy-warns-russia-planning-massive-new-years-eve-missile-strike",
+      "youtube": [
+        "ZELENSKY ALERTA PARA RISCO DE ATAQUE DE MISSEIS RUSSOS DURANTE A VIRA DO ANO"
+      ],
+      "thumbnail": [
+        "ZELENSKY ALERTA PARA RISCO DE ATAQUE DE MISSEIS RUSSOS DURANTE A VIRA DO ANO"
+      ]
+    },
+    {
+      "id": "n-0430c975001ef412025461da",
+      "cat": "Mundo",
+      "type": "Crises e geopolítica",
+      "title": "Finlândia reforça defesas aéreas após abater míssil russo",
+      "source": "www.aljazeera.com",
+      "date": "29/12",
+      "url": "https://www.aljazeera.com/news/2026/12/29/finland-boosts-air-defences-after-shooting-down-russian-missile",
+      "youtube": [
+        "FINLANDIA AMPLIA DEFESA AEREA APOS EPISODIO DE ABATE DE MISSEL VINDO DA RUSSIA"
+      ],
+      "thumbnail": [
+        "FINLANDIA AMPLIA DEFESA AEREA APOS EPISODIO DE ABATE DE MISSEL VINDO DA RUSSIA"
+      ]
+    },
+    {
+      "id": "n-241b6cf159b692688cb448c5",
+      "cat": "Mundo",
+      "type": "Crises e geopolítica",
+      "title": "Google anuncia que código de modelo de IA de ponta foi roubado em ataque hacker no Natal",
+      "source": "www.bbc.com",
       "date": "30/12",
-      "url": "https://www.channelnewsasia.com/east-asia/north-korea-kim-jong-un-condemns-us-cuba-strike-trump-good-feelings-6742111",
+      "url": "https://www.bbc.com/japanese/articles/cqgll03enl5wo",
       "youtube": [
-        "KIM JONG-UN CRITICA ATAQUE A CUBA ENQUANTO MANTÉM AFINIDADE COM DONALD TRUMP"
+        "GOOGLE CONFIRMA ROUBO DE CODIGO DE INTELIGENCIA ARTIFICIAL DURANTE HACKEAMENTO NO NATAL"
       ],
       "thumbnail": [
-        "KIM JONG-UN CRITICA ATAQUE A CUBA ENQUANTO MANTÉM AFINIDADE COM DONALD TRUMP"
-      ]
-    },
-    {
-      "id": "n-8c14c4c19216f66d3d33be8f",
-      "cat": "Mundo",
-      "type": "Crises e geopolítica",
-      "title": "Conselho de Ministros da Itália libera novo decreto para ajuda à Ucrânia",
-      "source": "www.ansa.it",
-      "date": "29/12",
-      "url": "https://www.ansa.it/sito/notizie/politica/2026/12/29/via-libera-del-cdm-al-nuovo-decreto-legge-per-gli-aiuti_d8f5801b-2a6b-4101-b89e-b1634078d6ab.html",
-      "youtube": [
-        "GOVERNO DA ITÁLIA AUTORIZA NOVO PACOTE DE AJUDA FINANCEIRA PARA A UCRÂNIA"
-      ],
-      "thumbnail": [
-        "GOVERNO DA ITÁLIA AUTORIZA NOVO PACOTE DE AJUDA FINANCEIRA PARA A UCRÂNIA"
-      ]
-    },
-    {
-      "id": "n-0ef24844296726872d2afcf7",
-      "cat": "Mundo",
-      "type": "Crises e geopolítica",
-      "title": "Estados Unidos de Trump sob ataque na ONU: 'Violaram o direito internacional'",
-      "source": "www.ansa.it",
-      "date": "29/12",
-      "url": "https://www.ansa.it/sito/notizie/mondo/2026/12/29/gli-usa-di-trump-sotto-attacco-allonu-violato-il-diritto-internazionale_1d9313da-f69f-4ae9-b8c8-4db7a6dc476e.html",
-      "youtube": [
-        "ESTADOS UNIDOS SÃO CRITICADOS NA ONU POR SUPOSTA VIOLAÇÃO DE DIREITO INTERNACIONAL"
-      ],
-      "thumbnail": [
-        "ESTADOS UNIDOS SÃO CRITICADOS NA ONU POR SUPOSTA VIOLAÇÃO DE DIREITO INTERNACIONAL"
+        "GOOGLE CONFIRMA ROUBO DE CODIGO DE INTELIGENCIA ARTIFICIAL DURANTE HACKEAMENTO NO NATAL"
       ]
     },
     {
@@ -257,70 +275,40 @@
       "date": "29/12",
       "url": "https://www.dw.com/pt-br/alemanha-quebra-recorde-de-exporta%C3%A7%C3%B5es-de-armas-em-2026/a-80316863?maca=bra-rss-br-all-1030-rdf",
       "youtube": [
-        "ALEMANHA REGISTRA VOLUME RECORDE DE EXPORTAÇÃO DE ARMAMENTOS AO LONGO DE 2026"
+        "ALEMANHA REGISTRA VOLUME RECORDE EM EXPORTACOES DE ARMAMENTOS AO LONGO DO ANO DE 2026"
       ],
       "thumbnail": [
-        "ALEMANHA REGISTRA VOLUME RECORDE DE EXPORTAÇÃO DE ARMAMENTOS AO LONGO DE 2026"
+        "ALEMANHA REGISTRA VOLUME RECORDE EM EXPORTACOES DE ARMAMENTOS AO LONGO DO ANO DE 2026"
       ]
     },
     {
-      "id": "n-4ca3168f6f893ac744a3203f",
+      "id": "n-967f80bf681ad487b1597674",
       "cat": "Mundo",
       "type": "Crises e geopolítica",
-      "title": "Irã aumentará produção de mísseis e drones; Trump diz que EUA estão bem em guerra discreta",
+      "title": "Pelo menos 69 morrem em prisão controlada pela RSF no Sudão em uma semana, diz grupo médico",
       "source": "www.aljazeera.com",
-      "date": "30/12",
-      "url": "https://www.aljazeera.com/news/liveblog/2026/12/30/iran-war-live-trump-says-tehran-desperate-for-deal-yemen-fighting-rages?traffic_source=rss",
+      "date": "29/12",
+      "url": "https://www.aljazeera.com/news/2026/12/29/at-least-69-die-in-sudans-rsf-run-prison-in-a-week-doctors-group-says",
       "youtube": [
-        "IRÃ AMPLIA PRODUÇÃO MILITAR ENQUANTO TRUMP MINIMIZA CONFLITO EM CURSO"
+        "RELATORIO APONTA 69 MORTES EM PRESIDIO CONTROLADO PELAS FORCAS DE APOIO RAPIDO NO SUDAO"
       ],
       "thumbnail": [
-        "IRÃ AMPLIA PRODUÇÃO MILITAR ENQUANTO TRUMP MINIMIZA CONFLITO EM CURSO"
+        "RELATORIO APONTA 69 MORTES EM PRESIDIO CONTROLADO PELAS FORCAS DE APOIO RAPIDO NO SUDAO"
       ]
     },
     {
-      "id": "n-97d3a714470f6f52452f2fbc",
+      "id": "n-a1195f1a23a62f35b1c97831",
       "cat": "Mundo",
       "type": "Crises e geopolítica",
-      "title": "Zelensky alerta que a Rússia planeja um ataque significativo com mísseis na véspera de Ano Novo",
-      "source": "www.aljazeera.com",
+      "title": "26 mortos em ataques perto do porto de Mocha, no Iêmen",
+      "source": "efe.com",
       "date": "29/12",
-      "url": "https://www.aljazeera.com/news/2026/12/29/zelenskyy-warns-russia-planning-massive-new-years-eve-missile-strike?traffic_source=rss",
+      "url": "https://efe.com/english/latest-news/2026-12-29/saudi-airstrikes-yemen-mocha-port/",
       "youtube": [
-        "ZELENSKY ALERTA SOBRE POSSÍVEIS ATAQUES MASSIVOS DA RÚSSIA NO RÉVEILLON"
+        "INVESTIDAS PROXIMAS AO PORTO DE MOCHA NO IEME RESULTAM EM 26 PESSOAS MORTAS"
       ],
       "thumbnail": [
-        "ZELENSKY ALERTA SOBRE POSSÍVEIS ATAQUES MASSIVOS DA RÚSSIA NO RÉVEILLON"
-      ]
-    },
-    {
-      "id": "n-17708baf058e403830034ad3",
-      "cat": "Mundo",
-      "type": "Notícias",
-      "title": "Euro cai para mínima de 21 meses frente ao dólar enquanto Bolsas mantêm calma",
-      "source": "cincodias.elpais.com",
-      "date": "29/12",
-      "url": "https://cincodias.elpais.com/mercados-financieros/2026-12-29/la-bolsa-y-el-ibex-35.html",
-      "youtube": [
-        "EURO ATINGE NÍVEL MAIS BAIXO FRENTE AO DÓLAR EM QUASE DOIS ANOS"
-      ],
-      "thumbnail": [
-        "EURO ATINGE NÍVEL MAIS BAIXO FRENTE AO DÓLAR EM QUASE DOIS ANOS"
-      ]
-    },
-    {
-      "id": "n-e669afb6c9578767a3d4011e",
-      "cat": "Mundo",
-      "type": "Notícias",
-      "title": "Polônia alerta sobre tentativas russas de dividir a OTAN após incursões no espaço aéreo",
-      "source": "www.japantimes.co.jp",
-      "date": "30/12",
-      "url": "https://www.japantimes.co.jp/news/2026/12/30/world/politics/poland-russia-nato-airspace/",
-      "youtube": [
-        "POLÔNIA ALERTA SOBRE TENTATIVAS RUSSAS DE DIVIDIR A ALIANÇA DA OTAN"
-      ],
-      "thumbnail": [
-        "POLÔNIA ALERTA SOBRE TENTATIVAS RUSSAS DE DIVIDIR A ALIANÇA DA OTAN"
+        "INVESTIDAS PROXIMAS AO PORTO DE MOCHA NO IEME RESULTAM EM 26 PESSOAS MORTAS"
       ]
     },
     {
@@ -332,39 +320,54 @@
       "date": "29/12",
       "url": "https://www.otempo.com.br/mundo/2026/12/29/milei-espelha-trump-com-passaporte-dourado-de-us-500-mil",
       "youtube": [
-        "MILEI ADOTA MEDIDA INSPIRADA EM TRUMP COM CRIAÇÃO DE PASSAPORTE DOURADO"
+        "MILEI ADOTA ESTRATEGIA INSPIRADA EM TRUMP AO LANCAR PASSAPORTE DOURADO DE MEIO MILHAO"
       ],
       "thumbnail": [
-        "MILEI ADOTA MEDIDA INSPIRADA EM TRUMP COM CRIAÇÃO DE PASSAPORTE DOURADO"
+        "MILEI ADOTA ESTRATEGIA INSPIRADA EM TRUMP AO LANCAR PASSAPORTE DOURADO DE MEIO MILHAO"
       ]
     },
     {
-      "id": "n-8e700232917a34e4ae49418d",
+      "id": "n-afeba4f6a30d3d89e3e90832",
       "cat": "Mundo",
       "type": "Crises e geopolítica",
-      "title": "Sudão convoca embaixador na Etiópia por suposto apoio à RSF",
-      "source": "www.bbc.co.uk",
-      "date": "28/12",
-      "url": "https://www.bbc.co.uk/news/articles/crwyywj9gn5lo?at_medium=RSS&at_campaign=rss",
+      "title": "Governo dá sinal verde para novo decreto de ajuda à Ucrânia",
+      "source": "www.ansa.it",
+      "date": "29/12",
+      "url": "https://www.ansa.it/english/news/politics/2026/12/29/cabinet-gives-green-light-to-new-decree-on-aid-to-ukraine_2f0df165-ac8f-4d5f-8ca3-932959f93a06.html",
       "youtube": [
-        "SUDÃO CHAMA EMBAIXADOR NA ETIÓPIA EM MEIO A ACUSAÇÕES DE APOIO MILITAR"
+        "GABINETE ITALIANO APROVA NOVO DECRETO PARA ENVIO DE AJUDA MILITAR E HUMANITARIA A UCRANIA"
       ],
       "thumbnail": [
-        "SUDÃO CHAMA EMBAIXADOR NA ETIÓPIA EM MEIO A ACUSAÇÕES DE APOIO MILITAR"
+        "GABINETE ITALIANO APROVA NOVO DECRETO PARA ENVIO DE AJUDA MILITAR E HUMANITARIA A UCRANIA"
+      ]
+    },
+    {
+      "id": "n-b291afa4a8914c3ceb5eaaea",
+      "cat": "Mundo",
+      "type": "Notícias",
+      "title": "Além de Milei, quais presidentes acompanharam Trump na cúpula do Escudo das Américas e que países enviaram ministros ou embaixadores",
+      "source": "www.clarin.com",
+      "date": "30/12",
+      "url": "https://www.clarin.com/mundo/ademas-milei-presidentes-acompanaron-trump-cumbre-escudo-americas-paises-mandaron-ministros-embajadores_0_HjeXb5tACH.html",
+      "youtube": [
+        "LIDERES E REPRESENTANTES DIVERSOS PARTICIPAM DE CUPULA COM TRUMP SOBRE ESCUDO DAS AMERICAS"
+      ],
+      "thumbnail": [
+        "LIDERES E REPRESENTANTES DIVERSOS PARTICIPAM DE CUPULA COM TRUMP SOBRE ESCUDO DAS AMERICAS"
       ]
     }
   ],
   "photos": {
+    "n-d868808e365c06bd8005d768": {
+      "unavailable": true
+    },
     "n-ef583c4bfbe34a10aab01eb4": {
       "unavailable": true
     },
     "n-aec0c1d8f85517435c4c2242": {
       "unavailable": true
     },
-    "n-35b0a2ad0ecb2bdaa404c861": {
-      "unavailable": true
-    },
-    "n-f45cd8433fbfca4a08a2fe4e": {
+    "n-84dc5f6ba0aac2eee00d7928": {
       "unavailable": true
     },
     "n-0a22cd7da3e947341a71373d": {
@@ -373,49 +376,49 @@
     "n-8fc38db106eff6c67292228f": {
       "unavailable": true
     },
-    "n-0e7e15a49f2651e1b77a2039": {
+    "n-35b0a2ad0ecb2bdaa404c861": {
       "unavailable": true
     },
     "n-620843c2466b1374e870803c": {
       "unavailable": true
     },
-    "n-e3d5208db91c8aa7958b15ab": {
+    "n-0e7e15a49f2651e1b77a2039": {
       "unavailable": true
     },
-    "n-f83c4a274d8e75a3fbde85af": {
+    "n-f45cd8433fbfca4a08a2fe4e": {
       "unavailable": true
     },
     "n-37bd02c4edfafe7ffe2eec76": {
       "unavailable": true
     },
-    "n-1a4e5c49063db9db1d18a0ed": {
+    "n-61c281fda061f7e60550ccfa": {
       "unavailable": true
     },
-    "n-8c14c4c19216f66d3d33be8f": {
+    "n-270e0b3441e76255e242a4eb": {
       "unavailable": true
     },
-    "n-0ef24844296726872d2afcf7": {
+    "n-0430c975001ef412025461da": {
+      "unavailable": true
+    },
+    "n-241b6cf159b692688cb448c5": {
       "unavailable": true
     },
     "n-a54046da9ee6f369a6f431b0": {
       "unavailable": true
     },
-    "n-4ca3168f6f893ac744a3203f": {
+    "n-967f80bf681ad487b1597674": {
       "unavailable": true
     },
-    "n-97d3a714470f6f52452f2fbc": {
-      "unavailable": true
-    },
-    "n-17708baf058e403830034ad3": {
-      "unavailable": true
-    },
-    "n-e669afb6c9578767a3d4011e": {
+    "n-a1195f1a23a62f35b1c97831": {
       "unavailable": true
     },
     "n-3a6db92bd588a33f787fd38a": {
       "unavailable": true
     },
-    "n-8e700232917a34e4ae49418d": {
+    "n-afeba4f6a30d3d89e3e90832": {
+      "unavailable": true
+    },
+    "n-b291afa4a8914c3ceb5eaaea": {
       "unavailable": true
     }
   },
