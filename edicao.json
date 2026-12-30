@@ -2,389 +2,395 @@
   "schema": 1,
   "status": "publicada",
   "date": "2026-12-30",
-  "updatedAt": "2026-12-30T11:03:27.712371-03:00",
-  "lead": "n-1251fc91c6688f7ffa4abf29",
+  "updatedAt": "2026-12-30T12:03:28.175318-03:00",
+  "lead": "n-f0eb3f0ff9bdbff389f83703",
   "cover": [
-    "n-68c0d1f0517f140fa8913ce6",
-    "n-b6d8fe5333032b6bfc13331b",
-    "n-c571d9636ecb4d0bedf1299c",
-    "n-1209d22ad2250009808fbd26",
-    "n-1251fc91c6688f7ffa4abf29",
-    "n-5248dd4a279b2a3b7b890efc",
-    "n-c4182ad92175fc991c906c3c",
-    "n-8fd9bc88284cbd2b8bbff316",
-    "n-1dc7a0bb6481d7e517f0b237"
+    "n-4bda1ccb37eba78bf384ebfa",
+    "n-d210524c998133a82ce3a7f0",
+    "n-309a168bb18f6d4fae39f26b",
+    "n-8c0fc6ac50aa0e95236787fc",
+    "n-f0eb3f0ff9bdbff389f83703",
+    "n-dd2d0155a809ef6ca58925f0",
+    "n-bcb0d1f25e7246494d4971a5",
+    "n-1dc7a0bb6481d7e517f0b237",
+    "n-072ad1ff5346117014aec056"
   ],
   "daily": {
     "Brasil": [
-      "n-1251fc91c6688f7ffa4abf29",
-      "n-68c0d1f0517f140fa8913ce6",
-      "n-b6d8fe5333032b6bfc13331b",
-      "n-c571d9636ecb4d0bedf1299c",
-      "n-1209d22ad2250009808fbd26"
+      "n-f0eb3f0ff9bdbff389f83703",
+      "n-4bda1ccb37eba78bf384ebfa",
+      "n-d210524c998133a82ce3a7f0",
+      "n-309a168bb18f6d4fae39f26b",
+      "n-8c0fc6ac50aa0e95236787fc"
     ],
     "Mundo": [
-      "n-5248dd4a279b2a3b7b890efc",
-      "n-c4182ad92175fc991c906c3c",
-      "n-8fd9bc88284cbd2b8bbff316",
+      "n-dd2d0155a809ef6ca58925f0",
+      "n-bcb0d1f25e7246494d4971a5",
       "n-1dc7a0bb6481d7e517f0b237",
-      "n-d11694845c1a79a1ed26f48b"
+      "n-072ad1ff5346117014aec056",
+      "n-5248dd4a279b2a3b7b890efc"
     ]
   },
   "videoTitles": [
-    "DÍVIDA PÚBLICA EM ALTA | LULA INDICA COMANDANTE DO EXÉRCITO PARA O GSI",
-    "DÉFICIT NAS CONTAS PÚBLICAS | TENSÕES GLOBAIS E CONFLITOS EM CUBA"
+    "RÚSSIA E UCRÂNIA NA VÉSPERA DA TRÉGUA | RISCOS CIBERNÉTICOS NA FRANÇA | TENSÃO COM CHINA",
+    "AJUSTES NA ECONOMIA E POSSE PRESIDENCIAL | DESEQUILÍBRIOS COMERCIAIS DE TRUMP NO CENÁRIO MUNDIAL",
+    "GOVERNO E SEGURANÇA PÚBLICA | IMPACTOS DOS ATAQUES CIBERNÉTICOS NA SEGURANÇA NACIONAL GLOBAL"
   ],
-  "coverThumbnails": [],
+  "coverThumbnails": [
+    "GOVERNO CASSA APOSENTADORIA DE EX-DIRETOR DA PRF CONDENADO PELO SUPREMO TRIBUNAL FEDERAL",
+    "TRUMP DEFINE REPRESENTANTES DIPLOMÁTICOS PARA A CERIMÔNIA DE POSSE DO NOVO GOVERNO LULA",
+    "RÚSSIA INTENSIFICA ATAQUES CONTRA A UCRÂNIA ANTES DO INÍCIO DA TRÉGUA DE ANO NOVO",
+    "FRANÇA ENFRENTA ONDA DE ATAQUES CIBERNÉTICOS DE INTENSIDADE INÉDITA SEGUNDO O PREMIÊ"
+  ],
   "news": [
     {
-      "id": "n-1251fc91c6688f7ffa4abf29",
-      "cat": "Brasil",
-      "type": "Economia e impostos",
-      "title": "Dívida bruta brasileira sobe a 83,6% do PIB em novembro, maior nível desde março de 2021",
-      "source": "www.terra.com.br",
-      "date": "30/12",
-      "url": "https://www.terra.com.br/economia/divida-bruta-brasileira-sobe-a-836-do-pib-em-novembro-maior-nivel-desde-marco-de-2021,41c3af64473b3825214923850ae88cdagv0gp31r.html",
-      "youtube": [
-        "DÍVIDA BRUTA ATINGE 83,6% DO PIB E ALCANÇA MAIOR PATAMAR EM MAIS DE TRÊS ANOS"
-      ],
-      "thumbnail": [
-        "DÍVIDA BRUTA ATINGE 83,6% DO PIB E ALCANÇA MAIOR PATAMAR EM MAIS DE TRÊS ANOS"
-      ]
-    },
-    {
-      "id": "n-68c0d1f0517f140fa8913ce6",
+      "id": "n-f0eb3f0ff9bdbff389f83703",
       "cat": "Brasil",
       "type": "Política e instituições",
-      "title": "Lula decide indicar Tomás Paiva, comandante do Exército, ao GSI",
-      "source": "tnonline.uol.com.br",
-      "date": "30/12",
-      "url": "https://tnonline.uol.com.br/noticias/politica/lula-decide-indicar-tomas-paiva-comandante-do-exercito-ao-gsi-1186041",
-      "youtube": [
-        "LULA ESCOLHE COMANDANTE DO EXÉRCITO TOMÁS PAIVA PARA ASSUMIR O COMANDO DO GSI"
-      ],
-      "thumbnail": [
-        "LULA ESCOLHE COMANDANTE DO EXÉRCITO TOMÁS PAIVA PARA ASSUMIR O COMANDO DO GSI"
-      ]
-    },
-    {
-      "id": "n-b6d8fe5333032b6bfc13331b",
-      "cat": "Brasil",
-      "type": "Economia e impostos",
-      "title": "Escolha por Trabuco renova esperança de ajuste fiscal, mas sinais de alerta preocupam o mercado",
-      "source": "veja.abril.com.br",
-      "date": "30/12",
-      "url": "https://veja.abril.com.br/economia/escolha-por-trabuco-renova-esperanca-de-ajuste-fiscal-mas-sinais-de-alerta-preocupam-o-mercado/",
-      "youtube": [
-        "MERCADO VÊ AJUSTE FISCAL COM TRABUCO MAS MANTÉM CAUTELA DIANTE DE SINAIS DE ALERTA"
-      ],
-      "thumbnail": [
-        "MERCADO VÊ AJUSTE FISCAL COM TRABUCO MAS MANTÉM CAUTELA DIANTE DE SINAIS DE ALERTA"
-      ]
-    },
-    {
-      "id": "n-c571d9636ecb4d0bedf1299c",
-      "cat": "Brasil",
-      "type": "Economia e impostos",
-      "title": "Setor público consolidado registra déficit primário de R$ 12,407 bi em novembro",
-      "source": "valor.globo.com",
-      "date": "30/12",
-      "url": "https://valor.globo.com/brasil/noticia/2026/12/30/setor-publico-consolidado-registra-deficit-primario-de-r-12407-bi-em-novembro.ghtml",
-      "youtube": [
-        "CONTAS PÚBLICAS FECHAM NOVEMBRO COM DÉFICIT PRIMÁRIO DE 12,4 BILHÕES DE REAIS"
-      ],
-      "thumbnail": [
-        "CONTAS PÚBLICAS FECHAM NOVEMBRO COM DÉFICIT PRIMÁRIO DE 12,4 BILHÕES DE REAIS"
-      ]
-    },
-    {
-      "id": "n-1209d22ad2250009808fbd26",
-      "cat": "Brasil",
-      "type": "Economia e impostos",
-      "title": "Indicador de Incerteza da Economia cai em dezembro ante novembro para 112,6 pontos, diz FGV",
-      "source": "tnonline.uol.com.br",
-      "date": "30/12",
-      "url": "https://tnonline.uol.com.br/noticias/economia/indicador-de-incerteza-da-economia-cai-em-dezembro-ante-novembro-para-1126-pontos-diz-fgv-1186058",
-      "youtube": [
-        "INCERTEZA ECONÔMICA RECUOU EM DEZEMBRO SEGUNDO DADOS RECENTES DIVULGADOS PELA FGV"
-      ],
-      "thumbnail": [
-        "INCERTEZA ECONÔMICA RECUOU EM DEZEMBRO SEGUNDO DADOS RECENTES DIVULGADOS PELA FGV"
-      ]
-    },
-    {
-      "id": "n-ad3e2bb236b039a2c32f141f",
-      "cat": "Brasil",
-      "type": "Política e instituições",
-      "title": "Disputa do Senado: manobra ameaça impeachment no STF",
-      "source": "www.gazetadopovo.com.br",
-      "date": "29/12",
-      "url": "https://www.gazetadopovo.com.br/republica/disputa-pelo-senado-envolve-manobra-regimental-que-pode-travar-impeachment-no-stf/",
-      "youtube": [
-        "DISPUTA NO SENADO CRIA RISCO DE IMPEACHMENT CONTRA MINISTROS DO SUPREMO TRIBUNAL"
-      ],
-      "thumbnail": [
-        "DISPUTA NO SENADO CRIA RISCO DE IMPEACHMENT CONTRA MINISTROS DO SUPREMO TRIBUNAL"
-      ]
-    },
-    {
-      "id": "n-57c1ca6aa9ecbfa38f942422",
-      "cat": "Brasil",
-      "type": "Crises e geopolítica",
-      "title": "CNBB se solidariza com cubanos após ataque à ditadura castrista",
-      "source": "www.gazetadopovo.com.br",
-      "date": "30/12",
-      "url": "https://www.gazetadopovo.com.br/republica/cnbb-manifesta-solidariedade-a-cubanos-apos-ataque-dos-eua-a-ditadura-castrista/",
-      "youtube": [
-        "CNBB MANIFESTA APOIO AOS CUBANOS APÓS ATAQUE CONTRA A DITADURA DE CUBA"
-      ],
-      "thumbnail": [
-        "CNBB MANIFESTA APOIO AOS CUBANOS APÓS ATAQUE CONTRA A DITADURA DE CUBA"
-      ]
-    },
-    {
-      "id": "n-14db9889a2409e1a570edc07",
-      "cat": "Brasil",
-      "type": "Escândalos e justiça",
-      "title": "Nunes Marques autoriza diplomação de deputado de Rondônia condenado por corrupção",
-      "source": "tnonline.uol.com.br",
-      "date": "30/12",
-      "url": "https://tnonline.uol.com.br/noticias/politica/nunes-marques-autoriza-diplomacao-de-deputado-de-rondonia-condenado-por-corrupcao-1186051",
-      "youtube": [
-        "MINISTRO NUNES MARQUES LIBERA DIPLOMAÇÃO DE DEPUTADO CONDENADO POR CASOS DE CORRUPÇÃO"
-      ],
-      "thumbnail": [
-        "MINISTRO NUNES MARQUES LIBERA DIPLOMAÇÃO DE DEPUTADO CONDENADO POR CASOS DE CORRUPÇÃO"
-      ]
-    },
-    {
-      "id": "n-2e416bfc41f198267c1a09fc",
-      "cat": "Brasil",
-      "type": "Escândalos e justiça",
-      "title": "Marinha coleta óleo de navios em investigação sobre manchas em praias",
+      "title": "Governo cassa aposentadoria de R$ 23 mil de Silvinei Vasques, ex-diretor da PRF condenado pelo STF",
       "source": "g1.globo.com",
       "date": "30/12",
-      "url": "https://g1.globo.com/rn/rio-grande-do-norte/noticia/2026/12/30/marinha-oleo-tanques-navios-investigacao-manchas-praias.ghtml",
-      "youtube": [
-        "MARINHA INVESTIGA ORIGEM DE MANCHAS DE ÓLEO EM PRAIAS BRASILEIRAS COM COLETA"
-      ],
-      "thumbnail": [
-        "MARINHA INVESTIGA ORIGEM DE MANCHAS DE ÓLEO EM PRAIAS BRASILEIRAS COM COLETA"
-      ]
+      "url": "https://g1.globo.com/politica/noticia/2026/12/30/governo-cassa-aposentadoria-de-r-23-mil-de-silvinei-vasques-ex-diretor-da-prf-condenado-pelo-stf.ghtml",
+      "youtube": [],
+      "thumbnail": []
     },
     {
-      "id": "n-d55d7ebafaa2d86114851220",
-      "cat": "Brasil",
-      "type": "Notícias",
-      "title": "MPF questiona PL que protege contas de políticos e investigados",
-      "source": "www.gazetadopovo.com.br",
-      "date": "30/12",
-      "url": "https://www.gazetadopovo.com.br/republica/mpf-ve-risco-de-lavagem-de-dinheiro-em-projeto-que-protege-contas-de-politicos-e-investigados/",
-      "youtube": [
-        "MINISTÉRIO PÚBLICO QUESTIONA PROJETO DE LEI QUE BLINDA CONTAS DE POLÍTICOS"
-      ],
-      "thumbnail": [
-        "MINISTÉRIO PÚBLICO QUESTIONA PROJETO DE LEI QUE BLINDA CONTAS DE POLÍTICOS"
-      ]
-    },
-    {
-      "id": "n-e22a6a228461cb874501830e",
+      "id": "n-4bda1ccb37eba78bf384ebfa",
       "cat": "Brasil",
       "type": "Política e instituições",
-      "title": "Lula entrega a Luciana Santos ministério oferecido ao Podemos",
-      "source": "www.gazetadopovo.com.br",
-      "date": "29/12",
-      "url": "https://www.gazetadopovo.com.br/republica/lula-entrega-a-luciana-santos-do-pcdob-ministerio-que-ofereceu-ao-podemos/",
+      "title": "Trump envia representante especial e embaixador para a posse de Lula",
+      "source": "www1.folha.uol.com.br",
+      "date": "30/12",
+      "url": "https://www1.folha.uol.com.br/mundo/2026/12/trump-envia-representante-especial-e-embaixador-para-a-posse-de-lula.shtml",
       "youtube": [
-        "LULA REAJUSTA ESPLANADA E ENTREGA MINISTÉRIO A LUCIANA SANTOS APÓS NEGOCIAÇÕES"
+        "TRUMP DEFINE REPRESENTANTES PARA POSSE DE LULA E SINALIZA RELAÇÃO DIPLOMÁTICA COM O NOVO GOVERNO"
       ],
       "thumbnail": [
-        "LULA REAJUSTA ESPLANADA E ENTREGA MINISTÉRIO A LUCIANA SANTOS APÓS NEGOCIAÇÕES"
+        "TRUMP DEFINE REPRESENTANTES PARA POSSE DE LULA E SINALIZA RELAÇÃO DIPLOMÁTICA COM O NOVO GOVERNO"
       ]
     },
     {
-      "id": "n-5248dd4a279b2a3b7b890efc",
+      "id": "n-d210524c998133a82ce3a7f0",
+      "cat": "Brasil",
+      "type": "Notícias",
+      "title": "LCI e LCA passam a pagar IR de 5% em 2027; veja o que muda",
+      "source": "agenciabrasil.ebc.com.br",
+      "date": "30/12",
+      "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/lci-e-lca-passam-pagar-ir-de-5-em-2027-veja-o-que-muda",
+      "youtube": [
+        "INVESTIDORES DEVEM FICAR ATENTOS À NOVA TRIBUTAÇÃO DE 5% SOBRE LCI E LCA A PARTIR DE 2027"
+      ],
+      "thumbnail": [
+        "INVESTIDORES DEVEM FICAR ATENTOS À NOVA TRIBUTAÇÃO DE 5% SOBRE LCI E LCA A PARTIR DE 2027"
+      ]
+    },
+    {
+      "id": "n-309a168bb18f6d4fae39f26b",
+      "cat": "Brasil",
+      "type": "Política e instituições",
+      "title": "Juíza dá 48 horas a Lula para explicar controle de show de Waters",
+      "source": "noticias.uol.com.br",
+      "date": "30/12",
+      "url": "https://noticias.uol.com.br/politica/ultimas-noticias/2026/12/30/juiza-da-48-horas-a-lula-para-explicar-controle-de-show-de-waters.ghtm",
+      "youtube": [
+        "JUSTIÇA COBRA EXPLICAÇÕES DE LULA SOBRE REGULAMENTAÇÃO E SEGURANÇA NO SHOW DE ROGER WATERS"
+      ],
+      "thumbnail": [
+        "JUSTIÇA COBRA EXPLICAÇÕES DE LULA SOBRE REGULAMENTAÇÃO E SEGURANÇA NO SHOW DE ROGER WATERS"
+      ]
+    },
+    {
+      "id": "n-8c0fc6ac50aa0e95236787fc",
+      "cat": "Brasil",
+      "type": "Notícias",
+      "title": "Brasil elimina 12,7 mil vagas com carteira em novembro, pior resultado desde 2020",
+      "source": "www1.folha.uol.com.br",
+      "date": "30/12",
+      "url": "https://www1.folha.uol.com.br/mercado/2026/12/brasil-elimina-127-mil-vagas-com-carteira-assinada-em-novembro-aponta-caged.shtml",
+      "youtube": [
+        "MERCADO DE TRABALHO BRASILEIRO REGISTRA FECHAMENTO DE VAGAS EM NOVEMBRO NO PIOR NÍVEL DESDE 2020"
+      ],
+      "thumbnail": [
+        "MERCADO DE TRABALHO BRASILEIRO REGISTRA FECHAMENTO DE VAGAS EM NOVEMBRO NO PIOR NÍVEL DESDE 2020"
+      ]
+    },
+    {
+      "id": "n-2d9d21d4c94b0b2a4d748c1c",
+      "cat": "Brasil",
+      "type": "Notícias",
+      "title": "Brasil prepara retaliação contra UE após restrições à importação de aves e mel",
+      "source": "www.terra.com.br",
+      "date": "30/12",
+      "url": "https://www.terra.com.br/noticias/mundo/brasil-prepara-retaliacao-contra-ue-apos-restricoes-a-importacao-de-aves-e-mel,a08528f5f2b35fc3ac0fdb732464eb67m6bxvscx.html",
+      "youtube": [
+        "ITAMARATY PREPARA RESPOSTA COMERCIAL À UNIÃO EUROPEIA POR RESTRIÇÕES ÀS EXPORTAÇÕES DE AVES E MEL"
+      ],
+      "thumbnail": [
+        "ITAMARATY PREPARA RESPOSTA COMERCIAL À UNIÃO EUROPEIA POR RESTRIÇÕES ÀS EXPORTAÇÕES DE AVES E MEL"
+      ]
+    },
+    {
+      "id": "n-292cfe2088d1f7d2c095c80d",
+      "cat": "Brasil",
+      "type": "Política e instituições",
+      "title": "Governo dos EUA recomenda cautela e discrição a turistas no Réveillon de Copacabana",
+      "source": "noticias.uol.com.br",
+      "date": "30/12",
+      "url": "https://noticias.uol.com.br/ultimas-noticias/agencia-estado/2026/12/30/governo-dos-eua-recomenda-cautela-e-discricao-a-turistas-no-reveillon-de-copacabana.htm",
+      "youtube": [
+        "ESTADOS UNIDOS EMITEM ALERTA DE SEGURANÇA PARA TURISTAS DURANTE AS FESTAS DE RÉVEILLON NO RIO"
+      ],
+      "thumbnail": [
+        "ESTADOS UNIDOS EMITEM ALERTA DE SEGURANÇA PARA TURISTAS DURANTE AS FESTAS DE RÉVEILLON NO RIO"
+      ]
+    },
+    {
+      "id": "n-841914a1579bcecf41b6b8ad",
+      "cat": "Brasil",
+      "type": "Notícias",
+      "title": "Estado prevê gastar R$ 444 milhões com conservação às margens de rodovias",
+      "source": "www.campograndenews.com.br",
+      "date": "30/12",
+      "url": "https://www.campograndenews.com.br/brasil/cidades/estado-preve-gastar-r-444-milhoes-com-conservacao-as-margens-de-rodovias",
+      "youtube": [
+        "GOVERNO INVESTIRÁ MILHÕES NA MANUTENÇÃO E CONSERVAÇÃO DAS MARGENS DE RODOVIAS PARA MAIOR SEGURANÇA"
+      ],
+      "thumbnail": [
+        "GOVERNO INVESTIRÁ MILHÕES NA MANUTENÇÃO E CONSERVAÇÃO DAS MARGENS DE RODOVIAS PARA MAIOR SEGURANÇA"
+      ]
+    },
+    {
+      "id": "n-929b43e1a1b55585b81780ce",
+      "cat": "Brasil",
+      "type": "Trabalho e empresas",
+      "title": "IA avança na ciência e ganha escala nas empresas, mas encara desafios de retorno financeiro e regulação em 2027",
+      "source": "valor.globo.com",
+      "date": "30/12",
+      "url": "https://valor.globo.com/empresas/noticia/2026/12/30/ia-avanca-na-ciencia-e-ganha-escala-nas-empresas-mas-encara-desafios-de-retorno-financeiro-e-regulacao-em-2027.ghtml",
+      "youtube": [
+        "INTELIGÊNCIA ARTIFICIAL BUSCA SUSTENTABILIDADE FINANCEIRA E REGULAÇÃO NO CENÁRIO CORPORATIVO DE 2027"
+      ],
+      "thumbnail": [
+        "INTELIGÊNCIA ARTIFICIAL BUSCA SUSTENTABILIDADE FINANCEIRA E REGULAÇÃO NO CENÁRIO CORPORATIVO DE 2027"
+      ]
+    },
+    {
+      "id": "n-2b94f08e087d2291b1feb028",
+      "cat": "Brasil",
+      "type": "Notícias",
+      "title": "Aumento da passagem de ônibus no Grande Recife começa a valer na sexta",
+      "source": "g1.globo.com",
+      "date": "30/12",
+      "url": "https://g1.globo.com/pe/pernambuco/noticia/2026/12/30/aumento-da-passagem-de-onibus-no-grande-recife-e-homologado-e-comeca-a-valer-na-sexta-feira-veja-novas-tarifas.ghtml",
+      "youtube": [
+        "PASSAGEM DE ÔNIBUS FICA MAIS CARA NO GRANDE RECIFE A PARTIR DESTA SEXTA-FEIRA PARA PASSAGEIROS"
+      ],
+      "thumbnail": [
+        "PASSAGEM DE ÔNIBUS FICA MAIS CARA NO GRANDE RECIFE A PARTIR DESTA SEXTA-FEIRA PARA PASSAGEIROS"
+      ]
+    },
+    {
+      "id": "n-d68772fed34e03b22452bb6b",
+      "cat": "Brasil",
+      "type": "Notícias",
+      "title": "De alta de 12% a queda de 89%: os extremos dos FIIs em 2026",
+      "source": "www.infomoney.com.br",
+      "date": "30/12",
+      "url": "https://www.infomoney.com.br/onde-investir/ifix-2026-maiores-altas-baixas-dividendos-fiis/",
+      "youtube": [],
+      "thumbnail": []
+    },
+    {
+      "id": "n-dd2d0155a809ef6ca58925f0",
       "cat": "Mundo",
       "type": "Crises e geopolítica",
-      "title": "Ataque dos EUA a Cuba apenas uniu a liderança do país, diz jornal",
-      "source": "tass.com",
+      "title": "Rússia ataca Ucrânia na véspera da trégua de Ano Novo apoiada pelos EUA",
+      "source": "noticias.uol.com.br",
       "date": "30/12",
-      "url": "https://tass.com/world/2243227",
+      "url": "https://noticias.uol.com.br/ultimas-noticias/reuters/2026/12/30/russia-ataca-ucrania-na-vespera-da-tregua-de-ano-novo-apoiada-pelos-eua.htm",
       "youtube": [
-        "ATAQUE AMERICANO A CUBA FORTALECEU UNIÃO DA LIDERANÇA DO PAÍS DIZ IMPRENSA"
+        "RÚSSIA REALIZA ATAQUES À UCRÂNIA POUCO ANTES DA TRÉGUA DE ANO NOVO PROPOSTA PELOS ESTADOS UNIDOS"
       ],
       "thumbnail": [
-        "ATAQUE AMERICANO A CUBA FORTALECEU UNIÃO DA LIDERANÇA DO PAÍS DIZ IMPRENSA"
+        "RÚSSIA REALIZA ATAQUES À UCRÂNIA POUCO ANTES DA TRÉGUA DE ANO NOVO PROPOSTA PELOS ESTADOS UNIDOS"
       ]
     },
     {
-      "id": "n-c4182ad92175fc991c906c3c",
+      "id": "n-bcb0d1f25e7246494d4971a5",
       "cat": "Mundo",
-      "type": "Economia e impostos",
-      "title": "Análise da imprensa: UE evita condenar ataques dos EUA enquanto fechamento de Ormuz afeta economia global",
-      "source": "tass.com",
+      "type": "Notícias",
+      "title": "França enfrenta onda de ataques cibernéticos de intensidade \"sem precedentes\", diz premiê Lecornu",
+      "source": "www.channelnewsasia.com",
       "date": "30/12",
-      "url": "https://tass.com/pressreview/2243211",
+      "url": "https://www.channelnewsasia.com/business/france-facing-wave-cyberattacks-unprecedented-intensity-pm-lecornu-says-6743171",
       "youtube": [
-        "UE EVITA CONDENAR EUA ENQUANTO CRISE EM ORMUZ GERA IMPACTOS NA ECONOMIA GLOBAL"
+        "FRANÇA É ALVO DE ATAQUES CIBERNÉTICOS SEM PRECEDENTES E PREOCUPA AS AUTORIDADES LOCAIS DE DEFESA"
       ],
       "thumbnail": [
-        "UE EVITA CONDENAR EUA ENQUANTO CRISE EM ORMUZ GERA IMPACTOS NA ECONOMIA GLOBAL"
-      ]
-    },
-    {
-      "id": "n-8fd9bc88284cbd2b8bbff316",
-      "cat": "Mundo",
-      "type": "Crises e geopolítica",
-      "title": "Guerra na Ucrânia: queda de energia prende mineiros no subsolo",
-      "source": "www.dw.com",
-      "date": "30/12",
-      "url": "https://www.dw.com/de/ukraine-bergleute-nach-russischen-angriffen-eingeschlossen/a-80319784?maca=de-rss-de-news-1089-xml-atom",
-      "youtube": [
-        "GUERRA NA UCRÂNIA DEIXA MINEIROS PRESOS NO SUBSOLO APÓS QUEDA NO FORNECIMENTO DE LUZ"
-      ],
-      "thumbnail": [
-        "GUERRA NA UCRÂNIA DEIXA MINEIROS PRESOS NO SUBSOLO APÓS QUEDA NO FORNECIMENTO DE LUZ"
+        "FRANÇA É ALVO DE ATAQUES CIBERNÉTICOS SEM PRECEDENTES E PREOCUPA AS AUTORIDADES LOCAIS DE DEFESA"
       ]
     },
     {
       "id": "n-1dc7a0bb6481d7e517f0b237",
       "cat": "Mundo",
       "type": "Crises e geopolítica",
-      "title": "Pentágono alerta sobre os avanços militares da China para um possível ataque a Taiwan",
+      "title": "Pentágono alerta sobre avanços militares da China para um possível ataque a Taiwan",
       "source": "efe.com",
       "date": "30/12",
       "url": "https://efe.com/mundo/2026-12-30/pentagono-avances-china-ataque-taiwan/",
+      "youtube": [],
+      "thumbnail": []
+    },
+    {
+      "id": "n-072ad1ff5346117014aec056",
+      "cat": "Mundo",
+      "type": "Notícias",
+      "title": "Análise: Os enormes desequilíbrios comerciais globais promovidos por Trump são uma bomba-relógio",
+      "source": "valor.globo.com",
+      "date": "30/12",
+      "url": "https://valor.globo.com/mundo/noticia/2026/12/30/analise-os-enormes-desequilibrios-comerciais-globais-promovidos-por-trump-sao-uma-bomba-relogio.ghtml",
       "youtube": [
-        "PENTÁGONO ALERTA PARA CRESCENTE PREPARAÇÃO MILITAR DA CHINA CONTRA ILHA DE TAIWAN"
+        "POLÍTICAS COMERCIAIS DE TRUMP GERAM DESEQUILÍBRIOS QUE AMEAÇAM A ESTABILIDADE DA ECONOMIA MUNDIAL"
       ],
       "thumbnail": [
-        "PENTÁGONO ALERTA PARA CRESCENTE PREPARAÇÃO MILITAR DA CHINA CONTRA ILHA DE TAIWAN"
+        "POLÍTICAS COMERCIAIS DE TRUMP GERAM DESEQUILÍBRIOS QUE AMEAÇAM A ESTABILIDADE DA ECONOMIA MUNDIAL"
       ]
     },
     {
-      "id": "n-d11694845c1a79a1ed26f48b",
+      "id": "n-5248dd4a279b2a3b7b890efc",
       "cat": "Mundo",
       "type": "Crises e geopolítica",
-      "title": "Netanyahu se recusa a deixar residência do primeiro-ministro, Eisenkot está em hotel",
-      "source": "www.ansa.it",
+      "title": "Ataque dos EUA a Cuba apenas uniu a liderança do país, afirma jornal",
+      "source": "tass.com",
       "date": "30/12",
-      "url": "https://www.ansa.it/ansamed/it/notizie/rubriche/cronaca/2026/12/30/netanyahu-si-rifiuta-di-lasciare-la-residenza-del-premier-eisenkot-in-hotel_9c8808a8-653a-4922-97cb-e6994bf4d63c.html",
+      "url": "https://tass.com/world/2243227",
       "youtube": [
-        "NETANYAHU RECUSA DEIXAR RESIDÊNCIA OFICIAL EM MEIO A CRISE NO ORIENTE MÉDIO"
+        "IMPRENSA AFIRMA QUE ATAQUE DOS ESTADOS UNIDOS A CUBA UNIFICOU O GOVERNO E A LIDERANÇA NACIONAL"
       ],
       "thumbnail": [
-        "NETANYAHU RECUSA DEIXAR RESIDÊNCIA OFICIAL EM MEIO A CRISE NO ORIENTE MÉDIO"
+        "IMPRENSA AFIRMA QUE ATAQUE DOS ESTADOS UNIDOS A CUBA UNIFICOU O GOVERNO E A LIDERANÇA NACIONAL"
       ]
     },
     {
-      "id": "n-39e1a359dde6157c0354c5fb",
+      "id": "n-c4182ad92175fc991c906c3c",
       "cat": "Mundo",
-      "type": "Crises e geopolítica",
-      "title": "Secretário de Estado dos EUA, Rubio, fala por telefone com neto de Castro sobre novos ataques",
-      "source": "www.asahi.com",
+      "type": "Economia e impostos",
+      "title": "Revisão de imprensa: UE evita condenar ataques dos EUA enquanto fechamento de Ormuz afeta a economia global",
+      "source": "tass.com",
       "date": "30/12",
-      "url": "https://www.asahi.com/articles/ASVDZ0RK6VDZUHBI00BM.html?ref=rss",
+      "url": "https://tass.com/pressreview/2243211",
       "youtube": [
-        "SECRETÁRIO DOS EUA MARCO RUBIO ADVERTE NETO DE CASTRO SOBRE POSSÍVEIS NOVOS ATAQUES"
+        "UNIÃO EUROPEIA OMITE CONDENAÇÃO AOS ATAQUES DOS EUA SOB IMPACTO DA CRISE ECONÔMICA EM ORMUZ"
       ],
       "thumbnail": [
-        "SECRETÁRIO DOS EUA MARCO RUBIO ADVERTE NETO DE CASTRO SOBRE POSSÍVEIS NOVOS ATAQUES"
+        "UNIÃO EUROPEIA OMITE CONDENAÇÃO AOS ATAQUES DOS EUA SOB IMPACTO DA CRISE ECONÔMICA EM ORMUZ"
       ]
     },
     {
-      "id": "n-50f9dd1e0af42f34de713ed0",
-      "cat": "Mundo",
-      "type": "Notícias",
-      "title": "Equador anuncia toque de recolher noturno em seis províncias por operações contra o crime",
-      "source": "efe.com",
-      "date": "30/12",
-      "url": "https://efe.com/mundo/2026-12-30/ecuador-toque-de-queda-nocturno-seis-provincias/",
-      "youtube": [
-        "EQUADOR DECRETA TOQUE DE RECOLHER EM SEIS PROVÍNCIAS NO COMBATE AO CRIME ORGANIZADO"
-      ],
-      "thumbnail": [
-        "EQUADOR DECRETA TOQUE DE RECOLHER EM SEIS PROVÍNCIAS NO COMBATE AO CRIME ORGANIZADO"
-      ]
-    },
-    {
-      "id": "n-18b17bd27f17109a34f8db77",
+      "id": "n-4be619f802a14a93043e8711",
       "cat": "Mundo",
       "type": "Notícias",
-      "title": "Leverkusen: número de mortos sobe para oito, último corpo foi recuperado",
-      "source": "www.spiegel.de",
+      "title": "Bangladesh lança repressão de segurança após fracassado retorno de Sheikh Hasina",
+      "source": "www.aljazeera.com",
       "date": "30/12",
-      "url": "https://www.spiegel.de/panorama/leverkusen-letzte-vermisste-person-tot-geborgen-wohnungstuer-des-tatverdaechtigen-entdeckt-a-fed6b929-ff4b-415c-b5e4-585d8ee4103d#ref=rss",
+      "url": "https://www.aljazeera.com/news/2026/12/30/bangladesh-launches-security-crackdown-after-sheikh-hasinas-failed-return?traffic_source=rss",
       "youtube": [
-        "TRAGÉDIA EM LEVERKUSEN: NÚMERO DE MORTOS CHEGA A OITO APÓS BUSCAS EM ESCOMBROS"
+        "BANGLADESH REFORÇA SEGURANÇA NACIONAL APÓS O FRACASSO DO RETORNO POLÍTICO DE SHEIKH HASINA"
       ],
       "thumbnail": [
-        "TRAGÉDIA EM LEVERKUSEN: NÚMERO DE MORTOS CHEGA A OITO APÓS BUSCAS EM ESCOMBROS"
+        "BANGLADESH REFORÇA SEGURANÇA NACIONAL APÓS O FRACASSO DO RETORNO POLÍTICO DE SHEIKH HASINA"
       ]
     },
     {
-      "id": "n-1413f23650b48425e3d4d65c",
+      "id": "n-f02e6b479aacd5801612907c",
       "cat": "Mundo",
       "type": "Notícias",
-      "title": "Análise das duas conferências importantes sobre o impasse de Kim Jong-un e o caminho para o diálogo EUA-Coreia",
-      "source": "www.asahi.com",
+      "title": "SMBC do Japão investirá até US$ 5,7 bilhões no Yes Bank da Índia em acordo transfronteiriço recorde",
+      "source": "www.channelnewsasia.com",
       "date": "30/12",
-      "url": "https://www.asahi.com/articles/ASVDZ1DXDVDZUHBI00CM.html?ref=rss",
+      "url": "https://www.channelnewsasia.com/business/japans-smbc-set-invest-up-57-billion-in-indias-yes-bank-in-record-cross-border-deal-6742986",
       "youtube": [
-        "REUNIÕES IMPORTANTES REVELAM DIFICULDADES DE KIM JONG-UN E PERSPECTIVAS COM EUA"
+        "SMBC DO JAPÃO FECHA ACORDO HISTÓRICO DE INVESTIMENTO BILIONÁRIO NO YES BANK DA ÍNDIA"
       ],
       "thumbnail": [
-        "REUNIÕES IMPORTANTES REVELAM DIFICULDADES DE KIM JONG-UN E PERSPECTIVAS COM EUA"
+        "SMBC DO JAPÃO FECHA ACORDO HISTÓRICO DE INVESTIMENTO BILIONÁRIO NO YES BANK DA ÍNDIA"
       ]
     },
     {
-      "id": "n-87620a3e80ec69e21bbdc020",
+      "id": "n-d9ca6a9a31af87fe5ff65784",
       "cat": "Mundo",
       "type": "Notícias",
-      "title": "Índice Nikkei encerra último dia do ano em 61.060 ienes, alta anual recorde superior a 10 mil pontos",
-      "source": "www.asahi.com",
+      "title": "Turquia comunica aos Estados Unidos que mísseis russos S-400 já saíram de seu território",
+      "source": "elpais.com",
       "date": "30/12",
-      "url": "https://www.asahi.com/articles/ASVDZ1PCRVDZULFA01LM.html?ref=rss",
+      "url": "https://elpais.com/internacional/2026-12-30/turquia-comunica-a-estados-unidos-que-los-misiles-rusos-s-400-ya-han-salido-de-su-territorio.html",
       "youtube": [
-        "BOLSA DO JAPÃO ATINGE FECHAMENTO RECORDE COM ALTA HISTÓRICA NO ÍNDICE NIKKEI"
+        "TURQUIA NOTIFICA EUA SOBRE A RETIRADA DEFINITIVA DOS SISTEMAS DE MÍSSEIS RUSSOS DO SEU TERRITÓRIO"
       ],
       "thumbnail": [
-        "BOLSA DO JAPÃO ATINGE FECHAMENTO RECORDE COM ALTA HISTÓRICA NO ÍNDICE NIKKEI"
+        "TURQUIA NOTIFICA EUA SOBRE A RETIRADA DEFINITIVA DOS SISTEMAS DE MÍSSEIS RUSSOS DO SEU TERRITÓRIO"
+      ]
+    },
+    {
+      "id": "n-4eff5fcd0b4b6f69dcb6d109",
+      "cat": "Mundo",
+      "type": "Escândalos e justiça",
+      "title": "O escândalo dos \"contratos sexuais\" abala a Colômbia e o ex-presidente Gustavo Petro",
+      "source": "www.clarin.com",
+      "date": "30/12",
+      "url": "https://www.clarin.com/new-york-times-international-weekly/escandalo-contratos-sexuales-sacude-colombia-expresidente-gustavo-petro_0_F2uZLvdsyH.html",
+      "youtube": [
+        "ESCÂNDALO DE CONTRATOS SEXUAIS NA COLÔMBIA GERA CRISE POLÍTICA E ATINGE O EX-PRESIDENTE PETRO"
+      ],
+      "thumbnail": [
+        "ESCÂNDALO DE CONTRATOS SEXUAIS NA COLÔMBIA GERA CRISE POLÍTICA E ATINGE O EX-PRESIDENTE PETRO"
       ]
     }
   ],
   "photos": {
-    "n-1251fc91c6688f7ffa4abf29": {
+    "n-f0eb3f0ff9bdbff389f83703": {
       "unavailable": true
     },
-    "n-68c0d1f0517f140fa8913ce6": {
+    "n-4bda1ccb37eba78bf384ebfa": {
       "unavailable": true
     },
-    "n-b6d8fe5333032b6bfc13331b": {
+    "n-d210524c998133a82ce3a7f0": {
       "unavailable": true
     },
-    "n-c571d9636ecb4d0bedf1299c": {
+    "n-309a168bb18f6d4fae39f26b": {
       "unavailable": true
     },
-    "n-1209d22ad2250009808fbd26": {
+    "n-8c0fc6ac50aa0e95236787fc": {
       "unavailable": true
     },
-    "n-ad3e2bb236b039a2c32f141f": {
+    "n-2d9d21d4c94b0b2a4d748c1c": {
       "unavailable": true
     },
-    "n-57c1ca6aa9ecbfa38f942422": {
+    "n-292cfe2088d1f7d2c095c80d": {
       "unavailable": true
     },
-    "n-14db9889a2409e1a570edc07": {
+    "n-841914a1579bcecf41b6b8ad": {
       "unavailable": true
     },
-    "n-2e416bfc41f198267c1a09fc": {
+    "n-929b43e1a1b55585b81780ce": {
       "unavailable": true
     },
-    "n-d55d7ebafaa2d86114851220": {
+    "n-2b94f08e087d2291b1feb028": {
       "unavailable": true
     },
-    "n-e22a6a228461cb874501830e": {
+    "n-d68772fed34e03b22452bb6b": {
+      "unavailable": true
+    },
+    "n-dd2d0155a809ef6ca58925f0": {
+      "unavailable": true
+    },
+    "n-bcb0d1f25e7246494d4971a5": {
+      "unavailable": true
+    },
+    "n-1dc7a0bb6481d7e517f0b237": {
+      "unavailable": true
+    },
+    "n-072ad1ff5346117014aec056": {
       "unavailable": true
     },
     "n-5248dd4a279b2a3b7b890efc": {
@@ -393,28 +399,16 @@
     "n-c4182ad92175fc991c906c3c": {
       "unavailable": true
     },
-    "n-8fd9bc88284cbd2b8bbff316": {
+    "n-4be619f802a14a93043e8711": {
       "unavailable": true
     },
-    "n-1dc7a0bb6481d7e517f0b237": {
+    "n-f02e6b479aacd5801612907c": {
       "unavailable": true
     },
-    "n-d11694845c1a79a1ed26f48b": {
+    "n-d9ca6a9a31af87fe5ff65784": {
       "unavailable": true
     },
-    "n-39e1a359dde6157c0354c5fb": {
-      "unavailable": true
-    },
-    "n-50f9dd1e0af42f34de713ed0": {
-      "unavailable": true
-    },
-    "n-18b17bd27f17109a34f8db77": {
-      "unavailable": true
-    },
-    "n-1413f23650b48425e3d4d65c": {
-      "unavailable": true
-    },
-    "n-87620a3e80ec69e21bbdc020": {
+    "n-4eff5fcd0b4b6f69dcb6d109": {
       "unavailable": true
     }
   },
