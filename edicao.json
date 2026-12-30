@@ -2,299 +2,315 @@
   "schema": 1,
   "status": "publicada",
   "date": "2026-12-29",
-  "updatedAt": "2026-12-29T20:03:08.634047-03:00",
-  "lead": "n-0c712302bf8820a3de48aa25",
+  "updatedAt": "2026-12-29T21:03:05.386361-03:00",
+  "lead": "n-efff12bcd2484db5377c0342",
   "cover": [
-    "n-0262cd5f093962622a4fbea7",
-    "n-15b64fe9f694621c762e9813",
-    "n-b4c7e6a07fecca5cdb42c188",
-    "n-c5402263e9e9bc027a5dfb34",
-    "n-0c712302bf8820a3de48aa25",
-    "n-505fe06b88c23dee5102b208",
-    "n-77b47109ca8072dac4153cf7",
-    "n-cc15cf7192931725a823d1f7",
-    "n-f2b44bfed311019143d8a726"
+    "n-08fc23b7eb1738468f20771e",
+    "n-de487e929fdff5d624713bcb",
+    "n-61724173545ec8b4b9d9f46d",
+    "n-576df3462245f0d03adcb7ea",
+    "n-efff12bcd2484db5377c0342",
+    "n-bd2982694290745bceb426c6",
+    "n-40bafd8f26b7d72bb9895449",
+    "n-e1ce1902620f8b7eb8c476ce",
+    "n-a1195f1a23a62f35b1c97831"
   ],
   "daily": {
     "Brasil": [
-      "n-0c712302bf8820a3de48aa25",
-      "n-0262cd5f093962622a4fbea7",
-      "n-15b64fe9f694621c762e9813",
-      "n-b4c7e6a07fecca5cdb42c188",
-      "n-c5402263e9e9bc027a5dfb34"
+      "n-efff12bcd2484db5377c0342",
+      "n-08fc23b7eb1738468f20771e",
+      "n-de487e929fdff5d624713bcb",
+      "n-61724173545ec8b4b9d9f46d",
+      "n-576df3462245f0d03adcb7ea"
     ],
     "Mundo": [
-      "n-505fe06b88c23dee5102b208",
-      "n-77b47109ca8072dac4153cf7",
-      "n-cc15cf7192931725a823d1f7",
-      "n-f2b44bfed311019143d8a726",
-      "n-e1ce1902620f8b7eb8c476ce"
+      "n-bd2982694290745bceb426c6",
+      "n-40bafd8f26b7d72bb9895449",
+      "n-e1ce1902620f8b7eb8c476ce",
+      "n-a1195f1a23a62f35b1c97831",
+      "n-035fae413852c5db968fbd13"
     ]
   },
   "videoTitles": [
-    "GOVERNO LULA ANUNCIA RECIPROCIDADE CONTRA UNIÃO EUROPEIA | IBOVESPA SOBE COM PETROBRAS",
-    "RÚSSIA PEDE DESCULPAS À FINLÂNDIA POR MÍSSIL | ESPANHA TENTA FORMAR NOVO GOVERNO"
+    "JORGE VIANA NO MEIO AMBIENTE | REAJUSTES DO SENADO E ONU DEBATE CUBA",
+    "LULA E A EQUIPE MINISTERIAL | ATAQUES NO IÊMEN E REAJUSTES DE SALÁRIOS",
+    "CENÁRIO POLÍTICO BRASILEIRO | AUMENTO DE SALÁRIOS NO SENADO E CRISE NO IRAQUE",
+    "NOVO MINISTRO DO MEIO AMBIENTE | SITUAÇÃO NA CRIMEIA E GASTOS DO GOVERNO"
   ],
   "coverThumbnails": [
-    "RECIPROCIDADE: BRASIL PREPARA RESPOSTA DIPLOMÁTICA CONTRA EMBARGOS DA UNIÃO EUROPEIA",
-    "MERCADO FINANCEIRO REAGE AOS ATAQUES EM CUBA COM DISPARO NAS AÇÕES DE COMMODITIES",
-    "DESACELERAÇÃO: IBGE ALERTA PARA MUDANÇAS NO MERCADO DE TRABALHO BRASILEIRO NO FIM DE ANO",
-    "INCIDENTE MILITAR: VLADIMIR PUTIN PEDE DESCULPAS POR QUEDA DE MÍSSIL EM TERRAS FINLANDESAS"
+    "ONU DISCUTE ATAQUE DOS EUA A CUBA SOB TENSÃO GLOBAL E DIREITO INTERNACIONAL",
+    "ALCOLUMBRE PROMULGA AUMENTOS SALARIAIS PARA O JUDICIÁRIO E O SENADO",
+    "ENTREGA DE CASAS POPULARES PELO GOVERNO LULA GERA CRÍTICAS SOBRE GASTOS"
   ],
   "news": [
     {
-      "id": "n-0c712302bf8820a3de48aa25",
+      "id": "n-efff12bcd2484db5377c0342",
       "cat": "Brasil",
       "type": "Política e instituições",
-      "title": "Governo Lula inicia processo para acionar lei de reciprocidade contra UE",
-      "source": "www.terra.com.br",
+      "title": "Lula define petista Jorge Viana no Meio Ambiente, e PC do B ficará com Empreendedorismo",
+      "source": "www1.folha.uol.com.br",
       "date": "29/12",
-      "url": "https://www.terra.com.br/noticias/brasil/governo-lula-inicia-processo-para-acionar-lei-de-reciprocidade-contra-ue,36fed3323bb61e35ff1bb0523082c5553v1lb8kz.html",
+      "url": "https://www1.folha.uol.com.br/poder/2026/12/lula-define-petista-jorge-viana-no-meio-ambiente-e-pc-do-b-ficara-com-empreendedorismo.shtml",
       "youtube": [
-        "GOVERNO LULA AVANÇA EM MEDIDAS DE RECIPROCIDADE CONTRA UNIÃO EUROPEIA APÓS EMBARGO"
+        "LULA ANUNCIA JORGE VIANA NO MEIO AMBIENTE E PC DO B NO EMPREENDEDORISMO"
       ],
       "thumbnail": [
-        "GOVERNO LULA AVANÇA EM MEDIDAS DE RECIPROCIDADE CONTRA UNIÃO EUROPEIA APÓS EMBARGO"
+        "LULA ANUNCIA JORGE VIANA NO MEIO AMBIENTE E PC DO B NO EMPREENDEDORISMO"
       ]
     },
     {
-      "id": "n-0262cd5f093962622a4fbea7",
-      "cat": "Brasil",
-      "type": "Notícias",
-      "title": "Brasil busca adotar medidas recíprocas contra UE por veto às suas carnes",
-      "source": "noticias.uol.com.br",
-      "date": "29/12",
-      "url": "https://noticias.uol.com.br/ultimas-noticias/afp/2026/12/29/brasil-busca-adotar-medidas-reciprocas-contra-ue-por-veto-as-suas-carnes.htm",
-      "youtube": [
-        "BRASIL DEVE APLICAR SANÇÕES À UNIÃO EUROPEIA APÓS RESTRIÇÕES À EXPORTAÇÃO DE CARNES"
-      ],
-      "thumbnail": [
-        "BRASIL DEVE APLICAR SANÇÕES À UNIÃO EUROPEIA APÓS RESTRIÇÕES À EXPORTAÇÃO DE CARNES"
-      ]
-    },
-    {
-      "id": "n-15b64fe9f694621c762e9813",
-      "cat": "Brasil",
-      "type": "Notícias",
-      "title": "Brasil inicia processo de reciprocidade contra UE por embargo a carnes e mel",
-      "source": "www.infomoney.com.br",
-      "date": "29/12",
-      "url": "https://www.infomoney.com.br/economia/brasil-inicia-procedimentos-para-acionar-a-lei-de-reciprocidade-contra-a-ue/",
-      "youtube": [
-        "EXPORTADORES BRASILEIROS REAGEM A EMBARGO DA UNIÃO EUROPEIA COM MEDIDAS DE RECIPROCIDADE"
-      ],
-      "thumbnail": [
-        "EXPORTADORES BRASILEIROS REAGEM A EMBARGO DA UNIÃO EUROPEIA COM MEDIDAS DE RECIPROCIDADE"
-      ]
-    },
-    {
-      "id": "n-b4c7e6a07fecca5cdb42c188",
-      "cat": "Brasil",
-      "type": "Trabalho e empresas",
-      "title": "Para IBGE, proximidade de mínimas históricas deve desacelerar queda do desemprego",
-      "source": "www.infomoney.com.br",
-      "date": "29/12",
-      "url": "https://www.infomoney.com.br/economia/para-ibge-proximidade-de-minimas-historicas-deve-desacelerar-queda-do-desemprego/",
-      "youtube": [
-        "IBGE APONTA QUE QUEDA NO DESEMPREGO DEVE PERDER FORÇA COM NÍVEIS MÍNIMOS HISTÓRICOS"
-      ],
-      "thumbnail": [
-        "IBGE APONTA QUE QUEDA NO DESEMPREGO DEVE PERDER FORÇA COM NÍVEIS MÍNIMOS HISTÓRICOS"
-      ]
-    },
-    {
-      "id": "n-c5402263e9e9bc027a5dfb34",
-      "cat": "Brasil",
-      "type": "Notícias",
-      "title": "Ibovespa fecha em alta com apoio de Petrobras, mas volume reduzido",
-      "source": "www.infomoney.com.br",
-      "date": "29/12",
-      "url": "https://www.infomoney.com.br/mercados/ibovespa-fecha-em-alta-com-apoio-de-petrobras-mas-volume-reduzido/",
-      "youtube": [
-        "IBOVESPA ENCERRA PREGÃO EM ALTA IMPULSIONADO POR AÇÕES DA PETROBRAS NO MERCADO"
-      ],
-      "thumbnail": [
-        "IBOVESPA ENCERRA PREGÃO EM ALTA IMPULSIONADO POR AÇÕES DA PETROBRAS NO MERCADO"
-      ]
-    },
-    {
-      "id": "n-07ae18c49226c70cd6bdbc00",
-      "cat": "Brasil",
-      "type": "Crises e geopolítica",
-      "title": "Hacker copia código de modelos de IA de ponta do Google em ataque cibernético",
-      "source": "c-level.folha.uol.com.br",
-      "date": "29/12",
-      "url": "https://c-level.folha.uol.com.br/ia/2026/12/hacker-copia-codigo-de-modelos-de-ia-de-ponta-do-google-em-ataque-cibernetico.shtml",
-      "youtube": [
-        "ATAQUE CIBERNÉTICO CONTRA O GOOGLE ROUBA CÓDIGO FONTE DE MODELOS DE INTELIGÊNCIA ARTIFICIAL"
-      ],
-      "thumbnail": [
-        "ATAQUE CIBERNÉTICO CONTRA O GOOGLE ROUBA CÓDIGO FONTE DE MODELOS DE INTELIGÊNCIA ARTIFICIAL"
-      ]
-    },
-    {
-      "id": "n-bf3343cc9dd86171d4b8d84a",
+      "id": "n-08fc23b7eb1738468f20771e",
       "cat": "Brasil",
       "type": "Política e instituições",
-      "title": "Coronel aposentado e candidato ao governo de SP em 2018 é encontrado morto dentro de um veleiro em Ubatuba",
-      "source": "www.terra.com.br",
+      "title": "Jorge Viana será o novo ministro do Meio Ambiente no quarto mandato de Lula",
+      "source": "www.campograndenews.com.br",
       "date": "29/12",
-      "url": "https://www.terra.com.br/noticias/brasil/coronel-aposentado-e-candidato-ao-governo-de-sp-em-2018-e-encontrado-morto-dentro-de-um-veleiro-em-ubatuba,6f354f078ec8bb2f3c325f3d78a53eb1x9t6gh30.html",
+      "url": "https://www.campograndenews.com.br/politica/jorge-viana-sera-o-novo-ministro-do-meio-ambiente-no-quarto-mandato-de-lula",
       "youtube": [
-        "EX-CANDIDATO AO GOVERNO DE SÃO PAULO É ENCONTRADO MORTO EM VELEIRO NO LITORAL PAULISTA"
+        "JORGE VIANA É CONFIRMADO COMO O NOVO MINISTRO DO MEIO AMBIENTE NO GOVERNO LULA"
       ],
       "thumbnail": [
-        "EX-CANDIDATO AO GOVERNO DE SÃO PAULO É ENCONTRADO MORTO EM VELEIRO NO LITORAL PAULISTA"
+        "JORGE VIANA É CONFIRMADO COMO O NOVO MINISTRO DO MEIO AMBIENTE NO GOVERNO LULA"
       ]
     },
     {
-      "id": "n-2559dc1af1000a85f20c9a9c",
+      "id": "n-de487e929fdff5d624713bcb",
+      "cat": "Brasil",
+      "type": "Política e instituições",
+      "title": "Governo Lula entrega casas populares e enfrenta críticas sobre promessas e gastos",
+      "source": "www.gazetadopovo.com.br",
+      "date": "29/12",
+      "url": "https://www.gazetadopovo.com.br/ideias/lula-entrega-residencias-populares-mas-mantem-promessa-da-picanha-em-espera/",
+      "youtube": [
+        "GOVERNO LULA ENTREGA UNIDADES HABITACIONAIS E ENFRENTA CRÍTICAS SOBRE GASTOS"
+      ],
+      "thumbnail": [
+        "GOVERNO LULA ENTREGA UNIDADES HABITACIONAIS E ENFRENTA CRÍTICAS SOBRE GASTOS"
+      ]
+    },
+    {
+      "id": "n-61724173545ec8b4b9d9f46d",
       "cat": "Brasil",
       "type": "Notícias",
-      "title": "Segurança será reforçada na Esplanada e na Prainha para virada de ano",
-      "source": "www.correiobraziliense.com.br",
+      "title": "Alcolumbre autoriza aumento do auxílio-moradia e da cota parlamentar dos senadores",
+      "source": "valor.globo.com",
       "date": "29/12",
-      "url": "https://www.correiobraziliense.com.br/cidades-df/2026/12/7560769-seguranca-sera-reforcada-na-esplanada-e-na-prainha-para-virada-de-ano.html",
+      "url": "https://valor.globo.com/politica/noticia/2026/12/29/alcolumbre-autoriza-aumento-do-auxilio-moradia-e-da-cota-parlamentar-dos-senadores.ghtml",
       "youtube": [
-        "ESQUEMA ESPECIAL DE SEGURANÇA GARANTE VIGILÂNCIA REFORÇADA PARA O RÉVEILLON NO DISTRITO FEDERAL"
+        "ALCOLUMBRE AUTORIZA REAJUSTE DE AUXÍLIO-MORADIA E COTA PARLAMENTAR NO SENADO"
       ],
       "thumbnail": [
-        "ESQUEMA ESPECIAL DE SEGURANÇA GARANTE VIGILÂNCIA REFORÇADA PARA O RÉVEILLON NO DISTRITO FEDERAL"
+        "ALCOLUMBRE AUTORIZA REAJUSTE DE AUXÍLIO-MORADIA E COTA PARLAMENTAR NO SENADO"
       ]
     },
     {
-      "id": "n-958bf277b33ae43be347b1db",
+      "id": "n-576df3462245f0d03adcb7ea",
       "cat": "Brasil",
       "type": "Notícias",
-      "title": "Suspeito de integrar PCC morre em troca de tiros em Limeira, diz PM",
-      "source": "g1.globo.com",
+      "title": "Alcolumbre promulga reajustes salariais para Judiciário e Senado; veja valores",
+      "source": "jovempan.com.br",
       "date": "29/12",
-      "url": "https://g1.globo.com/sp/piracicaba-regiao/noticia/2026/12/29/suspeito-de-integrar-pcc-morre-em-troca-de-tiros-com-policiais-em-limeira-diz-pm.ghtml",
+      "url": "https://jovempan.com.br/politica/alcolumbre-promulga-reajustes-salariais-para-judiciario-e-senado-veja-valores/",
       "youtube": [
-        "CONFRONTO COM A POLÍCIA MILITAR EM LIMEIRA TERMINA COM MORTE DE SUSPEITO LIGADO AO PCC"
+        "REAJUSTES SALARIAIS PARA JUDICIÁRIO E SENADO SÃO PROMULGADOS POR ALCOLUMBRE"
       ],
       "thumbnail": [
-        "CONFRONTO COM A POLÍCIA MILITAR EM LIMEIRA TERMINA COM MORTE DE SUSPEITO LIGADO AO PCC"
+        "REAJUSTES SALARIAIS PARA JUDICIÁRIO E SENADO SÃO PROMULGADOS POR ALCOLUMBRE"
       ]
     },
     {
-      "id": "n-d22491d01fd84ceabd3fd7ca",
+      "id": "n-68cc4f4e4400cd9bace8e42b",
       "cat": "Brasil",
       "type": "Escândalos e justiça",
-      "title": "Feminicídio em Pitangueiras: Justiça decreta prisão de suspeito",
+      "title": "Justiça suspende horário reduzido em shoppings de MT",
       "source": "g1.globo.com",
       "date": "29/12",
-      "url": "https://g1.globo.com/sp/ribeirao-preto-franca/noticia/2026/12/29/justica-decreta-prisao-preventiva-de-homem-que-matou-mulher-e-enteadas-a-facadas-em-pitangueiras-sp.ghtml",
+      "url": "https://g1.globo.com/mt/mato-grosso/noticia/2026/12/29/justica-suspende-reducao-do-horario-de-lojas-em-shoppings-de-cuiaba-e-varzea-grande.ghtml",
       "youtube": [
-        "JUSTIÇA DETERMINA PRISÃO DE SUSPEITO POR FEMINICÍDIO OCORRIDO NA CIDADE DE PITANGUEIRAS"
+        "JUSTIÇA SUSPENDE REDUÇÃO DE HORÁRIO DE FUNCIONAMENTO EM SHOPPINGS DE MATO GROSSO"
       ],
       "thumbnail": [
-        "JUSTIÇA DETERMINA PRISÃO DE SUSPEITO POR FEMINICÍDIO OCORRIDO NA CIDADE DE PITANGUEIRAS"
+        "JUSTIÇA SUSPENDE REDUÇÃO DE HORÁRIO DE FUNCIONAMENTO EM SHOPPINGS DE MATO GROSSO"
       ]
     },
     {
-      "id": "n-8de14ed170134c06911f72b1",
+      "id": "n-a61a8b1668900bdd239d01ac",
       "cat": "Brasil",
-      "type": "Escândalos e justiça",
-      "title": "Beca branca: Estudante do Candomblé vence faculdade na Justiça",
-      "source": "g1.globo.com",
-      "date": "29/12",
-      "url": "https://g1.globo.com/go/goias/noticia/2026/12/29/estudante-consegue-na-justica-direito-de-se-formar-vestida-com-beca-branca.ghtml",
-      "youtube": [
-        "ESTUDANTE DE CANDOMBLÉ CONQUISTA VITÓRIA JUDICIAL PARA USO DE BECA BRANCA NA FORMATURA"
-      ],
-      "thumbnail": [
-        "ESTUDANTE DE CANDOMBLÉ CONQUISTA VITÓRIA JUDICIAL PARA USO DE BECA BRANCA NA FORMATURA"
-      ]
-    },
-    {
-      "id": "n-505fe06b88c23dee5102b208",
-      "cat": "Mundo",
-      "type": "Crises e geopolítica",
-      "title": "Ações de empresas de commodities ligadas a Cuba disparam após ataque dos EUA",
-      "source": "www.infomoney.com.br",
-      "date": "29/12",
-      "url": "https://www.infomoney.com.br/mercados/acoes-de-empresas-de-commodities-ligadas-a-cuba-disparam-apos-ataque-dos-eua/",
-      "youtube": [
-        "AÇÕES DE EMPRESAS VINCULADAS A CUBA DISPARAM APÓS ATAQUE LIDERADO PELOS ESTADOS UNIDOS"
-      ],
-      "thumbnail": [
-        "AÇÕES DE EMPRESAS VINCULADAS A CUBA DISPARAM APÓS ATAQUE LIDERADO PELOS ESTADOS UNIDOS"
-      ]
-    },
-    {
-      "id": "n-77b47109ca8072dac4153cf7",
-      "cat": "Mundo",
-      "type": "Crises e geopolítica",
-      "title": "Putin pede desculpas por míssil russo abatido sobre a Finlândia; entenda",
-      "source": "www.infomoney.com.br",
-      "date": "29/12",
-      "url": "https://www.infomoney.com.br/business/global/putin-pede-desculpas-por-missil-russo-abatido-sobre-a-finlandia-entenda/",
-      "youtube": [
-        "VLADIMIR PUTIN PEDE DESCULPAS APÓS QUEDA DE MÍSSIL RUSSO EM TERRITÓRIO DA FINLÂNDIA"
-      ],
-      "thumbnail": [
-        "VLADIMIR PUTIN PEDE DESCULPAS APÓS QUEDA DE MÍSSIL RUSSO EM TERRITÓRIO DA FINLÂNDIA"
-      ]
-    },
-    {
-      "id": "n-cc15cf7192931725a823d1f7",
-      "cat": "Mundo",
-      "type": "Política e instituições",
-      "title": "Rei da Espanha pede que Feijóo forme o próximo governo",
-      "source": "www.dw.com",
-      "date": "29/12",
-      "url": "https://www.dw.com/en/spains-king-felipe-asks-conservative-leader-feijoo-to-form-government/a-80316036?maca=en-rss-en-all-1573-rdf",
-      "youtube": [
-        "REI DA ESPANHA INDICA LÍDER CONSERVADOR PARA TENTAR FORMAÇÃO DE NOVO GOVERNO NACIONAL"
-      ],
-      "thumbnail": [
-        "REI DA ESPANHA INDICA LÍDER CONSERVADOR PARA TENTAR FORMAÇÃO DE NOVO GOVERNO NACIONAL"
-      ]
-    },
-    {
-      "id": "n-f2b44bfed311019143d8a726",
-      "cat": "Mundo",
       "type": "Notícias",
-      "title": "Mais de 5.700 pessoas morreram tentando chegar à Espanha este ano, diz grupo humanitário",
+      "title": "Dono do 1º CNPJ do Brasil, BB recebe também o primeiro código alfanumérico",
+      "source": "valor.globo.com",
+      "date": "29/12",
+      "url": "https://valor.globo.com/financas/noticia/2026/12/29/dono-do-1-cnpj-do-brasil-bb-recebe-tambm-o-primeiro-cdigo-alfanumrico.ghtml",
+      "youtube": [
+        "BANCO DO BRASIL RECEBE PRIMEIRO CÓDIGO ALFANUMÉRICO APÓS TER O 1º CNPJ"
+      ],
+      "thumbnail": [
+        "BANCO DO BRASIL RECEBE PRIMEIRO CÓDIGO ALFANUMÉRICO APÓS TER O 1º CNPJ"
+      ]
+    },
+    {
+      "id": "n-60e4855d3957729c3ccb4982",
+      "cat": "Brasil",
+      "type": "Notícias",
+      "title": "Nunes sanciona orçamento de R$ 147,2 bilhões para SP em 2027 e veta Secretaria da Pessoa Idosa",
+      "source": "www.terra.com.br",
+      "date": "29/12",
+      "url": "https://www.terra.com.br/noticias/brasil/politica/nunes-sanciona-orcamento-de-r-1472-bilhoes-para-sp-em-2027-e-veta-secretaria-da-pessoa-idosa,65949c43eec79a22cad07f573a8810b4fgigst3v.html",
+      "youtube": [
+        "PREFEITO NUNES SANCIONA ORÇAMENTO BILIONÁRIO PARA SÃO PAULO COM VETOS"
+      ],
+      "thumbnail": [
+        "PREFEITO NUNES SANCIONA ORÇAMENTO BILIONÁRIO PARA SÃO PAULO COM VETOS"
+      ]
+    },
+    {
+      "id": "n-8f6457f8bccdfa8bc07f20af",
+      "cat": "Brasil",
+      "type": "Notícias",
+      "title": "Até quando vai a onda de calor? Veja previsão do tempo para o país",
+      "source": "jovempan.com.br",
+      "date": "29/12",
+      "url": "https://jovempan.com.br/brasil/ate-quando-vai-a-onda-de-calor-veja-previsao-do-tempo-para-o-pais/",
+      "youtube": [
+        "ONDA DE CALOR: SAIBA QUANDO AS ALTAS TEMPERATURAS DEVEM DIMINUIR NO PAÍS"
+      ],
+      "thumbnail": [
+        "ONDA DE CALOR: SAIBA QUANDO AS ALTAS TEMPERATURAS DEVEM DIMINUIR NO PAÍS"
+      ]
+    },
+    {
+      "id": "n-aed22fd84d5ab44c6ca64b28",
+      "cat": "Brasil",
+      "type": "Notícias",
+      "title": "Falta de energia no Rio de Janeiro: Light admite falha em planejamento na onda de calor",
+      "source": "www.terra.com.br",
+      "date": "29/12",
+      "url": "https://www.terra.com.br/noticias/brasil/cidades/falta-de-energia-no-rio-de-janeiro-light-admite-falha-em-planejamento-na-onda-de-calor,1cbbc84dc24cb53a8fb4211c36f3c8b33qbq04f3.html",
+      "youtube": [
+        "LIGHT ADMITE FALHAS NO PLANEJAMENTO APÓS APAGÕES NO RIO DURANTE ONDA DE CALOR"
+      ],
+      "thumbnail": [
+        "LIGHT ADMITE FALHAS NO PLANEJAMENTO APÓS APAGÕES NO RIO DURANTE ONDA DE CALOR"
+      ]
+    },
+    {
+      "id": "n-013f7092bfcb86ce758527ba",
+      "cat": "Brasil",
+      "type": "Notícias",
+      "title": "Liderança do PCC em Dourados é incluída na lista da Interpol",
+      "source": "www.campograndenews.com.br",
+      "date": "29/12",
+      "url": "https://www.campograndenews.com.br/cidades/interior/lideranca-do-pcc-em-dourados-e-incluida-na-lista-da-interpol",
+      "youtube": [
+        "LÍDER DO PCC EM DOURADOS É INCLUÍDO NA LISTA DE PROCURADOS DA INTERPOL"
+      ],
+      "thumbnail": [
+        "LÍDER DO PCC EM DOURADOS É INCLUÍDO NA LISTA DE PROCURADOS DA INTERPOL"
+      ]
+    },
+    {
+      "id": "n-bd2982694290745bceb426c6",
+      "cat": "Mundo",
+      "type": "Crises e geopolítica",
+      "title": "Membros do Conselho de Segurança da ONU divergem sobre ataque dos EUA a Cuba e direito internacional",
       "source": "www.aljazeera.com",
       "date": "29/12",
-      "url": "https://www.aljazeera.com/news/2026/12/29/over-5700-people-died-trying-to-reach-spain-this-year-aid-group-says?traffic_source=rss",
+      "url": "https://www.aljazeera.com/news/2026/12/29/un-security-council-members-spar-over-us-strike-on-cuba-international-law?traffic_source=rss",
       "youtube": [
-        "CRISE MIGRATÓRIA NA ESPANHA REGISTRA MAIS DE 5.700 MORTES OU DESAPARECIMENTOS EM UM ANO"
+        "ONU DEBATE ATAQUE DOS EUA A CUBA EM MEIO A DIVERGÊNCIAS SOBRE DIREITO INTERNACIONAL"
       ],
       "thumbnail": [
-        "CRISE MIGRATÓRIA NA ESPANHA REGISTRA MAIS DE 5.700 MORTES OU DESAPARECIMENTOS EM UM ANO"
+        "ONU DEBATE ATAQUE DOS EUA A CUBA EM MEIO A DIVERGÊNCIAS SOBRE DIREITO INTERNACIONAL"
+      ]
+    },
+    {
+      "id": "n-40bafd8f26b7d72bb9895449",
+      "cat": "Mundo",
+      "type": "Política e instituições",
+      "title": "Irã aumenta envio de armas e dinheiro para milícia aliada no Iraque sob pressão do governo",
+      "source": "www.straitstimes.com",
+      "date": "29/12",
+      "url": "https://www.straitstimes.com/world/middle-east/iran-boosts-arms-and-cash-to-iraqi-militia-ally-facing-government-pressure",
+      "youtube": [
+        "IRÃ AUMENTA APOIO FINANCEIRO E MILITAR A MILÍCIA ALIADA NO IRAQUE"
+      ],
+      "thumbnail": [
+        "IRÃ AUMENTA APOIO FINANCEIRO E MILITAR A MILÍCIA ALIADA NO IRAQUE"
       ]
     },
     {
       "id": "n-e1ce1902620f8b7eb8c476ce",
       "cat": "Mundo",
       "type": "Crises e geopolítica",
-      "title": "A Ucrânia reduziu significativamente o uso militar russo da Crimeia, diz Kiev",
+      "title": "Ucrânia reduziu significativamente o uso militar da Crimeia pela Rússia, diz Kiev",
       "source": "www.straitstimes.com",
       "date": "29/12",
       "url": "https://www.straitstimes.com/world/europe/ukraine-significantly-reduced-russian-military-use-of-crimea-kyiv-says",
       "youtube": [
-        "KIEV AFIRMA QUE AÇÕES UCRANIANAS COMPROMETERAM O USO MILITAR RUSSO DA PENÍNSULA DA CRIMEIA"
+        "KIEV AFIRMA QUE UCRÂNIA REDUZIU CAPACIDADE MILITAR RUSSA NA CRIMEIA"
       ],
       "thumbnail": [
-        "KIEV AFIRMA QUE AÇÕES UCRANIANAS COMPROMETERAM O USO MILITAR RUSSO DA PENÍNSULA DA CRIMEIA"
+        "KIEV AFIRMA QUE UCRÂNIA REDUZIU CAPACIDADE MILITAR RUSSA NA CRIMEIA"
+      ]
+    },
+    {
+      "id": "n-a1195f1a23a62f35b1c97831",
+      "cat": "Mundo",
+      "type": "Crises e geopolítica",
+      "title": "26 mortos em ataques perto do porto de Mocha, no Iêmen",
+      "source": "efe.com",
+      "date": "29/12",
+      "url": "https://efe.com/english/latest-news/2026-12-29/saudi-airstrikes-yemen-mocha-port/",
+      "youtube": [
+        "ATAQUES PRÓXIMOS AO PORTO DE MOCHA NO IÊMEN DEIXAM 26 PESSOAS MORTAS"
+      ],
+      "thumbnail": [
+        "ATAQUES PRÓXIMOS AO PORTO DE MOCHA NO IÊMEN DEIXAM 26 PESSOAS MORTAS"
       ]
     },
     {
       "id": "n-035fae413852c5db968fbd13",
       "cat": "Mundo",
       "type": "Crises e geopolítica",
-      "title": "Israel entra no conselho do UNICEF apesar de matar mais de 20 mil crianças",
+      "title": "Israel entra no conselho do UNICEF apesar de ter matado mais de 20 mil crianças",
       "source": "www.aljazeera.com",
       "date": "29/12",
       "url": "https://www.aljazeera.com/news/2026/12/29/israel-joining-unicef-board-despite-killing-over-20000-children?traffic_source=rss",
       "youtube": [
-        "ISRAEL ASSUME POSTO NO CONSELHO DO UNICEF EM MEIO A PROTESTOS POR CRIANÇAS MORTAS"
+        "ISRAEL ENTRA NO CONSELHO DO UNICEF EM MEIO A CRÍTICAS POR MORTES EM GAZA"
       ],
       "thumbnail": [
-        "ISRAEL ASSUME POSTO NO CONSELHO DO UNICEF EM MEIO A PROTESTOS POR CRIANÇAS MORTAS"
+        "ISRAEL ENTRA NO CONSELHO DO UNICEF EM MEIO A CRÍTICAS POR MORTES EM GAZA"
+      ]
+    },
+    {
+      "id": "n-6b1a4c5fbbdd9372f41a0925",
+      "cat": "Mundo",
+      "type": "Crises e geopolítica",
+      "title": "Médicos Sem Fronteiras suspende clínicas no Sudão do Sul após ataques a funcionários",
+      "source": "www.aljazeera.com",
+      "date": "29/12",
+      "url": "https://www.aljazeera.com/news/2026/12/29/msf-suspends-south-sudan-clinics-after-staff-attacks?traffic_source=rss",
+      "youtube": [
+        "MÉDICOS SEM FRONTEIRAS SUSPENDE ATIVIDADES NO SUDÃO DO SUL APÓS VIOLÊNCIA"
+      ],
+      "thumbnail": [
+        "MÉDICOS SEM FRONTEIRAS SUSPENDE ATIVIDADES NO SUDÃO DO SUL APÓS VIOLÊNCIA"
+      ]
+    },
+    {
+      "id": "n-cd778e7812f1a5733934a332",
+      "cat": "Mundo",
+      "type": "Notícias",
+      "title": "Índia rejeita reivindicações de Daca sobre o retorno de Hasina e alerta Bangladesh contra 'aventuras'",
+      "source": "timesofindia.indiatimes.com",
+      "date": "29/12",
+      "url": "https://timesofindia.indiatimes.com/short-videos/briefs/india-rejects-dhakas-claims-on-hasinas-return-warns-bangladesh-against-misadventure/shorttakes/137146741.cms",
+      "youtube": [
+        "ÍNDIA REJEITA PEDIDO DE DACA SOBRE RETORNO DE HASINA E ALERTA BANGLADESH"
+      ],
+      "thumbnail": [
+        "ÍNDIA REJEITA PEDIDO DE DACA SOBRE RETORNO DE HASINA E ALERTA BANGLADESH"
       ]
     },
     {
@@ -306,40 +322,10 @@
       "date": "29/12",
       "url": "https://www.channelnewsasia.com/business/google-says-hacker-stole-code-two-gemini-ai-models-in-data-breach-6741601",
       "youtube": [
-        "GOOGLE CONFIRMA ROUBO DE CÓDIGO FONTE DE DOIS MODELOS DA INTELIGÊNCIA ARTIFICIAL GEMINI"
+        "HACKER ROUBA CÓDIGO FONTE DE DOIS MODELOS DE INTELIGÊNCIA ARTIFICIAL DO GOOGLE"
       ],
       "thumbnail": [
-        "GOOGLE CONFIRMA ROUBO DE CÓDIGO FONTE DE DOIS MODELOS DA INTELIGÊNCIA ARTIFICIAL GEMINI"
-      ]
-    },
-    {
-      "id": "n-6263e927d1d273a53b76326f",
-      "cat": "Mundo",
-      "type": "Crises e geopolítica",
-      "title": "Trump diz que não assinará projeto de lei que impõe limites rígidos às exportações de chips de IA",
-      "source": "www.bbc.co.uk",
-      "date": "27/12",
-      "url": "https://www.bbc.co.uk/news/articles/cr4ggw79p2qvo?at_medium=RSS&at_campaign=rss",
-      "youtube": [
-        "TRUMP PROMETE VETAR RESTRIÇÕES À EXPORTAÇÃO DE CHIPS DE INTELIGÊNCIA ARTIFICIAL"
-      ],
-      "thumbnail": [
-        "TRUMP PROMETE VETAR RESTRIÇÕES À EXPORTAÇÃO DE CHIPS DE INTELIGÊNCIA ARTIFICIAL"
-      ]
-    },
-    {
-      "id": "n-cd778e7812f1a5733934a332",
-      "cat": "Mundo",
-      "type": "Notícias",
-      "title": "Índia rejeita alegações de Dhaka sobre o retorno de Hasina e alerta Bangladesh contra 'aventuras'",
-      "source": "timesofindia.indiatimes.com",
-      "date": "29/12",
-      "url": "https://timesofindia.indiatimes.com/short-videos/briefs/india-rejects-dhakas-claims-on-hasinas-return-warns-bangladesh-against-misadventure/shorttakes/137146741.cms",
-      "youtube": [
-        "ÍNDIA REJEITA PRESSÃO DE BANGLADESH SOBRE HASINA E EMITE ALERTA DIPLOMÁTICO CONTUNDENTE"
-      ],
-      "thumbnail": [
-        "ÍNDIA REJEITA PRESSÃO DE BANGLADESH SOBRE HASINA E EMITE ALERTA DIPLOMÁTICO CONTUNDENTE"
+        "HACKER ROUBA CÓDIGO FONTE DE DOIS MODELOS DE INTELIGÊNCIA ARTIFICIAL DO GOOGLE"
       ]
     },
     {
@@ -351,75 +337,90 @@
       "date": "29/12",
       "url": "https://www.channelnewsasia.com/business/oil-prices-dip-despite-gulf-tanker-attacks-6740511",
       "youtube": [
-        "PETRÓLEO DESVALORIZA NO MERCADO INTERNACIONAL APÓS ATAQUES A NAVIOS PETROLEIROS NO GOLFO"
+        "PREÇO DO PETRÓLEO QUEDA APÓS ATAQUES A NAVIOS PETROLEIROS NO GOLFO"
       ],
       "thumbnail": [
-        "PETRÓLEO DESVALORIZA NO MERCADO INTERNACIONAL APÓS ATAQUES A NAVIOS PETROLEIROS NO GOLFO"
+        "PREÇO DO PETRÓLEO QUEDA APÓS ATAQUES A NAVIOS PETROLEIROS NO GOLFO"
+      ]
+    },
+    {
+      "id": "n-04c89849d2db66b317021fff",
+      "cat": "Mundo",
+      "type": "Notícias",
+      "title": "Parlamento aprova emendas à Lei Ferroviária, preparando caminho para operações de trem-bala na Índia",
+      "source": "economictimes.indiatimes.com",
+      "date": "29/12",
+      "url": "https://economictimes.indiatimes.com/industry/transportation/railways/parliament-approves-amendments-to-the-railways-act-paving-the-way-for-indias-bullet-train-operations/articleshow/137149616.cms",
+      "youtube": [
+        "PARLAMENTO INDIANO APROVA LEI QUE VIABILIZA OPERAÇÃO DE TREM-BALA NO PAÍS"
+      ],
+      "thumbnail": [
+        "PARLAMENTO INDIANO APROVA LEI QUE VIABILIZA OPERAÇÃO DE TREM-BALA NO PAÍS"
       ]
     }
   ],
   "photos": {
-    "n-0c712302bf8820a3de48aa25": {
+    "n-efff12bcd2484db5377c0342": {
       "unavailable": true
     },
-    "n-0262cd5f093962622a4fbea7": {
+    "n-08fc23b7eb1738468f20771e": {
       "unavailable": true
     },
-    "n-15b64fe9f694621c762e9813": {
+    "n-de487e929fdff5d624713bcb": {
       "unavailable": true
     },
-    "n-b4c7e6a07fecca5cdb42c188": {
+    "n-61724173545ec8b4b9d9f46d": {
       "unavailable": true
     },
-    "n-c5402263e9e9bc027a5dfb34": {
+    "n-576df3462245f0d03adcb7ea": {
       "unavailable": true
     },
-    "n-07ae18c49226c70cd6bdbc00": {
+    "n-68cc4f4e4400cd9bace8e42b": {
       "unavailable": true
     },
-    "n-bf3343cc9dd86171d4b8d84a": {
+    "n-a61a8b1668900bdd239d01ac": {
       "unavailable": true
     },
-    "n-2559dc1af1000a85f20c9a9c": {
+    "n-60e4855d3957729c3ccb4982": {
       "unavailable": true
     },
-    "n-958bf277b33ae43be347b1db": {
+    "n-8f6457f8bccdfa8bc07f20af": {
       "unavailable": true
     },
-    "n-d22491d01fd84ceabd3fd7ca": {
+    "n-aed22fd84d5ab44c6ca64b28": {
       "unavailable": true
     },
-    "n-8de14ed170134c06911f72b1": {
+    "n-013f7092bfcb86ce758527ba": {
       "unavailable": true
     },
-    "n-505fe06b88c23dee5102b208": {
+    "n-bd2982694290745bceb426c6": {
       "unavailable": true
     },
-    "n-77b47109ca8072dac4153cf7": {
-      "unavailable": true
-    },
-    "n-cc15cf7192931725a823d1f7": {
-      "unavailable": true
-    },
-    "n-f2b44bfed311019143d8a726": {
+    "n-40bafd8f26b7d72bb9895449": {
       "unavailable": true
     },
     "n-e1ce1902620f8b7eb8c476ce": {
       "unavailable": true
     },
+    "n-a1195f1a23a62f35b1c97831": {
+      "unavailable": true
+    },
     "n-035fae413852c5db968fbd13": {
       "unavailable": true
     },
-    "n-2000f4e12ce2e97b309a2df0": {
-      "unavailable": true
-    },
-    "n-6263e927d1d273a53b76326f": {
+    "n-6b1a4c5fbbdd9372f41a0925": {
       "unavailable": true
     },
     "n-cd778e7812f1a5733934a332": {
       "unavailable": true
     },
+    "n-2000f4e12ce2e97b309a2df0": {
+      "unavailable": true
+    },
     "n-faf6437a4cbb673fdc771e9d": {
+      "unavailable": true
+    },
+    "n-04c89849d2db66b317021fff": {
       "unavailable": true
     }
   },
