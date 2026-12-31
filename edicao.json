@@ -2,45 +2,43 @@
   "schema": 1,
   "status": "publicada",
   "date": "2026-12-31",
-  "updatedAt": "2026-12-31T05:02:58.566808-03:00",
+  "updatedAt": "2026-12-31T06:03:16.686857-03:00",
   "lead": "n-cbc206123dd7a6b21ffd1a57",
   "cover": [
-    "n-ef01d5cb9bcae18aa4482faf",
+    "n-71ebc7863b94222ecfe6ae50",
+    "n-2b6e1e4bf7dd1844bb9ee3f1",
     "n-d08731d3cc3b66c25487af23",
-    "n-b06cfd43000a3bd7088a90be",
-    "n-70c6ccaefc40be60a2137c7e",
+    "n-fd594c9d68fdde28ae6a50b2",
     "n-cbc206123dd7a6b21ffd1a57",
-    "n-8971df033dd950ff78b41a4e",
-    "n-18ba9be47d7a986688913a59",
-    "n-13be8552032f20d70933ca6d",
-    "n-dd853449c4ec289b014baed5"
+    "n-f1a112141c127df7b2879701",
+    "n-dd853449c4ec289b014baed5",
+    "n-246d7221e4bf86df456bbac1",
+    "n-09e5a109e1630c294f13fb29"
   ],
   "daily": {
     "Brasil": [
       "n-cbc206123dd7a6b21ffd1a57",
-      "n-ef01d5cb9bcae18aa4482faf",
+      "n-71ebc7863b94222ecfe6ae50",
+      "n-2b6e1e4bf7dd1844bb9ee3f1",
       "n-d08731d3cc3b66c25487af23",
-      "n-b06cfd43000a3bd7088a90be",
-      "n-70c6ccaefc40be60a2137c7e"
+      "n-fd594c9d68fdde28ae6a50b2"
     ],
     "Mundo": [
-      "n-8971df033dd950ff78b41a4e",
-      "n-18ba9be47d7a986688913a59",
-      "n-13be8552032f20d70933ca6d",
+      "n-f1a112141c127df7b2879701",
       "n-dd853449c4ec289b014baed5",
-      "n-e766ad51ea83e6870eb4028b"
+      "n-246d7221e4bf86df456bbac1",
+      "n-09e5a109e1630c294f13fb29",
+      "n-8764479dc2d63f06a9f52e02"
     ]
   },
   "videoTitles": [
-    "LULA BUSCA FUTURO DE MARINA SILVA / TENSÃO ENTRE EUA E CUBA SOBRE NOVOS ATAQUES",
-    "BOLSA EM 2026 E JUROS ALTOS / LULA COBRA APOIO DO CENTRÃO NO CONGRESSO NACIONAL",
-    "CHANCELER ALEMÃO BUSCA PAZ NA UCRÂNIA / TRIBUTOS BRASILEIROS EM 2027"
+    "ECONOMIA BRASILEIRA EM 2026 / PETRÓLEO E JUROS IMPACTAM VAREJO E BOLSA"
   ],
   "coverThumbnails": [
-    "LULA PLANEJA CARGO INTERNACIONAL PARA MARINA SILVA APÓS SAÍDA DO MINISTÉRIO",
-    "TRUMP CONFIRMA AO CONGRESSO ATAQUES MILITARES CONTRA INSTALAÇÕES EM CUBA",
-    "PRESIDENTE LULA EXIGE COMPROMISSO DO CENTRÃO PARA GOVERNABILIDADE EM 2027",
-    "EUA ANALISAM RETOMADA DE COMBATES CONTRA O IRÃ EM REUNIÃO DE EMERGÊNCIA"
+    "LULA ARTICULA POSIÇÃO GLOBAL PARA MARINA SILVA APÓS SAÍDA DO GOVERNO",
+    "ENERGIA E PETRÓLEO SÃO DESTAQUES DA BOLSA COM VAREJO EM CRISE",
+    "COMPONENTES CHINESES SÃO IDENTIFICADOS EM DRONES RUSSOS NA UCRÂNIA",
+    "INDÚSTRIA BRASILEIRA SOFRE PRESSÃO COM ALTA DE IMPORTADOS NO ANO"
   ],
   "news": [
     {
@@ -52,25 +50,40 @@
       "date": "31/12",
       "url": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/lula-diz-que-buscara-posto-para-marina-silva-nivel-internacional",
       "youtube": [
-        "LULA PROMETE BUSCAR CARGO INTERNACIONAL PARA MARINA SILVA APÓS AFASTAMENTO DO GOVERNO FEDERAL"
+        "LULA PROMETE APOIAR MARINA SILVA EM CARGO DE RELEVÂNCIA NO CENÁRIO INTERNACIONAL"
       ],
       "thumbnail": [
-        "LULA PROMETE BUSCAR CARGO INTERNACIONAL PARA MARINA SILVA APÓS AFASTAMENTO DO GOVERNO FEDERAL"
+        "LULA PROMETE APOIAR MARINA SILVA EM CARGO DE RELEVÂNCIA NO CENÁRIO INTERNACIONAL"
       ]
     },
     {
-      "id": "n-ef01d5cb9bcae18aa4482faf",
+      "id": "n-71ebc7863b94222ecfe6ae50",
       "cat": "Brasil",
       "type": "Política e instituições",
-      "title": "Lula diz esperar ‘compromisso’ de partidos do Centrão no Congresso",
-      "source": "jovempan.com.br",
-      "date": "30/12",
-      "url": "https://jovempan.com.br/politica/lula-diz-esperar-compromisso-de-partidos-do-centrao-no-congresso/",
+      "title": "Debate sobre a economia de Lula e Trabuco pode melhorar",
+      "source": "www1.folha.uol.com.br",
+      "date": "31/12",
+      "url": "https://www1.folha.uol.com.br/colunas/marcosaugustogoncalves/2026/12/debate-sobre-a-economia-de-lula-e-trabuco-pode-melhorar.shtml",
       "youtube": [
-        "PRESIDENTE COBRA COMPROMISSO POLÍTICO DOS PARTIDOS DO CENTRÃO NA NOVA LEGISLATURA DO CONGRESSO"
+        "ECONOMIA DO GOVERNO LULA E TRABUCO SERÃO DEBATEDAS PARA MELHORAR INDICADORES NACIONAIS"
       ],
       "thumbnail": [
-        "PRESIDENTE COBRA COMPROMISSO POLÍTICO DOS PARTIDOS DO CENTRÃO NA NOVA LEGISLATURA DO CONGRESSO"
+        "ECONOMIA DO GOVERNO LULA E TRABUCO SERÃO DEBATEDAS PARA MELHORAR INDICADORES NACIONAIS"
+      ]
+    },
+    {
+      "id": "n-2b6e1e4bf7dd1844bb9ee3f1",
+      "cat": "Brasil",
+      "type": "Notícias",
+      "title": "Troca de Marina Silva por Jorge Viana ignora ala ambiental e gera temor de piora no desmatamento",
+      "source": "www1.folha.uol.com.br",
+      "date": "31/12",
+      "url": "https://www1.folha.uol.com.br/ambiente/2026/12/troca-de-marina-silva-por-jorge-viana-ignora-ala-ambiental-e-gera-temor-de-piora-no-desmatamento.shtml",
+      "youtube": [
+        "SUBSTITUIÇÃO DE MARINA SILVA POR JORGE VIANA CRIA PREOCUPAÇÃO COM ÁREA AMBIENTAL"
+      ],
+      "thumbnail": [
+        "SUBSTITUIÇÃO DE MARINA SILVA POR JORGE VIANA CRIA PREOCUPAÇÃO COM ÁREA AMBIENTAL"
       ]
     },
     {
@@ -82,25 +95,40 @@
       "date": "31/12",
       "url": "https://www1.folha.uol.com.br/mercado/2026/12/petroleo-e-energia-lideram-altas-da-bolsa-em-2026-varejo-sofre-com-juros-elevados.shtml",
       "youtube": [
-        "SETOR DE ENERGIA IMPULSIONA BOLSA EM 2026 ENQUANTO VAREJO ENFRENTA PRESSÃO DOS JUROS ALTOS"
+        "SETOR DE ENERGIA E PETRÓLEO DOMINA BOLSA ENQUANTO VAREJO ENFRENTA JUROS ALTOS"
       ],
       "thumbnail": [
-        "SETOR DE ENERGIA IMPULSIONA BOLSA EM 2026 ENQUANTO VAREJO ENFRENTA PRESSÃO DOS JUROS ALTOS"
+        "SETOR DE ENERGIA E PETRÓLEO DOMINA BOLSA ENQUANTO VAREJO ENFRENTA JUROS ALTOS"
       ]
     },
     {
-      "id": "n-b06cfd43000a3bd7088a90be",
+      "id": "n-fd594c9d68fdde28ae6a50b2",
       "cat": "Brasil",
-      "type": "Economia e impostos",
-      "title": "Ano novo, tributos novos; só não se sabe quando",
-      "source": "www1.folha.uol.com.br",
-      "date": "31/12",
-      "url": "https://www1.folha.uol.com.br/blogs/que-imposto-e-esse/2026/12/ano-novo-tributos-novos-so-nao-se-sabe-quando.shtml",
+      "type": "Trabalho e empresas",
+      "title": "Importados puxam vendas no Brasil e desafiam indústria local",
+      "source": "www.gazetadopovo.com.br",
+      "date": "30/12",
+      "url": "https://www.gazetadopovo.com.br/automoveis/avanco-dos-importados-faz-mercado-automotivo-crescer-no-brasil-qual-sera-o-ganho-para-a-industria-nacional/",
       "youtube": [
-        "MUDANÇAS TRIBUTÁRIAS MARCAM O INÍCIO DE 2027 COM INCERTEZAS SOBRE O CALENDÁRIO DE APLICAÇÃO"
+        "ALTA DE PRODUTOS IMPORTADOS NO BRASIL GERA DESAFIO PARA A INDÚSTRIA NACIONAL"
       ],
       "thumbnail": [
-        "MUDANÇAS TRIBUTÁRIAS MARCAM O INÍCIO DE 2027 COM INCERTEZAS SOBRE O CALENDÁRIO DE APLICAÇÃO"
+        "ALTA DE PRODUTOS IMPORTADOS NO BRASIL GERA DESAFIO PARA A INDÚSTRIA NACIONAL"
+      ]
+    },
+    {
+      "id": "n-bf3c69c8574c9e1cdd23d178",
+      "cat": "Brasil",
+      "type": "Notícias",
+      "title": "MEI: contribuição mensal aumenta em 2027; veja os novos valores",
+      "source": "g1.globo.com",
+      "date": "31/12",
+      "url": "https://g1.globo.com/empreendedorismo/noticia/2026/12/31/mei-tera-contribuicao-mensal-maior-em-2027-veja-os-novos-valores.ghtml",
+      "youtube": [
+        "CONTRIBUIÇÃO MENSAL DO MEI TERÁ REAJUSTE E NOVOS VALORES VIGORAM EM 2027"
+      ],
+      "thumbnail": [
+        "CONTRIBUIÇÃO MENSAL DO MEI TERÁ REAJUSTE E NOVOS VALORES VIGORAM EM 2027"
       ]
     },
     {
@@ -112,55 +140,25 @@
       "date": "31/12",
       "url": "https://www1.folha.uol.com.br/mercado/2026/12/novo-teto-perdao-de-dividas-e-pix-estao-entre-as-mudancas-para-o-mei-em-2027-entenda-o-que-muda.shtml",
       "youtube": [
-        "MEI TERÁ NOVAS REGRAS EM 2027 COM MUDANÇAS NO TETO E PERDÃO DE DÍVIDAS ATRAVÉS DO PIX"
+        "PIX PERDÃO DE DÍVIDAS E TETO SÃO AS PRINCIPAIS MUDANÇAS PARA O MEI EM 2027"
       ],
       "thumbnail": [
-        "MEI TERÁ NOVAS REGRAS EM 2027 COM MUDANÇAS NO TETO E PERDÃO DE DÍVIDAS ATRAVÉS DO PIX"
+        "PIX PERDÃO DE DÍVIDAS E TETO SÃO AS PRINCIPAIS MUDANÇAS PARA O MEI EM 2027"
       ]
     },
     {
-      "id": "n-5d0733192d5cba5634c66126",
+      "id": "n-a64401ff5179acd0e249b6be",
       "cat": "Brasil",
-      "type": "Notícias",
-      "title": "Brasil alerta que tarifa de 10% sobre aeronaves prejudica EUA",
-      "source": "agenciabrasil.ebc.com.br",
+      "type": "Crises e geopolítica",
+      "title": "TV vai tentar fugir da crise com projetos ambiciosos Ã luz de hits em streamings",
+      "source": "www1.folha.uol.com.br",
       "date": "31/12",
-      "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/brasil-alerta-que-tarifa-de-10-sobre-aeronaves-prejudica-eua",
+      "url": "https://www1.folha.uol.com.br/ilustrada/2026/12/tv-vai-tentar-fugir-da-crise-com-projetos-ambiciosos-a-luz-de-hits-em-streamings.shtml",
       "youtube": [
-        "GOVERNO ADVERTE QUE NOVA TARIFA SOBRE AERONAVES IMPACTA NEGATIVAMENTE A ECONOMIA AMERICANA"
+        "EMISSORAS DE TV BUSCAM PROJETOS AMBICIOSOS PARA ENFRENTAR CRISE E COMPETIÇÃO ONLINE"
       ],
       "thumbnail": [
-        "GOVERNO ADVERTE QUE NOVA TARIFA SOBRE AERONAVES IMPACTA NEGATIVAMENTE A ECONOMIA AMERICANA"
-      ]
-    },
-    {
-      "id": "n-35773609e5f04d4e497698b2",
-      "cat": "Brasil",
-      "type": "Notícias",
-      "title": "Importados lideram mercado automotivo no Brasil e desafiam produção nacional em 2026",
-      "source": "www.gazetadopovo.com.br",
-      "date": "30/12",
-      "url": "https://www.gazetadopovo.com.br/automoveis/carros-importados-dominam-alta-das-vendas-e-pressionam-fabricas-no-brasil/",
-      "youtube": [
-        "CARROS IMPORTADOS DOMINAM VENDAS NO BRASIL E DESAFIAM A INDÚSTRIA AUTOMOTIVA NACIONAL"
-      ],
-      "thumbnail": [
-        "CARROS IMPORTADOS DOMINAM VENDAS NO BRASIL E DESAFIAM A INDÚSTRIA AUTOMOTIVA NACIONAL"
-      ]
-    },
-    {
-      "id": "n-4293f7ac5ef8903bf691c115",
-      "cat": "Brasil",
-      "type": "Política e instituições",
-      "title": "Bolsonaro pede ao STF para receber irmãos de Michelle na virada do ano",
-      "source": "jovempan.com.br",
-      "date": "30/12",
-      "url": "https://jovempan.com.br/politica/bolsonaro-pede-ao-stf-para-receber-irmaos-de-michelle-na-virada-do-ano/",
-      "youtube": [
-        "BOLSONARO SOLICITA AO STF PERMISSÃO PARA ENCONTRO COM FAMILIARES NO REVEILLON"
-      ],
-      "thumbnail": [
-        "BOLSONARO SOLICITA AO STF PERMISSÃO PARA ENCONTRO COM FAMILIARES NO REVEILLON"
+        "EMISSORAS DE TV BUSCAM PROJETOS AMBICIOSOS PARA ENFRENTAR CRISE E COMPETIÇÃO ONLINE"
       ]
     },
     {
@@ -172,115 +170,85 @@
       "date": "31/12",
       "url": "https://g1.globo.com/ce/ceara/noticia/2026/12/31/estatua-diabo-caso-de-justica.ghtml",
       "youtube": [
-        "POLÊMICA SOBRE ESTÁTUA DO DIABO NO CEARÁ ALCANÇA NÍVEL JUDICIAL APÓS ATAQUES E DENÚNCIAS"
+        "JUSTIÇA ANALISA POLÊMICA SOBRE ESTÁTUA DO DIABO NO CEARÁ APÓS ATAQUES"
       ],
       "thumbnail": [
-        "POLÊMICA SOBRE ESTÁTUA DO DIABO NO CEARÁ ALCANÇA NÍVEL JUDICIAL APÓS ATAQUES E DENÚNCIAS"
+        "JUSTIÇA ANALISA POLÊMICA SOBRE ESTÁTUA DO DIABO NO CEARÁ APÓS ATAQUES"
       ]
     },
     {
-      "id": "n-61d92b68ccb4aefdafd0fc50",
+      "id": "n-5d0733192d5cba5634c66126",
       "cat": "Brasil",
       "type": "Notícias",
-      "title": "Indígenas Kayapó barram garimpo e apreendem R$ 12 mi em máquinas",
+      "title": "Brasil alerta que tarifa de 10% sobre aeronaves prejudica EUA",
+      "source": "agenciabrasil.ebc.com.br",
+      "date": "31/12",
+      "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/brasil-alerta-que-tarifa-de-10-sobre-aeronaves-prejudica-eua",
+      "youtube": [
+        "BRASIL AVALIA QUE TARIFA SOBRE AERONAVES CAUSA PREJUÍZO PARA ECONOMIA DOS EUA"
+      ],
+      "thumbnail": [
+        "BRASIL AVALIA QUE TARIFA SOBRE AERONAVES CAUSA PREJUÍZO PARA ECONOMIA DOS EUA"
+      ]
+    },
+    {
+      "id": "n-ce1043b6a9b40d6eee683df0",
+      "cat": "Brasil",
+      "type": "Notícias",
+      "title": "Motorista que alertou sobre blitz em WhatsApp é absolvido",
       "source": "g1.globo.com",
       "date": "31/12",
-      "url": "https://g1.globo.com/pa/para/noticia/2026/12/31/indigenas-kayapo-barram-invasao-garimpeira-e-apreendem-maquinarios-avaliados-em-mais-de-r-12-milhoes-dentro-de-terra-indigena-no-pa.ghtml",
+      "url": "https://g1.globo.com/mg/zona-da-mata/noticia/2026/12/31/motorista-preso-apos-fazer-alerta-sobre-blitz-policial-em-grupo-do-whatsapp-e-absolvido-em-mg.ghtml",
       "youtube": [
-        "LÍDERES KAYAPÓ BLOQUEIAM GARIMPO ILEGAL E APREENDEM EQUIPAMENTOS AVALIADOS EM MILHÕES"
+        "JUSTIÇA ABSOLVE CONDUTOR QUE ENVIOU AVISO SOBRE BLITZ POLICIAL PELO WHATSAPP"
       ],
       "thumbnail": [
-        "LÍDERES KAYAPÓ BLOQUEIAM GARIMPO ILEGAL E APREENDEM EQUIPAMENTOS AVALIADOS EM MILHÕES"
+        "JUSTIÇA ABSOLVE CONDUTOR QUE ENVIOU AVISO SOBRE BLITZ POLICIAL PELO WHATSAPP"
       ]
     },
     {
-      "id": "n-2a430f773715d0a41335b815",
-      "cat": "Brasil",
-      "type": "Notícias",
-      "title": "Ganhador da Mega da Virada deve evitar decisões precipitadas; veja o que fazer com prêmio bilionário",
-      "source": "www1.folha.uol.com.br",
-      "date": "31/12",
-      "url": "https://www1.folha.uol.com.br/mercado/2026/12/ganhador-da-mega-da-virada-deve-evitar-decisoes-precipitadas-veja-o-que-fazer-com-premio-bilionario.shtml",
-      "youtube": [
-        "ESPECIALISTAS ORIENTAM VENCEDOR DA MEGA DA VIRADA SOBRE GESTÃO DO PRÊMIO BILIONÁRIO"
-      ],
-      "thumbnail": [
-        "ESPECIALISTAS ORIENTAM VENCEDOR DA MEGA DA VIRADA SOBRE GESTÃO DO PRÊMIO BILIONÁRIO"
-      ]
-    },
-    {
-      "id": "n-8971df033dd950ff78b41a4e",
-      "cat": "Mundo",
-      "type": "Política e instituições",
-      "title": "Trump informa formalmente ao Congresso sobre ataques a Cuba um dia após a operação",
-      "source": "tass.com",
-      "date": "31/12",
-      "url": "https://tass.com/world/2243805",
-      "youtube": [
-        "TRUMP NOTIFICA CONGRESSO SOBRE ATAQUES MILITARES CONTRA INSTALAÇÕES EM CUBA"
-      ],
-      "thumbnail": [
-        "TRUMP NOTIFICA CONGRESSO SOBRE ATAQUES MILITARES CONTRA INSTALAÇÕES EM CUBA"
-      ]
-    },
-    {
-      "id": "n-18ba9be47d7a986688913a59",
+      "id": "n-f1a112141c127df7b2879701",
       "cat": "Mundo",
       "type": "Crises e geopolítica",
-      "title": "Trump considera retomar combate pleno contra o Irã e reúne ministros",
-      "source": "www.yomiuri.co.jp",
+      "title": "Motores de fabricação chinesa impulsionam ataques de drones da Rússia à Ucrânia: Relatório",
+      "source": "timesofindia.indiatimes.com",
       "date": "31/12",
-      "url": "https://www.yomiuri.co.jp/world/20261231-GYT1T00095/",
+      "url": "https://timesofindia.indiatimes.com/defence/international/chinese-made-engines-powering-russias-drone-attacks-on-ukraine-report/articleshow/137191970.cms",
       "youtube": [
-        "GOVERNO DOS EUA ANALISA RETOMADA DE CONFLITO ARMADO DIRETO CONTRA O IRÃ"
+        "DRONES RUSSOS USADOS CONTRA UCRÂNIA CONTAM COM TECNOLOGIA DE MOTORES CHINESES"
       ],
       "thumbnail": [
-        "GOVERNO DOS EUA ANALISA RETOMADA DE CONFLITO ARMADO DIRETO CONTRA O IRÃ"
-      ]
-    },
-    {
-      "id": "n-13be8552032f20d70933ca6d",
-      "cat": "Mundo",
-      "type": "Crises e geopolítica",
-      "title": "Chanceler alemão promete em discurso de Ano Novo ajudar a encerrar o conflito na Ucrânia",
-      "source": "tass.com",
-      "date": "31/12",
-      "url": "https://tass.com/world/2243783",
-      "youtube": [
-        "CHANCELER ALEMÃO PROMETE ESFORÇOS PARA ENCERRAR A GUERRA NA UCRÂNIA EM 2027"
-      ],
-      "thumbnail": [
-        "CHANCELER ALEMÃO PROMETE ESFORÇOS PARA ENCERRAR A GUERRA NA UCRÂNIA EM 2027"
+        "DRONES RUSSOS USADOS CONTRA UCRÂNIA CONTAM COM TECNOLOGIA DE MOTORES CHINESES"
       ]
     },
     {
       "id": "n-dd853449c4ec289b014baed5",
       "cat": "Mundo",
       "type": "Crises e geopolítica",
-      "title": "Cinegrafista da Al Jazeera é morto em ataque de drone a hotel no Sudão",
+      "title": "Cinegrafista da Al Jazeera, Al-Tayeb Hassan, morto em ataque de drone a hotel no Sudão",
       "source": "www.bbc.com",
       "date": "31/12",
       "url": "https://www.bbc.com/news/articles/cw0kkx3gdgz4o",
       "youtube": [
-        "CINEGRAFISTA DA AL JAZEERA MORRE APÓS ATAQUE DE DRONE CONTRA HOTEL NO SUDÃO"
+        "CINEGRAFISTA DA AL JAZEERA É VÍTIMA DE ATAQUE DE DRONE CONTRA HOTEL NO SUDÃO"
       ],
       "thumbnail": [
-        "CINEGRAFISTA DA AL JAZEERA MORRE APÓS ATAQUE DE DRONE CONTRA HOTEL NO SUDÃO"
+        "CINEGRAFISTA DA AL JAZEERA É VÍTIMA DE ATAQUE DE DRONE CONTRA HOTEL NO SUDÃO"
       ]
     },
     {
-      "id": "n-e766ad51ea83e6870eb4028b",
+      "id": "n-246d7221e4bf86df456bbac1",
       "cat": "Mundo",
-      "type": "Notícias",
-      "title": "Trump sanciona lei que proíbe carros chineses nos EUA até pelo menos 2042",
-      "source": "g1.globo.com",
+      "type": "Crises e geopolítica",
+      "title": "Trump supostamente considera novos ataques contra o Irã",
+      "source": "www.spiegel.de",
       "date": "31/12",
-      "url": "https://g1.globo.com/carros/noticia/2026/12/31/trump-sanciona-lei-que-proibe-carros-chineses-nos-eua-ate-pelo-menos-2042.ghtml",
+      "url": "https://www.spiegel.de/ausland/trump-soll-neue-angriffe-gegen-iran-erwaegen-a-f15c1aec-c083-4892-9294-f7839c1a9190#ref=rss",
       "youtube": [
-        "LEI SANCIONADA POR TRUMP VETA VEÍCULOS CHINESES NOS ESTADOS UNIDOS ATÉ 2042"
+        "RELATOS INDICAM QUE DONALD TRUMP AVALIA NOVAS OFENSIVAS MILITARES CONTRA O IRÃ"
       ],
       "thumbnail": [
-        "LEI SANCIONADA POR TRUMP VETA VEÍCULOS CHINESES NOS ESTADOS UNIDOS ATÉ 2042"
+        "RELATOS INDICAM QUE DONALD TRUMP AVALIA NOVAS OFENSIVAS MILITARES CONTRA O IRÃ"
       ]
     },
     {
@@ -292,70 +260,100 @@
       "date": "31/12",
       "url": "https://www.aljazeera.com/news/2026/12/31/israel-killed-one-palestinian-every-six-hours-in-2026-btselem-says?traffic_source=rss",
       "youtube": [
-        "ORGANIZAÇÃO APONTA ALTA MORTALIDADE DE PALESTINOS EM CONFLITO COM ISRAEL DURANTE 2026"
+        "DADOS DA B’TSELEM INDICAM MORTE DE UM PALESTINO A CADA SEIS HORAS EM 2026"
       ],
       "thumbnail": [
-        "ORGANIZAÇÃO APONTA ALTA MORTALIDADE DE PALESTINOS EM CONFLITO COM ISRAEL DURANTE 2026"
+        "DADOS DA B’TSELEM INDICAM MORTE DE UM PALESTINO A CADA SEIS HORAS EM 2026"
       ]
     },
     {
-      "id": "n-05922c5b7f3cf0e5e0833984",
+      "id": "n-8764479dc2d63f06a9f52e02",
       "cat": "Mundo",
-      "type": "Política e instituições",
-      "title": "Sem governo fantoche: mensagem dura do presidente das Maldivas a vizinho não nomeado em meio a tensões com a Índia",
-      "source": "economictimes.indiatimes.com",
+      "type": "Notícias",
+      "title": "Ataque dos EUA a Havana: Por que uma Cuba livre é tão importante para o chanceler Marco Rubio",
+      "source": "www.spiegel.de",
       "date": "31/12",
-      "url": "https://economictimes.indiatimes.com/news/international/world-news/maldives-president-muizzus-oblique-reference-to-neighbour-that-would-harm-us-draws-criticism/articleshow/137191242.cms",
+      "url": "https://www.spiegel.de/ausland/us-angriff-auf-havanna-warum-ein-freies-kuba-fuer-aussenminister-marco-rubio-so-wichtig-ist-a-ce5f8a83-e43e-461a-a5b6-75099cc683d6#ref=rss",
       "youtube": [
-        "PRESIDENTE DAS MALDIVAS REJEITA INTERFERÊNCIA E MANTÉM TENSÃO DIPLOMÁTICA REGIONAL"
+        "MARCO RUBIO DESTACA IMPORTÂNCIA DE CUBA LIVRE APÓS INVESTIDA MILITAR DOS EUA"
       ],
       "thumbnail": [
-        "PRESIDENTE DAS MALDIVAS REJEITA INTERFERÊNCIA E MANTÉM TENSÃO DIPLOMÁTICA REGIONAL"
+        "MARCO RUBIO DESTACA IMPORTÂNCIA DE CUBA LIVRE APÓS INVESTIDA MILITAR DOS EUA"
+      ]
+    },
+    {
+      "id": "n-bd93b50cda995419aee16d63",
+      "cat": "Mundo",
+      "type": "Notícias",
+      "title": "Xi Jinping expressa prontidão para manter contato próximo com Putin em 2027",
+      "source": "tass.com",
+      "date": "31/12",
+      "url": "https://tass.com/world/2243781",
+      "youtube": [
+        "XI JINPING REFORÇA DISPOSIÇÃO PARA MANTER CONTATO PRÓXIMO COM PUTIN EM 2027"
+      ],
+      "thumbnail": [
+        "XI JINPING REFORÇA DISPOSIÇÃO PARA MANTER CONTATO PRÓXIMO COM PUTIN EM 2027"
+      ]
+    },
+    {
+      "id": "n-a7b07c24fcb48dc8f6ccf0a2",
+      "cat": "Mundo",
+      "type": "Notícias",
+      "title": "Pelo menos 23 pessoas morrem em acidente de ônibus no leste da Turquia",
+      "source": "www.spiegel.de",
+      "date": "31/12",
+      "url": "https://www.spiegel.de/panorama/bezirk-tortum-mindestens-23-menschen-sterben-bei-busunglueck-im-osten-der-tuerkei-a-f7c3c7c4-839a-4a06-a714-894b093a22b5#ref=rss",
+      "youtube": [
+        "GRAVE ACIDENTE DE ÔNIBUS NO LESTE DA TURQUIA DEIXA MAIS DE 20 MORTOS"
+      ],
+      "thumbnail": [
+        "GRAVE ACIDENTE DE ÔNIBUS NO LESTE DA TURQUIA DEIXA MAIS DE 20 MORTOS"
+      ]
+    },
+    {
+      "id": "n-47f0c8c471d10861d3c0b2dd",
+      "cat": "Mundo",
+      "type": "Escândalos e justiça",
+      "title": "Camboja detém norte-coreano acusado de fraude em criptomoedas de US$ 1,2 bilhão",
+      "source": "www.channelnewsasia.com",
+      "date": "31/12",
+      "url": "https://www.channelnewsasia.com/asia/cambodia-detains-north-korean-us12-billion-cryptocurrency-fraud-charges-6744241",
+      "youtube": [
+        "CAMBOJA PRENDE NORTE-COREANO POR FRAUDE DE BILHÕES EM CRIPTOMOEDAS"
+      ],
+      "thumbnail": [
+        "CAMBOJA PRENDE NORTE-COREANO POR FRAUDE DE BILHÕES EM CRIPTOMOEDAS"
+      ]
+    },
+    {
+      "id": "n-a89fcf1bb6bd2ef763d0b16d",
+      "cat": "Mundo",
+      "type": "Crises e geopolítica",
+      "title": "Efígie de Trump é queimada em Buenos Aires durante protesto contra ataques dos EUA a Cuba",
+      "source": "economictimes.indiatimes.com",
+      "date": "31/12",
+      "url": "https://economictimes.indiatimes.com/news/videos/trumps-effigy-set-ablaze-in-buenos-aires-during-protest-against-us-strikes-on-cuba/videoshow/137189586.cms",
+      "youtube": [
+        "PROTESTO EM BUENOS AIRES QUEIMA EFÍGIE DE TRUMP CONTRA ATAQUES DOS EUA A CUBA"
+      ],
+      "thumbnail": [
+        "PROTESTO EM BUENOS AIRES QUEIMA EFÍGIE DE TRUMP CONTRA ATAQUES DOS EUA A CUBA"
       ]
     },
     {
       "id": "n-85b1fdc95771b59d62cc7949",
       "cat": "Mundo",
       "type": "Notícias",
-      "title": "Por que a Coreia do Sul passou de ser um país 'exportador de bebês' a fechar o ano sem autorizar nenhuma adoção internacional",
+      "title": "Por que a Coreia do Sul passou de ser um país \"exportador de bebês\" a fechar o ano sem autorizar nenhuma adoção internacional",
       "source": "www.bbc.com",
       "date": "31/12",
       "url": "https://www.bbc.com/mundo/articles/cx4gg2l635zvo",
       "youtube": [
-        "COREIA DO SUL REGISTRA FIM HISTÓRICO DE ADOÇÕES INTERNACIONAIS APÓS DÉCADAS"
+        "COREIA DO SUL PARA DE REALIZAR ADOÇÕES INTERNACIONAIS APÓS DÉCADAS DE PRÁTICA"
       ],
       "thumbnail": [
-        "COREIA DO SUL REGISTRA FIM HISTÓRICO DE ADOÇÕES INTERNACIONAIS APÓS DÉCADAS"
-      ]
-    },
-    {
-      "id": "n-a2e578ebd23b2e94cdf402c3",
-      "cat": "Mundo",
-      "type": "Política e instituições",
-      "title": "Friedrich Merz: baixa aprovação e eleições cruciais em 2027",
-      "source": "www.dw.com",
-      "date": "31/12",
-      "url": "https://www.dw.com/en/germany-2027-a-fateful-year-for-chancellor-merz/a-80320295?maca=en-rss-en-top-1022-xml-atom",
-      "youtube": [
-        "LÍDER ALEMÃO FRIEDRICH MERZ ENFRENTA CRISE DE POPULARIDADE ANTES DE ELEIÇÕES"
-      ],
-      "thumbnail": [
-        "LÍDER ALEMÃO FRIEDRICH MERZ ENFRENTA CRISE DE POPULARIDADE ANTES DE ELEIÇÕES"
-      ]
-    },
-    {
-      "id": "n-d71514c1aaf987c6a964cd76",
-      "cat": "Mundo",
-      "type": "Notícias",
-      "title": "Boom de subsídios ao consumidor na China diminui, deixando problema de demanda sem solução",
-      "source": "www.channelnewsasia.com",
-      "date": "31/12",
-      "url": "https://www.channelnewsasia.com/east-asia/china-consumer-subsidy-demand-problem-6744186",
-      "youtube": [
-        "FIM DE SUBSÍDIOS NA CHINA GERA DIFICULDADES PARA RECUPERAÇÃO DA DEMANDA INTERNA"
-      ],
-      "thumbnail": [
-        "FIM DE SUBSÍDIOS NA CHINA GERA DIFICULDADES PARA RECUPERAÇÃO DA DEMANDA INTERNA"
+        "COREIA DO SUL PARA DE REALIZAR ADOÇÕES INTERNACIONAIS APÓS DÉCADAS DE PRÁTICA"
       ]
     }
   ],
@@ -363,64 +361,64 @@
     "n-cbc206123dd7a6b21ffd1a57": {
       "unavailable": true
     },
-    "n-ef01d5cb9bcae18aa4482faf": {
+    "n-71ebc7863b94222ecfe6ae50": {
+      "unavailable": true
+    },
+    "n-2b6e1e4bf7dd1844bb9ee3f1": {
       "unavailable": true
     },
     "n-d08731d3cc3b66c25487af23": {
       "unavailable": true
     },
-    "n-b06cfd43000a3bd7088a90be": {
+    "n-fd594c9d68fdde28ae6a50b2": {
+      "unavailable": true
+    },
+    "n-bf3c69c8574c9e1cdd23d178": {
       "unavailable": true
     },
     "n-70c6ccaefc40be60a2137c7e": {
       "unavailable": true
     },
-    "n-5d0733192d5cba5634c66126": {
-      "unavailable": true
-    },
-    "n-35773609e5f04d4e497698b2": {
-      "unavailable": true
-    },
-    "n-4293f7ac5ef8903bf691c115": {
+    "n-a64401ff5179acd0e249b6be": {
       "unavailable": true
     },
     "n-b2bf308ae1b3687b53bfcd28": {
       "unavailable": true
     },
-    "n-61d92b68ccb4aefdafd0fc50": {
+    "n-5d0733192d5cba5634c66126": {
       "unavailable": true
     },
-    "n-2a430f773715d0a41335b815": {
+    "n-ce1043b6a9b40d6eee683df0": {
       "unavailable": true
     },
-    "n-8971df033dd950ff78b41a4e": {
-      "unavailable": true
-    },
-    "n-18ba9be47d7a986688913a59": {
-      "unavailable": true
-    },
-    "n-13be8552032f20d70933ca6d": {
+    "n-f1a112141c127df7b2879701": {
       "unavailable": true
     },
     "n-dd853449c4ec289b014baed5": {
       "unavailable": true
     },
-    "n-e766ad51ea83e6870eb4028b": {
+    "n-246d7221e4bf86df456bbac1": {
       "unavailable": true
     },
     "n-09e5a109e1630c294f13fb29": {
       "unavailable": true
     },
-    "n-05922c5b7f3cf0e5e0833984": {
+    "n-8764479dc2d63f06a9f52e02": {
+      "unavailable": true
+    },
+    "n-bd93b50cda995419aee16d63": {
+      "unavailable": true
+    },
+    "n-a7b07c24fcb48dc8f6ccf0a2": {
+      "unavailable": true
+    },
+    "n-47f0c8c471d10861d3c0b2dd": {
+      "unavailable": true
+    },
+    "n-a89fcf1bb6bd2ef763d0b16d": {
       "unavailable": true
     },
     "n-85b1fdc95771b59d62cc7949": {
-      "unavailable": true
-    },
-    "n-a2e578ebd23b2e94cdf402c3": {
-      "unavailable": true
-    },
-    "n-d71514c1aaf987c6a964cd76": {
       "unavailable": true
     }
   },
