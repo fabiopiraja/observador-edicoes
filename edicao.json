@@ -2,44 +2,45 @@
   "schema": 1,
   "status": "publicada",
   "date": "2026-12-31",
-  "updatedAt": "2026-12-31T02:03:13.405806-03:00",
+  "updatedAt": "2026-12-31T03:02:56.956661-03:00",
   "lead": "n-37ebe90291b7b0828f144be8",
   "cover": [
     "n-66dcb3495ad37e0286728c73",
-    "n-f1e15e5646bac13986fa6971",
-    "n-30fa84ed8329dab289486f94",
     "n-1d396dec641e3bc79ac63979",
+    "n-c37b3be85961085a23fe4fa4",
+    "n-373e4a46ad485e847c1d5d4c",
     "n-37ebe90291b7b0828f144be8",
     "n-dc3b1fde770fda37f2cb282b",
-    "n-94f7f382576b93ada4e5c0cc",
-    "n-b6a6b4786562b3c76080f338",
-    "n-9a288f8545cf197ece08e227"
+    "n-68205ed46d65f49c6252673b",
+    "n-43c80979af29e97e33615507",
+    "n-442db43f089746c962a62e5c"
   ],
   "daily": {
     "Brasil": [
       "n-37ebe90291b7b0828f144be8",
       "n-66dcb3495ad37e0286728c73",
-      "n-f1e15e5646bac13986fa6971",
-      "n-30fa84ed8329dab289486f94",
-      "n-1d396dec641e3bc79ac63979"
+      "n-1d396dec641e3bc79ac63979",
+      "n-c37b3be85961085a23fe4fa4",
+      "n-373e4a46ad485e847c1d5d4c"
     ],
     "Mundo": [
       "n-dc3b1fde770fda37f2cb282b",
-      "n-94f7f382576b93ada4e5c0cc",
-      "n-b6a6b4786562b3c76080f338",
-      "n-9a288f8545cf197ece08e227",
-      "n-d45c0fa87bf0de8f0ba237df"
+      "n-68205ed46d65f49c6252673b",
+      "n-43c80979af29e97e33615507",
+      "n-442db43f089746c962a62e5c",
+      "n-e236163415a47631d60b1fd1"
     ]
   },
   "videoTitles": [
-    "LULA MONTA EQUIPE PARA NOVO MANDATO / PF REFORÇA SEGURANÇA NA POSSE",
-    "POSSE DE LULA E SEGURANÇA NACIONAL / MARINA FORA DO GOVERNO",
-    "EQUIPE MINISTERIAL DE LULA / STF E A PENA DE BOLSONARO"
+    "LULA ANUNCIA 41 MINISTROS E MOBILIZA POLÍCIA FEDERAL PARA POSSE / TRUMP AVALIA ATAQUE CONTRA IRÃ",
+    "LULA E O CENTRÃO NA FORMAÇÃO DO GOVERNO / TENSÃO NA UCRÂNIA E NEGOCIAÇÕES COM A RÚSSIA",
+    "LULA ANUNCIA MINISTÉRIOS E LEI DO STREAMING / SITUAÇÃO DA UCRÂNIA E ACORDOS DE PAZ"
   ],
   "coverThumbnails": [
-    "LULA CONCLUI FORMAÇÃO DE SEU QUARTO MINISTÉRIO COM 41 NOMES PARA O GOVERNO",
-    "SUPREMO TRIBUNAL FEDERAL REJEITA O PEDIDO PARA REDUZIR A PENA DE BOLSONARO",
-    "RÚSSIA E UCRÂNIA ESTABELECEM BREVE CESSAR-FOGO APÓS TROCA DE PRISIONEIROS"
+    "LULA COMPLETA EQUIPE DE 41 MINISTROS PARA O QUARTO MANDATO PRESIDENCIAL NO BRASIL",
+    "TRUMP AVALIA REALIZAR ATAQUES MILITARES EM GRANDE ESCALA CONTRA O REGIME DO IRÃ",
+    "GOVERNO LULA PRIORIZA PETISTAS E BUSCA APOIO DO CENTRÃO PARA GARANTIR GOVERNABILIDADE",
+    "TRUMP E PUTIN DEBATEM NOVAS NEGOCIAÇÕES DE PAZ PARA A UCRÂNIA APÓS BOMBARDEIOS"
   ],
   "news": [
     {
@@ -51,10 +52,10 @@
       "date": "31/12",
       "url": "https://agenciabrasil.ebc.com.br/radioagencia-nacional/politica/audio/2026-12/lula-anuncia-equipe-de-41-ministros-para-o-quarto-mandato",
       "youtube": [
-        "LULA DIVULGA LISTA COM 41 NOMES PARA INTEGRAR O NOVO MINISTÉRIO DO SEU QUARTO MANDATO PRESIDENCIAL"
+        "LULA DIVULGA EQUIPE DE 41 MINISTROS PARA O INÍCIO DE SEU QUARTO MANDATO PRESIDENCIAL"
       ],
       "thumbnail": [
-        "LULA DIVULGA LISTA COM 41 NOMES PARA INTEGRAR O NOVO MINISTÉRIO DO SEU QUARTO MANDATO PRESIDENCIAL"
+        "LULA DIVULGA EQUIPE DE 41 MINISTROS PARA O INÍCIO DE SEU QUARTO MANDATO PRESIDENCIAL"
       ]
     },
     {
@@ -65,37 +66,11 @@
       "source": "g1.globo.com",
       "date": "31/12",
       "url": "https://g1.globo.com/politica/noticia/2026/12/31/lula-da-maior-numero-de-ministerios-ao-pt-no-proximo-governo-e-inclui-centrao-no-calculo-para-garantir-governabilidade.ghtml",
-      "youtube": [],
-      "thumbnail": []
-    },
-    {
-      "id": "n-f1e15e5646bac13986fa6971",
-      "cat": "Brasil",
-      "type": "Política e instituições",
-      "title": "Marina rebate Lula após ficar fora do novo governo: 'Concordar que estou cansada seria concordar que cansei de viver'",
-      "source": "g1.globo.com",
-      "date": "30/12",
-      "url": "https://g1.globo.com/politica/noticia/2026/12/30/marina-rebate-lula-apos-ficar-fora-do-novo-governo.ghtml",
       "youtube": [
-        "MARINA SILVA RESPONDE A LULA APÓS FICAR FORA DO GOVERNO E NEGA ESTAR CANSADA DE VIVER"
+        "PT GARANTE MAIORIA NOS MINISTÉRIOS E LULA ABRE ESPAÇO PARA O CENTRÃO NO GOVERNO"
       ],
       "thumbnail": [
-        "MARINA SILVA RESPONDE A LULA APÓS FICAR FORA DO GOVERNO E NEGA ESTAR CANSADA DE VIVER"
-      ]
-    },
-    {
-      "id": "n-30fa84ed8329dab289486f94",
-      "cat": "Brasil",
-      "type": "Política e instituições",
-      "title": "Supremo Tribunal Federal rejeita pedido de redução de pena de Bolsonaro",
-      "source": "www.aljazeera.com",
-      "date": "31/12",
-      "url": "https://www.aljazeera.com/news/2026/12/31/brazil-supreme-court-justice-rejects-bolsonaros-sentence-reduction-request?traffic_source=rss",
-      "youtube": [
-        "STF NEGA PEDIDO DE REDUÇÃO DA PENA DO EX-PRESIDENTE JAIR BOLSONARO EM DECISÃO DO SUPREMO"
-      ],
-      "thumbnail": [
-        "STF NEGA PEDIDO DE REDUÇÃO DA PENA DO EX-PRESIDENTE JAIR BOLSONARO EM DECISÃO DO SUPREMO"
+        "PT GARANTE MAIORIA NOS MINISTÉRIOS E LULA ABRE ESPAÇO PARA O CENTRÃO NO GOVERNO"
       ]
     },
     {
@@ -107,10 +82,10 @@
       "date": "30/12",
       "url": "https://www.estadao.com.br/politica/blog-do-fausto-macedo/pf-mobiliza-agentes-em-todo-o-pais-para-evitar-ameacas-e-atos-violentos-na-posse-de-lula/",
       "youtube": [
-        "POLÍCIA FEDERAL REFORÇA SEGURANÇA NACIONAL CONTRA AMEAÇAS E ATOS VIOLENTOS DURANTE A POSSE DE LULA"
+        "POSSE DE LULA TEM MOBILIZAÇÃO MÁXIMA DA POLÍCIA FEDERAL PARA EVITAR ATOS VIOLENTOS"
       ],
       "thumbnail": [
-        "POLÍCIA FEDERAL REFORÇA SEGURANÇA NACIONAL CONTRA AMEAÇAS E ATOS VIOLENTOS DURANTE A POSSE DE LULA"
+        "POSSE DE LULA TEM MOBILIZAÇÃO MÁXIMA DA POLÍCIA FEDERAL PARA EVITAR ATOS VIOLENTOS"
       ]
     },
     {
@@ -122,85 +97,115 @@
       "date": "30/12",
       "url": "https://www.estadao.com.br/politica/lula-sanciona-lei-streaming-vetos-contribuicao-faturamento-plataformas-nprp/",
       "youtube": [
-        "LULA SANCIONA LEI DO STREAMING COM COBRANÇA DE ATÉ TRÊS POR CENTO SOBRE O FATURAMENTO"
+        "LEI DO STREAMING É SANCIONADA COM VETOS E TAXA DE ATÉ 3% SOBRE FATURAMENTO"
       ],
       "thumbnail": [
-        "LULA SANCIONA LEI DO STREAMING COM COBRANÇA DE ATÉ TRÊS POR CENTO SOBRE O FATURAMENTO"
+        "LEI DO STREAMING É SANCIONADA COM VETOS E TAXA DE ATÉ 3% SOBRE FATURAMENTO"
       ]
     },
     {
-      "id": "n-46bf82f6c60f5eabd966c151",
+      "id": "n-373e4a46ad485e847c1d5d4c",
       "cat": "Brasil",
       "type": "Política e instituições",
-      "title": "Lula chama de mentira justificativa apresentada pelos EUA para atacar Cuba: ‘Tentar convencer quem?’",
-      "source": "www.estadao.com.br",
-      "date": "30/12",
-      "url": "https://www.estadao.com.br/internacional/lula-chama-de-mentira-justificativa-apresentada-pelos-eua-para-atacar-cuba-tentar-convencer-quem/",
-      "youtube": [
-        "LULA CRITICA ATAQUE DOS EUA A CUBA E QUESTIONA JUSTIFICATIVA APRESENTADA PELA CASA BRANCA"
-      ],
-      "thumbnail": [
-        "LULA CRITICA ATAQUE DOS EUA A CUBA E QUESTIONA JUSTIFICATIVA APRESENTADA PELA CASA BRANCA"
-      ]
-    },
-    {
-      "id": "n-fe6625fc8b8bc109d806dffb",
-      "cat": "Brasil",
-      "type": "Política e instituições",
-      "title": "Governo adia para abril consulta sobre desmatamento no crédito rural",
-      "source": "www.campograndenews.com.br",
-      "date": "30/12",
-      "url": "https://www.campograndenews.com.br/lado-rural/governo-adia-para-abril-consulta-sobre-desmatamento-no-credito-rural",
-      "youtube": [
-        "GOVERNO ADIA PARA ABRIL A CONSULTA PÚBLICA SOBRE REGRAS CONTRA DESMATAMENTO NO CRÉDITO RURAL"
-      ],
-      "thumbnail": [
-        "GOVERNO ADIA PARA ABRIL A CONSULTA PÚBLICA SOBRE REGRAS CONTRA DESMATAMENTO NO CRÉDITO RURAL"
-      ]
-    },
-    {
-      "id": "n-8673b485bdafb869e723fe04",
-      "cat": "Brasil",
-      "type": "Notícias",
-      "title": "Entra em vigor lei antidesmatamento da União Europeia que afeta Brasil",
-      "source": "www.dw.com",
-      "date": "30/12",
-      "url": "https://www.dw.com/pt-br/lei-antidesmatamento-da-ue-entra-em-vigor-ap%C3%B3s-dois-adiamentos/a-80320854?maca=bra-rss-br-all-1030-rdf",
-      "youtube": [
-        "LEI ANTIDESMATAMENTO DA UNIÃO EUROPEIA QUE AFETA O BRASIL COMEÇA A VALER NESTE FINAL DE ANO"
-      ],
-      "thumbnail": [
-        "LEI ANTIDESMATAMENTO DA UNIÃO EUROPEIA QUE AFETA O BRASIL COMEÇA A VALER NESTE FINAL DE ANO"
-      ]
-    },
-    {
-      "id": "n-37464f2acb81fdab35b411da",
-      "cat": "Brasil",
-      "type": "Economia e impostos",
-      "title": "Dr. Faustino Júnior acende alerta sobre o futuro: mais impostos, empregos ameaçados e custo de vida maior",
-      "source": "www.terra.com.br",
-      "date": "31/12",
-      "url": "https://www.terra.com.br/diversao/dr-faustino-junior-acende-alerta-sobre-o-futuro-mais-impostos-empregos-ameacados-e-custo-de-vida-maior,0983e70a9b46eda2333b0e0a7a752fa4zfges4jv.html",
-      "youtube": [
-        "FAUSTINO JÚNIOR ALERTA PARA AUMENTO DE IMPOSTOS E RISCO AOS EMPREGOS NO PRÓXIMO ANO NO BRASIL"
-      ],
-      "thumbnail": [
-        "FAUSTINO JÚNIOR ALERTA PARA AUMENTO DE IMPOSTOS E RISCO AOS EMPREGOS NO PRÓXIMO ANO NO BRASIL"
-      ]
-    },
-    {
-      "id": "n-b06cfd43000a3bd7088a90be",
-      "cat": "Brasil",
-      "type": "Economia e impostos",
-      "title": "Ano novo, tributos novos; só não se sabe quando",
+      "title": "Marina rebate Lula após ficar fora do novo governo e nega estar cansada",
       "source": "www1.folha.uol.com.br",
       "date": "31/12",
-      "url": "https://www1.folha.uol.com.br/blogs/que-imposto-e-esse/2026/12/ano-novo-tributos-novos-so-nao-se-sabe-quando.shtml",
+      "url": "https://www1.folha.uol.com.br/poder/2026/12/marina-rebate-lula-apos-ficar-fora-do-novo-governo-e-nega-estar-cansada.shtml",
       "youtube": [
-        "EXPECTATIVA POR NOVOS TRIBUTOS NO ANO NOVO MANTÉM INCERTEZA SOBRE O CALENDÁRIO DA ARRECADAÇÃO"
+        "FORA DO MINISTÉRIO MARINA SILVA REBATE LULA E NEGA ESTAR CANSADA DA POLÍTICA"
       ],
       "thumbnail": [
-        "EXPECTATIVA POR NOVOS TRIBUTOS NO ANO NOVO MANTÉM INCERTEZA SOBRE O CALENDÁRIO DA ARRECADAÇÃO"
+        "FORA DO MINISTÉRIO MARINA SILVA REBATE LULA E NEGA ESTAR CANSADA DA POLÍTICA"
+      ]
+    },
+    {
+      "id": "n-4293f7ac5ef8903bf691c115",
+      "cat": "Brasil",
+      "type": "Política e instituições",
+      "title": "Bolsonaro pede ao STF para receber irmãos de Michelle na virada do ano",
+      "source": "jovempan.com.br",
+      "date": "30/12",
+      "url": "https://jovempan.com.br/politica/bolsonaro-pede-ao-stf-para-receber-irmaos-de-michelle-na-virada-do-ano/",
+      "youtube": [
+        "BOLSONARO ACIONA STF PARA PERMITIR VISITA DE FAMILIARES DE MICHELLE NA VIRADA"
+      ],
+      "thumbnail": [
+        "BOLSONARO ACIONA STF PARA PERMITIR VISITA DE FAMILIARES DE MICHELLE NA VIRADA"
+      ]
+    },
+    {
+      "id": "n-fb93668e69b44599472117c5",
+      "cat": "Brasil",
+      "type": "Política e instituições",
+      "title": "João Campos vai comandar mesmo ministério que foi ocupado pelo pai Eduardo Campos no 1º governo Lula",
+      "source": "g1.globo.com",
+      "date": "31/12",
+      "url": "https://g1.globo.com/pe/pernambuco/noticia/2026/12/31/joao-campos-vai-comandar-mesmo-ministerio-que-foi-ocupado-pelo-pai-eduardo-campos-no-1o-governo-lula.ghtml",
+      "youtube": [
+        "JOÃO CAMPOS ASSUME PASTA MINISTERIAL OCUPADA PELO PAI NO PRIMEIRO MANDATO DE LULA"
+      ],
+      "thumbnail": [
+        "JOÃO CAMPOS ASSUME PASTA MINISTERIAL OCUPADA PELO PAI NO PRIMEIRO MANDATO DE LULA"
+      ]
+    },
+    {
+      "id": "n-0b60c179d59a420db3450a5a",
+      "cat": "Brasil",
+      "type": "Trabalho e empresas",
+      "title": "Lei que reduz burocracia para empresas chega a 53 municípios de MS",
+      "source": "www.campograndenews.com.br",
+      "date": "30/12",
+      "url": "https://www.campograndenews.com.br/economia/lei-que-reduz-burocracia-para-empresas-chega-a-53-municipios-de-ms",
+      "youtube": [
+        "NOVA LEI DE DESBUROCRATIZAÇÃO PARA EMPRESAS AVANÇA EM 53 MUNICÍPIOS DE MATO GROSSO"
+      ],
+      "thumbnail": [
+        "NOVA LEI DE DESBUROCRATIZAÇÃO PARA EMPRESAS AVANÇA EM 53 MUNICÍPIOS DE MATO GROSSO"
+      ]
+    },
+    {
+      "id": "n-fd594c9d68fdde28ae6a50b2",
+      "cat": "Brasil",
+      "type": "Trabalho e empresas",
+      "title": "Importados puxam vendas no Brasil e desafiam indústria local",
+      "source": "www.gazetadopovo.com.br",
+      "date": "30/12",
+      "url": "https://www.gazetadopovo.com.br/automoveis/avanco-dos-importados-faz-mercado-automotivo-crescer-no-brasil-qual-sera-o-ganho-para-a-industria-nacional/",
+      "youtube": [
+        "ALTA DE PRODUTOS IMPORTADOS DESAFIA COMPETITIVIDADE DA INDÚSTRIA NACIONAL NO BRASIL"
+      ],
+      "thumbnail": [
+        "ALTA DE PRODUTOS IMPORTADOS DESAFIA COMPETITIVIDADE DA INDÚSTRIA NACIONAL NO BRASIL"
+      ]
+    },
+    {
+      "id": "n-a89606b6660368e73ae9b530",
+      "cat": "Brasil",
+      "type": "Notícias",
+      "title": "Dengue tem menor registro em nove anos, mas volta a avançar em MS",
+      "source": "www.campograndenews.com.br",
+      "date": "30/12",
+      "url": "https://www.campograndenews.com.br/saude-e-bem-estar/dengue-tem-menor-registro-em-nove-anos-mas-volta-a-avancar-em-ms",
+      "youtube": [
+        "CASOS DE DENGUE REGISTRAM QUEDA EM NOVE ANOS MAS VOLTAM A CRESCER NO MATO GROSSO"
+      ],
+      "thumbnail": [
+        "CASOS DE DENGUE REGISTRAM QUEDA EM NOVE ANOS MAS VOLTAM A CRESCER NO MATO GROSSO"
+      ]
+    },
+    {
+      "id": "n-a9dcf9d2a93fc6f0a192e50c",
+      "cat": "Brasil",
+      "type": "Política e instituições",
+      "title": "Retrospectiva 2026 no Amapá: Banco Master, Petróleo e Eleições",
+      "source": "g1.globo.com",
+      "date": "31/12",
+      "url": "https://g1.globo.com/ap/amapa/noticia/2026/12/31/banco-master-petroleo-eleicoes-queimadas-e-mais-veja-os-fatos-que-marcaram-2026-no-amapa.ghtml",
+      "youtube": [
+        "RETROSPECTIVA 2026 NO AMAPÁ DESTACA PETRÓLEO E ESCÂNDALO NO SETOR BANCÁRIO"
+      ],
+      "thumbnail": [
+        "RETROSPECTIVA 2026 NO AMAPÁ DESTACA PETRÓLEO E ESCÂNDALO NO SETOR BANCÁRIO"
       ]
     },
     {
@@ -212,145 +217,141 @@
       "date": "31/12",
       "url": "https://www1.folha.uol.com.br/mundo/2026/12/trump-avalia-retomar-ataques-de-grande-escala-contra-ira.shtml",
       "youtube": [
-        "TRUMP AVALIA RETOMAR ATAQUES DE GRANDE ESCALA CONTRA O IRÃ NO ORIENTE MÉDIO"
+        "TRUMP ANALISA NOVO ATAQUE DE GRANDE ESCALA E ELEVA TENSÃO MILITAR COM O IRÃ"
       ],
       "thumbnail": [
-        "TRUMP AVALIA RETOMAR ATAQUES DE GRANDE ESCALA CONTRA O IRÃ NO ORIENTE MÉDIO"
+        "TRUMP ANALISA NOVO ATAQUE DE GRANDE ESCALA E ELEVA TENSÃO MILITAR COM O IRÃ"
       ]
     },
     {
-      "id": "n-94f7f382576b93ada4e5c0cc",
+      "id": "n-68205ed46d65f49c6252673b",
       "cat": "Mundo",
       "type": "Crises e geopolítica",
-      "title": "Cessar-fogo entre Rússia e Ucrânia entra em vigor após troca de prisioneiros",
-      "source": "www.aljazeera.com",
-      "date": "31/12",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/31/russia-ukraine-brief-ceasefire-takes-effect-after-prisoner-swap?traffic_source=rss",
-      "youtube": [
-        "RÚSSIA E UCRÂNIA INICIAM BREVE CESSAR-FOGO APÓS CONCLUÍREM TROCA DE PRISIONEIROS DE GUERRA"
-      ],
-      "thumbnail": [
-        "RÚSSIA E UCRÂNIA INICIAM BREVE CESSAR-FOGO APÓS CONCLUÍREM TROCA DE PRISIONEIROS DE GUERRA"
-      ]
-    },
-    {
-      "id": "n-b6a6b4786562b3c76080f338",
-      "cat": "Mundo",
-      "type": "Crises e geopolítica",
-      "title": "Israel ataca suposto carregamento de armas do Hezbollah",
-      "source": "www.dw.com",
+      "title": "Ucrânia: bombas antes da trégua. Trump conversa com Putin: 'Novo round de negociações em janeiro'",
+      "source": "www.ansa.it",
       "date": "30/12",
-      "url": "https://www.dw.com/en/israel-strikes-northern-lebanon-over-alleged-hezbollah-weapons/a-80322804?maca=en-rss-en-top-1022-xml-atom",
+      "url": "https://www.ansa.it/sito/notizie/mondo/2026/12/30/ucraina-bombe-prima-della-tregua.-trump-sente-putin-nuovo-round_d349c7be-9b49-461c-b05e-a16477fa78b5.html",
       "youtube": [
-        "ISRAEL REALIZA ATAQUE AÉREO CONTRA CARREGAMENTO DE ARMAS DO GRUPO HEZBOLLAH"
+        "TRUMP E PUTIN DEBATEM NEGOCIAÇÕES PARA A UCRÂNIA EM MEIO A NOVOS BOMBARDEIOS"
       ],
       "thumbnail": [
-        "ISRAEL REALIZA ATAQUE AÉREO CONTRA CARREGAMENTO DE ARMAS DO GRUPO HEZBOLLAH"
+        "TRUMP E PUTIN DEBATEM NEGOCIAÇÕES PARA A UCRÂNIA EM MEIO A NOVOS BOMBARDEIOS"
       ]
     },
     {
-      "id": "n-9a288f8545cf197ece08e227",
-      "cat": "Mundo",
-      "type": "Notícias",
-      "title": "ONU impotente diante do arbítrio de Trump",
-      "source": "www1.folha.uol.com.br",
-      "date": "30/12",
-      "url": "https://www1.folha.uol.com.br/opiniao/2026/12/onu-impotente-diante-do-arbitrio-de-trump.shtml",
-      "youtube": [
-        "ONU É CRITICADA POR IMPOTÊNCIA DIANTE DAS AÇÕES ARBITRÁRIAS DO GOVERNO TRUMP"
-      ],
-      "thumbnail": [
-        "ONU É CRITICADA POR IMPOTÊNCIA DIANTE DAS AÇÕES ARBITRÁRIAS DO GOVERNO TRUMP"
-      ]
-    },
-    {
-      "id": "n-d45c0fa87bf0de8f0ba237df",
+      "id": "n-43c80979af29e97e33615507",
       "cat": "Mundo",
       "type": "Crises e geopolítica",
-      "title": "Embaixada dos EUA em Havana emite alerta de segurança e pede que americanos deixem Cuba",
-      "source": "economictimes.indiatimes.com",
+      "title": "Espanha arma drones para Cuba; Feijóo fraco cede a Havana",
+      "source": "blogs.timesofisrael.com",
       "date": "31/12",
-      "url": "https://economictimes.indiatimes.com/news/international/world-news/us-embassy-in-havana-issues-security-alert-urges-americans-in-cuba-to-limit-public-visibility-and-consider-departure/articleshow/137187590.cms",
+      "url": "https://blogs.timesofisrael.com/spain-drones-arm-cuba-weak-feijoo-cedes-to-havana/",
       "youtube": [
-        "EUA EMITEM ALERTA DE SEGURANÇA E RECOMENDAM SAÍDA DE CIDADÃOS AMERICANOS DE CUBA"
+        "ESPANHA ENVIA DRONES PARA CUBA E LÍDER FEIJÓO É CRITICADO POR CEDER A HAVANA"
       ],
       "thumbnail": [
-        "EUA EMITEM ALERTA DE SEGURANÇA E RECOMENDAM SAÍDA DE CIDADÃOS AMERICANOS DE CUBA"
+        "ESPANHA ENVIA DRONES PARA CUBA E LÍDER FEIJÓO É CRITICADO POR CEDER A HAVANA"
       ]
     },
     {
-      "id": "n-2439b1307edcd9846891d5db",
+      "id": "n-442db43f089746c962a62e5c",
       "cat": "Mundo",
       "type": "Crises e geopolítica",
-      "title": "Woolworths: rede de supermercados australiana anuncia perdas de 1 bilhão de dólares após ataque cibernético",
-      "source": "www.bbc.co.uk",
+      "title": "Nvidia amplia presença em Taiwan com investimento de 45 milhões de dólares em escritório",
+      "source": "www.channelnewsasia.com",
       "date": "31/12",
-      "url": "https://www.bbc.co.uk/news/articles/cm933gg8dwl2o?at_medium=RSS&at_campaign=rss",
+      "url": "https://www.channelnewsasia.com/east-asia/nvidia-taiwan-investment-headquarters-office-jensen-huang-6744016",
       "youtube": [
-        "REDE DE SUPERMERCADOS NA AUSTRÁLIA REGISTRA PERDA BILIONÁRIA APÓS SOFRER ATAQUE CIBERNÉTICO"
+        "NVIDIA INVESTE 45 MILHÕES DE DÓLARES PARA AMPLIAR SEDE TECNOLÓGICA EM TAIWAN"
       ],
       "thumbnail": [
-        "REDE DE SUPERMERCADOS NA AUSTRÁLIA REGISTRA PERDA BILIONÁRIA APÓS SOFRER ATAQUE CIBERNÉTICO"
+        "NVIDIA INVESTE 45 MILHÕES DE DÓLARES PARA AMPLIAR SEDE TECNOLÓGICA EM TAIWAN"
       ]
+    },
+    {
+      "id": "n-e236163415a47631d60b1fd1",
+      "cat": "Mundo",
+      "type": "Crises e geopolítica",
+      "title": "Woolworths: gigante de supermercados australiana anuncia prejuízo de 1 bilhão de dólares após ataque cibernético",
+      "source": "www.bbc.com",
+      "date": "31/12",
+      "url": "https://www.bbc.com/news/articles/cm933gg8dwl2o",
+      "youtube": [
+        "REDE DE MERCADOS WOOLWORTHS TEM PREJUÍZO BILIONÁRIO APÓS SOFRER ATAQUE CIBERNÉTICO"
+      ],
+      "thumbnail": [
+        "REDE DE MERCADOS WOOLWORTHS TEM PREJUÍZO BILIONÁRIO APÓS SOFRER ATAQUE CIBERNÉTICO"
+      ]
+    },
+    {
+      "id": "n-66ec8147bd046b58d177ceac",
+      "cat": "Mundo",
+      "type": "Crises e geopolítica",
+      "title": "Terremoto de magnitude 6.0 atinge costa da ilha de Java na Indonésia",
+      "source": "www.channelnewsasia.com",
+      "date": "31/12",
+      "url": "https://www.channelnewsasia.com/asia/magnitude-6-earthquake-indonesia-java-island-6744206",
+      "youtube": [],
+      "thumbnail": []
     },
     {
       "id": "n-cf2bd70c4bb134c12fafe9d1",
       "cat": "Mundo",
       "type": "Trabalho e empresas",
-      "title": "IA poderá em breve gerir empresas e pagar suas próprias contas, diz chefe de IA da Microsoft",
+      "title": "IA pode em breve gerir empresas e pagar suas próprias contas de computação: perspectiva para 2027 levanta questões sobre desemprego e automação",
       "source": "timesofindia.indiatimes.com",
       "date": "31/12",
       "url": "https://timesofindia.indiatimes.com/technology/aiq/ai-could-soon-run-companies-and-pay-their-own-computing-bills-microsoft-ai-chief-mustafa-suleymans-2027-outlook-also-raises-questions-about-job-losses-robot-workers-and-who-benefits-from-automation/articleshow/137186178.cms",
       "youtube": [
-        "CHEFE DE IA DA MICROSOFT PREVÊ EMPRESAS GESTADAS POR ROBÔS E NOVOS DESAFIOS PARA O EMPREGO"
+        "INTELIGÊNCIA ARTIFICIAL DEVE GERIR EMPRESAS EM 2027 E GERAR RISCOS AO EMPREGO"
       ],
       "thumbnail": [
-        "CHEFE DE IA DA MICROSOFT PREVÊ EMPRESAS GESTADAS POR ROBÔS E NOVOS DESAFIOS PARA O EMPREGO"
+        "INTELIGÊNCIA ARTIFICIAL DEVE GERIR EMPRESAS EM 2027 E GERAR RISCOS AO EMPREGO"
       ]
     },
     {
-      "id": "n-4b2dd7481161ded4a14a1d0b",
+      "id": "n-bdb89bd524a7f1d30e5fe76e",
       "cat": "Mundo",
       "type": "Notícias",
-      "title": "Presidente israelense condena ataques racistas contra minoria árabe",
-      "source": "www.aljazeera.com",
-      "date": "31/12",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/31/israeli-president-condemns-racist-attacks-against-arab-minority?traffic_source=rss",
+      "title": "Cenário de ataques cibernéticos piora com 101 incidentes apenas na semana de Natal",
+      "source": "www.ansa.it",
+      "date": "30/12",
+      "url": "https://www.ansa.it/english/news/general_news/2026/12/30/worsening-scenario-of-cyberattacks-101-incidents-christmas-week-alone-pms-office_ea2c6f4f-bba4-4609-b197-cc929c543e88.html",
       "youtube": [
-        "PRESIDENTE DE ISRAEL CONDENA ATAQUES RACISTAS CONTRA CIDADÃOS DA MINORIA ÁRABE NO PAÍS"
+        "ATAQUES CIBERNÉTICOS CRESCEM E REGISTRAM MAIS DE CEM CASOS NA SEMANA DE NATAL"
       ],
       "thumbnail": [
-        "PRESIDENTE DE ISRAEL CONDENA ATAQUES RACISTAS CONTRA CIDADÃOS DA MINORIA ÁRABE NO PAÍS"
+        "ATAQUES CIBERNÉTICOS CRESCEM E REGISTRAM MAIS DE CEM CASOS NA SEMANA DE NATAL"
+      ]
+    },
+    {
+      "id": "n-22b00e2ddfc0c9fa6da49492",
+      "cat": "Mundo",
+      "type": "Política e instituições",
+      "title": "'Escrevo para Santilli e ele nem me responde': braço direito de Axel Kicillof criticou governo de Milei após crimes na Província",
+      "source": "www.clarin.com",
+      "date": "31/12",
+      "url": "https://www.clarin.com/politica/escribo-santilli-responde-mano-derecha-axel-kicillof-cruzo-gobierno-milei-crimenes-provincia_0_KbotYOSpMj.html",
+      "youtube": [
+        "ALIADO DE KICILLOF CRITICA SILÊNCIO DE SANTILLI SOBRE ONDA DE CRIMES NA ARGENTINA"
+      ],
+      "thumbnail": [
+        "ALIADO DE KICILLOF CRITICA SILÊNCIO DE SANTILLI SOBRE ONDA DE CRIMES NA ARGENTINA"
       ]
     },
     {
       "id": "n-5c93b40c12a377e7a2e1d83d",
       "cat": "Mundo",
       "type": "Notícias",
-      "title": "Guterres elogia missão da UNIFIL no Líbano enquanto mandato termina",
+      "title": "Guterres elogia missão da UNIFIL no Líbano à medida que mandato das forças de paz chega ao fim",
       "source": "www.aljazeera.com",
       "date": "31/12",
       "url": "https://www.aljazeera.com/news/2026/12/31/guterres-praises-unifil-mission-in-lebanon-as-peacekeepers-mandate-ends?traffic_source=rss",
       "youtube": [
-        "GUTERRES ELOGIA ATUAÇÃO DA MISSÃO DA ONU NO LÍBANO NO ENCERRAMENTO DO MANDATO"
+        "GUTERRES ELOGIA MISSÃO DA UNIFIL NO LÍBANO COM ENCERRAMENTO DO MANDATO DE PAZ"
       ],
       "thumbnail": [
-        "GUTERRES ELOGIA ATUAÇÃO DA MISSÃO DA ONU NO LÍBANO NO ENCERRAMENTO DO MANDATO"
-      ]
-    },
-    {
-      "id": "n-f2e575c20ac3d01ca624152c",
-      "cat": "Mundo",
-      "type": "Crises e geopolítica",
-      "title": "Ciberataques, burbuja da IA ou crises climáticas: onde podem surgir surpresas para o investidor em 2027",
-      "source": "cincodias.elpais.com",
-      "date": "30/12",
-      "url": "https://cincodias.elpais.com/mercados-financieros/2026-12-30/ciberataques-burbuja-de-la-ia-o-crisis-climaticas-por-donde-pueden-venir-los-sobresaltos-para-el-inversor-en-2027.html",
-      "youtube": [
-        "INVESTIDORES SE PREPARAM PARA RISCOS EM 2027 COM FOCO EM IA E MUDANÇAS CLIMÁTICAS"
-      ],
-      "thumbnail": [
-        "INVESTIDORES SE PREPARAM PARA RISCOS EM 2027 COM FOCO EM IA E MUDANÇAS CLIMÁTICAS"
+        "GUTERRES ELOGIA MISSÃO DA UNIFIL NO LÍBANO COM ENCERRAMENTO DO MANDATO DE PAZ"
       ]
     }
   ],
@@ -361,61 +362,61 @@
     "n-66dcb3495ad37e0286728c73": {
       "unavailable": true
     },
-    "n-f1e15e5646bac13986fa6971": {
-      "unavailable": true
-    },
-    "n-30fa84ed8329dab289486f94": {
-      "unavailable": true
-    },
     "n-1d396dec641e3bc79ac63979": {
       "unavailable": true
     },
     "n-c37b3be85961085a23fe4fa4": {
       "unavailable": true
     },
-    "n-46bf82f6c60f5eabd966c151": {
+    "n-373e4a46ad485e847c1d5d4c": {
       "unavailable": true
     },
-    "n-fe6625fc8b8bc109d806dffb": {
+    "n-4293f7ac5ef8903bf691c115": {
       "unavailable": true
     },
-    "n-8673b485bdafb869e723fe04": {
+    "n-fb93668e69b44599472117c5": {
       "unavailable": true
     },
-    "n-37464f2acb81fdab35b411da": {
+    "n-0b60c179d59a420db3450a5a": {
       "unavailable": true
     },
-    "n-b06cfd43000a3bd7088a90be": {
+    "n-fd594c9d68fdde28ae6a50b2": {
+      "unavailable": true
+    },
+    "n-a89606b6660368e73ae9b530": {
+      "unavailable": true
+    },
+    "n-a9dcf9d2a93fc6f0a192e50c": {
       "unavailable": true
     },
     "n-dc3b1fde770fda37f2cb282b": {
       "unavailable": true
     },
-    "n-94f7f382576b93ada4e5c0cc": {
+    "n-68205ed46d65f49c6252673b": {
       "unavailable": true
     },
-    "n-b6a6b4786562b3c76080f338": {
+    "n-43c80979af29e97e33615507": {
       "unavailable": true
     },
-    "n-9a288f8545cf197ece08e227": {
+    "n-442db43f089746c962a62e5c": {
       "unavailable": true
     },
-    "n-d45c0fa87bf0de8f0ba237df": {
+    "n-e236163415a47631d60b1fd1": {
       "unavailable": true
     },
-    "n-2439b1307edcd9846891d5db": {
+    "n-66ec8147bd046b58d177ceac": {
       "unavailable": true
     },
     "n-cf2bd70c4bb134c12fafe9d1": {
       "unavailable": true
     },
-    "n-4b2dd7481161ded4a14a1d0b": {
+    "n-bdb89bd524a7f1d30e5fe76e": {
+      "unavailable": true
+    },
+    "n-22b00e2ddfc0c9fa6da49492": {
       "unavailable": true
     },
     "n-5c93b40c12a377e7a2e1d83d": {
-      "unavailable": true
-    },
-    "n-f2e575c20ac3d01ca624152c": {
       "unavailable": true
     }
   },
