@@ -2,118 +2,150 @@
   "schema": 1,
   "status": "publicada",
   "date": "2026-12-31",
-  "updatedAt": "2026-12-31T06:03:16.686857-03:00",
-  "lead": "n-cbc206123dd7a6b21ffd1a57",
+  "updatedAt": "2026-12-31T07:03:13.202282-03:00",
+  "lead": "n-7591746151a83953ca86f1c1",
   "cover": [
-    "n-71ebc7863b94222ecfe6ae50",
-    "n-2b6e1e4bf7dd1844bb9ee3f1",
-    "n-d08731d3cc3b66c25487af23",
-    "n-fd594c9d68fdde28ae6a50b2",
-    "n-cbc206123dd7a6b21ffd1a57",
-    "n-f1a112141c127df7b2879701",
-    "n-dd853449c4ec289b014baed5",
-    "n-246d7221e4bf86df456bbac1",
-    "n-09e5a109e1630c294f13fb29"
+    "n-73d24f9922021e19d0284092",
+    "n-28bcd84f2e1448e374501436",
+    "n-7675d7acabdb3a8a66e7cdae",
+    "n-cba3edcb90eff616453671d0",
+    "n-7591746151a83953ca86f1c1",
+    "n-8971df033dd950ff78b41a4e",
+    "n-6ff70f7a63f56c123a970d14",
+    "n-4ba1fe79ab3f58760f0baf5d",
+    "n-246d7221e4bf86df456bbac1"
   ],
   "daily": {
     "Brasil": [
-      "n-cbc206123dd7a6b21ffd1a57",
-      "n-71ebc7863b94222ecfe6ae50",
-      "n-2b6e1e4bf7dd1844bb9ee3f1",
-      "n-d08731d3cc3b66c25487af23",
-      "n-fd594c9d68fdde28ae6a50b2"
+      "n-7591746151a83953ca86f1c1",
+      "n-73d24f9922021e19d0284092",
+      "n-28bcd84f2e1448e374501436",
+      "n-7675d7acabdb3a8a66e7cdae",
+      "n-cba3edcb90eff616453671d0"
     ],
     "Mundo": [
-      "n-f1a112141c127df7b2879701",
-      "n-dd853449c4ec289b014baed5",
+      "n-8971df033dd950ff78b41a4e",
+      "n-6ff70f7a63f56c123a970d14",
+      "n-4ba1fe79ab3f58760f0baf5d",
       "n-246d7221e4bf86df456bbac1",
-      "n-09e5a109e1630c294f13fb29",
-      "n-8764479dc2d63f06a9f52e02"
+      "n-dd853449c4ec289b014baed5"
     ]
   },
   "videoTitles": [
-    "ECONOMIA BRASILEIRA EM 2026 / PETRÓLEO E JUROS IMPACTAM VAREJO E BOLSA"
+    "EUA PROÍBEM CARROS CHINESES / GOVERNO LULA ENFRENTA DERROTAS BILIONÁRIAS NO JUDICIÁRIO",
+    "DAMARES MANTÉM OPOSIÇÃO A LULA / AUMENTO NA TARIFA DO COBRE PELOS EUA AFETA ECONOMIA",
+    "MARINA REBATE COMENTÁRIO DE LULA / MUDANÇAS NAS REGRAS DE IMPORTAÇÃO DE VEÍCULOS PELOS EUA"
   ],
   "coverThumbnails": [
-    "LULA ARTICULA POSIÇÃO GLOBAL PARA MARINA SILVA APÓS SAÍDA DO GOVERNO",
-    "ENERGIA E PETRÓLEO SÃO DESTAQUES DA BOLSA COM VAREJO EM CRISE",
-    "COMPONENTES CHINESES SÃO IDENTIFICADOS EM DRONES RUSSOS NA UCRÂNIA",
-    "INDÚSTRIA BRASILEIRA SOFRE PRESSÃO COM ALTA DE IMPORTADOS NO ANO"
+    "EQUIPE DE LULA TEM APENAS DEZ MULHERES ENTRE OS QUARENTA E UM MINISTROS NOMEADOS",
+    "EUA PROÍBEM VENDA DE CARROS CHINESES EM MERCADO AMERICANO ATÉ O ANO DE 2042",
+    "SENADORA DAMARES VOTA ALINHADA AO GOVERNO LULA E SURPREENDE NO SENADO FEDERAL",
+    "GOVERNO TRUMP NOTIFICA CONGRESSO SOBRE ATAQUES MILITARES REALIZADOS CONTRA CUBA"
   ],
   "news": [
     {
-      "id": "n-cbc206123dd7a6b21ffd1a57",
+      "id": "n-7591746151a83953ca86f1c1",
       "cat": "Brasil",
       "type": "Política e instituições",
-      "title": "Lula diz que buscará posto para Marina Silva a nível internacional",
-      "source": "agenciabrasil.ebc.com.br",
+      "title": "Mulheres ocuparão apenas 10 dos 41 cargos do primeiro escalão do Lula 4",
+      "source": "noticias.uol.com.br",
       "date": "31/12",
-      "url": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/lula-diz-que-buscara-posto-para-marina-silva-nivel-internacional",
+      "url": "https://noticias.uol.com.br/politica/ultimas-noticias/2026/12/31/mulheres-ocuparao-apenas-10-dos-41-cargos-do-primeiro-escalao-do-lula-4.ghtm",
       "youtube": [
-        "LULA PROMETE APOIAR MARINA SILVA EM CARGO DE RELEVÂNCIA NO CENÁRIO INTERNACIONAL"
+        "LULA ANUNCIA EQUIPE COM APENAS DEZ MULHERES ENTRE OS QUARENTA E UM NOVOS MINISTROS NO BRASIL"
       ],
       "thumbnail": [
-        "LULA PROMETE APOIAR MARINA SILVA EM CARGO DE RELEVÂNCIA NO CENÁRIO INTERNACIONAL"
+        "LULA ANUNCIA EQUIPE COM APENAS DEZ MULHERES ENTRE OS QUARENTA E UM NOVOS MINISTROS NO BRASIL"
       ]
     },
     {
-      "id": "n-71ebc7863b94222ecfe6ae50",
+      "id": "n-73d24f9922021e19d0284092",
       "cat": "Brasil",
       "type": "Política e instituições",
-      "title": "Debate sobre a economia de Lula e Trabuco pode melhorar",
-      "source": "www1.folha.uol.com.br",
+      "title": "Damares amplia coincidência de votos com Lula e encosta na média do Senado",
+      "source": "noticias.uol.com.br",
       "date": "31/12",
-      "url": "https://www1.folha.uol.com.br/colunas/marcosaugustogoncalves/2026/12/debate-sobre-a-economia-de-lula-e-trabuco-pode-melhorar.shtml",
+      "url": "https://noticias.uol.com.br/politica/ultimas-noticias/2026/12/31/damares-amplia-coincidencia-de-votos-com-lula-e-encosta-na-media-do-senado.htm",
       "youtube": [
-        "ECONOMIA DO GOVERNO LULA E TRABUCO SERÃO DEBATEDAS PARA MELHORAR INDICADORES NACIONAIS"
+        "SENADORA DAMARES ALINHA VOTOS COM GOVERNO LULA E SURPREENDE EM MÉDIA NO PARLAMENTO FEDERAL"
       ],
       "thumbnail": [
-        "ECONOMIA DO GOVERNO LULA E TRABUCO SERÃO DEBATEDAS PARA MELHORAR INDICADORES NACIONAIS"
+        "SENADORA DAMARES ALINHA VOTOS COM GOVERNO LULA E SURPREENDE EM MÉDIA NO PARLAMENTO FEDERAL"
       ]
     },
     {
-      "id": "n-2b6e1e4bf7dd1844bb9ee3f1",
+      "id": "n-28bcd84f2e1448e374501436",
+      "cat": "Brasil",
+      "type": "Política e instituições",
+      "title": "Após ciclo da vitórias, governo acumula R$ 82,2 bi em derrotas no STF e STJ em 2026",
+      "source": "www.estadao.com.br",
+      "date": "31/12",
+      "url": "https://www.estadao.com.br/economia/apos-ciclo-da-vitorias-governo-acumula-r-822-bi-em-derrotas-no-stf-e-stj-em-2026/",
+      "youtube": [
+        "GOVERNO FEDERAL SOMA PREJUÍZO DE MAIS DE OITENTA BILHÕES EM DERROTAS JUDICIAIS NO ANO DE 2026"
+      ],
+      "thumbnail": [
+        "GOVERNO FEDERAL SOMA PREJUÍZO DE MAIS DE OITENTA BILHÕES EM DERROTAS JUDICIAIS NO ANO DE 2026"
+      ]
+    },
+    {
+      "id": "n-7675d7acabdb3a8a66e7cdae",
+      "cat": "Brasil",
+      "type": "Política e instituições",
+      "title": "Após ficar fora do governo, Marina reage à fala de Lula sobre estar cansada",
+      "source": "www.estadao.com.br",
+      "date": "31/12",
+      "url": "https://www.estadao.com.br/politica/apos-ficar-fora-do-governo-marina-reage-a-fala-de-lula-sobre-estar-cansada-npr/",
+      "youtube": [
+        "FORA DO NOVO GOVERNO MARINA SILVA REBATE DECLARAÇÃO DE LULA SOBRE EXAUSTÃO E PERMANÊNCIA"
+      ],
+      "thumbnail": [
+        "FORA DO NOVO GOVERNO MARINA SILVA REBATE DECLARAÇÃO DE LULA SOBRE EXAUSTÃO E PERMANÊNCIA"
+      ]
+    },
+    {
+      "id": "n-cba3edcb90eff616453671d0",
+      "cat": "Brasil",
+      "type": "Política e instituições",
+      "title": "Damares reafirma ser oposição a Lula 'desde o primeiro dia' do mandato",
+      "source": "noticias.uol.com.br",
+      "date": "31/12",
+      "url": "https://noticias.uol.com.br/politica/ultimas-noticias/2026/12/31/damares-reafirma-ser-oposicao-a-lula-desde-o-primeiro-dia-do-mandato.htm",
+      "youtube": [
+        "DAMARES ALVES REFORÇA POSTURA CRÍTICA E OPOSIÇÃO TOTAL AO GOVERNO LULA DESDE A POSSE INICIAL"
+      ],
+      "thumbnail": [
+        "DAMARES ALVES REFORÇA POSTURA CRÍTICA E OPOSIÇÃO TOTAL AO GOVERNO LULA DESDE A POSSE INICIAL"
+      ]
+    },
+    {
+      "id": "n-98800fed1cec1b09fe8077ca",
+      "cat": "Brasil",
+      "type": "Crises e geopolítica",
+      "title": "Brasil quer ser mediador da crise entre EUA e Cuba",
+      "source": "www.correiobraziliense.com.br",
+      "date": "31/12",
+      "url": "https://www.correiobraziliense.com.br/politica/2026/12/7561655-brasil-quer-ser-mediador-da-crise-entre-eua-e-cuba.html",
+      "youtube": [
+        "ITAMARATY BUSCA PAPEL DE MEDIADOR NA TENSÃO DIPLOMÁTICA ENTRE ESTADOS UNIDOS E CUBA"
+      ],
+      "thumbnail": [
+        "ITAMARATY BUSCA PAPEL DE MEDIADOR NA TENSÃO DIPLOMÁTICA ENTRE ESTADOS UNIDOS E CUBA"
+      ]
+    },
+    {
+      "id": "n-9e382ba7de2b3ab179f5c36b",
       "cat": "Brasil",
       "type": "Notícias",
-      "title": "Troca de Marina Silva por Jorge Viana ignora ala ambiental e gera temor de piora no desmatamento",
-      "source": "www1.folha.uol.com.br",
+      "title": "Preso do alto escalão do PCC faz delação e pode virar o 'novo Gritzbach'",
+      "source": "noticias.uol.com.br",
       "date": "31/12",
-      "url": "https://www1.folha.uol.com.br/ambiente/2026/12/troca-de-marina-silva-por-jorge-viana-ignora-ala-ambiental-e-gera-temor-de-piora-no-desmatamento.shtml",
+      "url": "https://noticias.uol.com.br/colunas/josmar-jozino/2026/12/31/preso-do-alto-escalao-do-pcc-faz-delacao-e-pode-virar-o-novo-gritzbach.htm",
       "youtube": [
-        "SUBSTITUIÇÃO DE MARINA SILVA POR JORGE VIANA CRIA PREOCUPAÇÃO COM ÁREA AMBIENTAL"
+        "DELAÇÃO DE LÍDER DO PCC PODE REVELAR NOVOS ESQUEMAS E ESCÂNDALOS NO CRIME ORGANIZADO"
       ],
       "thumbnail": [
-        "SUBSTITUIÇÃO DE MARINA SILVA POR JORGE VIANA CRIA PREOCUPAÇÃO COM ÁREA AMBIENTAL"
-      ]
-    },
-    {
-      "id": "n-d08731d3cc3b66c25487af23",
-      "cat": "Brasil",
-      "type": "Economia e impostos",
-      "title": "Petróleo e energia lideram altas da Bolsa em 2026; varejo sofre com juros elevados",
-      "source": "www1.folha.uol.com.br",
-      "date": "31/12",
-      "url": "https://www1.folha.uol.com.br/mercado/2026/12/petroleo-e-energia-lideram-altas-da-bolsa-em-2026-varejo-sofre-com-juros-elevados.shtml",
-      "youtube": [
-        "SETOR DE ENERGIA E PETRÓLEO DOMINA BOLSA ENQUANTO VAREJO ENFRENTA JUROS ALTOS"
-      ],
-      "thumbnail": [
-        "SETOR DE ENERGIA E PETRÓLEO DOMINA BOLSA ENQUANTO VAREJO ENFRENTA JUROS ALTOS"
-      ]
-    },
-    {
-      "id": "n-fd594c9d68fdde28ae6a50b2",
-      "cat": "Brasil",
-      "type": "Trabalho e empresas",
-      "title": "Importados puxam vendas no Brasil e desafiam indústria local",
-      "source": "www.gazetadopovo.com.br",
-      "date": "30/12",
-      "url": "https://www.gazetadopovo.com.br/automoveis/avanco-dos-importados-faz-mercado-automotivo-crescer-no-brasil-qual-sera-o-ganho-para-a-industria-nacional/",
-      "youtube": [
-        "ALTA DE PRODUTOS IMPORTADOS NO BRASIL GERA DESAFIO PARA A INDÚSTRIA NACIONAL"
-      ],
-      "thumbnail": [
-        "ALTA DE PRODUTOS IMPORTADOS NO BRASIL GERA DESAFIO PARA A INDÚSTRIA NACIONAL"
+        "DELAÇÃO DE LÍDER DO PCC PODE REVELAR NOVOS ESQUEMAS E ESCÂNDALOS NO CRIME ORGANIZADO"
       ]
     },
     {
@@ -125,100 +157,115 @@
       "date": "31/12",
       "url": "https://g1.globo.com/empreendedorismo/noticia/2026/12/31/mei-tera-contribuicao-mensal-maior-em-2027-veja-os-novos-valores.ghtml",
       "youtube": [
-        "CONTRIBUIÇÃO MENSAL DO MEI TERÁ REAJUSTE E NOVOS VALORES VIGORAM EM 2027"
+        "CONTRIBUIÇÃO MENSAL PARA OS MICROEMPREENDEDORES INDIVIDUAIS FICA MAIS CARA A PARTIR DE JANEIRO"
       ],
       "thumbnail": [
-        "CONTRIBUIÇÃO MENSAL DO MEI TERÁ REAJUSTE E NOVOS VALORES VIGORAM EM 2027"
+        "CONTRIBUIÇÃO MENSAL PARA OS MICROEMPREENDEDORES INDIVIDUAIS FICA MAIS CARA A PARTIR DE JANEIRO"
       ]
     },
     {
-      "id": "n-70c6ccaefc40be60a2137c7e",
+      "id": "n-26a44163402d68e07748ceee",
+      "cat": "Brasil",
+      "type": "Política e instituições",
+      "title": "Eleições indiretas para quem governa o Brasil",
+      "source": "www.estadao.com.br",
+      "date": "31/12",
+      "url": "https://www.estadao.com.br/opiniao/espaco-aberto/eleicoes-indiretas-para-quem-governa-o-brasil/",
+      "youtube": [
+        "DEBATE SOBRE MUDANÇAS NO SISTEMA ELEITORAL E A ESCOLHA DE QUEM COMANDA O BRASIL AVANÇA"
+      ],
+      "thumbnail": [
+        "DEBATE SOBRE MUDANÇAS NO SISTEMA ELEITORAL E A ESCOLHA DE QUEM COMANDA O BRASIL AVANÇA"
+      ]
+    },
+    {
+      "id": "n-b4abe1038319d77d5ee96107",
       "cat": "Brasil",
       "type": "Notícias",
-      "title": "Novo teto, perdão de dívidas e Pix estão entre as mudanças para o MEI em 2027; entenda o que muda",
-      "source": "www1.folha.uol.com.br",
+      "title": "Quem assume as vagas dos 14 parlamentares que serão ministros? Veja a lista",
+      "source": "noticias.uol.com.br",
       "date": "31/12",
-      "url": "https://www1.folha.uol.com.br/mercado/2026/12/novo-teto-perdao-de-dividas-e-pix-estao-entre-as-mudancas-para-o-mei-em-2027-entenda-o-que-muda.shtml",
+      "url": "https://noticias.uol.com.br/politica/ultimas-noticias/2026/12/31/quem-assume-as-vagas-dos-14-parlamentares-que-serao-ministros-veja-a-lista.ghtm",
       "youtube": [
-        "PIX PERDÃO DE DÍVIDAS E TETO SÃO AS PRINCIPAIS MUDANÇAS PARA O MEI EM 2027"
+        "SAIBA QUAIS SUPLENTES ASSUMEM VAGAS NO CONGRESSO APÓS ESCOLHA DE MINISTROS DO NOVO GOVERNO"
       ],
       "thumbnail": [
-        "PIX PERDÃO DE DÍVIDAS E TETO SÃO AS PRINCIPAIS MUDANÇAS PARA O MEI EM 2027"
+        "SAIBA QUAIS SUPLENTES ASSUMEM VAGAS NO CONGRESSO APÓS ESCOLHA DE MINISTROS DO NOVO GOVERNO"
       ]
     },
     {
-      "id": "n-a64401ff5179acd0e249b6be",
+      "id": "n-960142cc7c4c354d5e848484",
       "cat": "Brasil",
-      "type": "Crises e geopolítica",
-      "title": "TV vai tentar fugir da crise com projetos ambiciosos Ã luz de hits em streamings",
-      "source": "www1.folha.uol.com.br",
+      "type": "Economia e impostos",
+      "title": "Juros, IA e petróleo: as grandes perguntas que vão mover os mercados em 2027",
+      "source": "www.infomoney.com.br",
       "date": "31/12",
-      "url": "https://www1.folha.uol.com.br/ilustrada/2026/12/tv-vai-tentar-fugir-da-crise-com-projetos-ambiciosos-a-luz-de-hits-em-streamings.shtml",
+      "url": "https://www.infomoney.com.br/business/global/juros-ia-e-petroleo-as-grandes-perguntas-que-vao-mover-os-mercados-em-2027/",
       "youtube": [
-        "EMISSORAS DE TV BUSCAM PROJETOS AMBICIOSOS PARA ENFRENTAR CRISE E COMPETIÇÃO ONLINE"
+        "TAXAS DE JUROS E AVANÇO DA INTELIGÊNCIA ARTIFICIAL DEFINEM O CENÁRIO ECONÔMICO PARA 2027"
       ],
       "thumbnail": [
-        "EMISSORAS DE TV BUSCAM PROJETOS AMBICIOSOS PARA ENFRENTAR CRISE E COMPETIÇÃO ONLINE"
+        "TAXAS DE JUROS E AVANÇO DA INTELIGÊNCIA ARTIFICIAL DEFINEM O CENÁRIO ECONÔMICO PARA 2027"
       ]
     },
     {
-      "id": "n-b2bf308ae1b3687b53bfcd28",
-      "cat": "Brasil",
-      "type": "Escândalos e justiça",
-      "title": "Denúncias e ataques: como estátua do Diabo no CE virou caso de Justiça",
-      "source": "g1.globo.com",
+      "id": "n-8971df033dd950ff78b41a4e",
+      "cat": "Mundo",
+      "type": "Política e instituições",
+      "title": "Trump informa formalmente ao Congresso sobre ataques a Cuba um dia após a operação",
+      "source": "tass.com",
       "date": "31/12",
-      "url": "https://g1.globo.com/ce/ceara/noticia/2026/12/31/estatua-diabo-caso-de-justica.ghtml",
+      "url": "https://tass.com/world/2243805",
       "youtube": [
-        "JUSTIÇA ANALISA POLÊMICA SOBRE ESTÁTUA DO DIABO NO CEARÁ APÓS ATAQUES"
+        "TRUMP NOTIFICA O CONGRESSO AMERICANO SOBRE OS ATAQUES MILITARES REALIZADOS CONTRA CUBA"
       ],
       "thumbnail": [
-        "JUSTIÇA ANALISA POLÊMICA SOBRE ESTÁTUA DO DIABO NO CEARÁ APÓS ATAQUES"
+        "TRUMP NOTIFICA O CONGRESSO AMERICANO SOBRE OS ATAQUES MILITARES REALIZADOS CONTRA CUBA"
       ]
     },
     {
-      "id": "n-5d0733192d5cba5634c66126",
-      "cat": "Brasil",
+      "id": "n-6ff70f7a63f56c123a970d14",
+      "cat": "Mundo",
       "type": "Notícias",
-      "title": "Brasil alerta que tarifa de 10% sobre aeronaves prejudica EUA",
-      "source": "agenciabrasil.ebc.com.br",
+      "title": "Trump fecha o mercado americano para carros chineses pelo menos até 2042",
+      "source": "elpais.com",
       "date": "31/12",
-      "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/brasil-alerta-que-tarifa-de-10-sobre-aeronaves-prejudica-eua",
+      "url": "https://elpais.com/economia/2026-12-31/trump-cierra-el-mercado-estadounidense-a-los-coches-chinos-al-menos-hasta-2042.html",
       "youtube": [
-        "BRASIL AVALIA QUE TARIFA SOBRE AERONAVES CAUSA PREJUÍZO PARA ECONOMIA DOS EUA"
+        "GOVERNO TRUMP BLOQUEIA VENDA DE AUTOMÓVEIS CHINESES NO MERCADO AMERICANO ATÉ O ANO DE 2042"
       ],
       "thumbnail": [
-        "BRASIL AVALIA QUE TARIFA SOBRE AERONAVES CAUSA PREJUÍZO PARA ECONOMIA DOS EUA"
+        "GOVERNO TRUMP BLOQUEIA VENDA DE AUTOMÓVEIS CHINESES NO MERCADO AMERICANO ATÉ O ANO DE 2042"
       ]
     },
     {
-      "id": "n-ce1043b6a9b40d6eee683df0",
-      "cat": "Brasil",
+      "id": "n-4ba1fe79ab3f58760f0baf5d",
+      "cat": "Mundo",
       "type": "Notícias",
-      "title": "Motorista que alertou sobre blitz em WhatsApp é absolvido",
-      "source": "g1.globo.com",
+      "title": "Trump impõe tarifa de 15% sobre a importação de cobre a partir de 2027",
+      "source": "economia.uol.com.br",
       "date": "31/12",
-      "url": "https://g1.globo.com/mg/zona-da-mata/noticia/2026/12/31/motorista-preso-apos-fazer-alerta-sobre-blitz-policial-em-grupo-do-whatsapp-e-absolvido-em-mg.ghtml",
+      "url": "https://economia.uol.com.br/noticias/redacao/2026/12/31/trump-impoe-tarifa-de-15-sobre-a-importacao-de-cobre-a-partir-de-2027.ghtm",
       "youtube": [
-        "JUSTIÇA ABSOLVE CONDUTOR QUE ENVIOU AVISO SOBRE BLITZ POLICIAL PELO WHATSAPP"
+        "NOVA TARIFA DE QUINZE POR CENTO SOBRE COBRE IMPORTADO PELOS EUA IMPACTA MERCADO GLOBAL"
       ],
       "thumbnail": [
-        "JUSTIÇA ABSOLVE CONDUTOR QUE ENVIOU AVISO SOBRE BLITZ POLICIAL PELO WHATSAPP"
+        "NOVA TARIFA DE QUINZE POR CENTO SOBRE COBRE IMPORTADO PELOS EUA IMPACTA MERCADO GLOBAL"
       ]
     },
     {
-      "id": "n-f1a112141c127df7b2879701",
+      "id": "n-246d7221e4bf86df456bbac1",
       "cat": "Mundo",
       "type": "Crises e geopolítica",
-      "title": "Motores de fabricação chinesa impulsionam ataques de drones da Rússia à Ucrânia: Relatório",
-      "source": "timesofindia.indiatimes.com",
+      "title": "Trump considera novos ataques contra o Irã, segundo relatos",
+      "source": "www.spiegel.de",
       "date": "31/12",
-      "url": "https://timesofindia.indiatimes.com/defence/international/chinese-made-engines-powering-russias-drone-attacks-on-ukraine-report/articleshow/137191970.cms",
+      "url": "https://www.spiegel.de/ausland/trump-soll-neue-angriffe-gegen-iran-erwaegen-a-f15c1aec-c083-4892-9294-f7839c1a9190#ref=rss",
       "youtube": [
-        "DRONES RUSSOS USADOS CONTRA UCRÂNIA CONTAM COM TECNOLOGIA DE MOTORES CHINESES"
+        "EUA ANALISAM NOVAS AÇÕES MILITARES CONTRA O IRÃ EM MEIO À TENSÃO NO ORIENTE MÉDIO"
       ],
       "thumbnail": [
-        "DRONES RUSSOS USADOS CONTRA UCRÂNIA CONTAM COM TECNOLOGIA DE MOTORES CHINESES"
+        "EUA ANALISAM NOVAS AÇÕES MILITARES CONTRA O IRÃ EM MEIO À TENSÃO NO ORIENTE MÉDIO"
       ]
     },
     {
@@ -230,70 +277,70 @@
       "date": "31/12",
       "url": "https://www.bbc.com/news/articles/cw0kkx3gdgz4o",
       "youtube": [
-        "CINEGRAFISTA DA AL JAZEERA É VÍTIMA DE ATAQUE DE DRONE CONTRA HOTEL NO SUDÃO"
+        "CINEGRAFISTA DA AL JAZEERA É VÍTIMA FATAL DE ATAQUE DE DRONE CONTRA HOTEL NO SUDÃO"
       ],
       "thumbnail": [
-        "CINEGRAFISTA DA AL JAZEERA É VÍTIMA DE ATAQUE DE DRONE CONTRA HOTEL NO SUDÃO"
+        "CINEGRAFISTA DA AL JAZEERA É VÍTIMA FATAL DE ATAQUE DE DRONE CONTRA HOTEL NO SUDÃO"
       ]
     },
     {
-      "id": "n-246d7221e4bf86df456bbac1",
+      "id": "n-abc69647fc6f181219a5b41d",
       "cat": "Mundo",
       "type": "Crises e geopolítica",
-      "title": "Trump supostamente considera novos ataques contra o Irã",
-      "source": "www.spiegel.de",
+      "title": "‘Barcos-robô’ levaram a guerra da Ucrânia à porta da Europa: entenda como funcionam os drones navais",
+      "source": "www.estadao.com.br",
       "date": "31/12",
-      "url": "https://www.spiegel.de/ausland/trump-soll-neue-angriffe-gegen-iran-erwaegen-a-f15c1aec-c083-4892-9294-f7839c1a9190#ref=rss",
+      "url": "https://www.estadao.com.br/internacional/barcos-robo-levaram-a-guerra-da-ucrania-a-porta-da-europa-entenda-como-funcionam-os-drones-navais/",
       "youtube": [
-        "RELATOS INDICAM QUE DONALD TRUMP AVALIA NOVAS OFENSIVAS MILITARES CONTRA O IRÃ"
+        "TECNOLOGIA DE DRONES NAVAIS AUTÔNOMOS MUDA ESTRATÉGIA DE CONFLITO NA GUERRA DA UCRÂNIA"
       ],
       "thumbnail": [
-        "RELATOS INDICAM QUE DONALD TRUMP AVALIA NOVAS OFENSIVAS MILITARES CONTRA O IRÃ"
+        "TECNOLOGIA DE DRONES NAVAIS AUTÔNOMOS MUDA ESTRATÉGIA DE CONFLITO NA GUERRA DA UCRÂNIA"
       ]
     },
     {
-      "id": "n-09e5a109e1630c294f13fb29",
-      "cat": "Mundo",
-      "type": "Crises e geopolítica",
-      "title": "Israel matou um palestino a cada seis horas em 2026, diz B’Tselem",
-      "source": "www.aljazeera.com",
-      "date": "31/12",
-      "url": "https://www.aljazeera.com/news/2026/12/31/israel-killed-one-palestinian-every-six-hours-in-2026-btselem-says?traffic_source=rss",
-      "youtube": [
-        "DADOS DA B’TSELEM INDICAM MORTE DE UM PALESTINO A CADA SEIS HORAS EM 2026"
-      ],
-      "thumbnail": [
-        "DADOS DA B’TSELEM INDICAM MORTE DE UM PALESTINO A CADA SEIS HORAS EM 2026"
-      ]
-    },
-    {
-      "id": "n-8764479dc2d63f06a9f52e02",
+      "id": "n-2106fc203735e415e14a9d72",
       "cat": "Mundo",
       "type": "Notícias",
-      "title": "Ataque dos EUA a Havana: Por que uma Cuba livre é tão importante para o chanceler Marco Rubio",
-      "source": "www.spiegel.de",
+      "title": "Um homem mata a tiros uma menina cigana na Hungria em um possível crime racista",
+      "source": "elpais.com",
       "date": "31/12",
-      "url": "https://www.spiegel.de/ausland/us-angriff-auf-havanna-warum-ein-freies-kuba-fuer-aussenminister-marco-rubio-so-wichtig-ist-a-ce5f8a83-e43e-461a-a5b6-75099cc683d6#ref=rss",
+      "url": "https://elpais.com/internacional/2026-12-31/un-hombre-mata-a-tiros-a-una-nina-romani-en-hungria-en-un-posible-crimen-racista.html",
       "youtube": [
-        "MARCO RUBIO DESTACA IMPORTÂNCIA DE CUBA LIVRE APÓS INVESTIDA MILITAR DOS EUA"
+        "SUSPEITA DE CRIME RACISTA CHOCA HUNGRIA APÓS MORTE DE MENINA CIGANA EM ATAQUE ARMADO"
       ],
       "thumbnail": [
-        "MARCO RUBIO DESTACA IMPORTÂNCIA DE CUBA LIVRE APÓS INVESTIDA MILITAR DOS EUA"
+        "SUSPEITA DE CRIME RACISTA CHOCA HUNGRIA APÓS MORTE DE MENINA CIGANA EM ATAQUE ARMADO"
       ]
     },
     {
-      "id": "n-bd93b50cda995419aee16d63",
+      "id": "n-47f0c8c471d10861d3c0b2dd",
       "cat": "Mundo",
-      "type": "Notícias",
-      "title": "Xi Jinping expressa prontidão para manter contato próximo com Putin em 2027",
-      "source": "tass.com",
+      "type": "Escândalos e justiça",
+      "title": "Camboja detém norte-coreano por acusações de fraude de criptomoeda de US$ 1,2 bilhão",
+      "source": "www.channelnewsasia.com",
       "date": "31/12",
-      "url": "https://tass.com/world/2243781",
+      "url": "https://www.channelnewsasia.com/asia/cambodia-detains-north-korean-us12-billion-cryptocurrency-fraud-charges-6744241",
       "youtube": [
-        "XI JINPING REFORÇA DISPOSIÇÃO PARA MANTER CONTATO PRÓXIMO COM PUTIN EM 2027"
+        "CAMBOJA PRENDE NORTE-COREANO ACUSADO DE APLICAR GOLPE BILIONÁRIO COM CRIPTOMOEDAS"
       ],
       "thumbnail": [
-        "XI JINPING REFORÇA DISPOSIÇÃO PARA MANTER CONTATO PRÓXIMO COM PUTIN EM 2027"
+        "CAMBOJA PRENDE NORTE-COREANO ACUSADO DE APLICAR GOLPE BILIONÁRIO COM CRIPTOMOEDAS"
+      ]
+    },
+    {
+      "id": "n-592e7f24ce6c346e565245da",
+      "cat": "Mundo",
+      "type": "Economia e impostos",
+      "title": "Funcionários do Fed viram novos aumentos das taxas em 2027 à medida que a inflação permanece elevada, revelam as atas",
+      "source": "economictimes.indiatimes.com",
+      "date": "31/12",
+      "url": "https://economictimes.indiatimes.com/markets/us-stocks/wall-street-guide/fed-officials-saw-further-rate-hikes-in-2027-as-inflation-remains-elevated-meeting-minutes-reveal/articleshow/137193861.cms",
+      "youtube": [
+        "BANCO CENTRAL DOS EUA INDICA MANUTENÇÃO DE JUROS ALTOS PARA CONTROLAR INFLAÇÃO EM 2027"
+      ],
+      "thumbnail": [
+        "BANCO CENTRAL DOS EUA INDICA MANUTENÇÃO DE JUROS ALTOS PARA CONTROLAR INFLAÇÃO EM 2027"
       ]
     },
     {
@@ -305,120 +352,75 @@
       "date": "31/12",
       "url": "https://www.spiegel.de/panorama/bezirk-tortum-mindestens-23-menschen-sterben-bei-busunglueck-im-osten-der-tuerkei-a-f7c3c7c4-839a-4a06-a714-894b093a22b5#ref=rss",
       "youtube": [
-        "GRAVE ACIDENTE DE ÔNIBUS NO LESTE DA TURQUIA DEIXA MAIS DE 20 MORTOS"
+        "ACIDENTE GRAVE DE ÔNIBUS NO LESTE DA TURQUIA DEIXA MAIS DE VINTE E TRÊS PESSOAS MORTAS"
       ],
       "thumbnail": [
-        "GRAVE ACIDENTE DE ÔNIBUS NO LESTE DA TURQUIA DEIXA MAIS DE 20 MORTOS"
-      ]
-    },
-    {
-      "id": "n-47f0c8c471d10861d3c0b2dd",
-      "cat": "Mundo",
-      "type": "Escândalos e justiça",
-      "title": "Camboja detém norte-coreano acusado de fraude em criptomoedas de US$ 1,2 bilhão",
-      "source": "www.channelnewsasia.com",
-      "date": "31/12",
-      "url": "https://www.channelnewsasia.com/asia/cambodia-detains-north-korean-us12-billion-cryptocurrency-fraud-charges-6744241",
-      "youtube": [
-        "CAMBOJA PRENDE NORTE-COREANO POR FRAUDE DE BILHÕES EM CRIPTOMOEDAS"
-      ],
-      "thumbnail": [
-        "CAMBOJA PRENDE NORTE-COREANO POR FRAUDE DE BILHÕES EM CRIPTOMOEDAS"
-      ]
-    },
-    {
-      "id": "n-a89fcf1bb6bd2ef763d0b16d",
-      "cat": "Mundo",
-      "type": "Crises e geopolítica",
-      "title": "Efígie de Trump é queimada em Buenos Aires durante protesto contra ataques dos EUA a Cuba",
-      "source": "economictimes.indiatimes.com",
-      "date": "31/12",
-      "url": "https://economictimes.indiatimes.com/news/videos/trumps-effigy-set-ablaze-in-buenos-aires-during-protest-against-us-strikes-on-cuba/videoshow/137189586.cms",
-      "youtube": [
-        "PROTESTO EM BUENOS AIRES QUEIMA EFÍGIE DE TRUMP CONTRA ATAQUES DOS EUA A CUBA"
-      ],
-      "thumbnail": [
-        "PROTESTO EM BUENOS AIRES QUEIMA EFÍGIE DE TRUMP CONTRA ATAQUES DOS EUA A CUBA"
-      ]
-    },
-    {
-      "id": "n-85b1fdc95771b59d62cc7949",
-      "cat": "Mundo",
-      "type": "Notícias",
-      "title": "Por que a Coreia do Sul passou de ser um país \"exportador de bebês\" a fechar o ano sem autorizar nenhuma adoção internacional",
-      "source": "www.bbc.com",
-      "date": "31/12",
-      "url": "https://www.bbc.com/mundo/articles/cx4gg2l635zvo",
-      "youtube": [
-        "COREIA DO SUL PARA DE REALIZAR ADOÇÕES INTERNACIONAIS APÓS DÉCADAS DE PRÁTICA"
-      ],
-      "thumbnail": [
-        "COREIA DO SUL PARA DE REALIZAR ADOÇÕES INTERNACIONAIS APÓS DÉCADAS DE PRÁTICA"
+        "ACIDENTE GRAVE DE ÔNIBUS NO LESTE DA TURQUIA DEIXA MAIS DE VINTE E TRÊS PESSOAS MORTAS"
       ]
     }
   ],
   "photos": {
-    "n-cbc206123dd7a6b21ffd1a57": {
+    "n-7591746151a83953ca86f1c1": {
       "unavailable": true
     },
-    "n-71ebc7863b94222ecfe6ae50": {
+    "n-73d24f9922021e19d0284092": {
       "unavailable": true
     },
-    "n-2b6e1e4bf7dd1844bb9ee3f1": {
+    "n-28bcd84f2e1448e374501436": {
       "unavailable": true
     },
-    "n-d08731d3cc3b66c25487af23": {
+    "n-7675d7acabdb3a8a66e7cdae": {
       "unavailable": true
     },
-    "n-fd594c9d68fdde28ae6a50b2": {
+    "n-cba3edcb90eff616453671d0": {
+      "unavailable": true
+    },
+    "n-98800fed1cec1b09fe8077ca": {
+      "unavailable": true
+    },
+    "n-9e382ba7de2b3ab179f5c36b": {
       "unavailable": true
     },
     "n-bf3c69c8574c9e1cdd23d178": {
       "unavailable": true
     },
-    "n-70c6ccaefc40be60a2137c7e": {
+    "n-26a44163402d68e07748ceee": {
       "unavailable": true
     },
-    "n-a64401ff5179acd0e249b6be": {
+    "n-b4abe1038319d77d5ee96107": {
       "unavailable": true
     },
-    "n-b2bf308ae1b3687b53bfcd28": {
+    "n-960142cc7c4c354d5e848484": {
       "unavailable": true
     },
-    "n-5d0733192d5cba5634c66126": {
+    "n-8971df033dd950ff78b41a4e": {
       "unavailable": true
     },
-    "n-ce1043b6a9b40d6eee683df0": {
+    "n-6ff70f7a63f56c123a970d14": {
       "unavailable": true
     },
-    "n-f1a112141c127df7b2879701": {
-      "unavailable": true
-    },
-    "n-dd853449c4ec289b014baed5": {
+    "n-4ba1fe79ab3f58760f0baf5d": {
       "unavailable": true
     },
     "n-246d7221e4bf86df456bbac1": {
       "unavailable": true
     },
-    "n-09e5a109e1630c294f13fb29": {
+    "n-dd853449c4ec289b014baed5": {
       "unavailable": true
     },
-    "n-8764479dc2d63f06a9f52e02": {
+    "n-abc69647fc6f181219a5b41d": {
       "unavailable": true
     },
-    "n-bd93b50cda995419aee16d63": {
-      "unavailable": true
-    },
-    "n-a7b07c24fcb48dc8f6ccf0a2": {
+    "n-2106fc203735e415e14a9d72": {
       "unavailable": true
     },
     "n-47f0c8c471d10861d3c0b2dd": {
       "unavailable": true
     },
-    "n-a89fcf1bb6bd2ef763d0b16d": {
+    "n-592e7f24ce6c346e565245da": {
       "unavailable": true
     },
-    "n-85b1fdc95771b59d62cc7949": {
+    "n-a7b07c24fcb48dc8f6ccf0a2": {
       "unavailable": true
     }
   },
