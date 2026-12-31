@@ -2,253 +2,210 @@
   "schema": 1,
   "status": "publicada",
   "date": "2026-12-31",
-  "updatedAt": "2026-12-31T08:03:39.910353-03:00",
-  "lead": "n-e5fb5c211f357293a4ff1a10",
+  "updatedAt": "2026-12-31T09:03:31.756094-03:00",
+  "lead": "n-2f946b20d7a125433214c90e",
   "cover": [
-    "n-28bcd84f2e1448e374501436",
-    "n-98800fed1cec1b09fe8077ca",
-    "n-9e382ba7de2b3ab179f5c36b",
-    "n-7675d7acabdb3a8a66e7cdae",
-    "n-e5fb5c211f357293a4ff1a10",
-    "n-8971df033dd950ff78b41a4e",
+    "n-e4fb7588e1dbc935e821c3f3",
+    "n-d297b2edb29e8b76cf457826",
+    "n-5f1dea8c6889aa4d35a12917",
+    "n-b681d6418e772c740b7d5534",
+    "n-2f946b20d7a125433214c90e",
+    "n-d67f178c42aef0d961f6fedc",
     "n-914e947c87f653cddd110097",
-    "n-8bea8b8d3f09a65d942eed3f",
-    "n-d67f178c42aef0d961f6fedc"
+    "n-8aab65fd53935edc1430a30d",
+    "n-c2d759d835e82ba3afb03023"
   ],
   "daily": {
     "Brasil": [
-      "n-e5fb5c211f357293a4ff1a10",
-      "n-28bcd84f2e1448e374501436",
-      "n-98800fed1cec1b09fe8077ca",
-      "n-9e382ba7de2b3ab179f5c36b",
-      "n-7675d7acabdb3a8a66e7cdae"
+      "n-2f946b20d7a125433214c90e",
+      "n-e4fb7588e1dbc935e821c3f3",
+      "n-d297b2edb29e8b76cf457826",
+      "n-5f1dea8c6889aa4d35a12917",
+      "n-b681d6418e772c740b7d5534"
     ],
     "Mundo": [
-      "n-8971df033dd950ff78b41a4e",
-      "n-914e947c87f653cddd110097",
-      "n-8bea8b8d3f09a65d942eed3f",
       "n-d67f178c42aef0d961f6fedc",
+      "n-914e947c87f653cddd110097",
+      "n-8aab65fd53935edc1430a30d",
+      "n-c2d759d835e82ba3afb03023",
       "n-26086b128fc0d05d4ffad4b3"
     ]
   },
   "videoTitles": [
-    "LULA ANUNCIA MINISTÉRIO / TENSÃO ENTRE EUA E CUBA",
-    "DELAÇÃO DO PCC NO BRASIL / DERROTAS DO GOVERNO NO STF"
+    "LULA E MARINA EM ATRITO / TRUMP PROIBE CARROS CHINESES / ATAQUE NUCLEAR NA UCRANIA",
+    "CRISE NO GOVERNO LULA / MORAES NEGA PENA DE BOLSONARO / PROIBICAO DE CARROS CHINESES",
+    "LULA E MARINA DISCORDAM / ATAQUE A INSTALACAO NUCLEAR / LULA ESCOLHE COMANDANTES"
   ],
   "coverThumbnails": [
-    "LULA FORMA EQUIPE MINISTERIAL COM 41 CARGOS E PREDOMÍNIO MASCULINO",
-    "DERROTAS JUDICIAIS NO STF E STJ CUSTAM BILHÕES AO GOVERNO FEDERAL",
-    "RÚSSIA LANÇA ATAQUE MASSIVO E ATINGE INSTALAÇÃO NUCLEAR NA UCRÂNIA"
+    "LULA AFIRMA QUE MARINA SILVA ESTA CANSADA E MINISTRA DO MEIO AMBIENTE REBATE DECLARACAO",
+    "TRUMP PROIBE VENDAS DE VEICULOS CHINESES NOS ESTADOS UNIDOS EM DECISAO IMPACTANTE DE MERCADO",
+    "SUPREMO TRIBUNAL FEDERAL E MORAES NEGAM PEDIDO PARA REDUZIR PENA DE JAIR BOLSONARO",
+    "RUSIA LANCA ATAQUE MASSIVO QUE ATINGIU INSTALACAO NUCLEAR EM TERRITORIO DA UCRANIA"
   ],
   "news": [
     {
-      "id": "n-e5fb5c211f357293a4ff1a10",
+      "id": "n-2f946b20d7a125433214c90e",
       "cat": "Brasil",
       "type": "Política e instituições",
-      "title": "O novo Governo de Lula terá 41 ministros: 31 homens e 10 mulheres",
-      "source": "efe.com",
+      "title": "Lula sugere que Marina está \"cansada\"; ex-ministra rebate",
+      "source": "www.gazetadopovo.com.br",
+      "date": "31/12",
+      "url": "https://www.gazetadopovo.com.br/republica/lula-diz-que-marina-esta-cansada-por-apanhar-muito-no-ministerio-ex-ministra-reage/",
+      "youtube": [
+        "LULA DIZ QUE MARINA SILVA ESTA CANSADA E ELA RESPONDE COM DURA CRITICA AO PRESIDENTE"
+      ],
+      "thumbnail": [
+        "LULA DIZ QUE MARINA SILVA ESTA CANSADA E ELA RESPONDE COM DURA CRITICA AO PRESIDENTE"
+      ]
+    },
+    {
+      "id": "n-e4fb7588e1dbc935e821c3f3",
+      "cat": "Brasil",
+      "type": "Política e instituições",
+      "title": "Moraes nega redução de pena de Bolsonaro baseada na Lei da Dosimetria",
+      "source": "www.gazetadopovo.com.br",
+      "date": "31/12",
+      "url": "https://www.gazetadopovo.com.br/republica/ministro-alexandre-de-moraes-rejeita-diminuicao-da-pena-de-jair-bolsonaro/",
+      "youtube": [
+        "MORAES NEGA PEDIDO PARA REDUZIR PENA DE BOLSONARO COM BASE NA LEI DE DOSIMETRIA"
+      ],
+      "thumbnail": [
+        "MORAES NEGA PEDIDO PARA REDUZIR PENA DE BOLSONARO COM BASE NA LEI DE DOSIMETRIA"
+      ]
+    },
+    {
+      "id": "n-d297b2edb29e8b76cf457826",
+      "cat": "Brasil",
+      "type": "Política e instituições",
+      "title": "Centrão vê em Rogério Marinho chance de pressionar governo Lula no Senado",
+      "source": "www.gazetadopovo.com.br",
       "date": "30/12",
-      "url": "https://efe.com/mundo/2026-12-30/nuevo-gobierno-lula-da-silva-brasil-ministros/",
+      "url": "https://www.gazetadopovo.com.br/republica/centrao-avalia-apoio-a-rogerio-marinho-para-ganhar-forca-contra-governo-lula/",
       "youtube": [
-        "LULA ANUNCIA EQUIPE DE 41 MINISTROS COM PREDOMÍNIO MASCULINO NA COMPOSIÇÃO DA GESTÃO"
+        "CENTRAO APOSTA EM ROGERIO MARINHO PARA AUMENTAR PRESSAO CONTRA LULA NO SENADO"
       ],
       "thumbnail": [
-        "LULA ANUNCIA EQUIPE DE 41 MINISTROS COM PREDOMÍNIO MASCULINO NA COMPOSIÇÃO DA GESTÃO"
+        "CENTRAO APOSTA EM ROGERIO MARINHO PARA AUMENTAR PRESSAO CONTRA LULA NO SENADO"
       ]
     },
     {
-      "id": "n-28bcd84f2e1448e374501436",
+      "id": "n-5f1dea8c6889aa4d35a12917",
       "cat": "Brasil",
       "type": "Política e instituições",
-      "title": "Após ciclo da vitórias, governo acumula R$ 82,2 bi em derrotas no STF e STJ em 2026",
-      "source": "www.estadao.com.br",
-      "date": "31/12",
-      "url": "https://www.estadao.com.br/economia/apos-ciclo-da-vitorias-governo-acumula-r-822-bi-em-derrotas-no-stf-e-stj-em-2026/",
-      "youtube": [
-        "GOVERNO FEDERAL ACUMULA PREJUÍZO DE BILHÕES EM DERROTAS JUDICIAIS NO STF E STJ"
-      ],
-      "thumbnail": [
-        "GOVERNO FEDERAL ACUMULA PREJUÍZO DE BILHÕES EM DERROTAS JUDICIAIS NO STF E STJ"
-      ]
-    },
-    {
-      "id": "n-98800fed1cec1b09fe8077ca",
-      "cat": "Brasil",
-      "type": "Crises e geopolítica",
-      "title": "Brasil quer ser mediador da crise entre EUA e Cuba",
-      "source": "www.correiobraziliense.com.br",
-      "date": "31/12",
-      "url": "https://www.correiobraziliense.com.br/politica/2026/12/7561655-brasil-quer-ser-mediador-da-crise-entre-eua-e-cuba.html",
-      "youtube": [
-        "BRASIL SE OFERECE PARA MEDIAR CRISE DIPLOMÁTICA ENTRE ESTADOS UNIDOS E CUBA"
-      ],
-      "thumbnail": [
-        "BRASIL SE OFERECE PARA MEDIAR CRISE DIPLOMÁTICA ENTRE ESTADOS UNIDOS E CUBA"
-      ]
-    },
-    {
-      "id": "n-9e382ba7de2b3ab179f5c36b",
-      "cat": "Brasil",
-      "type": "Notícias",
-      "title": "Preso do alto escalão do PCC faz delação e pode virar o 'novo Gritzbach'",
-      "source": "noticias.uol.com.br",
-      "date": "31/12",
-      "url": "https://noticias.uol.com.br/colunas/josmar-jozino/2026/12/31/preso-do-alto-escalao-do-pcc-faz-delacao-e-pode-virar-o-novo-gritzbach.htm",
-      "youtube": [
-        "LÍDER DO PCC FECHA ACORDO DE DELAÇÃO PREMIADA E GERA TEMOR NO MUNDO DO CRIME"
-      ],
-      "thumbnail": [
-        "LÍDER DO PCC FECHA ACORDO DE DELAÇÃO PREMIADA E GERA TEMOR NO MUNDO DO CRIME"
-      ]
-    },
-    {
-      "id": "n-7675d7acabdb3a8a66e7cdae",
-      "cat": "Brasil",
-      "type": "Política e instituições",
-      "title": "Após ficar fora do governo, Marina reage à fala de Lula sobre estar cansada",
-      "source": "www.estadao.com.br",
-      "date": "31/12",
-      "url": "https://www.estadao.com.br/politica/apos-ficar-fora-do-governo-marina-reage-a-fala-de-lula-sobre-estar-cansada-npr/",
-      "youtube": [
-        "MARINA SILVA RESPONDE DECLARAÇÃO DE LULA APÓS FICAR FORA DO NOVO MINISTÉRIO"
-      ],
-      "thumbnail": [
-        "MARINA SILVA RESPONDE DECLARAÇÃO DE LULA APÓS FICAR FORA DO NOVO MINISTÉRIO"
-      ]
-    },
-    {
-      "id": "n-73d24f9922021e19d0284092",
-      "cat": "Brasil",
-      "type": "Política e instituições",
-      "title": "Damares amplia coincidência de votos com Lula e encosta na média do Senado",
-      "source": "noticias.uol.com.br",
-      "date": "31/12",
-      "url": "https://noticias.uol.com.br/politica/ultimas-noticias/2026/12/31/damares-amplia-coincidencia-de-votos-com-lula-e-encosta-na-media-do-senado.htm",
-      "youtube": [
-        "DAMARES ALINHA VOTOS COM GOVERNO LULA E SURPREENDE COM MÉDIA NO SENADO FEDERAL"
-      ],
-      "thumbnail": [
-        "DAMARES ALINHA VOTOS COM GOVERNO LULA E SURPREENDE COM MÉDIA NO SENADO FEDERAL"
-      ]
-    },
-    {
-      "id": "n-401d5f98038ac46f6d0a05fe",
-      "cat": "Brasil",
-      "type": "Notícias",
-      "title": "Fundação Biblioteca Nacional nomeia substituto para coordenação do Pronac",
-      "source": "www.otempo.com.br",
-      "date": "31/12",
-      "url": "https://www.otempo.com.br/politica/2026/12/31/fundacao-biblioteca-nacional-nomeia-substituto-para-coordenacao-do-pronac",
-      "youtube": [
-        "BIBLIOTECA NACIONAL DEFINE NOVO NOME PARA COMANDAR A COORDENAÇÃO DO PRONAC"
-      ],
-      "thumbnail": [
-        "BIBLIOTECA NACIONAL DEFINE NOVO NOME PARA COMANDAR A COORDENAÇÃO DO PRONAC"
-      ]
-    },
-    {
-      "id": "n-cbbe61d9261f349adcaba5f0",
-      "cat": "Brasil",
-      "type": "Notícias",
-      "title": "Capitão da reserva é reformado por invalidez pelo Exército",
-      "source": "www.otempo.com.br",
+      "title": "Juíza dá 48 horas a governo Lula para explicar show de Waters",
+      "source": "www.gazetadopovo.com.br",
       "date": "30/12",
-      "url": "https://www.otempo.com.br/politica/2026/12/30/capitao-da-reserva-e-reformado-por-invalidez-pelo-exercito",
+      "url": "https://www.gazetadopovo.com.br/republica/juiza-da-48-horas-para-governo-lula-explicar-transmissao-de-show-de-roger-waters/",
       "youtube": [
-        "EXÉRCITO CONCEDE REFORMA POR INVALIDEZ PARA CAPITÃO DA RESERVA MILITAR"
+        "GOVERNO LULA TEM 48 HORAS PARA EXPLICAR SHOW DE ROGER WATERS POR DECISAO JUDICIAL"
       ],
       "thumbnail": [
-        "EXÉRCITO CONCEDE REFORMA POR INVALIDEZ PARA CAPITÃO DA RESERVA MILITAR"
+        "GOVERNO LULA TEM 48 HORAS PARA EXPLICAR SHOW DE ROGER WATERS POR DECISAO JUDICIAL"
       ]
     },
     {
-      "id": "n-97c9c565cc2184d547972e50",
+      "id": "n-b681d6418e772c740b7d5534",
       "cat": "Brasil",
-      "type": "Notícias",
-      "title": "GCM prende duas mulheres em flagrante por furto em duas farmácias em São Caetano do Sul (SP)",
-      "source": "www.otempo.com.br",
-      "date": "30/12",
-      "url": "https://www.otempo.com.br/sao-paulo/2026/12/30/gcm-prende-duas-mulheres-em-flagrante-por-furto-em-duas-farmacias-em-sao-caetano-do-sul-sp",
-      "youtube": [
-        "GUARDA MUNICIPAL PRENDE DUAS MULHERES APÓS FURTO EM FARMÁCIAS NO ABC PAULISTA"
-      ],
-      "thumbnail": [
-        "GUARDA MUNICIPAL PRENDE DUAS MULHERES APÓS FURTO EM FARMÁCIAS NO ABC PAULISTA"
-      ]
-    },
-    {
-      "id": "n-ad9f23880376ae47cd18df4c",
-      "cat": "Brasil",
-      "type": "Notícias",
-      "title": "Adeus 2026",
-      "source": "www.otempo.com.br",
-      "date": "31/12",
-      "url": "https://www.otempo.com.br/blogs/paulo-navarro/2026/12/31/adeus-2026",
-      "youtube": [
-        "PAÍS SE DESPEDE DO ANO DE 2026 COM BALANÇO DE DESAFIOS E MUDANÇAS"
-      ],
-      "thumbnail": [
-        "PAÍS SE DESPEDE DO ANO DE 2026 COM BALANÇO DE DESAFIOS E MUDANÇAS"
-      ]
-    },
-    {
-      "id": "n-de20c4d44d3ae049a2b641a1",
-      "cat": "Brasil",
-      "type": "Notícias",
-      "title": "Vida e morte: Resumão de Por Você de 31 de dezembro a 09 de janeiro de 2027 (Triste fim)",
-      "source": "www.otempo.com.br",
-      "date": "30/12",
-      "url": "https://www.otempo.com.br/opiniao/andre-romano/2026/12/30/vida-e-morte-resumao-de-por-voce-de-31-de-dezembro-a-09-de-janeiro-de-2027-triste-fim",
-      "youtube": [
-        "RESUMO DA NOVELA POR VOCÊ TRAZ REVIRAVOLTAS E DRAMA NO INÍCIO DE 2027"
-      ],
-      "thumbnail": [
-        "RESUMO DA NOVELA POR VOCÊ TRAZ REVIRAVOLTAS E DRAMA NO INÍCIO DE 2027"
-      ]
-    },
-    {
-      "id": "n-8971df033dd950ff78b41a4e",
-      "cat": "Mundo",
       "type": "Política e instituições",
-      "title": "Trump informa formalmente o Congresso sobre ataques a Cuba um dia após a operação",
-      "source": "tass.com",
-      "date": "31/12",
-      "url": "https://tass.com/world/2243805",
+      "title": "Lula escolhe novos comandantes das Forças Armadas",
+      "source": "www.gazetadopovo.com.br",
+      "date": "30/12",
+      "url": "https://www.gazetadopovo.com.br/republica/lula-escolhe-novos-comandantes-das-forcas-armadas-e-pretere-generais-mais-antigos/",
       "youtube": [
-        "TRUMP NOTIFICA O CONGRESSO SOBRE OPERAÇÃO MILITAR REALIZADA CONTRA CUBA"
+        "LULA DEFINE NOVOS COMANDANTES DAS FORCAS ARMADAS EM MEIO A RESTRUTURACAO DO GOVERNO"
       ],
       "thumbnail": [
-        "TRUMP NOTIFICA O CONGRESSO SOBRE OPERAÇÃO MILITAR REALIZADA CONTRA CUBA"
+        "LULA DEFINE NOVOS COMANDANTES DAS FORCAS ARMADAS EM MEIO A RESTRUTURACAO DO GOVERNO"
       ]
     },
     {
-      "id": "n-914e947c87f653cddd110097",
-      "cat": "Mundo",
-      "type": "Crises e geopolítica",
-      "title": "O MAIOR ATAQUE da Rússia, instalação nuclear ligada à Europa atingida na Ucrânia? Incêndio massivo",
-      "source": "timesofindia.indiatimes.com",
+      "id": "n-a532beb420218ab86089ab5d",
+      "cat": "Brasil",
+      "type": "Escândalos e justiça",
+      "title": "Com chuvas intensas, Justiça cobra medidas sobre barragem sob risco há 7 anos",
+      "source": "www.campograndenews.com.br",
       "date": "31/12",
-      "url": "https://timesofindia.indiatimes.com/home/videos/russias-biggest-attack-europe-linked-nuclear-facility-hit-in-ukraine-massive-fire-watch/videoshow/137181939.cms",
+      "url": "https://www.campograndenews.com.br/meio-ambiente/com-chuvas-intensas-justica-cobra-medidas-sobre-barragem-sob-risco-ha-7-anos",
       "youtube": [
-        "GRANDE ATAQUE RUSSO ATINGE INSTALAÇÃO NUCLEAR NA UCRÂNIA E CAUSA INCÊNDIO"
+        "JUSTICA COBRA PROVIDENCIAS URGENTES PARA BARRAGEM COM RISCO DE RUPTURA HA SETE ANOS"
       ],
       "thumbnail": [
-        "GRANDE ATAQUE RUSSO ATINGE INSTALAÇÃO NUCLEAR NA UCRÂNIA E CAUSA INCÊNDIO"
+        "JUSTICA COBRA PROVIDENCIAS URGENTES PARA BARRAGEM COM RISCO DE RUPTURA HA SETE ANOS"
       ]
     },
     {
-      "id": "n-8bea8b8d3f09a65d942eed3f",
-      "cat": "Mundo",
-      "type": "Crises e geopolítica",
-      "title": "Cinegrafista da Al Jazeera, Al-Tayeb Hassan, morto em ataque de drone a hotel no Sudão",
-      "source": "www.bbc.co.uk",
+      "id": "n-1f7a0e4d50768e9d964a5ffb",
+      "cat": "Brasil",
+      "type": "Notícias",
+      "title": "Temporais atingem 63 cidades gaúchas e provocam estragos em Gramado e Canela",
+      "source": "www1.folha.uol.com.br",
       "date": "31/12",
-      "url": "https://www.bbc.co.uk/news/articles/cw0kkx3gdgz4o?at_medium=RSS&at_campaign=rss",
+      "url": "https://www1.folha.uol.com.br/cotidiano/2026/12/temporais-atingem-63-cidades-gauchas-e-provocam-estragos-em-gramado-e-canela.shtml",
       "youtube": [
-        "CINEGRAFISTA DA AL JAZEERA É MORTO EM ATAQUE DE DRONE CONTRA HOTEL NO SUDÃO"
+        "TEMPORAIS CAUSAM ESTRAGOS EM GRAMADO CANELA E DEZENAS DE CIDADES DO RIO GRANDE DO SUL"
       ],
       "thumbnail": [
-        "CINEGRAFISTA DA AL JAZEERA É MORTO EM ATAQUE DE DRONE CONTRA HOTEL NO SUDÃO"
+        "TEMPORAIS CAUSAM ESTRAGOS EM GRAMADO CANELA E DEZENAS DE CIDADES DO RIO GRANDE DO SUL"
+      ]
+    },
+    {
+      "id": "n-f76e235fa4ccb846907491f3",
+      "cat": "Brasil",
+      "type": "Notícias",
+      "title": "Cadeia da carne escapa do aumento automático da carga tributária em MS",
+      "source": "www.campograndenews.com.br",
+      "date": "31/12",
+      "url": "https://www.campograndenews.com.br/economia/cadeia-da-carne-escapa-do-aumento-automatico-da-carga-tributaria-em-ms",
+      "youtube": [
+        "SETOR DA CARNE NO MATO GROSSO DO SUL FICA FORA DE AUMENTO AUTOMATICO DE IMPOSTOS"
+      ],
+      "thumbnail": [
+        "SETOR DA CARNE NO MATO GROSSO DO SUL FICA FORA DE AUMENTO AUTOMATICO DE IMPOSTOS"
+      ]
+    },
+    {
+      "id": "n-e39c52a805eeadeec563357d",
+      "cat": "Brasil",
+      "type": "Notícias",
+      "title": "Split payment: alvo de críticas no Brasil, sistema semelhante já funciona em outros países; veja exemplos",
+      "source": "g1.globo.com",
+      "date": "31/12",
+      "url": "https://g1.globo.com/economia/noticia/2026/12/31/split-payment-alvo-de-criticas-no-brasil-sistema-semelhante-ja-funciona-em-outros-paises-veja-exemplos.ghtml",
+      "youtube": [
+        "SPLIT PAYMENT E ALVO DE CRITICAS NO BRASIL MAS JA E USADO EM DIVERSOS PAISES"
+      ],
+      "thumbnail": [
+        "SPLIT PAYMENT E ALVO DE CRITICAS NO BRASIL MAS JA E USADO EM DIVERSOS PAISES"
+      ]
+    },
+    {
+      "id": "n-fe286688d3737fc740659df5",
+      "cat": "Brasil",
+      "type": "Notícias",
+      "title": "Sorte grande, risco maior: como R$ 1 bilhão da Mega da Virada pode \"virar pó\"",
+      "source": "www.infomoney.com.br",
+      "date": "31/12",
+      "url": "https://www.infomoney.com.br/consumo/ganhar-na-mega-da-virada-e-ficar-pobre-para-especialistas-e-possivel/",
+      "youtube": [
+        "ESPECIALISTAS ALERTAM SOBRE RISCO DE PERDER UM BILHAO DA MEGA DA VIRADA EM MENTORIA"
+      ],
+      "thumbnail": [
+        "ESPECIALISTAS ALERTAM SOBRE RISCO DE PERDER UM BILHAO DA MEGA DA VIRADA EM MENTORIA"
+      ]
+    },
+    {
+      "id": "n-9be1a76e92c2e4b981fd6e21",
+      "cat": "Brasil",
+      "type": "Notícias",
+      "title": "Ministério da Saúde homologa novos polos do Programa Academia da Saúde",
+      "source": "www.otempo.com.br",
+      "date": "31/12",
+      "url": "https://www.otempo.com.br/politica/2026/12/31/ministerio-da-saude-homologa-novos-polos-do-programa-academia-da-saude",
+      "youtube": [
+        "SAUDE HOMOLOGA NOVOS POLOS DO PROGRAMA ACADEMIA DA SAUDE EM DIFERENTES REGIOES"
+      ],
+      "thumbnail": [
+        "SAUDE HOMOLOGA NOVOS POLOS DO PROGRAMA ACADEMIA DA SAUDE EM DIFERENTES REGIOES"
       ]
     },
     {
@@ -260,40 +217,25 @@
       "date": "31/12",
       "url": "https://www.bbc.co.uk/news/articles/cr622xg3x9z9o?at_medium=RSS&at_campaign=rss",
       "youtube": [
-        "TRUMP ASSINA PROIBIÇÃO DE CARROS CHINESES NO MERCADO DOS ESTADOS UNIDOS"
+        "TRUMP ASSINA LEI QUE PROIBE A VENDA DE CARROS CHINESES NOS ESTADOS UNIDOS"
       ],
       "thumbnail": [
-        "TRUMP ASSINA PROIBIÇÃO DE CARROS CHINESES NO MERCADO DOS ESTADOS UNIDOS"
+        "TRUMP ASSINA LEI QUE PROIBE A VENDA DE CARROS CHINESES NOS ESTADOS UNIDOS"
       ]
     },
     {
-      "id": "n-26086b128fc0d05d4ffad4b3",
+      "id": "n-914e947c87f653cddd110097",
       "cat": "Mundo",
-      "type": "Notícias",
-      "title": "Ônibus de turismo bate na Turquia, matando 23 e ferindo 25",
-      "source": "www.bbc.co.uk",
-      "date": "31/12",
-      "url": "https://www.bbc.co.uk/news/articles/cxg55q0zp831o?at_medium=RSS&at_campaign=rss",
-      "youtube": [
-        "TRAGÉDIA NA TURQUIA: ACIDENTE COM ÔNIBUS TURÍSTICO DEIXA 23 PESSOAS MORTAS"
-      ],
-      "thumbnail": [
-        "TRAGÉDIA NA TURQUIA: ACIDENTE COM ÔNIBUS TURÍSTICO DEIXA 23 PESSOAS MORTAS"
-      ]
-    },
-    {
-      "id": "n-94e9cd8db3b859f552377b9b",
-      "cat": "Mundo",
-      "type": "Política e instituições",
-      "title": "Irã arma poderosa milícia iraquiana em meio à repressão do governo do Iraque apoiado pelos EUA",
+      "type": "Crises e geopolítica",
+      "title": "O maior ataque da Rússia: instalação nuclear ligada à Europa atingida na Ucrânia? Incêndio massivo",
       "source": "timesofindia.indiatimes.com",
       "date": "31/12",
-      "url": "https://timesofindia.indiatimes.com/home/videos/iran-arms-powerful-iraqi-militia-amid-crackdown-by-baghdads-u-s-backed-government-watch/videoshow/137181445.cms",
+      "url": "https://timesofindia.indiatimes.com/home/videos/russias-biggest-attack-europe-linked-nuclear-facility-hit-in-ukraine-massive-fire-watch/videoshow/137181939.cms",
       "youtube": [
-        "IRÃ ENVIA ARMAS PARA MILÍCIA NO IRAQUE EM MEIO A CRISE COM OS ESTADOS UNIDOS"
+        "ATAQUE RUSSO ATINGE INSTALACAO NUCLEAR NA UCRANIA E PROVOCA INCENDIO MASSIVO"
       ],
       "thumbnail": [
-        "IRÃ ENVIA ARMAS PARA MILÍCIA NO IRAQUE EM MEIO A CRISE COM OS ESTADOS UNIDOS"
+        "ATAQUE RUSSO ATINGE INSTALACAO NUCLEAR NA UCRANIA E PROVOCA INCENDIO MASSIVO"
       ]
     },
     {
@@ -305,102 +247,162 @@
       "date": "31/12",
       "url": "https://www.channelnewsasia.com/world/new-us-congress-donald-trump-collision-course-democrats-6744511",
       "youtube": [
-        "NOVO CONGRESSO DOS EUA AUMENTA TENSÃO ENTRE TRUMP E A OPOSIÇÃO DEMOCRATA"
+        "NOVO CONGRESSO AMERICANO INICIA CONFLITO POLITICO ENTRE TRUMP E DEMOCRATAS"
       ],
       "thumbnail": [
-        "NOVO CONGRESSO DOS EUA AUMENTA TENSÃO ENTRE TRUMP E A OPOSIÇÃO DEMOCRATA"
+        "NOVO CONGRESSO AMERICANO INICIA CONFLITO POLITICO ENTRE TRUMP E DEMOCRATAS"
       ]
     },
     {
-      "id": "n-47f0c8c471d10861d3c0b2dd",
+      "id": "n-c2d759d835e82ba3afb03023",
       "cat": "Mundo",
-      "type": "Escândalos e justiça",
-      "title": "Camboja detém norte-coreano sob acusações de fraude em criptomoedas de US$ 1,2 bilhão",
+      "type": "Notícias",
+      "title": "Xi diz que a China atingiu as principais metas econômicas do ano e espera crescimento de cerca de 4,6%",
       "source": "www.channelnewsasia.com",
       "date": "31/12",
-      "url": "https://www.channelnewsasia.com/asia/cambodia-detains-north-korean-us12-billion-cryptocurrency-fraud-charges-6744241",
+      "url": "https://www.channelnewsasia.com/asia/xi-says-china-attains-major-economic-goals-6744661",
       "youtube": [
-        "CAMBOJA PRENDE NORTE-COREANO ACUSADO DE FRAUDE BILIONÁRIA EM CRIPTOMOEDAS"
+        "CHINA ATINGE METAS ECONOMICAS E PREVE CRESCIMENTO DE QUATRO PORCENTO E MEIO"
       ],
       "thumbnail": [
-        "CAMBOJA PRENDE NORTE-COREANO ACUSADO DE FRAUDE BILIONÁRIA EM CRIPTOMOEDAS"
+        "CHINA ATINGE METAS ECONOMICAS E PREVE CRESCIMENTO DE QUATRO PORCENTO E MEIO"
       ]
     },
     {
-      "id": "n-2106fc203735e415e14a9d72",
+      "id": "n-26086b128fc0d05d4ffad4b3",
       "cat": "Mundo",
       "type": "Notícias",
-      "title": "Um homem mata a tiros uma menina cigana na Hungria em um possível crime racista",
-      "source": "elpais.com",
+      "title": "Ônibus de turismo bate na Turquia, matando 23 e ferindo 25",
+      "source": "www.bbc.co.uk",
       "date": "31/12",
-      "url": "https://elpais.com/internacional/2026-12-31/un-hombre-mata-a-tiros-a-una-nina-romani-en-hungria-en-un-posible-crimen-racista.html",
+      "url": "https://www.bbc.co.uk/news/articles/cxg55q0zp831o?at_medium=RSS&at_campaign=rss",
       "youtube": [
-        "HOMEM MATA CRIANÇA CIGANA A TIROS NA HUNGRIA EM POSSÍVEL CRIME DE ÓDIO"
+        "ACIDENTE DE ONIBUS TURISTICO NA TURQUIA DEIXA VINTE E TRES MORTOS E VINT E CINCO FERIDOS"
       ],
       "thumbnail": [
-        "HOMEM MATA CRIANÇA CIGANA A TIROS NA HUNGRIA EM POSSÍVEL CRIME DE ÓDIO"
+        "ACIDENTE DE ONIBUS TURISTICO NA TURQUIA DEIXA VINTE E TRES MORTOS E VINT E CINCO FERIDOS"
       ]
     },
     {
-      "id": "n-4350e20ac2917c5a8852c01f",
+      "id": "n-94e9cd8db3b859f552377b9b",
       "cat": "Mundo",
-      "type": "Notícias",
-      "title": "Para Takaichi, 2027 decidirá a trajetória de seu mandato",
-      "source": "www.japantimes.co.jp",
+      "type": "Política e instituições",
+      "title": "Irã arma poderosa milícia iraquiana em meio à repressão do governo de Bagdá apoiado pelos EUA",
+      "source": "timesofindia.indiatimes.com",
       "date": "31/12",
-      "url": "https://www.japantimes.co.jp/news/2026/12/31/japan/politics/japan-sanae-takaichi-2027/",
+      "url": "https://timesofindia.indiatimes.com/home/videos/iran-arms-powerful-iraqi-militia-amid-crackdown-by-baghdads-u-s-backed-government-watch/videoshow/137181445.cms",
       "youtube": [
-        "ANO DE 2027 SERÁ DECISIVO PARA O FUTURO POLÍTICO DA LÍDER JAPONESA TAKAICHI"
+        "IRA ARMA MILICIA NO IRAQUE EM DESAFIO AO GOVERNO APOIADO PELOS ESTADOS UNIDOS"
       ],
       "thumbnail": [
-        "ANO DE 2027 SERÁ DECISIVO PARA O FUTURO POLÍTICO DA LÍDER JAPONESA TAKAICHI"
+        "IRA ARMA MILICIA NO IRAQUE EM DESAFIO AO GOVERNO APOIADO PELOS ESTADOS UNIDOS"
+      ]
+    },
+    {
+      "id": "n-8bea8b8d3f09a65d942eed3f",
+      "cat": "Mundo",
+      "type": "Crises e geopolítica",
+      "title": "Cinegrafista da Al Jazeera, Al-Tayeb Hassan, morto em ataque de drone a hotel no Sudão",
+      "source": "www.bbc.co.uk",
+      "date": "31/12",
+      "url": "https://www.bbc.co.uk/news/articles/cw0kkx3gdgz4o?at_medium=RSS&at_campaign=rss",
+      "youtube": [
+        "DRONE ATACA HOTEL NO SUDAO E MATA CINEGRAFISTA DA EMISSORA AL JAZEERA"
+      ],
+      "thumbnail": [
+        "DRONE ATACA HOTEL NO SUDAO E MATA CINEGRAFISTA DA EMISSORA AL JAZEERA"
+      ]
+    },
+    {
+      "id": "n-c553ac2af66ae7a753d5d51a",
+      "cat": "Mundo",
+      "type": "Crises e geopolítica",
+      "title": "Manifestantes do Hezbollah bloqueiam estradas perto do banco central do Líbano",
+      "source": "www.aljazeera.com",
+      "date": "31/12",
+      "url": "https://www.aljazeera.com/news/2026/12/31/hezbollah-protesters-block-roads-near-lebanons-central-bank?traffic_source=rss",
+      "youtube": [
+        "PROTESTOS DO HEZBOLLAH BLOQUEIAM VIAS PROXIMAS AO BANCO CENTRAL DO LIBANO"
+      ],
+      "thumbnail": [
+        "PROTESTOS DO HEZBOLLAH BLOQUEIAM VIAS PROXIMAS AO BANCO CENTRAL DO LIBANO"
+      ]
+    },
+    {
+      "id": "n-77ab124b637af6f16491cb8b",
+      "cat": "Mundo",
+      "type": "Escândalos e justiça",
+      "title": "Rahul Gandhi chama Comissão de Delimitação de 'fraude' e alega que roteiro de vitória do BJP está pronto",
+      "source": "economictimes.indiatimes.com",
+      "date": "31/12",
+      "url": "https://economictimes.indiatimes.com/news/politics-and-nation/rahul-gandhi-calls-delimitation-commission-a-fraud-alleges-bjp-win-roadmap-is-ready/articleshow/137194191.cms",
+      "youtube": [
+        "RAHUL GANDHI DENUNCIA FRAUDE E CRITICA COMISSAO ELEITORAL NA INDIA"
+      ],
+      "thumbnail": [
+        "RAHUL GANDHI DENUNCIA FRAUDE E CRITICA COMISSAO ELEITORAL NA INDIA"
+      ]
+    },
+    {
+      "id": "n-91e2451b7e40165b1a31bdfe",
+      "cat": "Mundo",
+      "type": "Política e instituições",
+      "title": "Cerveja tcheca: governo busca restringir a venda de álcool",
+      "source": "www.dw.com",
+      "date": "31/12",
+      "url": "https://www.dw.com/en/ban-on-czech-beer-government-looks-to-restrict-alcohol-sales/a-80321081?maca=en-rss-en-world-4025-xml-atom",
+      "youtube": [
+        "GOVERNO DA REPUBLICA TCHECA PRETENDE RESTRINGIR VENDAS DE BEBIDAS ALCOOLICAS"
+      ],
+      "thumbnail": [
+        "GOVERNO DA REPUBLICA TCHECA PRETENDE RESTRINGIR VENDAS DE BEBIDAS ALCOOLICAS"
       ]
     }
   ],
   "photos": {
-    "n-e5fb5c211f357293a4ff1a10": {
+    "n-2f946b20d7a125433214c90e": {
       "unavailable": true
     },
-    "n-28bcd84f2e1448e374501436": {
+    "n-e4fb7588e1dbc935e821c3f3": {
       "unavailable": true
     },
-    "n-98800fed1cec1b09fe8077ca": {
+    "n-d297b2edb29e8b76cf457826": {
       "unavailable": true
     },
-    "n-9e382ba7de2b3ab179f5c36b": {
+    "n-5f1dea8c6889aa4d35a12917": {
       "unavailable": true
     },
-    "n-7675d7acabdb3a8a66e7cdae": {
+    "n-b681d6418e772c740b7d5534": {
       "unavailable": true
     },
-    "n-73d24f9922021e19d0284092": {
+    "n-a532beb420218ab86089ab5d": {
       "unavailable": true
     },
-    "n-401d5f98038ac46f6d0a05fe": {
+    "n-1f7a0e4d50768e9d964a5ffb": {
       "unavailable": true
     },
-    "n-cbbe61d9261f349adcaba5f0": {
+    "n-f76e235fa4ccb846907491f3": {
       "unavailable": true
     },
-    "n-97c9c565cc2184d547972e50": {
+    "n-e39c52a805eeadeec563357d": {
       "unavailable": true
     },
-    "n-ad9f23880376ae47cd18df4c": {
+    "n-fe286688d3737fc740659df5": {
       "unavailable": true
     },
-    "n-de20c4d44d3ae049a2b641a1": {
+    "n-9be1a76e92c2e4b981fd6e21": {
       "unavailable": true
     },
-    "n-8971df033dd950ff78b41a4e": {
+    "n-d67f178c42aef0d961f6fedc": {
       "unavailable": true
     },
     "n-914e947c87f653cddd110097": {
       "unavailable": true
     },
-    "n-8bea8b8d3f09a65d942eed3f": {
+    "n-8aab65fd53935edc1430a30d": {
       "unavailable": true
     },
-    "n-d67f178c42aef0d961f6fedc": {
+    "n-c2d759d835e82ba3afb03023": {
       "unavailable": true
     },
     "n-26086b128fc0d05d4ffad4b3": {
@@ -409,16 +411,16 @@
     "n-94e9cd8db3b859f552377b9b": {
       "unavailable": true
     },
-    "n-8aab65fd53935edc1430a30d": {
+    "n-8bea8b8d3f09a65d942eed3f": {
       "unavailable": true
     },
-    "n-47f0c8c471d10861d3c0b2dd": {
+    "n-c553ac2af66ae7a753d5d51a": {
       "unavailable": true
     },
-    "n-2106fc203735e415e14a9d72": {
+    "n-77ab124b637af6f16491cb8b": {
       "unavailable": true
     },
-    "n-4350e20ac2917c5a8852c01f": {
+    "n-91e2451b7e40165b1a31bdfe": {
       "unavailable": true
     }
   },
