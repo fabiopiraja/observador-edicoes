@@ -2,105 +2,60 @@
   "schema": 1,
   "status": "publicada",
   "date": "2026-12-31",
-  "updatedAt": "2026-12-31T04:03:04.878364-03:00",
-  "lead": "n-37ebe90291b7b0828f144be8",
+  "updatedAt": "2026-12-31T05:02:58.566808-03:00",
+  "lead": "n-cbc206123dd7a6b21ffd1a57",
   "cover": [
-    "n-168973f551dba8dbb59e794d",
-    "n-373e4a46ad485e847c1d5d4c",
-    "n-7457a158a92aee64c8e7669f",
     "n-ef01d5cb9bcae18aa4482faf",
-    "n-37ebe90291b7b0828f144be8",
-    "n-dc3b1fde770fda37f2cb282b",
-    "n-68205ed46d65f49c6252673b",
-    "n-e766ad51ea83e6870eb4028b",
-    "n-442db43f089746c962a62e5c"
+    "n-d08731d3cc3b66c25487af23",
+    "n-b06cfd43000a3bd7088a90be",
+    "n-70c6ccaefc40be60a2137c7e",
+    "n-cbc206123dd7a6b21ffd1a57",
+    "n-8971df033dd950ff78b41a4e",
+    "n-18ba9be47d7a986688913a59",
+    "n-13be8552032f20d70933ca6d",
+    "n-dd853449c4ec289b014baed5"
   ],
   "daily": {
     "Brasil": [
-      "n-37ebe90291b7b0828f144be8",
-      "n-168973f551dba8dbb59e794d",
-      "n-373e4a46ad485e847c1d5d4c",
-      "n-7457a158a92aee64c8e7669f",
-      "n-ef01d5cb9bcae18aa4482faf"
+      "n-cbc206123dd7a6b21ffd1a57",
+      "n-ef01d5cb9bcae18aa4482faf",
+      "n-d08731d3cc3b66c25487af23",
+      "n-b06cfd43000a3bd7088a90be",
+      "n-70c6ccaefc40be60a2137c7e"
     ],
     "Mundo": [
-      "n-dc3b1fde770fda37f2cb282b",
-      "n-68205ed46d65f49c6252673b",
-      "n-e766ad51ea83e6870eb4028b",
-      "n-442db43f089746c962a62e5c",
-      "n-9a288f8545cf197ece08e227"
+      "n-8971df033dd950ff78b41a4e",
+      "n-18ba9be47d7a986688913a59",
+      "n-13be8552032f20d70933ca6d",
+      "n-dd853449c4ec289b014baed5",
+      "n-e766ad51ea83e6870eb4028b"
     ]
   },
   "videoTitles": [
-    "LULA ANUNCIA EQUIPE MINISTERIAL, ENQUANTO TRUMP AVALIA ATAQUES CONTRA O IRÃ",
-    "FORMAÇÃO DO GOVERNO LULA, NEGOCIAÇÕES DE PAZ NA UCRÂNIA E PROIBIÇÃO DE CARROS CHINESES",
-    "MARINA SILVA FORA DO GOVERNO E IMPACTOS DOS INVESTIMENTOS DA NVIDIA EM TAIWAN"
+    "LULA BUSCA FUTURO DE MARINA SILVA / TENSÃO ENTRE EUA E CUBA SOBRE NOVOS ATAQUES",
+    "BOLSA EM 2026 E JUROS ALTOS / LULA COBRA APOIO DO CENTRÃO NO CONGRESSO NACIONAL",
+    "CHANCELER ALEMÃO BUSCA PAZ NA UCRÂNIA / TRIBUTOS BRASILEIROS EM 2027"
   ],
   "coverThumbnails": [
-    "LULA DIVULGA EQUIPE COM 41 MINISTROS PARA INICIAR SEU QUARTO MANDATO PRESIDENCIAL",
-    "GOVERNO FEDERAL COMPLETA FORMAÇÃO DO MINISTÉRIO SEM A PRESENÇA DE MARINA E HADDAD",
-    "TRUMP ANALISA POSSIBILIDADE DE RETOMAR ATAQUES MILITARES DE LARGA ESCALA CONTRA O IRÃ",
-    "TRUMP E PUTIN CONVERSAM SOBRE NEGOCIAÇÕES APÓS ATAQUES A BOMBARDERIOS NA UCRÂNIA"
+    "LULA PLANEJA CARGO INTERNACIONAL PARA MARINA SILVA APÓS SAÍDA DO MINISTÉRIO",
+    "TRUMP CONFIRMA AO CONGRESSO ATAQUES MILITARES CONTRA INSTALAÇÕES EM CUBA",
+    "PRESIDENTE LULA EXIGE COMPROMISSO DO CENTRÃO PARA GOVERNABILIDADE EM 2027",
+    "EUA ANALISAM RETOMADA DE COMBATES CONTRA O IRÃ EM REUNIÃO DE EMERGÊNCIA"
   ],
   "news": [
     {
-      "id": "n-37ebe90291b7b0828f144be8",
+      "id": "n-cbc206123dd7a6b21ffd1a57",
       "cat": "Brasil",
       "type": "Política e instituições",
-      "title": "Lula anuncia equipe de 41 ministros para o quarto mandato",
+      "title": "Lula diz que buscará posto para Marina Silva a nível internacional",
       "source": "agenciabrasil.ebc.com.br",
       "date": "31/12",
-      "url": "https://agenciabrasil.ebc.com.br/radioagencia-nacional/politica/audio/2026-12/lula-anuncia-equipe-de-41-ministros-para-o-quarto-mandato",
+      "url": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/lula-diz-que-buscara-posto-para-marina-silva-nivel-internacional",
       "youtube": [
-        "LULA DIVULGA LISTA DE 41 MINISTROS PARA INTEGRAR EQUIPE DO QUARTO MANDATO PRESIDENCIAL"
+        "LULA PROMETE BUSCAR CARGO INTERNACIONAL PARA MARINA SILVA APÓS AFASTAMENTO DO GOVERNO FEDERAL"
       ],
       "thumbnail": [
-        "LULA DIVULGA LISTA DE 41 MINISTROS PARA INTEGRAR EQUIPE DO QUARTO MANDATO PRESIDENCIAL"
-      ]
-    },
-    {
-      "id": "n-168973f551dba8dbb59e794d",
-      "cat": "Brasil",
-      "type": "Política e instituições",
-      "title": "Lula anuncia mais 21 ministros e conclui formação de governo sem Haddad, Marina e outros aliados",
-      "source": "www1.folha.uol.com.br",
-      "date": "30/12",
-      "url": "https://www1.folha.uol.com.br/poder/2026/12/lula-anuncia-mais-21-ministros-e-conclui-formacao-de-governo-sem-haddad-marina-e-outros-aliados.shtml",
-      "youtube": [
-        "LULA FINALIZA MONTAGEM DO MINISTÉRIO SEM A PRESENÇA DE HADDAD, MARINA E ALIADOS"
-      ],
-      "thumbnail": [
-        "LULA FINALIZA MONTAGEM DO MINISTÉRIO SEM A PRESENÇA DE HADDAD, MARINA E ALIADOS"
-      ]
-    },
-    {
-      "id": "n-373e4a46ad485e847c1d5d4c",
-      "cat": "Brasil",
-      "type": "Política e instituições",
-      "title": "Marina rebate Lula após ficar fora do novo governo e nega estar cansada",
-      "source": "www1.folha.uol.com.br",
-      "date": "31/12",
-      "url": "https://www1.folha.uol.com.br/poder/2026/12/marina-rebate-lula-apos-ficar-fora-do-novo-governo-e-nega-estar-cansada.shtml",
-      "youtube": [
-        "MARINA SILVA RESPONDE DECLARAÇÕES DE LULA E NEGA FADIGA APÓS EXCLUSÃO DO GOVERNO"
-      ],
-      "thumbnail": [
-        "MARINA SILVA RESPONDE DECLARAÇÕES DE LULA E NEGA FADIGA APÓS EXCLUSÃO DO GOVERNO"
-      ]
-    },
-    {
-      "id": "n-7457a158a92aee64c8e7669f",
-      "cat": "Brasil",
-      "type": "Política e instituições",
-      "title": "Após a posse, Lula diz que quer discutir posto de autoridade climática com Marina Silva",
-      "source": "jovempan.com.br",
-      "date": "30/12",
-      "url": "https://jovempan.com.br/politica/apos-a-posse-lula-diz-que-quer-discutir-posto-de-autoridade-climatica-com-marina-silva/",
-      "youtube": [
-        "LULA PLANEJA NEGOCIAR CARGO DE AUTORIDADE CLIMÁTICA COM MARINA SILVA APÓS POSSE"
-      ],
-      "thumbnail": [
-        "LULA PLANEJA NEGOCIAR CARGO DE AUTORIDADE CLIMÁTICA COM MARINA SILVA APÓS POSSE"
+        "LULA PROMETE BUSCAR CARGO INTERNACIONAL PARA MARINA SILVA APÓS AFASTAMENTO DO GOVERNO FEDERAL"
       ]
     },
     {
@@ -112,25 +67,25 @@
       "date": "30/12",
       "url": "https://jovempan.com.br/politica/lula-diz-esperar-compromisso-de-partidos-do-centrao-no-congresso/",
       "youtube": [
-        "PRESIDENTE LULA COBRA COMPROMISSO DE PARTIDOS DO CENTRÃO NA ARTICULAÇÃO POLÍTICA"
+        "PRESIDENTE COBRA COMPROMISSO POLÍTICO DOS PARTIDOS DO CENTRÃO NA NOVA LEGISLATURA DO CONGRESSO"
       ],
       "thumbnail": [
-        "PRESIDENTE LULA COBRA COMPROMISSO DE PARTIDOS DO CENTRÃO NA ARTICULAÇÃO POLÍTICA"
+        "PRESIDENTE COBRA COMPROMISSO POLÍTICO DOS PARTIDOS DO CENTRÃO NA NOVA LEGISLATURA DO CONGRESSO"
       ]
     },
     {
-      "id": "n-37464f2acb81fdab35b411da",
+      "id": "n-d08731d3cc3b66c25487af23",
       "cat": "Brasil",
       "type": "Economia e impostos",
-      "title": "Dr. Faustino Júnior acende alerta sobre o futuro: mais impostos, empregos ameaçados e custo de vida maior",
-      "source": "www.terra.com.br",
+      "title": "Petróleo e energia lideram altas da Bolsa em 2026; varejo sofre com juros elevados",
+      "source": "www1.folha.uol.com.br",
       "date": "31/12",
-      "url": "https://www.terra.com.br/diversao/dr-faustino-junior-acende-alerta-sobre-o-futuro-mais-impostos-empregos-ameacados-e-custo-de-vida-maior,0983e70a9b46eda2333b0e0a7a752fa4zfges4jv.html",
+      "url": "https://www1.folha.uol.com.br/mercado/2026/12/petroleo-e-energia-lideram-altas-da-bolsa-em-2026-varejo-sofre-com-juros-elevados.shtml",
       "youtube": [
-        "ECONOMISTA ALERTA SOBRE RISCO DE MAIS IMPOSTOS E AUMENTO NO CUSTO DE VIDA NACIONAL"
+        "SETOR DE ENERGIA IMPULSIONA BOLSA EM 2026 ENQUANTO VAREJO ENFRENTA PRESSÃO DOS JUROS ALTOS"
       ],
       "thumbnail": [
-        "ECONOMISTA ALERTA SOBRE RISCO DE MAIS IMPOSTOS E AUMENTO NO CUSTO DE VIDA NACIONAL"
+        "SETOR DE ENERGIA IMPULSIONA BOLSA EM 2026 ENQUANTO VAREJO ENFRENTA PRESSÃO DOS JUROS ALTOS"
       ]
     },
     {
@@ -142,25 +97,40 @@
       "date": "31/12",
       "url": "https://www1.folha.uol.com.br/blogs/que-imposto-e-esse/2026/12/ano-novo-tributos-novos-so-nao-se-sabe-quando.shtml",
       "youtube": [
-        "INCERTEZA MARCA CHEGADA DE NOVOS TRIBUTOS PARA A ECONOMIA BRASILEIRA EM 2027"
+        "MUDANÇAS TRIBUTÁRIAS MARCAM O INÍCIO DE 2027 COM INCERTEZAS SOBRE O CALENDÁRIO DE APLICAÇÃO"
       ],
       "thumbnail": [
-        "INCERTEZA MARCA CHEGADA DE NOVOS TRIBUTOS PARA A ECONOMIA BRASILEIRA EM 2027"
+        "MUDANÇAS TRIBUTÁRIAS MARCAM O INÍCIO DE 2027 COM INCERTEZAS SOBRE O CALENDÁRIO DE APLICAÇÃO"
       ]
     },
     {
-      "id": "n-4293f7ac5ef8903bf691c115",
+      "id": "n-70c6ccaefc40be60a2137c7e",
       "cat": "Brasil",
-      "type": "Política e instituições",
-      "title": "Bolsonaro pede ao STF para receber irmãos de Michelle na virada do ano",
-      "source": "jovempan.com.br",
-      "date": "30/12",
-      "url": "https://jovempan.com.br/politica/bolsonaro-pede-ao-stf-para-receber-irmaos-de-michelle-na-virada-do-ano/",
+      "type": "Notícias",
+      "title": "Novo teto, perdão de dívidas e Pix estão entre as mudanças para o MEI em 2027; entenda o que muda",
+      "source": "www1.folha.uol.com.br",
+      "date": "31/12",
+      "url": "https://www1.folha.uol.com.br/mercado/2026/12/novo-teto-perdao-de-dividas-e-pix-estao-entre-as-mudancas-para-o-mei-em-2027-entenda-o-que-muda.shtml",
       "youtube": [
-        "BOLSONARO SOLICITA AO SUPREMO PERMISSÃO PARA ENCONTRO COM FAMILIARES NO RÉVEILLON"
+        "MEI TERÁ NOVAS REGRAS EM 2027 COM MUDANÇAS NO TETO E PERDÃO DE DÍVIDAS ATRAVÉS DO PIX"
       ],
       "thumbnail": [
-        "BOLSONARO SOLICITA AO SUPREMO PERMISSÃO PARA ENCONTRO COM FAMILIARES NO RÉVEILLON"
+        "MEI TERÁ NOVAS REGRAS EM 2027 COM MUDANÇAS NO TETO E PERDÃO DE DÍVIDAS ATRAVÉS DO PIX"
+      ]
+    },
+    {
+      "id": "n-5d0733192d5cba5634c66126",
+      "cat": "Brasil",
+      "type": "Notícias",
+      "title": "Brasil alerta que tarifa de 10% sobre aeronaves prejudica EUA",
+      "source": "agenciabrasil.ebc.com.br",
+      "date": "31/12",
+      "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/brasil-alerta-que-tarifa-de-10-sobre-aeronaves-prejudica-eua",
+      "youtube": [
+        "GOVERNO ADVERTE QUE NOVA TARIFA SOBRE AERONAVES IMPACTA NEGATIVAMENTE A ECONOMIA AMERICANA"
+      ],
+      "thumbnail": [
+        "GOVERNO ADVERTE QUE NOVA TARIFA SOBRE AERONAVES IMPACTA NEGATIVAMENTE A ECONOMIA AMERICANA"
       ]
     },
     {
@@ -172,70 +142,130 @@
       "date": "30/12",
       "url": "https://www.gazetadopovo.com.br/automoveis/carros-importados-dominam-alta-das-vendas-e-pressionam-fabricas-no-brasil/",
       "youtube": [
-        "CARROS IMPORTADOS SUPERAM PRODUÇÃO NACIONAL E DOMINAM VENDAS NO MERCADO AUTOMOTIVO"
+        "CARROS IMPORTADOS DOMINAM VENDAS NO BRASIL E DESAFIAM A INDÚSTRIA AUTOMOTIVA NACIONAL"
       ],
       "thumbnail": [
-        "CARROS IMPORTADOS SUPERAM PRODUÇÃO NACIONAL E DOMINAM VENDAS NO MERCADO AUTOMOTIVO"
+        "CARROS IMPORTADOS DOMINAM VENDAS NO BRASIL E DESAFIAM A INDÚSTRIA AUTOMOTIVA NACIONAL"
       ]
     },
     {
-      "id": "n-df5316ee2d6661cdecb49c12",
+      "id": "n-4293f7ac5ef8903bf691c115",
       "cat": "Brasil",
-      "type": "Notícias",
-      "title": "Mais um policial acusado de desviar drogas troca prisão por tornozeleira",
-      "source": "www.campograndenews.com.br",
+      "type": "Política e instituições",
+      "title": "Bolsonaro pede ao STF para receber irmãos de Michelle na virada do ano",
+      "source": "jovempan.com.br",
       "date": "30/12",
-      "url": "https://www.campograndenews.com.br/brasil/cidades/mais-um-policial-acusado-de-desviar-drogas-troca-prisao-por-tornozeleira",
+      "url": "https://jovempan.com.br/politica/bolsonaro-pede-ao-stf-para-receber-irmaos-de-michelle-na-virada-do-ano/",
       "youtube": [
-        "POLICIAL ACUSADO DE TRÁFICO DE DROGAS É LIBERADO PARA USAR TORNOZELEIRA ELETRÔNICA"
+        "BOLSONARO SOLICITA AO STF PERMISSÃO PARA ENCONTRO COM FAMILIARES NO REVEILLON"
       ],
       "thumbnail": [
-        "POLICIAL ACUSADO DE TRÁFICO DE DROGAS É LIBERADO PARA USAR TORNOZELEIRA ELETRÔNICA"
+        "BOLSONARO SOLICITA AO STF PERMISSÃO PARA ENCONTRO COM FAMILIARES NO REVEILLON"
       ]
     },
     {
-      "id": "n-9000594cc452e18626af74e6",
+      "id": "n-b2bf308ae1b3687b53bfcd28",
+      "cat": "Brasil",
+      "type": "Escândalos e justiça",
+      "title": "Denúncias e ataques: como estátua do Diabo no CE virou caso de Justiça",
+      "source": "g1.globo.com",
+      "date": "31/12",
+      "url": "https://g1.globo.com/ce/ceara/noticia/2026/12/31/estatua-diabo-caso-de-justica.ghtml",
+      "youtube": [
+        "POLÊMICA SOBRE ESTÁTUA DO DIABO NO CEARÁ ALCANÇA NÍVEL JUDICIAL APÓS ATAQUES E DENÚNCIAS"
+      ],
+      "thumbnail": [
+        "POLÊMICA SOBRE ESTÁTUA DO DIABO NO CEARÁ ALCANÇA NÍVEL JUDICIAL APÓS ATAQUES E DENÚNCIAS"
+      ]
+    },
+    {
+      "id": "n-61d92b68ccb4aefdafd0fc50",
       "cat": "Brasil",
       "type": "Notícias",
-      "title": "Delegado confirma 26 tiros disparados contra mulher assassinada em Apucarana",
-      "source": "tnonline.uol.com.br",
+      "title": "Indígenas Kayapó barram garimpo e apreendem R$ 12 mi em máquinas",
+      "source": "g1.globo.com",
       "date": "31/12",
-      "url": "https://tnonline.uol.com.br/noticias/apucarana/delegado-confirma-26-tiros-disparados-contra-mulher-assassinada-em-apucarana-1186414",
+      "url": "https://g1.globo.com/pa/para/noticia/2026/12/31/indigenas-kayapo-barram-invasao-garimpeira-e-apreendem-maquinarios-avaliados-em-mais-de-r-12-milhoes-dentro-de-terra-indigena-no-pa.ghtml",
       "youtube": [
-        "DELEGADO REVELA VIOLÊNCIA EXTREMA EM CRIME CONTRA MULHER ASSASSINADA NO PARANÁ"
+        "LÍDERES KAYAPÓ BLOQUEIAM GARIMPO ILEGAL E APREENDEM EQUIPAMENTOS AVALIADOS EM MILHÕES"
       ],
       "thumbnail": [
-        "DELEGADO REVELA VIOLÊNCIA EXTREMA EM CRIME CONTRA MULHER ASSASSINADA NO PARANÁ"
+        "LÍDERES KAYAPÓ BLOQUEIAM GARIMPO ILEGAL E APREENDEM EQUIPAMENTOS AVALIADOS EM MILHÕES"
       ]
     },
     {
-      "id": "n-dc3b1fde770fda37f2cb282b",
-      "cat": "Mundo",
-      "type": "Trabalho e empresas",
-      "title": "Trump avalia retomar ataques de grande escala contra Irã",
+      "id": "n-2a430f773715d0a41335b815",
+      "cat": "Brasil",
+      "type": "Notícias",
+      "title": "Ganhador da Mega da Virada deve evitar decisões precipitadas; veja o que fazer com prêmio bilionário",
       "source": "www1.folha.uol.com.br",
       "date": "31/12",
-      "url": "https://www1.folha.uol.com.br/mundo/2026/12/trump-avalia-retomar-ataques-de-grande-escala-contra-ira.shtml",
+      "url": "https://www1.folha.uol.com.br/mercado/2026/12/ganhador-da-mega-da-virada-deve-evitar-decisoes-precipitadas-veja-o-que-fazer-com-premio-bilionario.shtml",
       "youtube": [
-        "DONALD TRUMP CONSIDERA RETOMAR OFENSIVAS MILITARES DE LARGA ESCALA CONTRA O IRÃ"
+        "ESPECIALISTAS ORIENTAM VENCEDOR DA MEGA DA VIRADA SOBRE GESTÃO DO PRÊMIO BILIONÁRIO"
       ],
       "thumbnail": [
-        "DONALD TRUMP CONSIDERA RETOMAR OFENSIVAS MILITARES DE LARGA ESCALA CONTRA O IRÃ"
+        "ESPECIALISTAS ORIENTAM VENCEDOR DA MEGA DA VIRADA SOBRE GESTÃO DO PRÊMIO BILIONÁRIO"
       ]
     },
     {
-      "id": "n-68205ed46d65f49c6252673b",
+      "id": "n-8971df033dd950ff78b41a4e",
       "cat": "Mundo",
-      "type": "Crises e geopolítica",
-      "title": "Ucrânia, bombardeios antes da trégua. Trump fala com Putin: 'Novo round de negociações em janeiro'",
-      "source": "www.ansa.it",
-      "date": "30/12",
-      "url": "https://www.ansa.it/sito/notizie/mondo/2026/12/30/ucraina-bombe-prima-della-tregua.-trump-sente-putin-nuovo-round_d349c7be-9b49-461c-b05e-a16477fa78b5.html",
+      "type": "Política e instituições",
+      "title": "Trump informa formalmente ao Congresso sobre ataques a Cuba um dia após a operação",
+      "source": "tass.com",
+      "date": "31/12",
+      "url": "https://tass.com/world/2243805",
       "youtube": [
-        "TRUMP E PUTIN PLANEJAM NEGOCIAÇÕES APÓS ATAQUES NA UCRÂNIA ANTES DO CESSAR-FOGO"
+        "TRUMP NOTIFICA CONGRESSO SOBRE ATAQUES MILITARES CONTRA INSTALAÇÕES EM CUBA"
       ],
       "thumbnail": [
-        "TRUMP E PUTIN PLANEJAM NEGOCIAÇÕES APÓS ATAQUES NA UCRÂNIA ANTES DO CESSAR-FOGO"
+        "TRUMP NOTIFICA CONGRESSO SOBRE ATAQUES MILITARES CONTRA INSTALAÇÕES EM CUBA"
+      ]
+    },
+    {
+      "id": "n-18ba9be47d7a986688913a59",
+      "cat": "Mundo",
+      "type": "Crises e geopolítica",
+      "title": "Trump considera retomar combate pleno contra o Irã e reúne ministros",
+      "source": "www.yomiuri.co.jp",
+      "date": "31/12",
+      "url": "https://www.yomiuri.co.jp/world/20261231-GYT1T00095/",
+      "youtube": [
+        "GOVERNO DOS EUA ANALISA RETOMADA DE CONFLITO ARMADO DIRETO CONTRA O IRÃ"
+      ],
+      "thumbnail": [
+        "GOVERNO DOS EUA ANALISA RETOMADA DE CONFLITO ARMADO DIRETO CONTRA O IRÃ"
+      ]
+    },
+    {
+      "id": "n-13be8552032f20d70933ca6d",
+      "cat": "Mundo",
+      "type": "Crises e geopolítica",
+      "title": "Chanceler alemão promete em discurso de Ano Novo ajudar a encerrar o conflito na Ucrânia",
+      "source": "tass.com",
+      "date": "31/12",
+      "url": "https://tass.com/world/2243783",
+      "youtube": [
+        "CHANCELER ALEMÃO PROMETE ESFORÇOS PARA ENCERRAR A GUERRA NA UCRÂNIA EM 2027"
+      ],
+      "thumbnail": [
+        "CHANCELER ALEMÃO PROMETE ESFORÇOS PARA ENCERRAR A GUERRA NA UCRÂNIA EM 2027"
+      ]
+    },
+    {
+      "id": "n-dd853449c4ec289b014baed5",
+      "cat": "Mundo",
+      "type": "Crises e geopolítica",
+      "title": "Cinegrafista da Al Jazeera é morto em ataque de drone a hotel no Sudão",
+      "source": "www.bbc.com",
+      "date": "31/12",
+      "url": "https://www.bbc.com/news/articles/cw0kkx3gdgz4o",
+      "youtube": [
+        "CINEGRAFISTA DA AL JAZEERA MORRE APÓS ATAQUE DE DRONE CONTRA HOTEL NO SUDÃO"
+      ],
+      "thumbnail": [
+        "CINEGRAFISTA DA AL JAZEERA MORRE APÓS ATAQUE DE DRONE CONTRA HOTEL NO SUDÃO"
       ]
     },
     {
@@ -247,180 +277,150 @@
       "date": "31/12",
       "url": "https://g1.globo.com/carros/noticia/2026/12/31/trump-sanciona-lei-que-proibe-carros-chineses-nos-eua-ate-pelo-menos-2042.ghtml",
       "youtube": [
-        "LEI SANCIONADA POR TRUMP VETA VEÍCULOS CHINESES NOS ESTADOS UNIDOS ATÉ O ANO 2042"
+        "LEI SANCIONADA POR TRUMP VETA VEÍCULOS CHINESES NOS ESTADOS UNIDOS ATÉ 2042"
       ],
       "thumbnail": [
-        "LEI SANCIONADA POR TRUMP VETA VEÍCULOS CHINESES NOS ESTADOS UNIDOS ATÉ O ANO 2042"
+        "LEI SANCIONADA POR TRUMP VETA VEÍCULOS CHINESES NOS ESTADOS UNIDOS ATÉ 2042"
       ]
     },
     {
-      "id": "n-442db43f089746c962a62e5c",
+      "id": "n-09e5a109e1630c294f13fb29",
       "cat": "Mundo",
       "type": "Crises e geopolítica",
-      "title": "Nvidia aprofunda presença em Taiwan com investimento de US$ 45 milhões em escritório",
-      "source": "www.channelnewsasia.com",
+      "title": "Israel matou um palestino a cada seis horas em 2026, diz B’Tselem",
+      "source": "www.aljazeera.com",
       "date": "31/12",
-      "url": "https://www.channelnewsasia.com/east-asia/nvidia-taiwan-investment-headquarters-office-jensen-huang-6744016",
+      "url": "https://www.aljazeera.com/news/2026/12/31/israel-killed-one-palestinian-every-six-hours-in-2026-btselem-says?traffic_source=rss",
       "youtube": [
-        "NVIDIA AMPLIA INVESTIMENTOS E REFORÇA PRESENÇA ESTRATÉGICA NO MERCADO DE TAIWAN"
+        "ORGANIZAÇÃO APONTA ALTA MORTALIDADE DE PALESTINOS EM CONFLITO COM ISRAEL DURANTE 2026"
       ],
       "thumbnail": [
-        "NVIDIA AMPLIA INVESTIMENTOS E REFORÇA PRESENÇA ESTRATÉGICA NO MERCADO DE TAIWAN"
+        "ORGANIZAÇÃO APONTA ALTA MORTALIDADE DE PALESTINOS EM CONFLITO COM ISRAEL DURANTE 2026"
       ]
     },
     {
-      "id": "n-9a288f8545cf197ece08e227",
+      "id": "n-05922c5b7f3cf0e5e0833984",
       "cat": "Mundo",
-      "type": "Notícias",
-      "title": "ONU impotente diante do arbítrio de Trump",
-      "source": "www1.folha.uol.com.br",
-      "date": "30/12",
-      "url": "https://www1.folha.uol.com.br/opiniao/2026/12/onu-impotente-diante-do-arbitrio-de-trump.shtml",
-      "youtube": [
-        "ONU DEMONSTRA FRAGILIDADE E IMPOTÊNCIA FRENTE ÀS DECISÕES UNILATERAIS DE TRUMP"
-      ],
-      "thumbnail": [
-        "ONU DEMONSTRA FRAGILIDADE E IMPOTÊNCIA FRENTE ÀS DECISÕES UNILATERAIS DE TRUMP"
-      ]
-    },
-    {
-      "id": "n-c9ecdd961b52d35f82d69f3d",
-      "cat": "Mundo",
-      "type": "Notícias",
-      "title": "Petróleo do Texas cai 3,26% no fechamento após aumento nos estoques de petróleo dos EUA",
-      "source": "efe.com",
-      "date": "30/12",
-      "url": "https://efe.com/economia/2026-12-30/petroleo-texas-cierre-incremento-reservas-crudo/",
-      "youtube": [
-        "PREÇO DO PETRÓLEO NO TEXAS DESPENCA APÓS CRESCIMENTO DOS ESTOQUES NOS ESTADOS UNIDOS"
-      ],
-      "thumbnail": [
-        "PREÇO DO PETRÓLEO NO TEXAS DESPENCA APÓS CRESCIMENTO DOS ESTOQUES NOS ESTADOS UNIDOS"
-      ]
-    },
-    {
-      "id": "n-057e79ebb1de86b46d8d649b",
-      "cat": "Mundo",
-      "type": "Economia e impostos",
-      "title": "Inflação da Coreia do Sul em 2026 acelera para 2,7%, aumenta perspectivas de aumento das taxas em 2027",
+      "type": "Política e instituições",
+      "title": "Sem governo fantoche: mensagem dura do presidente das Maldivas a vizinho não nomeado em meio a tensões com a Índia",
       "source": "economictimes.indiatimes.com",
       "date": "31/12",
-      "url": "https://economictimes.indiatimes.com/markets/us-stocks/wall-street-guide/south-koreas-2026-inflation-accelerates-to-2-7-raises-prospects-of-rate-hikes-in-2027/articleshow/137188866.cms",
+      "url": "https://economictimes.indiatimes.com/news/international/world-news/maldives-president-muizzus-oblique-reference-to-neighbour-that-would-harm-us-draws-criticism/articleshow/137191242.cms",
       "youtube": [
-        "INFLAÇÃO EM ALTA NA COREIA DO SUL GERA EXPECTATIVA DE ELEVAÇÃO NOS JUROS EM 2027"
+        "PRESIDENTE DAS MALDIVAS REJEITA INTERFERÊNCIA E MANTÉM TENSÃO DIPLOMÁTICA REGIONAL"
       ],
       "thumbnail": [
-        "INFLAÇÃO EM ALTA NA COREIA DO SUL GERA EXPECTATIVA DE ELEVAÇÃO NOS JUROS EM 2027"
+        "PRESIDENTE DAS MALDIVAS REJEITA INTERFERÊNCIA E MANTÉM TENSÃO DIPLOMÁTICA REGIONAL"
       ]
     },
     {
-      "id": "n-e236163415a47631d60b1fd1",
+      "id": "n-85b1fdc95771b59d62cc7949",
       "cat": "Mundo",
-      "type": "Crises e geopolítica",
-      "title": "Woolworths: Gigante varejista australiana anuncia perdas de A$ 1 bilhão após ataque cibernético",
+      "type": "Notícias",
+      "title": "Por que a Coreia do Sul passou de ser um país 'exportador de bebês' a fechar o ano sem autorizar nenhuma adoção internacional",
       "source": "www.bbc.com",
       "date": "31/12",
-      "url": "https://www.bbc.com/news/articles/cm933gg8dwl2o",
+      "url": "https://www.bbc.com/mundo/articles/cx4gg2l635zvo",
       "youtube": [
-        "ATAQUE CIBERNÉTICO CAUSA PREJUÍZO MILIONÁRIO À REDE VAREJISTA AUSTRALIANA WOOLWORTHS"
+        "COREIA DO SUL REGISTRA FIM HISTÓRICO DE ADOÇÕES INTERNACIONAIS APÓS DÉCADAS"
       ],
       "thumbnail": [
-        "ATAQUE CIBERNÉTICO CAUSA PREJUÍZO MILIONÁRIO À REDE VAREJISTA AUSTRALIANA WOOLWORTHS"
+        "COREIA DO SUL REGISTRA FIM HISTÓRICO DE ADOÇÕES INTERNACIONAIS APÓS DÉCADAS"
       ]
     },
     {
-      "id": "n-5c93b40c12a377e7a2e1d83d",
+      "id": "n-a2e578ebd23b2e94cdf402c3",
       "cat": "Mundo",
-      "type": "Notícias",
-      "title": "Guterres elogia a missão da UNIFIL no Líbano à medida que o mandato das forças de paz termina",
-      "source": "www.aljazeera.com",
+      "type": "Política e instituições",
+      "title": "Friedrich Merz: baixa aprovação e eleições cruciais em 2027",
+      "source": "www.dw.com",
       "date": "31/12",
-      "url": "https://www.aljazeera.com/news/2026/12/31/guterres-praises-unifil-mission-in-lebanon-as-peacekeepers-mandate-ends?traffic_source=rss",
+      "url": "https://www.dw.com/en/germany-2027-a-fateful-year-for-chancellor-merz/a-80320295?maca=en-rss-en-top-1022-xml-atom",
       "youtube": [
-        "GUTERRES ENALTECE ATUAÇÃO DAS FORÇAS DE PAZ NO LÍBANO NO FIM DA MISSÃO DA UNIFIL"
+        "LÍDER ALEMÃO FRIEDRICH MERZ ENFRENTA CRISE DE POPULARIDADE ANTES DE ELEIÇÕES"
       ],
       "thumbnail": [
-        "GUTERRES ENALTECE ATUAÇÃO DAS FORÇAS DE PAZ NO LÍBANO NO FIM DA MISSÃO DA UNIFIL"
+        "LÍDER ALEMÃO FRIEDRICH MERZ ENFRENTA CRISE DE POPULARIDADE ANTES DE ELEIÇÕES"
       ]
     },
     {
-      "id": "n-4b2dd7481161ded4a14a1d0b",
+      "id": "n-d71514c1aaf987c6a964cd76",
       "cat": "Mundo",
       "type": "Notícias",
-      "title": "Presidente israelense condena ataques racistas contra minoria árabe",
-      "source": "www.aljazeera.com",
+      "title": "Boom de subsídios ao consumidor na China diminui, deixando problema de demanda sem solução",
+      "source": "www.channelnewsasia.com",
       "date": "31/12",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/31/israeli-president-condemns-racist-attacks-against-arab-minority?traffic_source=rss",
+      "url": "https://www.channelnewsasia.com/east-asia/china-consumer-subsidy-demand-problem-6744186",
       "youtube": [
-        "PRESIDENTE DE ISRAEL REPELE AÇÕES RACISTAS CONTRA A POPULAÇÃO DE ORIGEM ÁRABE"
+        "FIM DE SUBSÍDIOS NA CHINA GERA DIFICULDADES PARA RECUPERAÇÃO DA DEMANDA INTERNA"
       ],
       "thumbnail": [
-        "PRESIDENTE DE ISRAEL REPELE AÇÕES RACISTAS CONTRA A POPULAÇÃO DE ORIGEM ÁRABE"
+        "FIM DE SUBSÍDIOS NA CHINA GERA DIFICULDADES PARA RECUPERAÇÃO DA DEMANDA INTERNA"
       ]
     }
   ],
   "photos": {
-    "n-37ebe90291b7b0828f144be8": {
-      "unavailable": true
-    },
-    "n-168973f551dba8dbb59e794d": {
-      "unavailable": true
-    },
-    "n-373e4a46ad485e847c1d5d4c": {
-      "unavailable": true
-    },
-    "n-7457a158a92aee64c8e7669f": {
+    "n-cbc206123dd7a6b21ffd1a57": {
       "unavailable": true
     },
     "n-ef01d5cb9bcae18aa4482faf": {
       "unavailable": true
     },
-    "n-37464f2acb81fdab35b411da": {
+    "n-d08731d3cc3b66c25487af23": {
       "unavailable": true
     },
     "n-b06cfd43000a3bd7088a90be": {
       "unavailable": true
     },
-    "n-4293f7ac5ef8903bf691c115": {
+    "n-70c6ccaefc40be60a2137c7e": {
+      "unavailable": true
+    },
+    "n-5d0733192d5cba5634c66126": {
       "unavailable": true
     },
     "n-35773609e5f04d4e497698b2": {
       "unavailable": true
     },
-    "n-df5316ee2d6661cdecb49c12": {
+    "n-4293f7ac5ef8903bf691c115": {
       "unavailable": true
     },
-    "n-9000594cc452e18626af74e6": {
+    "n-b2bf308ae1b3687b53bfcd28": {
       "unavailable": true
     },
-    "n-dc3b1fde770fda37f2cb282b": {
+    "n-61d92b68ccb4aefdafd0fc50": {
       "unavailable": true
     },
-    "n-68205ed46d65f49c6252673b": {
+    "n-2a430f773715d0a41335b815": {
+      "unavailable": true
+    },
+    "n-8971df033dd950ff78b41a4e": {
+      "unavailable": true
+    },
+    "n-18ba9be47d7a986688913a59": {
+      "unavailable": true
+    },
+    "n-13be8552032f20d70933ca6d": {
+      "unavailable": true
+    },
+    "n-dd853449c4ec289b014baed5": {
       "unavailable": true
     },
     "n-e766ad51ea83e6870eb4028b": {
       "unavailable": true
     },
-    "n-442db43f089746c962a62e5c": {
+    "n-09e5a109e1630c294f13fb29": {
       "unavailable": true
     },
-    "n-9a288f8545cf197ece08e227": {
+    "n-05922c5b7f3cf0e5e0833984": {
       "unavailable": true
     },
-    "n-c9ecdd961b52d35f82d69f3d": {
+    "n-85b1fdc95771b59d62cc7949": {
       "unavailable": true
     },
-    "n-057e79ebb1de86b46d8d649b": {
+    "n-a2e578ebd23b2e94cdf402c3": {
       "unavailable": true
     },
-    "n-e236163415a47631d60b1fd1": {
-      "unavailable": true
-    },
-    "n-5c93b40c12a377e7a2e1d83d": {
-      "unavailable": true
-    },
-    "n-4b2dd7481161ded4a14a1d0b": {
+    "n-d71514c1aaf987c6a964cd76": {
       "unavailable": true
     }
   },
