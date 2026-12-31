@@ -2,75 +2,58 @@
   "schema": 1,
   "status": "publicada",
   "date": "2026-12-31",
-  "updatedAt": "2026-12-31T07:03:13.202282-03:00",
-  "lead": "n-7591746151a83953ca86f1c1",
+  "updatedAt": "2026-12-31T08:03:39.910353-03:00",
+  "lead": "n-e5fb5c211f357293a4ff1a10",
   "cover": [
-    "n-73d24f9922021e19d0284092",
     "n-28bcd84f2e1448e374501436",
+    "n-98800fed1cec1b09fe8077ca",
+    "n-9e382ba7de2b3ab179f5c36b",
     "n-7675d7acabdb3a8a66e7cdae",
-    "n-cba3edcb90eff616453671d0",
-    "n-7591746151a83953ca86f1c1",
+    "n-e5fb5c211f357293a4ff1a10",
     "n-8971df033dd950ff78b41a4e",
-    "n-6ff70f7a63f56c123a970d14",
-    "n-4ba1fe79ab3f58760f0baf5d",
-    "n-246d7221e4bf86df456bbac1"
+    "n-914e947c87f653cddd110097",
+    "n-8bea8b8d3f09a65d942eed3f",
+    "n-d67f178c42aef0d961f6fedc"
   ],
   "daily": {
     "Brasil": [
-      "n-7591746151a83953ca86f1c1",
-      "n-73d24f9922021e19d0284092",
+      "n-e5fb5c211f357293a4ff1a10",
       "n-28bcd84f2e1448e374501436",
-      "n-7675d7acabdb3a8a66e7cdae",
-      "n-cba3edcb90eff616453671d0"
+      "n-98800fed1cec1b09fe8077ca",
+      "n-9e382ba7de2b3ab179f5c36b",
+      "n-7675d7acabdb3a8a66e7cdae"
     ],
     "Mundo": [
       "n-8971df033dd950ff78b41a4e",
-      "n-6ff70f7a63f56c123a970d14",
-      "n-4ba1fe79ab3f58760f0baf5d",
-      "n-246d7221e4bf86df456bbac1",
-      "n-dd853449c4ec289b014baed5"
+      "n-914e947c87f653cddd110097",
+      "n-8bea8b8d3f09a65d942eed3f",
+      "n-d67f178c42aef0d961f6fedc",
+      "n-26086b128fc0d05d4ffad4b3"
     ]
   },
   "videoTitles": [
-    "EUA PROÍBEM CARROS CHINESES / GOVERNO LULA ENFRENTA DERROTAS BILIONÁRIAS NO JUDICIÁRIO",
-    "DAMARES MANTÉM OPOSIÇÃO A LULA / AUMENTO NA TARIFA DO COBRE PELOS EUA AFETA ECONOMIA",
-    "MARINA REBATE COMENTÁRIO DE LULA / MUDANÇAS NAS REGRAS DE IMPORTAÇÃO DE VEÍCULOS PELOS EUA"
+    "LULA ANUNCIA MINISTÉRIO / TENSÃO ENTRE EUA E CUBA",
+    "DELAÇÃO DO PCC NO BRASIL / DERROTAS DO GOVERNO NO STF"
   ],
   "coverThumbnails": [
-    "EQUIPE DE LULA TEM APENAS DEZ MULHERES ENTRE OS QUARENTA E UM MINISTROS NOMEADOS",
-    "EUA PROÍBEM VENDA DE CARROS CHINESES EM MERCADO AMERICANO ATÉ O ANO DE 2042",
-    "SENADORA DAMARES VOTA ALINHADA AO GOVERNO LULA E SURPREENDE NO SENADO FEDERAL",
-    "GOVERNO TRUMP NOTIFICA CONGRESSO SOBRE ATAQUES MILITARES REALIZADOS CONTRA CUBA"
+    "LULA FORMA EQUIPE MINISTERIAL COM 41 CARGOS E PREDOMÍNIO MASCULINO",
+    "DERROTAS JUDICIAIS NO STF E STJ CUSTAM BILHÕES AO GOVERNO FEDERAL",
+    "RÚSSIA LANÇA ATAQUE MASSIVO E ATINGE INSTALAÇÃO NUCLEAR NA UCRÂNIA"
   ],
   "news": [
     {
-      "id": "n-7591746151a83953ca86f1c1",
+      "id": "n-e5fb5c211f357293a4ff1a10",
       "cat": "Brasil",
       "type": "Política e instituições",
-      "title": "Mulheres ocuparão apenas 10 dos 41 cargos do primeiro escalão do Lula 4",
-      "source": "noticias.uol.com.br",
-      "date": "31/12",
-      "url": "https://noticias.uol.com.br/politica/ultimas-noticias/2026/12/31/mulheres-ocuparao-apenas-10-dos-41-cargos-do-primeiro-escalao-do-lula-4.ghtm",
+      "title": "O novo Governo de Lula terá 41 ministros: 31 homens e 10 mulheres",
+      "source": "efe.com",
+      "date": "30/12",
+      "url": "https://efe.com/mundo/2026-12-30/nuevo-gobierno-lula-da-silva-brasil-ministros/",
       "youtube": [
-        "LULA ANUNCIA EQUIPE COM APENAS DEZ MULHERES ENTRE OS QUARENTA E UM NOVOS MINISTROS NO BRASIL"
+        "LULA ANUNCIA EQUIPE DE 41 MINISTROS COM PREDOMÍNIO MASCULINO NA COMPOSIÇÃO DA GESTÃO"
       ],
       "thumbnail": [
-        "LULA ANUNCIA EQUIPE COM APENAS DEZ MULHERES ENTRE OS QUARENTA E UM NOVOS MINISTROS NO BRASIL"
-      ]
-    },
-    {
-      "id": "n-73d24f9922021e19d0284092",
-      "cat": "Brasil",
-      "type": "Política e instituições",
-      "title": "Damares amplia coincidência de votos com Lula e encosta na média do Senado",
-      "source": "noticias.uol.com.br",
-      "date": "31/12",
-      "url": "https://noticias.uol.com.br/politica/ultimas-noticias/2026/12/31/damares-amplia-coincidencia-de-votos-com-lula-e-encosta-na-media-do-senado.htm",
-      "youtube": [
-        "SENADORA DAMARES ALINHA VOTOS COM GOVERNO LULA E SURPREENDE EM MÉDIA NO PARLAMENTO FEDERAL"
-      ],
-      "thumbnail": [
-        "SENADORA DAMARES ALINHA VOTOS COM GOVERNO LULA E SURPREENDE EM MÉDIA NO PARLAMENTO FEDERAL"
+        "LULA ANUNCIA EQUIPE DE 41 MINISTROS COM PREDOMÍNIO MASCULINO NA COMPOSIÇÃO DA GESTÃO"
       ]
     },
     {
@@ -82,40 +65,10 @@
       "date": "31/12",
       "url": "https://www.estadao.com.br/economia/apos-ciclo-da-vitorias-governo-acumula-r-822-bi-em-derrotas-no-stf-e-stj-em-2026/",
       "youtube": [
-        "GOVERNO FEDERAL SOMA PREJUÍZO DE MAIS DE OITENTA BILHÕES EM DERROTAS JUDICIAIS NO ANO DE 2026"
+        "GOVERNO FEDERAL ACUMULA PREJUÍZO DE BILHÕES EM DERROTAS JUDICIAIS NO STF E STJ"
       ],
       "thumbnail": [
-        "GOVERNO FEDERAL SOMA PREJUÍZO DE MAIS DE OITENTA BILHÕES EM DERROTAS JUDICIAIS NO ANO DE 2026"
-      ]
-    },
-    {
-      "id": "n-7675d7acabdb3a8a66e7cdae",
-      "cat": "Brasil",
-      "type": "Política e instituições",
-      "title": "Após ficar fora do governo, Marina reage à fala de Lula sobre estar cansada",
-      "source": "www.estadao.com.br",
-      "date": "31/12",
-      "url": "https://www.estadao.com.br/politica/apos-ficar-fora-do-governo-marina-reage-a-fala-de-lula-sobre-estar-cansada-npr/",
-      "youtube": [
-        "FORA DO NOVO GOVERNO MARINA SILVA REBATE DECLARAÇÃO DE LULA SOBRE EXAUSTÃO E PERMANÊNCIA"
-      ],
-      "thumbnail": [
-        "FORA DO NOVO GOVERNO MARINA SILVA REBATE DECLARAÇÃO DE LULA SOBRE EXAUSTÃO E PERMANÊNCIA"
-      ]
-    },
-    {
-      "id": "n-cba3edcb90eff616453671d0",
-      "cat": "Brasil",
-      "type": "Política e instituições",
-      "title": "Damares reafirma ser oposição a Lula 'desde o primeiro dia' do mandato",
-      "source": "noticias.uol.com.br",
-      "date": "31/12",
-      "url": "https://noticias.uol.com.br/politica/ultimas-noticias/2026/12/31/damares-reafirma-ser-oposicao-a-lula-desde-o-primeiro-dia-do-mandato.htm",
-      "youtube": [
-        "DAMARES ALVES REFORÇA POSTURA CRÍTICA E OPOSIÇÃO TOTAL AO GOVERNO LULA DESDE A POSSE INICIAL"
-      ],
-      "thumbnail": [
-        "DAMARES ALVES REFORÇA POSTURA CRÍTICA E OPOSIÇÃO TOTAL AO GOVERNO LULA DESDE A POSSE INICIAL"
+        "GOVERNO FEDERAL ACUMULA PREJUÍZO DE BILHÕES EM DERROTAS JUDICIAIS NO STF E STJ"
       ]
     },
     {
@@ -127,10 +80,10 @@
       "date": "31/12",
       "url": "https://www.correiobraziliense.com.br/politica/2026/12/7561655-brasil-quer-ser-mediador-da-crise-entre-eua-e-cuba.html",
       "youtube": [
-        "ITAMARATY BUSCA PAPEL DE MEDIADOR NA TENSÃO DIPLOMÁTICA ENTRE ESTADOS UNIDOS E CUBA"
+        "BRASIL SE OFERECE PARA MEDIAR CRISE DIPLOMÁTICA ENTRE ESTADOS UNIDOS E CUBA"
       ],
       "thumbnail": [
-        "ITAMARATY BUSCA PAPEL DE MEDIADOR NA TENSÃO DIPLOMÁTICA ENTRE ESTADOS UNIDOS E CUBA"
+        "BRASIL SE OFERECE PARA MEDIAR CRISE DIPLOMÁTICA ENTRE ESTADOS UNIDOS E CUBA"
       ]
     },
     {
@@ -142,160 +95,235 @@
       "date": "31/12",
       "url": "https://noticias.uol.com.br/colunas/josmar-jozino/2026/12/31/preso-do-alto-escalao-do-pcc-faz-delacao-e-pode-virar-o-novo-gritzbach.htm",
       "youtube": [
-        "DELAÇÃO DE LÍDER DO PCC PODE REVELAR NOVOS ESQUEMAS E ESCÂNDALOS NO CRIME ORGANIZADO"
+        "LÍDER DO PCC FECHA ACORDO DE DELAÇÃO PREMIADA E GERA TEMOR NO MUNDO DO CRIME"
       ],
       "thumbnail": [
-        "DELAÇÃO DE LÍDER DO PCC PODE REVELAR NOVOS ESQUEMAS E ESCÂNDALOS NO CRIME ORGANIZADO"
+        "LÍDER DO PCC FECHA ACORDO DE DELAÇÃO PREMIADA E GERA TEMOR NO MUNDO DO CRIME"
       ]
     },
     {
-      "id": "n-bf3c69c8574c9e1cdd23d178",
-      "cat": "Brasil",
-      "type": "Notícias",
-      "title": "MEI: contribuição mensal aumenta em 2027; veja os novos valores",
-      "source": "g1.globo.com",
-      "date": "31/12",
-      "url": "https://g1.globo.com/empreendedorismo/noticia/2026/12/31/mei-tera-contribuicao-mensal-maior-em-2027-veja-os-novos-valores.ghtml",
-      "youtube": [
-        "CONTRIBUIÇÃO MENSAL PARA OS MICROEMPREENDEDORES INDIVIDUAIS FICA MAIS CARA A PARTIR DE JANEIRO"
-      ],
-      "thumbnail": [
-        "CONTRIBUIÇÃO MENSAL PARA OS MICROEMPREENDEDORES INDIVIDUAIS FICA MAIS CARA A PARTIR DE JANEIRO"
-      ]
-    },
-    {
-      "id": "n-26a44163402d68e07748ceee",
+      "id": "n-7675d7acabdb3a8a66e7cdae",
       "cat": "Brasil",
       "type": "Política e instituições",
-      "title": "Eleições indiretas para quem governa o Brasil",
+      "title": "Após ficar fora do governo, Marina reage à fala de Lula sobre estar cansada",
       "source": "www.estadao.com.br",
       "date": "31/12",
-      "url": "https://www.estadao.com.br/opiniao/espaco-aberto/eleicoes-indiretas-para-quem-governa-o-brasil/",
+      "url": "https://www.estadao.com.br/politica/apos-ficar-fora-do-governo-marina-reage-a-fala-de-lula-sobre-estar-cansada-npr/",
       "youtube": [
-        "DEBATE SOBRE MUDANÇAS NO SISTEMA ELEITORAL E A ESCOLHA DE QUEM COMANDA O BRASIL AVANÇA"
+        "MARINA SILVA RESPONDE DECLARAÇÃO DE LULA APÓS FICAR FORA DO NOVO MINISTÉRIO"
       ],
       "thumbnail": [
-        "DEBATE SOBRE MUDANÇAS NO SISTEMA ELEITORAL E A ESCOLHA DE QUEM COMANDA O BRASIL AVANÇA"
+        "MARINA SILVA RESPONDE DECLARAÇÃO DE LULA APÓS FICAR FORA DO NOVO MINISTÉRIO"
       ]
     },
     {
-      "id": "n-b4abe1038319d77d5ee96107",
+      "id": "n-73d24f9922021e19d0284092",
       "cat": "Brasil",
-      "type": "Notícias",
-      "title": "Quem assume as vagas dos 14 parlamentares que serão ministros? Veja a lista",
+      "type": "Política e instituições",
+      "title": "Damares amplia coincidência de votos com Lula e encosta na média do Senado",
       "source": "noticias.uol.com.br",
       "date": "31/12",
-      "url": "https://noticias.uol.com.br/politica/ultimas-noticias/2026/12/31/quem-assume-as-vagas-dos-14-parlamentares-que-serao-ministros-veja-a-lista.ghtm",
+      "url": "https://noticias.uol.com.br/politica/ultimas-noticias/2026/12/31/damares-amplia-coincidencia-de-votos-com-lula-e-encosta-na-media-do-senado.htm",
       "youtube": [
-        "SAIBA QUAIS SUPLENTES ASSUMEM VAGAS NO CONGRESSO APÓS ESCOLHA DE MINISTROS DO NOVO GOVERNO"
+        "DAMARES ALINHA VOTOS COM GOVERNO LULA E SURPREENDE COM MÉDIA NO SENADO FEDERAL"
       ],
       "thumbnail": [
-        "SAIBA QUAIS SUPLENTES ASSUMEM VAGAS NO CONGRESSO APÓS ESCOLHA DE MINISTROS DO NOVO GOVERNO"
+        "DAMARES ALINHA VOTOS COM GOVERNO LULA E SURPREENDE COM MÉDIA NO SENADO FEDERAL"
       ]
     },
     {
-      "id": "n-960142cc7c4c354d5e848484",
+      "id": "n-401d5f98038ac46f6d0a05fe",
       "cat": "Brasil",
-      "type": "Economia e impostos",
-      "title": "Juros, IA e petróleo: as grandes perguntas que vão mover os mercados em 2027",
-      "source": "www.infomoney.com.br",
+      "type": "Notícias",
+      "title": "Fundação Biblioteca Nacional nomeia substituto para coordenação do Pronac",
+      "source": "www.otempo.com.br",
       "date": "31/12",
-      "url": "https://www.infomoney.com.br/business/global/juros-ia-e-petroleo-as-grandes-perguntas-que-vao-mover-os-mercados-em-2027/",
+      "url": "https://www.otempo.com.br/politica/2026/12/31/fundacao-biblioteca-nacional-nomeia-substituto-para-coordenacao-do-pronac",
       "youtube": [
-        "TAXAS DE JUROS E AVANÇO DA INTELIGÊNCIA ARTIFICIAL DEFINEM O CENÁRIO ECONÔMICO PARA 2027"
+        "BIBLIOTECA NACIONAL DEFINE NOVO NOME PARA COMANDAR A COORDENAÇÃO DO PRONAC"
       ],
       "thumbnail": [
-        "TAXAS DE JUROS E AVANÇO DA INTELIGÊNCIA ARTIFICIAL DEFINEM O CENÁRIO ECONÔMICO PARA 2027"
+        "BIBLIOTECA NACIONAL DEFINE NOVO NOME PARA COMANDAR A COORDENAÇÃO DO PRONAC"
+      ]
+    },
+    {
+      "id": "n-cbbe61d9261f349adcaba5f0",
+      "cat": "Brasil",
+      "type": "Notícias",
+      "title": "Capitão da reserva é reformado por invalidez pelo Exército",
+      "source": "www.otempo.com.br",
+      "date": "30/12",
+      "url": "https://www.otempo.com.br/politica/2026/12/30/capitao-da-reserva-e-reformado-por-invalidez-pelo-exercito",
+      "youtube": [
+        "EXÉRCITO CONCEDE REFORMA POR INVALIDEZ PARA CAPITÃO DA RESERVA MILITAR"
+      ],
+      "thumbnail": [
+        "EXÉRCITO CONCEDE REFORMA POR INVALIDEZ PARA CAPITÃO DA RESERVA MILITAR"
+      ]
+    },
+    {
+      "id": "n-97c9c565cc2184d547972e50",
+      "cat": "Brasil",
+      "type": "Notícias",
+      "title": "GCM prende duas mulheres em flagrante por furto em duas farmácias em São Caetano do Sul (SP)",
+      "source": "www.otempo.com.br",
+      "date": "30/12",
+      "url": "https://www.otempo.com.br/sao-paulo/2026/12/30/gcm-prende-duas-mulheres-em-flagrante-por-furto-em-duas-farmacias-em-sao-caetano-do-sul-sp",
+      "youtube": [
+        "GUARDA MUNICIPAL PRENDE DUAS MULHERES APÓS FURTO EM FARMÁCIAS NO ABC PAULISTA"
+      ],
+      "thumbnail": [
+        "GUARDA MUNICIPAL PRENDE DUAS MULHERES APÓS FURTO EM FARMÁCIAS NO ABC PAULISTA"
+      ]
+    },
+    {
+      "id": "n-ad9f23880376ae47cd18df4c",
+      "cat": "Brasil",
+      "type": "Notícias",
+      "title": "Adeus 2026",
+      "source": "www.otempo.com.br",
+      "date": "31/12",
+      "url": "https://www.otempo.com.br/blogs/paulo-navarro/2026/12/31/adeus-2026",
+      "youtube": [
+        "PAÍS SE DESPEDE DO ANO DE 2026 COM BALANÇO DE DESAFIOS E MUDANÇAS"
+      ],
+      "thumbnail": [
+        "PAÍS SE DESPEDE DO ANO DE 2026 COM BALANÇO DE DESAFIOS E MUDANÇAS"
+      ]
+    },
+    {
+      "id": "n-de20c4d44d3ae049a2b641a1",
+      "cat": "Brasil",
+      "type": "Notícias",
+      "title": "Vida e morte: Resumão de Por Você de 31 de dezembro a 09 de janeiro de 2027 (Triste fim)",
+      "source": "www.otempo.com.br",
+      "date": "30/12",
+      "url": "https://www.otempo.com.br/opiniao/andre-romano/2026/12/30/vida-e-morte-resumao-de-por-voce-de-31-de-dezembro-a-09-de-janeiro-de-2027-triste-fim",
+      "youtube": [
+        "RESUMO DA NOVELA POR VOCÊ TRAZ REVIRAVOLTAS E DRAMA NO INÍCIO DE 2027"
+      ],
+      "thumbnail": [
+        "RESUMO DA NOVELA POR VOCÊ TRAZ REVIRAVOLTAS E DRAMA NO INÍCIO DE 2027"
       ]
     },
     {
       "id": "n-8971df033dd950ff78b41a4e",
       "cat": "Mundo",
       "type": "Política e instituições",
-      "title": "Trump informa formalmente ao Congresso sobre ataques a Cuba um dia após a operação",
+      "title": "Trump informa formalmente o Congresso sobre ataques a Cuba um dia após a operação",
       "source": "tass.com",
       "date": "31/12",
       "url": "https://tass.com/world/2243805",
       "youtube": [
-        "TRUMP NOTIFICA O CONGRESSO AMERICANO SOBRE OS ATAQUES MILITARES REALIZADOS CONTRA CUBA"
+        "TRUMP NOTIFICA O CONGRESSO SOBRE OPERAÇÃO MILITAR REALIZADA CONTRA CUBA"
       ],
       "thumbnail": [
-        "TRUMP NOTIFICA O CONGRESSO AMERICANO SOBRE OS ATAQUES MILITARES REALIZADOS CONTRA CUBA"
+        "TRUMP NOTIFICA O CONGRESSO SOBRE OPERAÇÃO MILITAR REALIZADA CONTRA CUBA"
       ]
     },
     {
-      "id": "n-6ff70f7a63f56c123a970d14",
-      "cat": "Mundo",
-      "type": "Notícias",
-      "title": "Trump fecha o mercado americano para carros chineses pelo menos até 2042",
-      "source": "elpais.com",
-      "date": "31/12",
-      "url": "https://elpais.com/economia/2026-12-31/trump-cierra-el-mercado-estadounidense-a-los-coches-chinos-al-menos-hasta-2042.html",
-      "youtube": [
-        "GOVERNO TRUMP BLOQUEIA VENDA DE AUTOMÓVEIS CHINESES NO MERCADO AMERICANO ATÉ O ANO DE 2042"
-      ],
-      "thumbnail": [
-        "GOVERNO TRUMP BLOQUEIA VENDA DE AUTOMÓVEIS CHINESES NO MERCADO AMERICANO ATÉ O ANO DE 2042"
-      ]
-    },
-    {
-      "id": "n-4ba1fe79ab3f58760f0baf5d",
-      "cat": "Mundo",
-      "type": "Notícias",
-      "title": "Trump impõe tarifa de 15% sobre a importação de cobre a partir de 2027",
-      "source": "economia.uol.com.br",
-      "date": "31/12",
-      "url": "https://economia.uol.com.br/noticias/redacao/2026/12/31/trump-impoe-tarifa-de-15-sobre-a-importacao-de-cobre-a-partir-de-2027.ghtm",
-      "youtube": [
-        "NOVA TARIFA DE QUINZE POR CENTO SOBRE COBRE IMPORTADO PELOS EUA IMPACTA MERCADO GLOBAL"
-      ],
-      "thumbnail": [
-        "NOVA TARIFA DE QUINZE POR CENTO SOBRE COBRE IMPORTADO PELOS EUA IMPACTA MERCADO GLOBAL"
-      ]
-    },
-    {
-      "id": "n-246d7221e4bf86df456bbac1",
+      "id": "n-914e947c87f653cddd110097",
       "cat": "Mundo",
       "type": "Crises e geopolítica",
-      "title": "Trump considera novos ataques contra o Irã, segundo relatos",
-      "source": "www.spiegel.de",
+      "title": "O MAIOR ATAQUE da Rússia, instalação nuclear ligada à Europa atingida na Ucrânia? Incêndio massivo",
+      "source": "timesofindia.indiatimes.com",
       "date": "31/12",
-      "url": "https://www.spiegel.de/ausland/trump-soll-neue-angriffe-gegen-iran-erwaegen-a-f15c1aec-c083-4892-9294-f7839c1a9190#ref=rss",
+      "url": "https://timesofindia.indiatimes.com/home/videos/russias-biggest-attack-europe-linked-nuclear-facility-hit-in-ukraine-massive-fire-watch/videoshow/137181939.cms",
       "youtube": [
-        "EUA ANALISAM NOVAS AÇÕES MILITARES CONTRA O IRÃ EM MEIO À TENSÃO NO ORIENTE MÉDIO"
+        "GRANDE ATAQUE RUSSO ATINGE INSTALAÇÃO NUCLEAR NA UCRÂNIA E CAUSA INCÊNDIO"
       ],
       "thumbnail": [
-        "EUA ANALISAM NOVAS AÇÕES MILITARES CONTRA O IRÃ EM MEIO À TENSÃO NO ORIENTE MÉDIO"
+        "GRANDE ATAQUE RUSSO ATINGE INSTALAÇÃO NUCLEAR NA UCRÂNIA E CAUSA INCÊNDIO"
       ]
     },
     {
-      "id": "n-dd853449c4ec289b014baed5",
+      "id": "n-8bea8b8d3f09a65d942eed3f",
       "cat": "Mundo",
       "type": "Crises e geopolítica",
       "title": "Cinegrafista da Al Jazeera, Al-Tayeb Hassan, morto em ataque de drone a hotel no Sudão",
-      "source": "www.bbc.com",
+      "source": "www.bbc.co.uk",
       "date": "31/12",
-      "url": "https://www.bbc.com/news/articles/cw0kkx3gdgz4o",
+      "url": "https://www.bbc.co.uk/news/articles/cw0kkx3gdgz4o?at_medium=RSS&at_campaign=rss",
       "youtube": [
-        "CINEGRAFISTA DA AL JAZEERA É VÍTIMA FATAL DE ATAQUE DE DRONE CONTRA HOTEL NO SUDÃO"
+        "CINEGRAFISTA DA AL JAZEERA É MORTO EM ATAQUE DE DRONE CONTRA HOTEL NO SUDÃO"
       ],
       "thumbnail": [
-        "CINEGRAFISTA DA AL JAZEERA É VÍTIMA FATAL DE ATAQUE DE DRONE CONTRA HOTEL NO SUDÃO"
+        "CINEGRAFISTA DA AL JAZEERA É MORTO EM ATAQUE DE DRONE CONTRA HOTEL NO SUDÃO"
       ]
     },
     {
-      "id": "n-abc69647fc6f181219a5b41d",
+      "id": "n-d67f178c42aef0d961f6fedc",
       "cat": "Mundo",
-      "type": "Crises e geopolítica",
-      "title": "‘Barcos-robô’ levaram a guerra da Ucrânia à porta da Europa: entenda como funcionam os drones navais",
-      "source": "www.estadao.com.br",
+      "type": "Notícias",
+      "title": "Trump assina legislação para banir carros chineses do mercado dos EUA",
+      "source": "www.bbc.co.uk",
       "date": "31/12",
-      "url": "https://www.estadao.com.br/internacional/barcos-robo-levaram-a-guerra-da-ucrania-a-porta-da-europa-entenda-como-funcionam-os-drones-navais/",
+      "url": "https://www.bbc.co.uk/news/articles/cr622xg3x9z9o?at_medium=RSS&at_campaign=rss",
       "youtube": [
-        "TECNOLOGIA DE DRONES NAVAIS AUTÔNOMOS MUDA ESTRATÉGIA DE CONFLITO NA GUERRA DA UCRÂNIA"
+        "TRUMP ASSINA PROIBIÇÃO DE CARROS CHINESES NO MERCADO DOS ESTADOS UNIDOS"
       ],
       "thumbnail": [
-        "TECNOLOGIA DE DRONES NAVAIS AUTÔNOMOS MUDA ESTRATÉGIA DE CONFLITO NA GUERRA DA UCRÂNIA"
+        "TRUMP ASSINA PROIBIÇÃO DE CARROS CHINESES NO MERCADO DOS ESTADOS UNIDOS"
+      ]
+    },
+    {
+      "id": "n-26086b128fc0d05d4ffad4b3",
+      "cat": "Mundo",
+      "type": "Notícias",
+      "title": "Ônibus de turismo bate na Turquia, matando 23 e ferindo 25",
+      "source": "www.bbc.co.uk",
+      "date": "31/12",
+      "url": "https://www.bbc.co.uk/news/articles/cxg55q0zp831o?at_medium=RSS&at_campaign=rss",
+      "youtube": [
+        "TRAGÉDIA NA TURQUIA: ACIDENTE COM ÔNIBUS TURÍSTICO DEIXA 23 PESSOAS MORTAS"
+      ],
+      "thumbnail": [
+        "TRAGÉDIA NA TURQUIA: ACIDENTE COM ÔNIBUS TURÍSTICO DEIXA 23 PESSOAS MORTAS"
+      ]
+    },
+    {
+      "id": "n-94e9cd8db3b859f552377b9b",
+      "cat": "Mundo",
+      "type": "Política e instituições",
+      "title": "Irã arma poderosa milícia iraquiana em meio à repressão do governo do Iraque apoiado pelos EUA",
+      "source": "timesofindia.indiatimes.com",
+      "date": "31/12",
+      "url": "https://timesofindia.indiatimes.com/home/videos/iran-arms-powerful-iraqi-militia-amid-crackdown-by-baghdads-u-s-backed-government-watch/videoshow/137181445.cms",
+      "youtube": [
+        "IRÃ ENVIA ARMAS PARA MILÍCIA NO IRAQUE EM MEIO A CRISE COM OS ESTADOS UNIDOS"
+      ],
+      "thumbnail": [
+        "IRÃ ENVIA ARMAS PARA MILÍCIA NO IRAQUE EM MEIO A CRISE COM OS ESTADOS UNIDOS"
+      ]
+    },
+    {
+      "id": "n-8aab65fd53935edc1430a30d",
+      "cat": "Mundo",
+      "type": "Política e instituições",
+      "title": "Novo Congresso dos EUA coloca Trump em rota de colisão com os Democratas",
+      "source": "www.channelnewsasia.com",
+      "date": "31/12",
+      "url": "https://www.channelnewsasia.com/world/new-us-congress-donald-trump-collision-course-democrats-6744511",
+      "youtube": [
+        "NOVO CONGRESSO DOS EUA AUMENTA TENSÃO ENTRE TRUMP E A OPOSIÇÃO DEMOCRATA"
+      ],
+      "thumbnail": [
+        "NOVO CONGRESSO DOS EUA AUMENTA TENSÃO ENTRE TRUMP E A OPOSIÇÃO DEMOCRATA"
+      ]
+    },
+    {
+      "id": "n-47f0c8c471d10861d3c0b2dd",
+      "cat": "Mundo",
+      "type": "Escândalos e justiça",
+      "title": "Camboja detém norte-coreano sob acusações de fraude em criptomoedas de US$ 1,2 bilhão",
+      "source": "www.channelnewsasia.com",
+      "date": "31/12",
+      "url": "https://www.channelnewsasia.com/asia/cambodia-detains-north-korean-us12-billion-cryptocurrency-fraud-charges-6744241",
+      "youtube": [
+        "CAMBOJA PRENDE NORTE-COREANO ACUSADO DE FRAUDE BILIONÁRIA EM CRIPTOMOEDAS"
+      ],
+      "thumbnail": [
+        "CAMBOJA PRENDE NORTE-COREANO ACUSADO DE FRAUDE BILIONÁRIA EM CRIPTOMOEDAS"
       ]
     },
     {
@@ -307,72 +335,33 @@
       "date": "31/12",
       "url": "https://elpais.com/internacional/2026-12-31/un-hombre-mata-a-tiros-a-una-nina-romani-en-hungria-en-un-posible-crimen-racista.html",
       "youtube": [
-        "SUSPEITA DE CRIME RACISTA CHOCA HUNGRIA APÓS MORTE DE MENINA CIGANA EM ATAQUE ARMADO"
+        "HOMEM MATA CRIANÇA CIGANA A TIROS NA HUNGRIA EM POSSÍVEL CRIME DE ÓDIO"
       ],
       "thumbnail": [
-        "SUSPEITA DE CRIME RACISTA CHOCA HUNGRIA APÓS MORTE DE MENINA CIGANA EM ATAQUE ARMADO"
+        "HOMEM MATA CRIANÇA CIGANA A TIROS NA HUNGRIA EM POSSÍVEL CRIME DE ÓDIO"
       ]
     },
     {
-      "id": "n-47f0c8c471d10861d3c0b2dd",
-      "cat": "Mundo",
-      "type": "Escândalos e justiça",
-      "title": "Camboja detém norte-coreano por acusações de fraude de criptomoeda de US$ 1,2 bilhão",
-      "source": "www.channelnewsasia.com",
-      "date": "31/12",
-      "url": "https://www.channelnewsasia.com/asia/cambodia-detains-north-korean-us12-billion-cryptocurrency-fraud-charges-6744241",
-      "youtube": [
-        "CAMBOJA PRENDE NORTE-COREANO ACUSADO DE APLICAR GOLPE BILIONÁRIO COM CRIPTOMOEDAS"
-      ],
-      "thumbnail": [
-        "CAMBOJA PRENDE NORTE-COREANO ACUSADO DE APLICAR GOLPE BILIONÁRIO COM CRIPTOMOEDAS"
-      ]
-    },
-    {
-      "id": "n-592e7f24ce6c346e565245da",
-      "cat": "Mundo",
-      "type": "Economia e impostos",
-      "title": "Funcionários do Fed viram novos aumentos das taxas em 2027 à medida que a inflação permanece elevada, revelam as atas",
-      "source": "economictimes.indiatimes.com",
-      "date": "31/12",
-      "url": "https://economictimes.indiatimes.com/markets/us-stocks/wall-street-guide/fed-officials-saw-further-rate-hikes-in-2027-as-inflation-remains-elevated-meeting-minutes-reveal/articleshow/137193861.cms",
-      "youtube": [
-        "BANCO CENTRAL DOS EUA INDICA MANUTENÇÃO DE JUROS ALTOS PARA CONTROLAR INFLAÇÃO EM 2027"
-      ],
-      "thumbnail": [
-        "BANCO CENTRAL DOS EUA INDICA MANUTENÇÃO DE JUROS ALTOS PARA CONTROLAR INFLAÇÃO EM 2027"
-      ]
-    },
-    {
-      "id": "n-a7b07c24fcb48dc8f6ccf0a2",
+      "id": "n-4350e20ac2917c5a8852c01f",
       "cat": "Mundo",
       "type": "Notícias",
-      "title": "Pelo menos 23 pessoas morrem em acidente de ônibus no leste da Turquia",
-      "source": "www.spiegel.de",
+      "title": "Para Takaichi, 2027 decidirá a trajetória de seu mandato",
+      "source": "www.japantimes.co.jp",
       "date": "31/12",
-      "url": "https://www.spiegel.de/panorama/bezirk-tortum-mindestens-23-menschen-sterben-bei-busunglueck-im-osten-der-tuerkei-a-f7c3c7c4-839a-4a06-a714-894b093a22b5#ref=rss",
+      "url": "https://www.japantimes.co.jp/news/2026/12/31/japan/politics/japan-sanae-takaichi-2027/",
       "youtube": [
-        "ACIDENTE GRAVE DE ÔNIBUS NO LESTE DA TURQUIA DEIXA MAIS DE VINTE E TRÊS PESSOAS MORTAS"
+        "ANO DE 2027 SERÁ DECISIVO PARA O FUTURO POLÍTICO DA LÍDER JAPONESA TAKAICHI"
       ],
       "thumbnail": [
-        "ACIDENTE GRAVE DE ÔNIBUS NO LESTE DA TURQUIA DEIXA MAIS DE VINTE E TRÊS PESSOAS MORTAS"
+        "ANO DE 2027 SERÁ DECISIVO PARA O FUTURO POLÍTICO DA LÍDER JAPONESA TAKAICHI"
       ]
     }
   ],
   "photos": {
-    "n-7591746151a83953ca86f1c1": {
-      "unavailable": true
-    },
-    "n-73d24f9922021e19d0284092": {
+    "n-e5fb5c211f357293a4ff1a10": {
       "unavailable": true
     },
     "n-28bcd84f2e1448e374501436": {
-      "unavailable": true
-    },
-    "n-7675d7acabdb3a8a66e7cdae": {
-      "unavailable": true
-    },
-    "n-cba3edcb90eff616453671d0": {
       "unavailable": true
     },
     "n-98800fed1cec1b09fe8077ca": {
@@ -381,46 +370,55 @@
     "n-9e382ba7de2b3ab179f5c36b": {
       "unavailable": true
     },
-    "n-bf3c69c8574c9e1cdd23d178": {
+    "n-7675d7acabdb3a8a66e7cdae": {
       "unavailable": true
     },
-    "n-26a44163402d68e07748ceee": {
+    "n-73d24f9922021e19d0284092": {
       "unavailable": true
     },
-    "n-b4abe1038319d77d5ee96107": {
+    "n-401d5f98038ac46f6d0a05fe": {
       "unavailable": true
     },
-    "n-960142cc7c4c354d5e848484": {
+    "n-cbbe61d9261f349adcaba5f0": {
+      "unavailable": true
+    },
+    "n-97c9c565cc2184d547972e50": {
+      "unavailable": true
+    },
+    "n-ad9f23880376ae47cd18df4c": {
+      "unavailable": true
+    },
+    "n-de20c4d44d3ae049a2b641a1": {
       "unavailable": true
     },
     "n-8971df033dd950ff78b41a4e": {
       "unavailable": true
     },
-    "n-6ff70f7a63f56c123a970d14": {
+    "n-914e947c87f653cddd110097": {
       "unavailable": true
     },
-    "n-4ba1fe79ab3f58760f0baf5d": {
+    "n-8bea8b8d3f09a65d942eed3f": {
       "unavailable": true
     },
-    "n-246d7221e4bf86df456bbac1": {
+    "n-d67f178c42aef0d961f6fedc": {
       "unavailable": true
     },
-    "n-dd853449c4ec289b014baed5": {
+    "n-26086b128fc0d05d4ffad4b3": {
       "unavailable": true
     },
-    "n-abc69647fc6f181219a5b41d": {
+    "n-94e9cd8db3b859f552377b9b": {
       "unavailable": true
     },
-    "n-2106fc203735e415e14a9d72": {
+    "n-8aab65fd53935edc1430a30d": {
       "unavailable": true
     },
     "n-47f0c8c471d10861d3c0b2dd": {
       "unavailable": true
     },
-    "n-592e7f24ce6c346e565245da": {
+    "n-2106fc203735e415e14a9d72": {
       "unavailable": true
     },
-    "n-a7b07c24fcb48dc8f6ccf0a2": {
+    "n-4350e20ac2917c5a8852c01f": {
       "unavailable": true
     }
   },
