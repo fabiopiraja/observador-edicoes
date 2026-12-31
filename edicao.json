@@ -2,423 +2,423 @@
   "schema": 1,
   "status": "publicada",
   "date": "2026-12-31",
-  "updatedAt": "2026-12-31T00:03:29.659781-03:00",
-  "lead": "n-a1ef6cda90fce625ef0538fa",
+  "updatedAt": "2026-12-31T01:04:08.314480-03:00",
+  "lead": "n-37ebe90291b7b0828f144be8",
   "cover": [
-    "n-e43afbbf96320ad8484e7a88",
-    "n-3c59f6872c60117e90d6ba22",
-    "n-753d1e52e3935649d4d35e83",
-    "n-2236942b9c7e529c031d3731",
-    "n-a1ef6cda90fce625ef0538fa",
-    "n-38fd1d6129163e212960ac88",
-    "n-4ea70cfc23a58646c8ad7823",
-    "n-ada931f7f5958365d25f123a",
-    "n-3e78540609f9ef01aaaeadb3"
+    "n-1d396dec641e3bc79ac63979",
+    "n-0f8b6e75c13aef639f46fd9a",
+    "n-c37b3be85961085a23fe4fa4",
+    "n-3e901948eab275f82a62e7b6",
+    "n-37ebe90291b7b0828f144be8",
+    "n-61a5764bb2aa82300d852e62",
+    "n-e9e598bd537ac60229fd404c",
+    "n-7ac74de5d4b8d56dc88cc0fa",
+    "n-b6a6b4786562b3c76080f338"
   ],
   "daily": {
     "Brasil": [
-      "n-a1ef6cda90fce625ef0538fa",
-      "n-e43afbbf96320ad8484e7a88",
-      "n-3c59f6872c60117e90d6ba22",
-      "n-753d1e52e3935649d4d35e83",
-      "n-2236942b9c7e529c031d3731"
+      "n-37ebe90291b7b0828f144be8",
+      "n-1d396dec641e3bc79ac63979",
+      "n-0f8b6e75c13aef639f46fd9a",
+      "n-c37b3be85961085a23fe4fa4",
+      "n-3e901948eab275f82a62e7b6"
     ],
     "Mundo": [
-      "n-38fd1d6129163e212960ac88",
-      "n-4ea70cfc23a58646c8ad7823",
-      "n-ada931f7f5958365d25f123a",
-      "n-3e78540609f9ef01aaaeadb3",
-      "n-7ac74de5d4b8d56dc88cc0fa"
+      "n-61a5764bb2aa82300d852e62",
+      "n-e9e598bd537ac60229fd404c",
+      "n-7ac74de5d4b8d56dc88cc0fa",
+      "n-b6a6b4786562b3c76080f338",
+      "n-dfc3f2de1cb5aacdb4c9537c"
     ]
   },
   "videoTitles": [
-    "SANCIONADA A LEI DO STREAMING | ALERTA DO FED SOBRE JUROS | CRISE NO SUDÃO"
+    "EQUIPE MINISTERIAL DE LULA, POSSE PRESIDENCIAL SOB SEGURANÇA E PROTESTOS NO MUNDO"
   ],
   "coverThumbnails": [
-    "NOVA ESSTRUTURA DE MINISTÉRIOS: LULA INTEGRA ONZE NOMES DO CENTRÃO NO GOVERNO",
-    "PETROLEIROS EM CHAMAS NO ESTREITO DE HORMUZ AUMENTAM RISCO DE CONFLITO GLOBAL",
-    "PRESIDENTE LULA ASSINA LEI QUE TRIBUTA PLATAFORMAS DE STREAMING EM TRÊS POR CENTO",
-    "CESSAR-FOGO NO LESTE EUROPEU É TESTADO APÓS SÉRIE DE ATAQUES MORTAIS EM TRÉGUA"
+    "LULA ANUNCIA OS 41 NOMES QUE VÃO INTEGRAR O SEU QUARTO MANDATO PRESIDENCIAL NO BRASIL",
+    "POLÍCIA FEDERAL ATIVA ESQUEMA ESPECIAL DE SEGURANÇA PARA A POSSE DO NOVO GOVERNO",
+    "RÚSSIA E UCRÂNIA CONCLUEM TROCA DE PRISIONEIROS EM MEIO ÀS TENSÕES DA GUERRA",
+    "DIPLOMACIA DE ISRAEL EM CRISE: NETANYAHU RECUSA SAÍDA ENQUANTO NOVO PREMIÊ VIVE EM HOTEL"
   ],
   "news": [
     {
-      "id": "n-a1ef6cda90fce625ef0538fa",
+      "id": "n-37ebe90291b7b0828f144be8",
       "cat": "Brasil",
       "type": "Política e instituições",
-      "title": "Lula anuncia lista completa de ministros, com 11 ministérios para o Centrão; veja distribuição",
-      "source": "www.terra.com.br",
+      "title": "Lula anuncia equipe de 41 ministros para o quarto mandato",
+      "source": "agenciabrasil.ebc.com.br",
       "date": "31/12",
-      "url": "https://www.terra.com.br/noticias/brasil/politica/lula-anuncia-lista-completa-de-ministros-com-11-ministerios-para-o-centrao-veja-distribuicao,daa1b64c04ac0db4ee52cc514f811f95iwlpj7i1.html",
+      "url": "https://agenciabrasil.ebc.com.br/radioagencia-nacional/politica/audio/2026-12/lula-anuncia-equipe-de-41-ministros-para-o-quarto-mandato",
       "youtube": [
-        "LULA ANUNCIA LISTA FINAL DE MINISTROS COM ONZE PASTAS PARA O CENTRÃO EM NOVO GOVERNO"
+        "LULA DIVULGA LISTA COMPLETA DOS 41 MINISTROS PARA SEU NOVO GOVERNO"
       ],
       "thumbnail": [
-        "LULA ANUNCIA LISTA FINAL DE MINISTROS COM ONZE PASTAS PARA O CENTRÃO EM NOVO GOVERNO"
+        "LULA DIVULGA LISTA COMPLETA DOS 41 MINISTROS PARA SEU NOVO GOVERNO"
       ]
     },
     {
-      "id": "n-e43afbbf96320ad8484e7a88",
+      "id": "n-1d396dec641e3bc79ac63979",
+      "cat": "Brasil",
+      "type": "Política e instituições",
+      "title": "PF mobiliza agentes em todo o País para evitar ameaças e atos violentos na posse de Lula",
+      "source": "www.estadao.com.br",
+      "date": "30/12",
+      "url": "https://www.estadao.com.br/politica/blog-do-fausto-macedo/pf-mobiliza-agentes-em-todo-o-pais-para-evitar-ameacas-e-atos-violentos-na-posse-de-lula/",
+      "youtube": [
+        "PF REFORÇA SEGURANÇA NACIONAL CONTRA ATOS VIOLENTOS NA POSSE DE LULA"
+      ],
+      "thumbnail": [
+        "PF REFORÇA SEGURANÇA NACIONAL CONTRA ATOS VIOLENTOS NA POSSE DE LULA"
+      ]
+    },
+    {
+      "id": "n-0f8b6e75c13aef639f46fd9a",
+      "cat": "Brasil",
+      "type": "Política e instituições",
+      "title": "Fundador do 'Prerrô', amigo de Lula será ministro da Justiça após oposição a Lava Jato e desconfiança do STF",
+      "source": "www1.folha.uol.com.br",
+      "date": "30/12",
+      "url": "https://www1.folha.uol.com.br/poder/2026/12/fundador-do-prerro-amigo-de-lula-sera-ministro-da-justica-apos-oposicao-a-lava-jato-e-desconfianca-do-stf.shtml",
+      "youtube": [
+        "FUNDADOR DO PRERRÔ ASSUME MINISTÉRIO DA JUSTIÇA SOB OLHAR DO SUPREMO"
+      ],
+      "thumbnail": [
+        "FUNDADOR DO PRERRÔ ASSUME MINISTÉRIO DA JUSTIÇA SOB OLHAR DO SUPREMO"
+      ]
+    },
+    {
+      "id": "n-c37b3be85961085a23fe4fa4",
       "cat": "Brasil",
       "type": "Política e instituições",
       "title": "Lula sanciona lei do streaming com vetos e contribuição de até 3% sobre faturamento de plataformas",
-      "source": "www.terra.com.br",
-      "date": "31/12",
-      "url": "https://www.terra.com.br/noticias/brasil/politica/lula-sanciona-lei-do-streaming-com-vetos-e-contribuicao-de-ate-3-sobre-faturamento-de-plataformas,29b4ab81e0618d93411ffc5591823e3bkcb217s4.html",
-      "youtube": [
-        "GOVERNO SANCIONA LEI DO STREAMING COM TRIBUTAÇÃO DE ATÉ TRÊS POR CENTO SOBRE FATURAMENTO"
-      ],
-      "thumbnail": [
-        "GOVERNO SANCIONA LEI DO STREAMING COM TRIBUTAÇÃO DE ATÉ TRÊS POR CENTO SOBRE FATURAMENTO"
-      ]
-    },
-    {
-      "id": "n-3c59f6872c60117e90d6ba22",
-      "cat": "Brasil",
-      "type": "Política e instituições",
-      "title": "Governo define regras para financiamentos a companhias aéreas; teto será de R$ 972 milhões",
-      "source": "www.terra.com.br",
-      "date": "31/12",
-      "url": "https://www.terra.com.br/economia/governo-define-regras-para-financiamentos-a-companhias-aereas-teto-sera-de-r-972-milhoes,8bf0cf7f27c52041a97ba254d4fce7caashdc5v3.html",
-      "youtube": [
-        "FINANCIAMENTO PARA COMPANHIAS AÉREAS É DEFINIDO PELO GOVERNO COM TETO DE QUASE UM BILHÃO"
-      ],
-      "thumbnail": [
-        "FINANCIAMENTO PARA COMPANHIAS AÉREAS É DEFINIDO PELO GOVERNO COM TETO DE QUASE UM BILHÃO"
-      ]
-    },
-    {
-      "id": "n-753d1e52e3935649d4d35e83",
-      "cat": "Brasil",
-      "type": "Política e instituições",
-      "title": "Os argumentos de Alexandre de Moraes para negar redução da pena de Jair Bolsonaro sob nova lei da dosimetria",
-      "source": "www.correiobraziliense.com.br",
+      "source": "www.estadao.com.br",
       "date": "30/12",
-      "url": "https://www.correiobraziliense.com.br/mundo/2026/12/7561558-os-argumentos-de-alexandre-de-moraes-para-negar-reducao-da-pena-de-jair-bolsonaro-sob-nova-lei-da-dosimetria.html",
+      "url": "https://www.estadao.com.br/politica/lula-sanciona-lei-streaming-vetos-contribuicao-faturamento-plataformas-nprp/",
       "youtube": [
-        "MORAES NEGA PEDIDO DE REDUÇÃO DA PENA DE BOLSONARO APÓS ANÁLISE DE NOVA LEI PENAL"
+        "LULA SANCIONA LEI DO STREAMING COM COBRANÇA SOBRE FATURAMENTO DAS PLATAFORMAS"
       ],
       "thumbnail": [
-        "MORAES NEGA PEDIDO DE REDUÇÃO DA PENA DE BOLSONARO APÓS ANÁLISE DE NOVA LEI PENAL"
+        "LULA SANCIONA LEI DO STREAMING COM COBRANÇA SOBRE FATURAMENTO DAS PLATAFORMAS"
       ]
     },
     {
-      "id": "n-2236942b9c7e529c031d3731",
+      "id": "n-3e901948eab275f82a62e7b6",
+      "cat": "Brasil",
+      "type": "Notícias",
+      "title": "Bancada do Republicanos no Senado diz que se manterá na oposição, apesar de ministros",
+      "source": "www1.folha.uol.com.br",
+      "date": "30/12",
+      "url": "https://www1.folha.uol.com.br/colunas/painel/2026/12/bancada-do-republicanos-no-senado-diz-que-se-mantera-na-oposicao-apesar-de-ministros.shtml",
+      "youtube": [
+        "REPUBLICANOS MANTÉM POSTURA DE OPOSIÇÃO NO SENADO APESAR DE CARGOS NO GOVERNO"
+      ],
+      "thumbnail": [
+        "REPUBLICANOS MANTÉM POSTURA DE OPOSIÇÃO NO SENADO APESAR DE CARGOS NO GOVERNO"
+      ]
+    },
+    {
+      "id": "n-1f87264c06b4a1887bd0c92b",
       "cat": "Brasil",
       "type": "Política e instituições",
-      "title": "Marina rebate Lula sobre estar 'cansada': 'Não posso concordar'",
+      "title": "Brasil: sem redução de pena para o ex-presidente Jair Bolsonaro",
+      "source": "www.spiegel.de",
+      "date": "31/12",
+      "url": "https://www.spiegel.de/ausland/brasilien-keine-haftverkuerzung-fuer-ex-praesident-jair-bolsonaro-a-d4500705-964b-4148-9197-a4d7eaeea78a#ref=rss",
+      "youtube": [
+        "JUSTIÇA NEGA PEDIDO DE REDUÇÃO DE PENA DO EX-PRESIDENTE JAIR BOLSONARO"
+      ],
+      "thumbnail": [
+        "JUSTIÇA NEGA PEDIDO DE REDUÇÃO DE PENA DO EX-PRESIDENTE JAIR BOLSONARO"
+      ]
+    },
+    {
+      "id": "n-b0fe12968a6df8bc80ad7505",
+      "cat": "Brasil",
+      "type": "Política e instituições",
+      "title": "Em resposta a Lula, Marina diz que 'se cansar da causa é se cansar de viver'",
+      "source": "valor.globo.com",
+      "date": "30/12",
+      "url": "https://valor.globo.com/politica/noticia/2026/12/30/em-resposta-a-lula-marina-diz-que-se-cansar-da-causa-se-cansar-de-viver.ghtml",
+      "youtube": [
+        "MARINA SILVA RESPONDE LULA APÓS COMENTÁRIOS SOBRE CANSAÇO NA CAUSA AMBIENTAL"
+      ],
+      "thumbnail": [
+        "MARINA SILVA RESPONDE LULA APÓS COMENTÁRIOS SOBRE CANSAÇO NA CAUSA AMBIENTAL"
+      ]
+    },
+    {
+      "id": "n-11ae12ba9a744c042c29d855",
+      "cat": "Brasil",
+      "type": "Política e instituições",
+      "title": "Governo quer levar a estados modelo de núcleo que unifica área administrativa de ministérios",
+      "source": "www1.folha.uol.com.br",
+      "date": "30/12",
+      "url": "https://www1.folha.uol.com.br/mercado/2026/12/governo-quer-levar-a-estados-modelo-de-nucleo-que-unifica-area-administrativa-de-ministerios.shtml",
+      "youtube": [
+        "GOVERNO FEDERAL PROPÕE MODELO DE UNIFICAÇÃO ADMINISTRATIVA PARA OS ESTADOS"
+      ],
+      "thumbnail": [
+        "GOVERNO FEDERAL PROPÕE MODELO DE UNIFICAÇÃO ADMINISTRATIVA PARA OS ESTADOS"
+      ]
+    },
+    {
+      "id": "n-46bf82f6c60f5eabd966c151",
+      "cat": "Brasil",
+      "type": "Política e instituições",
+      "title": "Lula chama de mentira justificativa apresentada pelos EUA para atacar Cuba: ‘Tentar convencer quem?’",
+      "source": "www.estadao.com.br",
+      "date": "30/12",
+      "url": "https://www.estadao.com.br/internacional/lula-chama-de-mentira-justificativa-apresentada-pelos-eua-para-atacar-cuba-tentar-convencer-quem/",
+      "youtube": [
+        "LULA CRITICA JUSTIFICATIVA DOS EUA SOBRE ATAQUES A CUBA E QUESTIONA VERACIDADE"
+      ],
+      "thumbnail": [
+        "LULA CRITICA JUSTIFICATIVA DOS EUA SOBRE ATAQUES A CUBA E QUESTIONA VERACIDADE"
+      ]
+    },
+    {
+      "id": "n-65bb4d20e899006259b5eeb6",
+      "cat": "Brasil",
+      "type": "Notícias",
+      "title": "Onda de calor no RJ: SAMU de São Gonçalo registra 97 mortes em 10 dias",
       "source": "noticias.uol.com.br",
       "date": "30/12",
-      "url": "https://noticias.uol.com.br/politica/ultimas-noticias/2026/12/30/marina-rebate-lula-sobre-estar-cansada-nao-posso-concordar.ghtm",
+      "url": "https://noticias.uol.com.br/cotidiano/ultimas-noticias/2026/12/30/onda-de-calor-no-rj-sao-goncalo-tem-crise-hospitalar-e-mortes-de-idosos.htm",
       "youtube": [
-        "MARINA SILVA CONTRARIA LULA E REBATE COMENTÁRIOS SOBRE SEU SUPOSTO CANSAÇO NO MINISTÉRIO"
+        "ONDA DE CALOR NO RIO DE JANEIRO CAUSA QUASE CEM MORTES EM DEZ DIAS"
       ],
       "thumbnail": [
-        "MARINA SILVA CONTRARIA LULA E REBATE COMENTÁRIOS SOBRE SEU SUPOSTO CANSAÇO NO MINISTÉRIO"
+        "ONDA DE CALOR NO RIO DE JANEIRO CAUSA QUASE CEM MORTES EM DEZ DIAS"
       ]
     },
     {
-      "id": "n-fe2e5b5c3de6bfff5d97855d",
-      "cat": "Brasil",
-      "type": "Política e instituições",
-      "title": "Flávio pede votos para Marinho para Presidência do Senado após Moraes manter pena de Bolsonaro",
-      "source": "www.terra.com.br",
-      "date": "31/12",
-      "url": "https://www.terra.com.br/noticias/brasil/politica/flavio-pede-votos-para-marinho-para-presidencia-do-senado-apos-moraes-manter-pena-de-bolsonaro,1a717d7eeeddc67cff57460b3076a919ji14awx4.html",
-      "youtube": [
-        "FLÁVIO BOLSONARO MOBILIZA VOTOS PARA MARINHO APÓS MANUTENÇÃO DA PENA DE SEU PAI"
-      ],
-      "thumbnail": [
-        "FLÁVIO BOLSONARO MOBILIZA VOTOS PARA MARINHO APÓS MANUTENÇÃO DA PENA DE SEU PAI"
-      ]
-    },
-    {
-      "id": "n-ff7857cf27c0f9b119ba5d6c",
-      "cat": "Brasil",
-      "type": "Escândalos e justiça",
-      "title": "Justiça Federal dá 48h para que União informe quem vai gravar show de Roger Waters na posse",
-      "source": "noticias.uol.com.br",
-      "date": "30/12",
-      "url": "https://noticias.uol.com.br/ultimas-noticias/agencia-estado/2026/12/30/justica-federal-da-48h-para-que-uniao-informe-quem-vai-gravar-show-de-roger-waters-na-posse.htm",
-      "youtube": [
-        "JUSTIÇA FEDERAL EXIGE QUE UNIÃO ESCLAREÇA RESPONSÁVEL POR GRAVAÇÃO EM SHOW DA POSSE"
-      ],
-      "thumbnail": [
-        "JUSTIÇA FEDERAL EXIGE QUE UNIÃO ESCLAREÇA RESPONSÁVEL POR GRAVAÇÃO EM SHOW DA POSSE"
-      ]
-    },
-    {
-      "id": "n-3fb48eae161ec99de422f1ea",
+      "id": "n-33f2daeb8ba113ce7f605689",
       "cat": "Brasil",
       "type": "Notícias",
-      "title": "Estatais registram rombo recorde de R$ 11,8 bi entre janeiro e novembro",
-      "source": "www.correiobraziliense.com.br",
+      "title": "MP apura interrupção de energia que deixou famílias no escuro no Natal",
+      "source": "www.campograndenews.com.br",
       "date": "30/12",
-      "url": "https://www.correiobraziliense.com.br/economia/2026/12/7561511-estatais-registram-rombo-recorde-de-rs-118-bi-entre-janeiro-e-novembro.html",
+      "url": "https://www.campograndenews.com.br/cidades/interior/mp-apura-interrupcao-de-energia-que-deixou-familias-no-escuro-no-natal",
       "youtube": [
-        "ESTATAIS BRASILEIRAS ACUMULAM PREJUÍZO HISTÓRICO DE QUASE DOZE BILHÕES NO PERÍODO"
+        "MINISTÉRIO PÚBLICO INVESTIGA FALHAS NO FORNECIMENTO DE ENERGIA DURANTE O NATAL"
       ],
       "thumbnail": [
-        "ESTATAIS BRASILEIRAS ACUMULAM PREJUÍZO HISTÓRICO DE QUASE DOZE BILHÕES NO PERÍODO"
+        "MINISTÉRIO PÚBLICO INVESTIGA FALHAS NO FORNECIMENTO DE ENERGIA DURANTE O NATAL"
       ]
     },
     {
-      "id": "n-75e250eadc4a680b1f05f54a",
-      "cat": "Brasil",
-      "type": "Notícias",
-      "title": "Rossano Maranhão chega ao comando do BB com trânsito no agronegócio",
-      "source": "www.correiobraziliense.com.br",
-      "date": "30/12",
-      "url": "https://www.correiobraziliense.com.br/economia/2026/12/7561124-rossano-maranhao-chega-ao-comando-do-bb-com-transito-no-agronegocio.html",
-      "youtube": [
-        "ROSSANO MARANHÃO ASSUME PRESIDÊNCIA DO BANCO DO BRASIL COM FOCO NO SETOR AGRONEGÓCIO"
-      ],
-      "thumbnail": [
-        "ROSSANO MARANHÃO ASSUME PRESIDÊNCIA DO BANCO DO BRASIL COM FOCO NO SETOR AGRONEGÓCIO"
-      ]
-    },
-    {
-      "id": "n-4ffd611b63132f004ca89afa",
-      "cat": "Brasil",
-      "type": "Política e instituições",
-      "title": "Bolsonaro pede ao STF para receber irmãos de Michelle no Ano-Novo",
-      "source": "tnonline.uol.com.br",
-      "date": "30/12",
-      "url": "https://tnonline.uol.com.br/noticias/politica/bolsonaro-pede-ao-stf-para-receber-irmaos-de-michelle-no-ano-novo-1186245",
-      "youtube": [
-        "BOLSONARO PROTOCOLA NOVO PEDIDO AO STF PARA RECEBER FAMILIARES DE MICHELLE NO REVEILLON"
-      ],
-      "thumbnail": [
-        "BOLSONARO PROTOCOLA NOVO PEDIDO AO STF PARA RECEBER FAMILIARES DE MICHELLE NO REVEILLON"
-      ]
-    },
-    {
-      "id": "n-0ce2d47ee468e7689c1b2edb",
-      "cat": "Brasil",
-      "type": "Notícias",
-      "title": "Resultado da Quina 7199: Veja números do sorteio de quase R$ 10 milhões",
-      "source": "economiareal.uol.com.br",
-      "date": "30/12",
-      "url": "https://economiareal.uol.com.br/noticia/loterias/resultado-da-quina-7199-veja-numeros-do-sorteio-de-quase-r-10-milhoes-2377?utm_source=Feed%20UOL&utm_medium=site&xid=2000",
-      "youtube": [
-        "SORTEIO DA QUINA ACUMULA PRÊMIO DE QUASE DEZ MILHÕES DE REAIS NO ÚLTIMO CONCURSO"
-      ],
-      "thumbnail": [
-        "SORTEIO DA QUINA ACUMULA PRÊMIO DE QUASE DEZ MILHÕES DE REAIS NO ÚLTIMO CONCURSO"
-      ]
-    },
-    {
-      "id": "n-38fd1d6129163e212960ac88",
+      "id": "n-61a5764bb2aa82300d852e62",
       "cat": "Mundo",
       "type": "Crises e geopolítica",
-      "title": "Mais petroleiros em chamas no Estreito de Hormuz enquanto Trump avalia novos ataques ao Irã",
-      "source": "www.aljazeera.com",
-      "date": "31/12",
-      "url": "https://www.aljazeera.com/news/liveblog/2026/12/31/iran-war-live-more-tankers-catch-fire-after-hitting-strait-of-hormuz-mines?traffic_source=rss",
+      "title": "Rússia e Ucrânia trocam prisioneiros em meio a ataques",
+      "source": "www.dw.com",
+      "date": "30/12",
+      "url": "https://www.dw.com/pt-br/r%C3%BAssia-e-ucr%C3%A2nia-trocam-prisioneiros-em-meio-a-ataques/a-80322967?maca=bra-rss-br-all-1030-rdf",
       "youtube": [
-        "INCÊNDIO EM PETROLEIROS NO ESTREITO DE HORMUZ GERA TENSÃO COM NOVOS ATAQUES DE TRUMP"
+        "RÚSSIA E UCRÂNIA REALIZAM TROCA DE PRISIONEIROS EM MEIO ÀS HOSTILIDADES"
       ],
       "thumbnail": [
-        "INCÊNDIO EM PETROLEIROS NO ESTREITO DE HORMUZ GERA TENSÃO COM NOVOS ATAQUES DE TRUMP"
+        "RÚSSIA E UCRÂNIA REALIZAM TROCA DE PRISIONEIROS EM MEIO ÀS HOSTILIDADES"
       ]
     },
     {
-      "id": "n-4ea70cfc23a58646c8ad7823",
+      "id": "n-e9e598bd537ac60229fd404c",
       "cat": "Mundo",
       "type": "Crises e geopolítica",
-      "title": "Segundo cessar-fogo de 48 horas entra em vigor na guerra Rússia-Ucrânia; Moscou diz que ataque ucraniano matou mais de uma dúzia antes da trégua",
-      "source": "economictimes.indiatimes.com",
-      "date": "31/12",
-      "url": "https://economictimes.indiatimes.com/news/defence/second-48-hour-holiday-ceasefire-takes-effect-in-russia-ukraine-war-moscow-says-ukrainian-strike-killed-over-dozen-ahead-of-truce/articleshow/137185518.cms",
+      "title": "Netanyahu se recusa a deixar residência oficial, e novo premiê de Israel se abriga em hotel",
+      "source": "www1.folha.uol.com.br",
+      "date": "30/12",
+      "url": "https://www1.folha.uol.com.br/mundo/2026/12/netanyahu-se-recusa-a-deixar-residencia-oficial-e-novo-premie-de-israel-se-abriga-em-hotel.shtml",
       "youtube": [
-        "NOVO CESSAR-FOGO É IMPLEMENTADO NA GUERRA ENTRE RÚSSIA E UCRÂNIA APÓS ATAQUES FATAIS"
+        "NETANYAHU RECUSA SAÍDA DA RESIDÊNCIA E NOVO PREMIÊ DE ISRAEL VIVE EM HOTEL"
       ],
       "thumbnail": [
-        "NOVO CESSAR-FOGO É IMPLEMENTADO NA GUERRA ENTRE RÚSSIA E UCRÂNIA APÓS ATAQUES FATAIS"
-      ]
-    },
-    {
-      "id": "n-ada931f7f5958365d25f123a",
-      "cat": "Mundo",
-      "type": "Economia e impostos",
-      "title": "Atas da reunião de dezembro do Fed mostram forte inclinação para mais aumentos de taxas e maior preocupação com a inflação",
-      "source": "economictimes.indiatimes.com",
-      "date": "31/12",
-      "url": "https://economictimes.indiatimes.com/news/international/world-news/fed-december-meeting-minutes-show-strong-lean-to-more-rate-hikes-heightened-inflation-concern/articleshow/137185329.cms",
-      "youtube": [
-        "FED SINALIZA NOVAS ALTAS NAS TAXAS DE JUROS AMERICANAS PARA COMBATER A INFLAÇÃO"
-      ],
-      "thumbnail": [
-        "FED SINALIZA NOVAS ALTAS NAS TAXAS DE JUROS AMERICANAS PARA COMBATER A INFLAÇÃO"
-      ]
-    },
-    {
-      "id": "n-3e78540609f9ef01aaaeadb3",
-      "cat": "Mundo",
-      "type": "Crises e geopolítica",
-      "title": "Cinegrafista da Al Jazeera morto em ataque de drone em hotel no leste do Sudão",
-      "source": "www.aljazeera.com",
-      "date": "31/12",
-      "url": "https://www.aljazeera.com/news/2026/12/31/al-jazeera-cameraman-killed-in-drone-strike-on-hotel-in-eastern-sudan?traffic_source=rss",
-      "youtube": [
-        "CINEGRAFISTA DA AL JAZEERA MORRE EM ATAQUE AÉREO CONTRA HOTEL NO LESTE DO SUDÃO"
-      ],
-      "thumbnail": [
-        "CINEGRAFISTA DA AL JAZEERA MORRE EM ATAQUE AÉREO CONTRA HOTEL NO LESTE DO SUDÃO"
+        "NETANYAHU RECUSA SAÍDA DA RESIDÊNCIA E NOVO PREMIÊ DE ISRAEL VIVE EM HOTEL"
       ]
     },
     {
       "id": "n-7ac74de5d4b8d56dc88cc0fa",
       "cat": "Mundo",
       "type": "Política e instituições",
-      "title": "Governo Trump processa a Califórnia por proibir que o ICE use luvas com descargas elétricas e carros sem insígnias",
+      "title": "Governo Trump processa Califórnia por proibir ICE de usar armas de choque e carros descaracterizados",
       "source": "elpais.com",
       "date": "31/12",
       "url": "https://elpais.com/us/migracion/2026-12-31/el-gobierno-de-trump-demanda-a-california-por-prohibirle-al-ice-que-use-guantes-con-descargas-electricas-y-autos-sin-insignias.html",
       "youtube": [
-        "GOVERNO TRUMP MOVE PROCESSO CONTRA A CALIFÓRNIA POR RESTRIÇÕES À ATUAÇÃO DO ICE"
+        "GOVERNO TRUMP PROCESSA CALIFÓRNIA POR RESTRIÇÕES À AGÊNCIA DE IMIGRAÇÃO"
       ],
       "thumbnail": [
-        "GOVERNO TRUMP MOVE PROCESSO CONTRA A CALIFÓRNIA POR RESTRIÇÕES À ATUAÇÃO DO ICE"
+        "GOVERNO TRUMP PROCESSA CALIFÓRNIA POR RESTRIÇÕES À AGÊNCIA DE IMIGRAÇÃO"
       ]
     },
     {
-      "id": "n-acac0e69d6d095e00c955e6b",
-      "cat": "Mundo",
-      "type": "Notícias",
-      "title": "Companhias aéreas dos EUA pedem a Trump que não imponha tarifas de 10% sobre as importações de aeronaves brasileiras",
-      "source": "www.terra.com.br",
-      "date": "31/12",
-      "url": "https://www.terra.com.br/economia/companhias-aereas-dos-eua-pedem-a-trump-que-nao-imponha-tarifas-de-10-sobre-as-importacoes-de-aeronaves-brasileiras,795c02a82a8df0f74d3efc9676598de88cnxpcjc.html",
-      "youtube": [
-        "EMPRESAS AÉREAS AMERICANAS TENTAM BARRAR TARIFAS DE TRUMP SOBRE AERONAVES DO BRASIL"
-      ],
-      "thumbnail": [
-        "EMPRESAS AÉREAS AMERICANAS TENTAM BARRAR TARIFAS DE TRUMP SOBRE AERONAVES DO BRASIL"
-      ]
-    },
-    {
-      "id": "n-97774f004e17231ef28a5012",
+      "id": "n-b6a6b4786562b3c76080f338",
       "cat": "Mundo",
       "type": "Crises e geopolítica",
-      "title": "Dados de quase 460 mil residências em Taiwan suspeitos de vazamento; oficial demorou 13 dias para anunciar sob questionamento",
+      "title": "Israel ataca suposto carregamento de armas do Hezbollah",
       "source": "www.dw.com",
       "date": "30/12",
-      "url": "https://www.dw.com/zh/%E5%8F%B0%E6%B9%BEmydata%E5%B9%B3%E5%8F%B0%E9%81%AD%E6%94%BB%E5%87%BB-%E8%BF%9146%E4%B8%87%E6%88%B7%E6%88%B7%E7%B1%8D%E8%B5%84%E6%96%99%E7%96%91%E5%A4%96%E6%B3%84/a-80320004?maca=chi-rss-chi-all-1127-rdf",
+      "url": "https://www.dw.com/en/israel-strikes-northern-lebanon-over-alleged-hezbollah-weapons/a-80322804?maca=en-rss-en-top-1022-xml-atom",
       "youtube": [
-        "VAZAMENTO DE DADOS DE CENTENAS DE MILHARES DE FAMÍLIAS EM TAIWAN CAUSA PROTESTOS"
+        "ISRAEL ATACA COMBOIO COM SUPOSTO ARMAMENTO DESTINADO AO GRUPO HEZBOLLAH"
       ],
       "thumbnail": [
-        "VAZAMENTO DE DADOS DE CENTENAS DE MILHARES DE FAMÍLIAS EM TAIWAN CAUSA PROTESTOS"
+        "ISRAEL ATACA COMBOIO COM SUPOSTO ARMAMENTO DESTINADO AO GRUPO HEZBOLLAH"
       ]
     },
     {
-      "id": "n-803be3de7db83192d5616f50",
+      "id": "n-dfc3f2de1cb5aacdb4c9537c",
       "cat": "Mundo",
-      "type": "Política e instituições",
-      "title": "Feijóo e Abascal asseguram a investidura sem vincular a entrada do Vox no Governo",
-      "source": "efe.com",
+      "type": "Crises e geopolítica",
+      "title": "Guerra na Ucrânia: cessar-fogo de Ano Novo começa após troca de prisioneiros",
+      "source": "www.dw.com",
       "date": "30/12",
-      "url": "https://efe.com/espana/2026-12-30/feijoo-abascal-aseguran-la-investidura/",
+      "url": "https://www.dw.com/en/ukraine-war-new-year-ceasefire-begins-after-pow-swap/live-80321708?maca=en-rss-en-top-1022-xml-atom",
       "youtube": [
-        "FEIJÓO E ABASCAL GARANTEM INVESTIDURA NA ESPANHA SEM INCLUSÃO DIRETA DO VOX"
+        "CESSAR-FOGO É ESTABELECIDO NA UCRÂNIA LOGO APÓS TROCA DE PRISIONEIROS DE GUERRA"
       ],
       "thumbnail": [
-        "FEIJÓO E ABASCAL GARANTEM INVESTIDURA NA ESPANHA SEM INCLUSÃO DIRETA DO VOX"
+        "CESSAR-FOGO É ESTABELECIDO NA UCRÂNIA LOGO APÓS TROCA DE PRISIONEIROS DE GUERRA"
       ]
     },
     {
-      "id": "n-5e97975fcadba7c1b1e7e295",
-      "cat": "Mundo",
-      "type": "Escândalos e justiça",
-      "title": "Madri recorre ao Tribunal Constitucional contra o decreto estatal de habitação por invadir competências",
-      "source": "efe.com",
-      "date": "30/12",
-      "url": "https://efe.com/espana/2026-12-30/madrid-recurre-decreto-estatal-vivienda-constitucional/",
-      "youtube": [
-        "MADRI LEVA LEI NACIONAL DE HABITAÇÃO AO TRIBUNAL POR CONFLITO DE COMPETÊNCIAS"
-      ],
-      "thumbnail": [
-        "MADRI LEVA LEI NACIONAL DE HABITAÇÃO AO TRIBUNAL POR CONFLITO DE COMPETÊNCIAS"
-      ]
-    },
-    {
-      "id": "n-dd43ea413a52630ff1a67bfb",
+      "id": "n-5e4d9b47998896584732d42e",
       "cat": "Mundo",
       "type": "Notícias",
-      "title": "Hong Kong e Mianmar prometem laços mais estreitos na aplicação da lei para combater golpes transfronteiriços",
-      "source": "www.channelnewsasia.com",
+      "title": "Discurso de Ano Novo: Friedrich Merz pede 'paciência, vontade de compromisso e perseverança'",
+      "source": "www.spiegel.de",
       "date": "31/12",
-      "url": "https://www.channelnewsasia.com/east-asia/hong-kong-myanmar-law-enforcement-cross-border-scams-6743971",
+      "url": "https://www.spiegel.de/politik/deutschland/friedrich-merz-fordert-in-neujahrsansprache-geduld-kompromissbereitschaft-und-ausdauer-a-d30f5917-8bf3-4462-84f2-04f03fccf362#ref=rss",
       "youtube": [
-        "HONG KONG E MIANMAR CRIAM ALIANÇA PARA COMBATER GOLPES E FRAUDES TRANSFRONTEIRIÇAS"
+        "FRIEDRICH MERZ PEDE PACIÊNCIA E COMPROMISSO EM DISCURSO DE ANO NOVO"
       ],
       "thumbnail": [
-        "HONG KONG E MIANMAR CRIAM ALIANÇA PARA COMBATER GOLPES E FRAUDES TRANSFRONTEIRIÇAS"
+        "FRIEDRICH MERZ PEDE PACIÊNCIA E COMPROMISSO EM DISCURSO DE ANO NOVO"
+      ]
+    },
+    {
+      "id": "n-91b04f734469bd345b9c195a",
+      "cat": "Mundo",
+      "type": "Notícias",
+      "title": "Cresce pressão na Alemanha para proibir fogos de artifício",
+      "source": "www.dw.com",
+      "date": "30/12",
+      "url": "https://www.dw.com/pt-br/cresce-press%C3%A3o-na-alemanha-para-proibir-venda-de-fogos-de-artif%C3%ADcio/a-80248980?maca=bra-rss-br-all-1030-rdf",
+      "youtube": [
+        "ALEMANHA ENFRENTA PRESSÃO CRESCENTE PARA BANIR USO DE FOGOS DE ARTIFÍCIO"
+      ],
+      "thumbnail": [
+        "ALEMANHA ENFRENTA PRESSÃO CRESCENTE PARA BANIR USO DE FOGOS DE ARTIFÍCIO"
+      ]
+    },
+    {
+      "id": "n-af4e95c1e87ee9ed4610c0ff",
+      "cat": "Mundo",
+      "type": "Notícias",
+      "title": "Itália consolida o 'ultrapassagem' sobre a Espanha como maior destino hoteleiro da Europa",
+      "source": "elpais.com",
+      "date": "30/12",
+      "url": "https://elpais.com/economia/2026-12-30/italia-consolida-el-sorpasso-a-espana-como-mayor-destino-hotelero-de-europa.html",
+      "youtube": [
+        "ITÁLIA SUPERA ESPANHA E LIDERA O SETOR DE HOSPEDAGEM TURÍSTICA NA EUROPA"
+      ],
+      "thumbnail": [
+        "ITÁLIA SUPERA ESPANHA E LIDERA O SETOR DE HOSPEDAGEM TURÍSTICA NA EUROPA"
+      ]
+    },
+    {
+      "id": "n-6081a9524730dbc97885f833",
+      "cat": "Mundo",
+      "type": "Notícias",
+      "title": "Victoria Villarruel falou pela primeira vez sobre uma possível candidatura: 'Faço as críticas que o Executivo não quer ouvir'",
+      "source": "www.clarin.com",
+      "date": "30/12",
+      "url": "https://www.clarin.com/politica/victoria-villarruel-hablo-primera-vez-posible-candidatura-hago-criticas-ejecutivo-quiere-escuchar_0_Vl52sm9KiM.html",
+      "youtube": [
+        "VICTORIA VILLARRUEL COMENTA POSSÍVEL CANDIDATURA E CRITICA O PODER EXECUTIVO"
+      ],
+      "thumbnail": [
+        "VICTORIA VILLARRUEL COMENTA POSSÍVEL CANDIDATURA E CRITICA O PODER EXECUTIVO"
+      ]
+    },
+    {
+      "id": "n-f2e575c20ac3d01ca624152c",
+      "cat": "Mundo",
+      "type": "Crises e geopolítica",
+      "title": "Ciberataques, bolha da IA ou crises climáticas: de onde podem vir os sustos para o investidor em 2027",
+      "source": "cincodias.elpais.com",
+      "date": "30/12",
+      "url": "https://cincodias.elpais.com/mercados-financieros/2026-12-30/ciberataques-burbuja-de-la-ia-o-crisis-climaticas-por-donde-pueden-venir-los-sobresaltos-para-el-inversor-en-2027.html",
+      "youtube": [
+        "CIBERATAQUES E BOLHA DA IA SÃO ALERTAS PARA INVESTIDORES EM 2027"
+      ],
+      "thumbnail": [
+        "CIBERATAQUES E BOLHA DA IA SÃO ALERTAS PARA INVESTIDORES EM 2027"
       ]
     }
   ],
   "photos": {
-    "n-a1ef6cda90fce625ef0538fa": {
+    "n-37ebe90291b7b0828f144be8": {
       "unavailable": true
     },
-    "n-e43afbbf96320ad8484e7a88": {
+    "n-1d396dec641e3bc79ac63979": {
       "unavailable": true
     },
-    "n-3c59f6872c60117e90d6ba22": {
+    "n-0f8b6e75c13aef639f46fd9a": {
       "unavailable": true
     },
-    "n-753d1e52e3935649d4d35e83": {
+    "n-c37b3be85961085a23fe4fa4": {
       "unavailable": true
     },
-    "n-2236942b9c7e529c031d3731": {
+    "n-3e901948eab275f82a62e7b6": {
       "unavailable": true
     },
-    "n-fe2e5b5c3de6bfff5d97855d": {
+    "n-1f87264c06b4a1887bd0c92b": {
       "unavailable": true
     },
-    "n-ff7857cf27c0f9b119ba5d6c": {
+    "n-b0fe12968a6df8bc80ad7505": {
       "unavailable": true
     },
-    "n-3fb48eae161ec99de422f1ea": {
+    "n-11ae12ba9a744c042c29d855": {
       "unavailable": true
     },
-    "n-75e250eadc4a680b1f05f54a": {
+    "n-46bf82f6c60f5eabd966c151": {
       "unavailable": true
     },
-    "n-4ffd611b63132f004ca89afa": {
+    "n-65bb4d20e899006259b5eeb6": {
       "unavailable": true
     },
-    "n-0ce2d47ee468e7689c1b2edb": {
+    "n-33f2daeb8ba113ce7f605689": {
       "unavailable": true
     },
-    "n-38fd1d6129163e212960ac88": {
+    "n-61a5764bb2aa82300d852e62": {
       "unavailable": true
     },
-    "n-4ea70cfc23a58646c8ad7823": {
-      "unavailable": true
-    },
-    "n-ada931f7f5958365d25f123a": {
-      "unavailable": true
-    },
-    "n-3e78540609f9ef01aaaeadb3": {
+    "n-e9e598bd537ac60229fd404c": {
       "unavailable": true
     },
     "n-7ac74de5d4b8d56dc88cc0fa": {
       "unavailable": true
     },
-    "n-acac0e69d6d095e00c955e6b": {
+    "n-b6a6b4786562b3c76080f338": {
       "unavailable": true
     },
-    "n-97774f004e17231ef28a5012": {
+    "n-dfc3f2de1cb5aacdb4c9537c": {
       "unavailable": true
     },
-    "n-803be3de7db83192d5616f50": {
+    "n-5e4d9b47998896584732d42e": {
       "unavailable": true
     },
-    "n-5e97975fcadba7c1b1e7e295": {
+    "n-91b04f734469bd345b9c195a": {
       "unavailable": true
     },
-    "n-dd43ea413a52630ff1a67bfb": {
+    "n-af4e95c1e87ee9ed4610c0ff": {
+      "unavailable": true
+    },
+    "n-6081a9524730dbc97885f833": {
+      "unavailable": true
+    },
+    "n-f2e575c20ac3d01ca624152c": {
       "unavailable": true
     }
   },
