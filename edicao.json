@@ -1,421 +1,424 @@
 {
   "schema": 1,
   "status": "publicada",
-  "date": "2026-12-30",
-  "updatedAt": "2026-12-30T23:03:12.928026-03:00",
-  "lead": "n-d5261814b024f44b7e6f8466",
+  "date": "2026-12-31",
+  "updatedAt": "2026-12-31T00:03:29.659781-03:00",
+  "lead": "n-a1ef6cda90fce625ef0538fa",
   "cover": [
-    "n-187d9a5685287582629eb40d",
-    "n-55f4291cfa8474bd582e3cd5",
-    "n-ac6cce8c696f549658662de5",
-    "n-8f3d04bcd141423107aa5069",
-    "n-d5261814b024f44b7e6f8466",
-    "n-a8355958d51f8a7e7b2f44c5",
-    "n-dfc3f2de1cb5aacdb4c9537c",
-    "n-580aff49de16a8b4f9a2661c",
-    "n-95603973d978d02c6d0056f3"
+    "n-e43afbbf96320ad8484e7a88",
+    "n-3c59f6872c60117e90d6ba22",
+    "n-753d1e52e3935649d4d35e83",
+    "n-2236942b9c7e529c031d3731",
+    "n-a1ef6cda90fce625ef0538fa",
+    "n-38fd1d6129163e212960ac88",
+    "n-4ea70cfc23a58646c8ad7823",
+    "n-ada931f7f5958365d25f123a",
+    "n-3e78540609f9ef01aaaeadb3"
   ],
   "daily": {
     "Brasil": [
-      "n-d5261814b024f44b7e6f8466",
-      "n-187d9a5685287582629eb40d",
-      "n-55f4291cfa8474bd582e3cd5",
-      "n-ac6cce8c696f549658662de5",
-      "n-8f3d04bcd141423107aa5069"
+      "n-a1ef6cda90fce625ef0538fa",
+      "n-e43afbbf96320ad8484e7a88",
+      "n-3c59f6872c60117e90d6ba22",
+      "n-753d1e52e3935649d4d35e83",
+      "n-2236942b9c7e529c031d3731"
     ],
     "Mundo": [
-      "n-a8355958d51f8a7e7b2f44c5",
-      "n-dfc3f2de1cb5aacdb4c9537c",
-      "n-580aff49de16a8b4f9a2661c",
-      "n-95603973d978d02c6d0056f3",
-      "n-ae164a316013528024de7fd6"
+      "n-38fd1d6129163e212960ac88",
+      "n-4ea70cfc23a58646c8ad7823",
+      "n-ada931f7f5958365d25f123a",
+      "n-3e78540609f9ef01aaaeadb3",
+      "n-7ac74de5d4b8d56dc88cc0fa"
     ]
   },
   "videoTitles": [
-    "LULA REDUZ MINISTÉRIO FEMININO | ESTATAIS COM DÉFICIT E DÓLAR EM ALTA",
-    "IMPACTO DOS IMPOSTOS NO PREÇO DE CARROS | NOVA LEI DE COTAS PARA STREAMINGS"
+    "SANCIONADA A LEI DO STREAMING | ALERTA DO FED SOBRE JUROS | CRISE NO SUDÃO"
   ],
   "coverThumbnails": [
-    "LULA REDUZ A PARTICIPAÇÃO DE MULHERES NA COMPOSIÇÃO DOS MINISTÉRIOS PARA O NOVO MANDATO",
-    "ESTATAIS FEDERAIS ENCERRAM O ANO COM PREJUÍZO RECORDE DE MAIS DE ONZE BILHÕES DE REAIS",
-    "TRUMP PRESTA ESCLARECIMENTOS AO CONGRESSO SOBRE AÇÃO MILITAR ESTADUNIDENSE CONTRA CUBA",
-    "GUERRA NA UCRÂNIA: CESSAR-FOGO É ESTABELECIDO DURANTE O ANO NOVO APÓS TROCA DE PRESOS"
+    "NOVA ESSTRUTURA DE MINISTÉRIOS: LULA INTEGRA ONZE NOMES DO CENTRÃO NO GOVERNO",
+    "PETROLEIROS EM CHAMAS NO ESTREITO DE HORMUZ AUMENTAM RISCO DE CONFLITO GLOBAL",
+    "PRESIDENTE LULA ASSINA LEI QUE TRIBUTA PLATAFORMAS DE STREAMING EM TRÊS POR CENTO",
+    "CESSAR-FOGO NO LESTE EUROPEU É TESTADO APÓS SÉRIE DE ATAQUES MORTAIS EM TRÉGUA"
   ],
   "news": [
     {
-      "id": "n-d5261814b024f44b7e6f8466",
+      "id": "n-a1ef6cda90fce625ef0538fa",
       "cat": "Brasil",
       "type": "Política e instituições",
-      "title": "Lula reduz em 18% a presença de mulheres no ministério de seu novo mandato",
-      "source": "g1.globo.com",
-      "date": "30/12",
-      "url": "https://g1.globo.com/politica/noticia/2026/12/30/lula-reduz-em-18percent-a-presenca-de-mulheres-no-novo-mandato.ghtml",
+      "title": "Lula anuncia lista completa de ministros, com 11 ministérios para o Centrão; veja distribuição",
+      "source": "www.terra.com.br",
+      "date": "31/12",
+      "url": "https://www.terra.com.br/noticias/brasil/politica/lula-anuncia-lista-completa-de-ministros-com-11-ministerios-para-o-centrao-veja-distribuicao,daa1b64c04ac0db4ee52cc514f811f95iwlpj7i1.html",
       "youtube": [
-        "LULA CORTA PRESENÇA FEMININA NO PRIMEIRO ESCALÃO DO GOVERNO FEDERAL EM 18 POR CENTO"
+        "LULA ANUNCIA LISTA FINAL DE MINISTROS COM ONZE PASTAS PARA O CENTRÃO EM NOVO GOVERNO"
       ],
       "thumbnail": [
-        "LULA CORTA PRESENÇA FEMININA NO PRIMEIRO ESCALÃO DO GOVERNO FEDERAL EM 18 POR CENTO"
+        "LULA ANUNCIA LISTA FINAL DE MINISTROS COM ONZE PASTAS PARA O CENTRÃO EM NOVO GOVERNO"
       ]
     },
     {
-      "id": "n-187d9a5685287582629eb40d",
-      "cat": "Brasil",
-      "type": "Economia e impostos",
-      "title": "Déficit das estatais federais chega a R$ 11,8 bilhões e bate recorde",
-      "source": "g1.globo.com",
-      "date": "30/12",
-      "url": "https://g1.globo.com/jornal-nacional/noticia/2026/12/30/deficit-das-estatais-federais-bate-recorde-em-2026.ghtml",
-      "youtube": [
-        "ESTATAIS FEDERAIS REGISTRAM DÉFICIT HISTÓRICO DE QUASE DOZE BILHÕES DE REAIS NO ANO"
-      ],
-      "thumbnail": [
-        "ESTATAIS FEDERAIS REGISTRAM DÉFICIT HISTÓRICO DE QUASE DOZE BILHÕES DE REAIS NO ANO"
-      ]
-    },
-    {
-      "id": "n-55f4291cfa8474bd582e3cd5",
-      "cat": "Brasil",
-      "type": "Economia e impostos",
-      "title": "Carro vai ficar mais caro em 2027? O que muda com chegada de novos impostos",
-      "source": "www.uol.com.br",
-      "date": "30/12",
-      "url": "https://www.uol.com.br/carros/colunas/paula-gama/2026/12/30/carro-vai-ficar-mais-caro-em-2027-o-que-muda-nos-impostos.htm",
-      "youtube": [],
-      "thumbnail": []
-    },
-    {
-      "id": "n-ac6cce8c696f549658662de5",
-      "cat": "Brasil",
-      "type": "Notícias",
-      "title": "Dólar fecha último pregão do ano a R$ 5,73 e acumula alta de 4,39%",
-      "source": "www.campograndenews.com.br",
-      "date": "30/12",
-      "url": "https://www.campograndenews.com.br/economia/dolar-fecha-ultimo-pregao-do-ano-a-r-5-73-e-acumula-alta-de-4-39",
-      "youtube": [
-        "DÓLAR ENCERRA O ANO EM ALTA E COTAÇÃO ATINGE CINCO REAIS E SETENTA E TRÊS CENTAVOS"
-      ],
-      "thumbnail": [
-        "DÓLAR ENCERRA O ANO EM ALTA E COTAÇÃO ATINGE CINCO REAIS E SETENTA E TRÊS CENTAVOS"
-      ]
-    },
-    {
-      "id": "n-8f3d04bcd141423107aa5069",
-      "cat": "Brasil",
-      "type": "Notícias",
-      "title": "Sancionada lei que cria cota nacional nos streamings",
-      "source": "agenciabrasil.ebc.com.br",
-      "date": "30/12",
-      "url": "https://agenciabrasil.ebc.com.br/cultura/noticia/2026-12/sancionada-lei-que-cria-cota-nacional-nos-streamings",
-      "youtube": [
-        "PRESIDENTE SANCIONA LEI QUE INSTITUI COTAS PARA PRODUÇÕES NACIONAIS EM PLATAFORMAS DE STREAMING"
-      ],
-      "thumbnail": [
-        "PRESIDENTE SANCIONA LEI QUE INSTITUI COTAS PARA PRODUÇÕES NACIONAIS EM PLATAFORMAS DE STREAMING"
-      ]
-    },
-    {
-      "id": "n-de0ec65f2dffcc133f84ed93",
+      "id": "n-e43afbbf96320ad8484e7a88",
       "cat": "Brasil",
       "type": "Política e instituições",
-      "title": "'Acertou mais uma vez', diz leitor sobre decisÃ£o de Moraes em relaÃ§Ã£o Ã pena de Bolsonaro",
-      "source": "www1.folha.uol.com.br",
-      "date": "30/12",
-      "url": "https://www1.folha.uol.com.br/paineldoleitor/2026/12/acertou-mais-uma-vez-diz-leitor-sobre-decisao-de-moraes-em-relacao-a-pena-de-bolsonaro.shtml",
+      "title": "Lula sanciona lei do streaming com vetos e contribuição de até 3% sobre faturamento de plataformas",
+      "source": "www.terra.com.br",
+      "date": "31/12",
+      "url": "https://www.terra.com.br/noticias/brasil/politica/lula-sanciona-lei-do-streaming-com-vetos-e-contribuicao-de-ate-3-sobre-faturamento-de-plataformas,29b4ab81e0618d93411ffc5591823e3bkcb217s4.html",
       "youtube": [
-        "LEITOR COMENTA POSICIONAMENTO DE MORAES SOBRE A PENA APLICADA AO EX PRESIDENTE BOLSONARO"
+        "GOVERNO SANCIONA LEI DO STREAMING COM TRIBUTAÇÃO DE ATÉ TRÊS POR CENTO SOBRE FATURAMENTO"
       ],
       "thumbnail": [
-        "LEITOR COMENTA POSICIONAMENTO DE MORAES SOBRE A PENA APLICADA AO EX PRESIDENTE BOLSONARO"
+        "GOVERNO SANCIONA LEI DO STREAMING COM TRIBUTAÇÃO DE ATÉ TRÊS POR CENTO SOBRE FATURAMENTO"
       ]
     },
     {
-      "id": "n-922b980438efb7cff480a65a",
+      "id": "n-3c59f6872c60117e90d6ba22",
       "cat": "Brasil",
       "type": "Política e instituições",
-      "title": "Governo adia exigência de biometria para benefícios sociais",
-      "source": "agenciabrasil.ebc.com.br",
-      "date": "30/12",
-      "url": "https://agenciabrasil.ebc.com.br/radioagencia-nacional/economia/audio/2026-12/governo-adia-exigencia-de-biometria-para-beneficios-sociais",
+      "title": "Governo define regras para financiamentos a companhias aéreas; teto será de R$ 972 milhões",
+      "source": "www.terra.com.br",
+      "date": "31/12",
+      "url": "https://www.terra.com.br/economia/governo-define-regras-para-financiamentos-a-companhias-aereas-teto-sera-de-r-972-milhoes,8bf0cf7f27c52041a97ba254d4fce7caashdc5v3.html",
       "youtube": [
-        "GOVERNO FEDERAL ADIA A OBRIGATORIEDADE DA BIOMETRIA PARA ACESSO A BENEFÍCIOS DE ASSISTÊNCIA SOCIAL"
+        "FINANCIAMENTO PARA COMPANHIAS AÉREAS É DEFINIDO PELO GOVERNO COM TETO DE QUASE UM BILHÃO"
       ],
       "thumbnail": [
-        "GOVERNO FEDERAL ADIA A OBRIGATORIEDADE DA BIOMETRIA PARA ACESSO A BENEFÍCIOS DE ASSISTÊNCIA SOCIAL"
+        "FINANCIAMENTO PARA COMPANHIAS AÉREAS É DEFINIDO PELO GOVERNO COM TETO DE QUASE UM BILHÃO"
       ]
     },
     {
-      "id": "n-88695be213ba1e94137caf0d",
-      "cat": "Brasil",
-      "type": "Emergências e tragédias",
-      "title": "Apagão no Rio deixa moradores sem luz e água no calor extremo",
-      "source": "g1.globo.com",
-      "date": "30/12",
-      "url": "https://g1.globo.com/jornal-nacional/noticia/2026/12/30/apagoes-no-rio-deixam-moradores-sem-luz-e-agua-em-meio-ao-calor-extremo-aneel-investiga-falhas.ghtml",
-      "youtube": [
-        "FALTA DE ENERGIA ELÉTRICA NO RIO DE JANEIRO COMPROMETE ABASTECIMENTO DE ÁGUA DURANTE ONDA DE CALOR"
-      ],
-      "thumbnail": [
-        "FALTA DE ENERGIA ELÉTRICA NO RIO DE JANEIRO COMPROMETE ABASTECIMENTO DE ÁGUA DURANTE ONDA DE CALOR"
-      ]
-    },
-    {
-      "id": "n-bb02f99d2ae7ba3cbd60b2aa",
-      "cat": "Brasil",
-      "type": "Notícias",
-      "title": "Piloto de lancha é preso após acidente com quatro mortes em Búzios",
-      "source": "agenciabrasil.ebc.com.br",
-      "date": "30/12",
-      "url": "https://agenciabrasil.ebc.com.br/radioagencia-nacional/geral/audio/2026-12/piloto-de-lancha-e-preso-apos-acidente-com-quatro-mortes-em-buzios",
-      "youtube": [
-        "POLÍCIA PRENDE CONDUTOR DE LANCHA ENVOLVIDA EM ACIDENTE COM QUATRO VÍTIMAS FATAIS EM BÚZIOS"
-      ],
-      "thumbnail": [
-        "POLÍCIA PRENDE CONDUTOR DE LANCHA ENVOLVIDA EM ACIDENTE COM QUATRO VÍTIMAS FATAIS EM BÚZIOS"
-      ]
-    },
-    {
-      "id": "n-51df9654219d549e9f40cb57",
+      "id": "n-753d1e52e3935649d4d35e83",
       "cat": "Brasil",
       "type": "Política e instituições",
-      "title": "Lula cita mentiras de Trump e Putin ao criticar invasões e guerras pelo mundo",
-      "source": "veja.abril.com.br",
+      "title": "Os argumentos de Alexandre de Moraes para negar redução da pena de Jair Bolsonaro sob nova lei da dosimetria",
+      "source": "www.correiobraziliense.com.br",
       "date": "30/12",
-      "url": "https://veja.abril.com.br/brasil/lula-cita-mentiras-de-trump-e-putin-ao-criticar-invasoes-e-guerras-pelo-mundo/",
+      "url": "https://www.correiobraziliense.com.br/mundo/2026/12/7561558-os-argumentos-de-alexandre-de-moraes-para-negar-reducao-da-pena-de-jair-bolsonaro-sob-nova-lei-da-dosimetria.html",
       "youtube": [
-        "LULA CRITICA POSTURA DE TRUMP E PUTIN DURANTE DISCURSO SOBRE CONFLITOS ARMADOS NO CENÁRIO GLOBAL"
+        "MORAES NEGA PEDIDO DE REDUÇÃO DA PENA DE BOLSONARO APÓS ANÁLISE DE NOVA LEI PENAL"
       ],
       "thumbnail": [
-        "LULA CRITICA POSTURA DE TRUMP E PUTIN DURANTE DISCURSO SOBRE CONFLITOS ARMADOS NO CENÁRIO GLOBAL"
+        "MORAES NEGA PEDIDO DE REDUÇÃO DA PENA DE BOLSONARO APÓS ANÁLISE DE NOVA LEI PENAL"
       ]
     },
     {
-      "id": "n-512b8e5de3ab2ddd276312b4",
+      "id": "n-2236942b9c7e529c031d3731",
       "cat": "Brasil",
       "type": "Política e instituições",
-      "title": "Lula confirma ministro que apoiou Flávio Bolsonaro na eleição",
+      "title": "Marina rebate Lula sobre estar 'cansada': 'Não posso concordar'",
       "source": "noticias.uol.com.br",
       "date": "30/12",
-      "url": "https://noticias.uol.com.br/politica/ultimas-noticias/2026/12/30/lula-confirma-ministro-que-apoiou-flavio-bolsonaro-na-eleicao.ghtm",
+      "url": "https://noticias.uol.com.br/politica/ultimas-noticias/2026/12/30/marina-rebate-lula-sobre-estar-cansada-nao-posso-concordar.ghtm",
       "youtube": [
-        "LULA NOMEIA PARA O MINISTÉRIO ALIADO QUE APOIOU FLÁVIO BOLSONARO NAS ÚLTIMAS ELEIÇÕES BRASILEIRAS"
+        "MARINA SILVA CONTRARIA LULA E REBATE COMENTÁRIOS SOBRE SEU SUPOSTO CANSAÇO NO MINISTÉRIO"
       ],
       "thumbnail": [
-        "LULA NOMEIA PARA O MINISTÉRIO ALIADO QUE APOIOU FLÁVIO BOLSONARO NAS ÚLTIMAS ELEIÇÕES BRASILEIRAS"
+        "MARINA SILVA CONTRARIA LULA E REBATE COMENTÁRIOS SOBRE SEU SUPOSTO CANSAÇO NO MINISTÉRIO"
       ]
     },
     {
-      "id": "n-a8355958d51f8a7e7b2f44c5",
+      "id": "n-fe2e5b5c3de6bfff5d97855d",
+      "cat": "Brasil",
+      "type": "Política e instituições",
+      "title": "Flávio pede votos para Marinho para Presidência do Senado após Moraes manter pena de Bolsonaro",
+      "source": "www.terra.com.br",
+      "date": "31/12",
+      "url": "https://www.terra.com.br/noticias/brasil/politica/flavio-pede-votos-para-marinho-para-presidencia-do-senado-apos-moraes-manter-pena-de-bolsonaro,1a717d7eeeddc67cff57460b3076a919ji14awx4.html",
+      "youtube": [
+        "FLÁVIO BOLSONARO MOBILIZA VOTOS PARA MARINHO APÓS MANUTENÇÃO DA PENA DE SEU PAI"
+      ],
+      "thumbnail": [
+        "FLÁVIO BOLSONARO MOBILIZA VOTOS PARA MARINHO APÓS MANUTENÇÃO DA PENA DE SEU PAI"
+      ]
+    },
+    {
+      "id": "n-ff7857cf27c0f9b119ba5d6c",
+      "cat": "Brasil",
+      "type": "Escândalos e justiça",
+      "title": "Justiça Federal dá 48h para que União informe quem vai gravar show de Roger Waters na posse",
+      "source": "noticias.uol.com.br",
+      "date": "30/12",
+      "url": "https://noticias.uol.com.br/ultimas-noticias/agencia-estado/2026/12/30/justica-federal-da-48h-para-que-uniao-informe-quem-vai-gravar-show-de-roger-waters-na-posse.htm",
+      "youtube": [
+        "JUSTIÇA FEDERAL EXIGE QUE UNIÃO ESCLAREÇA RESPONSÁVEL POR GRAVAÇÃO EM SHOW DA POSSE"
+      ],
+      "thumbnail": [
+        "JUSTIÇA FEDERAL EXIGE QUE UNIÃO ESCLAREÇA RESPONSÁVEL POR GRAVAÇÃO EM SHOW DA POSSE"
+      ]
+    },
+    {
+      "id": "n-3fb48eae161ec99de422f1ea",
+      "cat": "Brasil",
+      "type": "Notícias",
+      "title": "Estatais registram rombo recorde de R$ 11,8 bi entre janeiro e novembro",
+      "source": "www.correiobraziliense.com.br",
+      "date": "30/12",
+      "url": "https://www.correiobraziliense.com.br/economia/2026/12/7561511-estatais-registram-rombo-recorde-de-rs-118-bi-entre-janeiro-e-novembro.html",
+      "youtube": [
+        "ESTATAIS BRASILEIRAS ACUMULAM PREJUÍZO HISTÓRICO DE QUASE DOZE BILHÕES NO PERÍODO"
+      ],
+      "thumbnail": [
+        "ESTATAIS BRASILEIRAS ACUMULAM PREJUÍZO HISTÓRICO DE QUASE DOZE BILHÕES NO PERÍODO"
+      ]
+    },
+    {
+      "id": "n-75e250eadc4a680b1f05f54a",
+      "cat": "Brasil",
+      "type": "Notícias",
+      "title": "Rossano Maranhão chega ao comando do BB com trânsito no agronegócio",
+      "source": "www.correiobraziliense.com.br",
+      "date": "30/12",
+      "url": "https://www.correiobraziliense.com.br/economia/2026/12/7561124-rossano-maranhao-chega-ao-comando-do-bb-com-transito-no-agronegocio.html",
+      "youtube": [
+        "ROSSANO MARANHÃO ASSUME PRESIDÊNCIA DO BANCO DO BRASIL COM FOCO NO SETOR AGRONEGÓCIO"
+      ],
+      "thumbnail": [
+        "ROSSANO MARANHÃO ASSUME PRESIDÊNCIA DO BANCO DO BRASIL COM FOCO NO SETOR AGRONEGÓCIO"
+      ]
+    },
+    {
+      "id": "n-4ffd611b63132f004ca89afa",
+      "cat": "Brasil",
+      "type": "Política e instituições",
+      "title": "Bolsonaro pede ao STF para receber irmãos de Michelle no Ano-Novo",
+      "source": "tnonline.uol.com.br",
+      "date": "30/12",
+      "url": "https://tnonline.uol.com.br/noticias/politica/bolsonaro-pede-ao-stf-para-receber-irmaos-de-michelle-no-ano-novo-1186245",
+      "youtube": [
+        "BOLSONARO PROTOCOLA NOVO PEDIDO AO STF PARA RECEBER FAMILIARES DE MICHELLE NO REVEILLON"
+      ],
+      "thumbnail": [
+        "BOLSONARO PROTOCOLA NOVO PEDIDO AO STF PARA RECEBER FAMILIARES DE MICHELLE NO REVEILLON"
+      ]
+    },
+    {
+      "id": "n-0ce2d47ee468e7689c1b2edb",
+      "cat": "Brasil",
+      "type": "Notícias",
+      "title": "Resultado da Quina 7199: Veja números do sorteio de quase R$ 10 milhões",
+      "source": "economiareal.uol.com.br",
+      "date": "30/12",
+      "url": "https://economiareal.uol.com.br/noticia/loterias/resultado-da-quina-7199-veja-numeros-do-sorteio-de-quase-r-10-milhoes-2377?utm_source=Feed%20UOL&utm_medium=site&xid=2000",
+      "youtube": [
+        "SORTEIO DA QUINA ACUMULA PRÊMIO DE QUASE DEZ MILHÕES DE REAIS NO ÚLTIMO CONCURSO"
+      ],
+      "thumbnail": [
+        "SORTEIO DA QUINA ACUMULA PRÊMIO DE QUASE DEZ MILHÕES DE REAIS NO ÚLTIMO CONCURSO"
+      ]
+    },
+    {
+      "id": "n-38fd1d6129163e212960ac88",
+      "cat": "Mundo",
+      "type": "Crises e geopolítica",
+      "title": "Mais petroleiros em chamas no Estreito de Hormuz enquanto Trump avalia novos ataques ao Irã",
+      "source": "www.aljazeera.com",
+      "date": "31/12",
+      "url": "https://www.aljazeera.com/news/liveblog/2026/12/31/iran-war-live-more-tankers-catch-fire-after-hitting-strait-of-hormuz-mines?traffic_source=rss",
+      "youtube": [
+        "INCÊNDIO EM PETROLEIROS NO ESTREITO DE HORMUZ GERA TENSÃO COM NOVOS ATAQUES DE TRUMP"
+      ],
+      "thumbnail": [
+        "INCÊNDIO EM PETROLEIROS NO ESTREITO DE HORMUZ GERA TENSÃO COM NOVOS ATAQUES DE TRUMP"
+      ]
+    },
+    {
+      "id": "n-4ea70cfc23a58646c8ad7823",
+      "cat": "Mundo",
+      "type": "Crises e geopolítica",
+      "title": "Segundo cessar-fogo de 48 horas entra em vigor na guerra Rússia-Ucrânia; Moscou diz que ataque ucraniano matou mais de uma dúzia antes da trégua",
+      "source": "economictimes.indiatimes.com",
+      "date": "31/12",
+      "url": "https://economictimes.indiatimes.com/news/defence/second-48-hour-holiday-ceasefire-takes-effect-in-russia-ukraine-war-moscow-says-ukrainian-strike-killed-over-dozen-ahead-of-truce/articleshow/137185518.cms",
+      "youtube": [
+        "NOVO CESSAR-FOGO É IMPLEMENTADO NA GUERRA ENTRE RÚSSIA E UCRÂNIA APÓS ATAQUES FATAIS"
+      ],
+      "thumbnail": [
+        "NOVO CESSAR-FOGO É IMPLEMENTADO NA GUERRA ENTRE RÚSSIA E UCRÂNIA APÓS ATAQUES FATAIS"
+      ]
+    },
+    {
+      "id": "n-ada931f7f5958365d25f123a",
+      "cat": "Mundo",
+      "type": "Economia e impostos",
+      "title": "Atas da reunião de dezembro do Fed mostram forte inclinação para mais aumentos de taxas e maior preocupação com a inflação",
+      "source": "economictimes.indiatimes.com",
+      "date": "31/12",
+      "url": "https://economictimes.indiatimes.com/news/international/world-news/fed-december-meeting-minutes-show-strong-lean-to-more-rate-hikes-heightened-inflation-concern/articleshow/137185329.cms",
+      "youtube": [
+        "FED SINALIZA NOVAS ALTAS NAS TAXAS DE JUROS AMERICANAS PARA COMBATER A INFLAÇÃO"
+      ],
+      "thumbnail": [
+        "FED SINALIZA NOVAS ALTAS NAS TAXAS DE JUROS AMERICANAS PARA COMBATER A INFLAÇÃO"
+      ]
+    },
+    {
+      "id": "n-3e78540609f9ef01aaaeadb3",
+      "cat": "Mundo",
+      "type": "Crises e geopolítica",
+      "title": "Cinegrafista da Al Jazeera morto em ataque de drone em hotel no leste do Sudão",
+      "source": "www.aljazeera.com",
+      "date": "31/12",
+      "url": "https://www.aljazeera.com/news/2026/12/31/al-jazeera-cameraman-killed-in-drone-strike-on-hotel-in-eastern-sudan?traffic_source=rss",
+      "youtube": [
+        "CINEGRAFISTA DA AL JAZEERA MORRE EM ATAQUE AÉREO CONTRA HOTEL NO LESTE DO SUDÃO"
+      ],
+      "thumbnail": [
+        "CINEGRAFISTA DA AL JAZEERA MORRE EM ATAQUE AÉREO CONTRA HOTEL NO LESTE DO SUDÃO"
+      ]
+    },
+    {
+      "id": "n-7ac74de5d4b8d56dc88cc0fa",
       "cat": "Mundo",
       "type": "Política e instituições",
-      "title": "Trump envia ao Congresso explicações sobre ataque militar dos EUA a Cuba",
-      "source": "g1.globo.com",
-      "date": "30/12",
-      "url": "https://g1.globo.com/jornal-nacional/noticia/2026/12/30/trump-envia-ao-congresso-explicacoes-sobre-ataque-militar-dos-eua-a-cuba.ghtml",
+      "title": "Governo Trump processa a Califórnia por proibir que o ICE use luvas com descargas elétricas e carros sem insígnias",
+      "source": "elpais.com",
+      "date": "31/12",
+      "url": "https://elpais.com/us/migracion/2026-12-31/el-gobierno-de-trump-demanda-a-california-por-prohibirle-al-ice-que-use-guantes-con-descargas-electricas-y-autos-sin-insignias.html",
       "youtube": [
-        "TRUMP EXPLICA AO CONGRESSO AMERICANO MOTIVAÇÕES PARA AÇÃO MILITAR CONTRA TERRITÓRIO CUBANO"
+        "GOVERNO TRUMP MOVE PROCESSO CONTRA A CALIFÓRNIA POR RESTRIÇÕES À ATUAÇÃO DO ICE"
       ],
       "thumbnail": [
-        "TRUMP EXPLICA AO CONGRESSO AMERICANO MOTIVAÇÕES PARA AÇÃO MILITAR CONTRA TERRITÓRIO CUBANO"
+        "GOVERNO TRUMP MOVE PROCESSO CONTRA A CALIFÓRNIA POR RESTRIÇÕES À ATUAÇÃO DO ICE"
       ]
     },
     {
-      "id": "n-dfc3f2de1cb5aacdb4c9537c",
-      "cat": "Mundo",
-      "type": "Crises e geopolítica",
-      "title": "Guerra na Ucrânia: cessar-fogo de Ano Novo começa após troca de prisioneiros",
-      "source": "www.dw.com",
-      "date": "30/12",
-      "url": "https://www.dw.com/en/ukraine-war-new-year-ceasefire-begins-after-pow-swap/live-80321708?maca=en-rss-en-top-1022-xml-atom",
-      "youtube": [
-        "GUERRA NA UCRÂNIA TEM INÍCIO DE CESSAR FOGO APÓS TROCA DE PRISIONEIROS ENTRE LADOS BELIGERANTES"
-      ],
-      "thumbnail": [
-        "GUERRA NA UCRÂNIA TEM INÍCIO DE CESSAR FOGO APÓS TROCA DE PRISIONEIROS ENTRE LADOS BELIGERANTES"
-      ]
-    },
-    {
-      "id": "n-580aff49de16a8b4f9a2661c",
-      "cat": "Mundo",
-      "type": "Crises e geopolítica",
-      "title": "Trump avalia nova rodada de 'grandes ataques' contra o Irã, diz jornal",
-      "source": "g1.globo.com",
-      "date": "30/12",
-      "url": "https://g1.globo.com/mundo/noticia/2026/12/30/trump-avalia-nova-rodada-de-grandes-ataques-contra-o-ira-diz-jornal.ghtml",
-      "youtube": [
-        "IMPRENSA RELATA QUE TRUMP ANALISA REALIZAR NOVOS ATAQUES ESTRATÉGICOS CONTRA O GOVERNO DO IRÃ"
-      ],
-      "thumbnail": [
-        "IMPRENSA RELATA QUE TRUMP ANALISA REALIZAR NOVOS ATAQUES ESTRATÉGICOS CONTRA O GOVERNO DO IRÃ"
-      ]
-    },
-    {
-      "id": "n-95603973d978d02c6d0056f3",
+      "id": "n-acac0e69d6d095e00c955e6b",
       "cat": "Mundo",
       "type": "Notícias",
-      "title": "Após ataques aéreos russos: grande parte de Kiev sem energia – Zelensky exige reação dos EUA",
-      "source": "www.spiegel.de",
-      "date": "30/12",
-      "url": "https://www.spiegel.de/ausland/ukraine-russland-krieg-grosse-teile-von-kyjiw-ohne-strom-wolodymyr-selenskyj-fordert-us-reaktion-a-64d64c55-ceb8-48f6-976c-aa79f0e9c84e#ref=rss",
+      "title": "Companhias aéreas dos EUA pedem a Trump que não imponha tarifas de 10% sobre as importações de aeronaves brasileiras",
+      "source": "www.terra.com.br",
+      "date": "31/12",
+      "url": "https://www.terra.com.br/economia/companhias-aereas-dos-eua-pedem-a-trump-que-nao-imponha-tarifas-de-10-sobre-as-importacoes-de-aeronaves-brasileiras,795c02a82a8df0f74d3efc9676598de88cnxpcjc.html",
       "youtube": [
-        "BOMBARDEIOS RUSSOS DEIXAM CAPITAL UCRANIANA SEM LUZ E ZELENSKY COBRA POSICIONAMENTO DOS AMERICANOS"
+        "EMPRESAS AÉREAS AMERICANAS TENTAM BARRAR TARIFAS DE TRUMP SOBRE AERONAVES DO BRASIL"
       ],
       "thumbnail": [
-        "BOMBARDEIOS RUSSOS DEIXAM CAPITAL UCRANIANA SEM LUZ E ZELENSKY COBRA POSICIONAMENTO DOS AMERICANOS"
-      ]
-    },
-    {
-      "id": "n-ae164a316013528024de7fd6",
-      "cat": "Mundo",
-      "type": "Crises e geopolítica",
-      "title": "Como os cubanos estão reagindo ao ataque dos EUA a Havana?",
-      "source": "www.aljazeera.com",
-      "date": "30/12",
-      "url": "https://www.aljazeera.com/news-analysis/2026/12/30/how-are-cubans-reacting-to-the-us-attack-on-havana?traffic_source=rss",
-      "youtube": [
-        "CUBANOS MANIFESTAM REAÇÃO APÓS INVESTIDA MILITAR DOS ESTADOS UNIDOS CONTRA A CAPITAL HAVANA"
-      ],
-      "thumbnail": [
-        "CUBANOS MANIFESTAM REAÇÃO APÓS INVESTIDA MILITAR DOS ESTADOS UNIDOS CONTRA A CAPITAL HAVANA"
-      ]
-    },
-    {
-      "id": "n-32accb168c932358181c5907",
-      "cat": "Mundo",
-      "type": "Crises e geopolítica",
-      "title": "Presidente israelense condena racismo após ataques a cidadãos palestinos",
-      "source": "www.aljazeera.com",
-      "date": "30/12",
-      "url": "https://www.aljazeera.com/news/2026/12/30/israeli-president-condemns-racism-after-attacks-on-palestinian-citizens?traffic_source=rss",
-      "youtube": [
-        "PRESIDENTE DE ISRAEL REPELE ATOS DE RACISMO APÓS VIOLÊNCIA CONTRA CIDADÃOS DE ORIGEM PALESTINA"
-      ],
-      "thumbnail": [
-        "PRESIDENTE DE ISRAEL REPELE ATOS DE RACISMO APÓS VIOLÊNCIA CONTRA CIDADÃOS DE ORIGEM PALESTINA"
+        "EMPRESAS AÉREAS AMERICANAS TENTAM BARRAR TARIFAS DE TRUMP SOBRE AERONAVES DO BRASIL"
       ]
     },
     {
       "id": "n-97774f004e17231ef28a5012",
       "cat": "Mundo",
       "type": "Crises e geopolítica",
-      "title": "Suspeita de vazamento de dados de quase 460 mil residências em Taiwan; governo é questionado por demora de 13 dias",
+      "title": "Dados de quase 460 mil residências em Taiwan suspeitos de vazamento; oficial demorou 13 dias para anunciar sob questionamento",
       "source": "www.dw.com",
       "date": "30/12",
       "url": "https://www.dw.com/zh/%E5%8F%B0%E6%B9%BEmydata%E5%B9%B3%E5%8F%B0%E9%81%AD%E6%94%BB%E5%87%BB-%E8%BF%9146%E4%B8%87%E6%88%B7%E6%88%B7%E7%B1%8D%E8%B5%84%E6%96%99%E7%96%91%E5%A4%96%E6%B3%84/a-80320004?maca=chi-rss-chi-all-1127-rdf",
       "youtube": [
-        "TAIWAN ENFRENTA CRISE APÓS VAZAMENTO DE DADOS E DEMORA GOVERNAMENTAL NA COMUNICAÇÃO OFICIAL"
+        "VAZAMENTO DE DADOS DE CENTENAS DE MILHARES DE FAMÍLIAS EM TAIWAN CAUSA PROTESTOS"
       ],
       "thumbnail": [
-        "TAIWAN ENFRENTA CRISE APÓS VAZAMENTO DE DADOS E DEMORA GOVERNAMENTAL NA COMUNICAÇÃO OFICIAL"
-      ]
-    },
-    {
-      "id": "n-887826ff6fc50c5202dc3cbe",
-      "cat": "Mundo",
-      "type": "Crises e geopolítica",
-      "title": "Na capital do Líbano, uma crise se soma à outra",
-      "source": "www.aljazeera.com",
-      "date": "30/12",
-      "url": "https://www.aljazeera.com/news/2026/12/30/in-lebanons-capital-one-crisis-bleeds-into-the-next",
-      "youtube": [
-        "BEIRUTE ENFRENTA CICLO DE CRISES ININTERRUPTAS QUE AGRAVAM A SITUAÇÃO NA CAPITAL DO LÍBANO"
-      ],
-      "thumbnail": [
-        "BEIRUTE ENFRENTA CICLO DE CRISES ININTERRUPTAS QUE AGRAVAM A SITUAÇÃO NA CAPITAL DO LÍBANO"
+        "VAZAMENTO DE DADOS DE CENTENAS DE MILHARES DE FAMÍLIAS EM TAIWAN CAUSA PROTESTOS"
       ]
     },
     {
       "id": "n-803be3de7db83192d5616f50",
       "cat": "Mundo",
       "type": "Política e instituições",
-      "title": "Feijóo e Abascal garantem a investidura sem vincular a entrada do Vox no governo",
+      "title": "Feijóo e Abascal asseguram a investidura sem vincular a entrada do Vox no Governo",
       "source": "efe.com",
       "date": "30/12",
       "url": "https://efe.com/espana/2026-12-30/feijoo-abascal-aseguran-la-investidura/",
       "youtube": [
-        "FEIJÓO E ABASCAL GARANTEM INVESTIDURA POLÍTICA NA ESPANHA SEM INCLUSÃO DIRETA DO VOX NO GOVERNO"
+        "FEIJÓO E ABASCAL GARANTEM INVESTIDURA NA ESPANHA SEM INCLUSÃO DIRETA DO VOX"
       ],
       "thumbnail": [
-        "FEIJÓO E ABASCAL GARANTEM INVESTIDURA POLÍTICA NA ESPANHA SEM INCLUSÃO DIRETA DO VOX NO GOVERNO"
+        "FEIJÓO E ABASCAL GARANTEM INVESTIDURA NA ESPANHA SEM INCLUSÃO DIRETA DO VOX"
       ]
     },
     {
-      "id": "n-758d54bd7dcfdabbfa06b758",
+      "id": "n-5e97975fcadba7c1b1e7e295",
       "cat": "Mundo",
-      "type": "Protestos e conflitos sociais",
-      "title": "Residentes em Lakshadweep, na Índia, protestam enquanto restrições de carga deixam prateleiras vazias",
-      "source": "www.aljazeera.com",
+      "type": "Escândalos e justiça",
+      "title": "Madri recorre ao Tribunal Constitucional contra o decreto estatal de habitação por invadir competências",
+      "source": "efe.com",
       "date": "30/12",
-      "url": "https://www.aljazeera.com/news/2026/12/30/residents-in-indias-lakshadweep-protest-as-cargo-curbs-empty-shop-shelves",
+      "url": "https://efe.com/espana/2026-12-30/madrid-recurre-decreto-estatal-vivienda-constitucional/",
       "youtube": [
-        "POPULAÇÃO DE LAKSHADWEEP NA ÍNDIA PROTESTA CONTRA DESABASTECIMENTO E RESTRIÇÕES DE CARGAS LOGÍSTICAS"
+        "MADRI LEVA LEI NACIONAL DE HABITAÇÃO AO TRIBUNAL POR CONFLITO DE COMPETÊNCIAS"
       ],
       "thumbnail": [
-        "POPULAÇÃO DE LAKSHADWEEP NA ÍNDIA PROTESTA CONTRA DESABASTECIMENTO E RESTRIÇÕES DE CARGAS LOGÍSTICAS"
+        "MADRI LEVA LEI NACIONAL DE HABITAÇÃO AO TRIBUNAL POR CONFLITO DE COMPETÊNCIAS"
+      ]
+    },
+    {
+      "id": "n-dd43ea413a52630ff1a67bfb",
+      "cat": "Mundo",
+      "type": "Notícias",
+      "title": "Hong Kong e Mianmar prometem laços mais estreitos na aplicação da lei para combater golpes transfronteiriços",
+      "source": "www.channelnewsasia.com",
+      "date": "31/12",
+      "url": "https://www.channelnewsasia.com/east-asia/hong-kong-myanmar-law-enforcement-cross-border-scams-6743971",
+      "youtube": [
+        "HONG KONG E MIANMAR CRIAM ALIANÇA PARA COMBATER GOLPES E FRAUDES TRANSFRONTEIRIÇAS"
+      ],
+      "thumbnail": [
+        "HONG KONG E MIANMAR CRIAM ALIANÇA PARA COMBATER GOLPES E FRAUDES TRANSFRONTEIRIÇAS"
       ]
     }
   ],
   "photos": {
-    "n-d5261814b024f44b7e6f8466": {
+    "n-a1ef6cda90fce625ef0538fa": {
       "unavailable": true
     },
-    "n-187d9a5685287582629eb40d": {
+    "n-e43afbbf96320ad8484e7a88": {
       "unavailable": true
     },
-    "n-55f4291cfa8474bd582e3cd5": {
+    "n-3c59f6872c60117e90d6ba22": {
       "unavailable": true
     },
-    "n-ac6cce8c696f549658662de5": {
+    "n-753d1e52e3935649d4d35e83": {
       "unavailable": true
     },
-    "n-8f3d04bcd141423107aa5069": {
+    "n-2236942b9c7e529c031d3731": {
       "unavailable": true
     },
-    "n-de0ec65f2dffcc133f84ed93": {
+    "n-fe2e5b5c3de6bfff5d97855d": {
       "unavailable": true
     },
-    "n-922b980438efb7cff480a65a": {
+    "n-ff7857cf27c0f9b119ba5d6c": {
       "unavailable": true
     },
-    "n-88695be213ba1e94137caf0d": {
+    "n-3fb48eae161ec99de422f1ea": {
       "unavailable": true
     },
-    "n-bb02f99d2ae7ba3cbd60b2aa": {
+    "n-75e250eadc4a680b1f05f54a": {
       "unavailable": true
     },
-    "n-51df9654219d549e9f40cb57": {
+    "n-4ffd611b63132f004ca89afa": {
       "unavailable": true
     },
-    "n-512b8e5de3ab2ddd276312b4": {
+    "n-0ce2d47ee468e7689c1b2edb": {
       "unavailable": true
     },
-    "n-a8355958d51f8a7e7b2f44c5": {
+    "n-38fd1d6129163e212960ac88": {
       "unavailable": true
     },
-    "n-dfc3f2de1cb5aacdb4c9537c": {
+    "n-4ea70cfc23a58646c8ad7823": {
       "unavailable": true
     },
-    "n-580aff49de16a8b4f9a2661c": {
+    "n-ada931f7f5958365d25f123a": {
       "unavailable": true
     },
-    "n-95603973d978d02c6d0056f3": {
+    "n-3e78540609f9ef01aaaeadb3": {
       "unavailable": true
     },
-    "n-ae164a316013528024de7fd6": {
+    "n-7ac74de5d4b8d56dc88cc0fa": {
       "unavailable": true
     },
-    "n-32accb168c932358181c5907": {
+    "n-acac0e69d6d095e00c955e6b": {
       "unavailable": true
     },
     "n-97774f004e17231ef28a5012": {
       "unavailable": true
     },
-    "n-887826ff6fc50c5202dc3cbe": {
-      "unavailable": true
-    },
     "n-803be3de7db83192d5616f50": {
       "unavailable": true
     },
-    "n-758d54bd7dcfdabbfa06b758": {
+    "n-5e97975fcadba7c1b1e7e295": {
+      "unavailable": true
+    },
+    "n-dd43ea413a52630ff1a67bfb": {
       "unavailable": true
     }
   },
