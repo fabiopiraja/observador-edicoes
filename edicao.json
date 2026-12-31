@@ -2,7 +2,7 @@
   "schema": 1,
   "status": "publicada",
   "date": "2026-12-30",
-  "updatedAt": "2026-12-30T21:04:14.908694-03:00",
+  "updatedAt": "2026-12-30T22:04:16.779772-03:00",
   "lead": "n-ee24ca7a314e054965b20922",
   "cover": [
     "n-0aa886737ee70e5420aa3665",
@@ -10,10 +10,10 @@
     "n-374762884be562c13185662b",
     "n-834c95a266845e6012cba2af",
     "n-ee24ca7a314e054965b20922",
-    "n-5399b363a45e199b434423c1",
-    "n-4c42f51b4160faa30c172675",
-    "n-850193f39fd1d9e7d8f03b82",
-    "n-cc86b2c714b5614da6066c6c"
+    "n-315796771583b9894f056190",
+    "n-cd16090f59c04d2ccf2f6d5a",
+    "n-e192e0094d6ff00eed7c6737",
+    "n-bd54fe3dddc62e0ffc772870"
   ],
   "daily": {
     "Brasil": [
@@ -24,24 +24,21 @@
       "n-834c95a266845e6012cba2af"
     ],
     "Mundo": [
-      "n-5399b363a45e199b434423c1",
-      "n-4c42f51b4160faa30c172675",
-      "n-850193f39fd1d9e7d8f03b82",
-      "n-cc86b2c714b5614da6066c6c",
-      "n-1ed763b2d8181782fe6bab13"
+      "n-315796771583b9894f056190",
+      "n-cd16090f59c04d2ccf2f6d5a",
+      "n-e192e0094d6ff00eed7c6737",
+      "n-bd54fe3dddc62e0ffc772870",
+      "n-95603973d978d02c6d0056f3"
     ]
   },
   "videoTitles": [
-    "BRASIL REFUTA TARIFAS DE TRUMP / POSSE DE LULA E SEGURANÇA NACIONAL",
-    "ATAQUE A CUBA E EFEITOS GEOPOLÍTICOS / NOVAS NEGOCIAÇÕES DE PAZ NA UCRÂNIA",
-    "TARIFAS DE TRUMP CONTRA O BRASIL / CRISE DE SEGURANÇA EM CUBA E IMPLICAÇÕES",
-    "POSSE DE LULA NO BRASIL / SINALIZAÇÃO DE PAZ NA UCRÂNIA"
+    "BRASIL REJEITA TARIFAS DOS EUA / SEGURANÇA REFORÇADA PARA POSSE PRESIDENCIAL",
+    "CONFLITOS DIPLOMÁTICOS EM CUBA / SEGURANÇA DA POSSE DE LULA NO BRASIL"
   ],
   "coverThumbnails": [
-    "BRASIL REJEITA SOBRETARIFA DE TRUMP NO AÇÚCAR E EXIGE ABERTURA DE DIÁLOGO ECONÔMICO",
-    "ESCALADA DOS EUA EM CUBA PODE REDEFINIR ASTRATÉGIA CHINESA EM RELAÇÃO A TAIWAN",
-    "OPERAÇÃO DE SEGURANÇA PARA A POSSE PRESIDENCIAL MOBILIZA EFETIVO DA POLÍCIA FEDERAL",
-    "KREMLIN ABRE PORTA PARA RETOMADA DE NEGOCIAÇÕES DE PAZ NO CONFLITO COM UCRÂNIA"
+    "GOVERNO BRASILEIRO DESAFIA NOVAS TAXAÇÕES COMERCIAIS IMPOSTAS PELOS ESTADOS UNIDOS",
+    "ONU REALIZA REUNIÃO DE EMERGÊNCIA APÓS ATAQUE MILITAR AMERICANO CONTRA CUBA",
+    "POLÍCIA FEDERAL ORGANIZA ESTRUTURA DE SEGURANÇA PARA A POSSE DO PRESIDENTE ELEITO"
   ],
   "news": [
     {
@@ -53,10 +50,10 @@
       "date": "30/12",
       "url": "https://valor.globo.com/brasil/noticia/2026/12/30/brasil-refuta-tarifas-sobre-avioes-e-acucar-e-cobra-negociacoes-do-governo-trump.ghtml",
       "youtube": [
-        "BRASIL CONTESTA TARIFAS DE TRUMP EM AÇÚCAR E AVIÕES E EXIGE ABERTURA DE NEGOCIAÇÕES"
+        "BRASIL REJEITA NOVAS TARIFAS AMERICANAS SOBRE SETORES DE AVIAÇÃO E AÇÚCAR EM NEGOCIAÇÃO COM TRUMP"
       ],
       "thumbnail": [
-        "BRASIL CONTESTA TARIFAS DE TRUMP EM AÇÚCAR E AVIÕES E EXIGE ABERTURA DE NEGOCIAÇÕES"
+        "BRASIL REJEITA NOVAS TARIFAS AMERICANAS SOBRE SETORES DE AVIAÇÃO E AÇÚCAR EM NEGOCIAÇÃO COM TRUMP"
       ]
     },
     {
@@ -68,10 +65,10 @@
       "date": "30/12",
       "url": "https://veja.abril.com.br/brasil/pf-mobiliza-policiais-de-todo-o-pais-para-reforcar-seguranca-da-posse-de-lula/",
       "youtube": [
-        "POLÍCIA FEDERAL REFORÇA SEGURANÇA NACIONAL PARA A CERIMÔNIA DE POSSE DE LULA"
+        "POLÍCIA FEDERAL AMPLIA EFETIVO EM TODO O BRASIL PARA GARANTIR SEGURANÇA NA POSSE PRESIDENCIAL"
       ],
       "thumbnail": [
-        "POLÍCIA FEDERAL REFORÇA SEGURANÇA NACIONAL PARA A CERIMÔNIA DE POSSE DE LULA"
+        "POLÍCIA FEDERAL AMPLIA EFETIVO EM TODO O BRASIL PARA GARANTIR SEGURANÇA NA POSSE PRESIDENCIAL"
       ]
     },
     {
@@ -83,10 +80,10 @@
       "date": "30/12",
       "url": "https://g1.globo.com/politica/noticia/2026/12/30/stj-nega-pedido-de-zema-para-denuncia-por-calunia-contra-gilmar-ser-julgada-na-primeira-instancia.ghtml",
       "youtube": [
-        "STJ MANTÉM COMPETÊNCIA EM PROCESSO CONTAR ZEMA POR CALÚNIA CONTRA GILMAR MENDES"
+        "STJ MANTÉM PROCESSO DE GOVERNADOR ZEMA CONTRA MINISTRO GILMAR MENDES EM INSTÂNCIA SUPERIOR"
       ],
       "thumbnail": [
-        "STJ MANTÉM COMPETÊNCIA EM PROCESSO CONTAR ZEMA POR CALÚNIA CONTRA GILMAR MENDES"
+        "STJ MANTÉM PROCESSO DE GOVERNADOR ZEMA CONTRA MINISTRO GILMAR MENDES EM INSTÂNCIA SUPERIOR"
       ]
     },
     {
@@ -98,10 +95,10 @@
       "date": "30/12",
       "url": "https://www.terra.com.br/economia/conselho-monetario-reduz-juros-para-parte-do-minha-casa-minha-vida,3fdbc5ee607d00488fb5d9d88f30217fjzzkrnbt.html",
       "youtube": [
-        "CMN APROVA CORTE NOS JUROS PARA FINANCIAMENTO HABITACIONAL DO MINHA CASA MINHA VIDA"
+        "CONSELHO MONETÁRIO APROVA CORTE NOS JUROS PARA FINANCIAMENTOS DO PROGRAMA MINHA CASA MINHA VIDA"
       ],
       "thumbnail": [
-        "CMN APROVA CORTE NOS JUROS PARA FINANCIAMENTO HABITACIONAL DO MINHA CASA MINHA VIDA"
+        "CONSELHO MONETÁRIO APROVA CORTE NOS JUROS PARA FINANCIAMENTOS DO PROGRAMA MINHA CASA MINHA VIDA"
       ]
     },
     {
@@ -113,10 +110,10 @@
       "date": "30/12",
       "url": "https://valor.globo.com/brasil/noticia/2026/12/30/cmn-define-regras-de-linha-de-crdito-de-at-r-3-bilhes-para-empresas-areas-em-2027.ghtml",
       "youtube": [
-        "GOVERNO ANUNCIA LINHA DE CRÉDITO DE TRÊS BILHÕES PARA APOIAR SETOR AÉREO EM 2027"
+        "GOVERNO ESTABELECE CRITÉRIOS PARA CRÉDITO DE TRÊS BILHÕES DESTINADO ÀS COMPANHIAS AÉREAS"
       ],
       "thumbnail": [
-        "GOVERNO ANUNCIA LINHA DE CRÉDITO DE TRÊS BILHÕES PARA APOIAR SETOR AÉREO EM 2027"
+        "GOVERNO ESTABELECE CRITÉRIOS PARA CRÉDITO DE TRÊS BILHÕES DESTINADO ÀS COMPANHIAS AÉREAS"
       ]
     },
     {
@@ -128,10 +125,10 @@
       "date": "30/12",
       "url": "https://www.terra.com.br/economia/petrobras-recebe-r1486-bi-de-programa-de-suvbvencao-ao-diesel,012c03c2e625d36ab5d82bf1c1037227l8ef47zc.html",
       "youtube": [
-        "PETROBRAS RECEBE QUASE QUINZE BILHÕES EM RECURSOS DE SUBSÍDIOS FEDERAIS AO DIESEL"
+        "PETROBRAS CONFIRMA RECEBIMENTO DE QUASE QUINZE BILHÕES EM SUBSÍDIOS FEDERAIS PARA O DIESEL"
       ],
       "thumbnail": [
-        "PETROBRAS RECEBE QUASE QUINZE BILHÕES EM RECURSOS DE SUBSÍDIOS FEDERAIS AO DIESEL"
+        "PETROBRAS CONFIRMA RECEBIMENTO DE QUASE QUINZE BILHÕES EM SUBSÍDIOS FEDERAIS PARA O DIESEL"
       ]
     },
     {
@@ -143,10 +140,10 @@
       "date": "30/12",
       "url": "https://noticias.uol.com.br/ultimas-noticias/agencia-estado/2026/12/30/prefeitura-de-sp-reajusta-calculo-do-iptu-em-5-para-2027.htm",
       "youtube": [
-        "PREFEITURA DE SÃO PAULO APLICA REAJUSTE DE CINCO POR CENTO NO IPTU PARA 2027"
+        "PREFEITURA DE SÃO PAULO ANUNCIA AUMENTO DE CINCO POR CENTO NO IPTU PARA O PRÓXIMO ANO"
       ],
       "thumbnail": [
-        "PREFEITURA DE SÃO PAULO APLICA REAJUSTE DE CINCO POR CENTO NO IPTU PARA 2027"
+        "PREFEITURA DE SÃO PAULO ANUNCIA AUMENTO DE CINCO POR CENTO NO IPTU PARA O PRÓXIMO ANO"
       ]
     },
     {
@@ -158,10 +155,10 @@
       "date": "30/12",
       "url": "https://www.dw.com/pt-br/lei-antidesmatamento-da-ue-entra-em-vigor-ap%C3%B3s-dois-adiamentos/a-80320854?maca=bra-rss-br-br-1031-rdf",
       "youtube": [
-        "NOVA LEGISLAÇÃO AMBIENTAL DA UNIÃO EUROPEIA ENTRA EM VIGOR IMPACTANDO O BRASIL"
+        "LEGISLAÇÃO EUROPEIA CONTRA DESMATAMENTO PASSA A VALER E IMPACTA EXPORTAÇÕES BRASILEIRAS"
       ],
       "thumbnail": [
-        "NOVA LEGISLAÇÃO AMBIENTAL DA UNIÃO EUROPEIA ENTRA EM VIGOR IMPACTANDO O BRASIL"
+        "LEGISLAÇÃO EUROPEIA CONTRA DESMATAMENTO PASSA A VALER E IMPACTA EXPORTAÇÕES BRASILEIRAS"
       ]
     },
     {
@@ -173,10 +170,10 @@
       "date": "30/12",
       "url": "https://veja.abril.com.br/economia/depois-de-muito-sobe-e-desce-dolar-encerra-2026-com-alta-de-43/",
       "youtube": [
-        "DÓLAR FECHA O ANO DE 2026 COM VALORIZAÇÃO ACUMULADA DE MAIS DE QUATRO POR CENTO"
+        "CÂMBIO VOLÁTIL LEVA DÓLAR A FECHAR O ANO DE 2026 COM VALORIZAÇÃO DE QUATRO POR CENTO"
       ],
       "thumbnail": [
-        "DÓLAR FECHA O ANO DE 2026 COM VALORIZAÇÃO ACUMULADA DE MAIS DE QUATRO POR CENTO"
+        "CÂMBIO VOLÁTIL LEVA DÓLAR A FECHAR O ANO DE 2026 COM VALORIZAÇÃO DE QUATRO POR CENTO"
       ]
     },
     {
@@ -188,10 +185,10 @@
       "date": "30/12",
       "url": "https://www.campograndenews.com.br/economia/governo-adia-por-seis-meses-exigencia-de-biometria-para-beneficios-sociais",
       "youtube": [
-        "EXECULTIVO PRORROGA PRAZO DE BIOMETRIA PARA ACESSO A BENEFÍCIOS SOCIAIS POR SEIS MESES"
+        "PRAZO PARA BIOMETRIA EM BENEFÍCIOS SOCIAIS É PRORROGADO PELO GOVERNO FEDERAL POR SEIS MESES"
       ],
       "thumbnail": [
-        "EXECULTIVO PRORROGA PRAZO DE BIOMETRIA PARA ACESSO A BENEFÍCIOS SOCIAIS POR SEIS MESES"
+        "PRAZO PARA BIOMETRIA EM BENEFÍCIOS SOCIAIS É PRORROGADO PELO GOVERNO FEDERAL POR SEIS MESES"
       ]
     },
     {
@@ -203,160 +200,160 @@
       "date": "30/12",
       "url": "https://valor.globo.com/empresas/noticia/2026/12/30/light-enfrenta-primeiro-teste-pos-recuperacao-judicial-com-onda-de-calor-no-rio.ghtml",
       "youtube": [
-        "LIGHT ENFRENTA PRESSÃO NO FORNECIMENTO DE ENERGIA DURANTE ONDA DE CALOR NO RIO"
+        "LIGHT ENFRENTA DESAFIO NA DISTRIBUIÇÃO ELÉTRICA NO RIO DURANTE ONDA DE CALOR INTENSA"
       ],
       "thumbnail": [
-        "LIGHT ENFRENTA PRESSÃO NO FORNECIMENTO DE ENERGIA DURANTE ONDA DE CALOR NO RIO"
+        "LIGHT ENFRENTA DESAFIO NA DISTRIBUIÇÃO ELÉTRICA NO RIO DURANTE ONDA DE CALOR INTENSA"
       ]
     },
     {
-      "id": "n-5399b363a45e199b434423c1",
+      "id": "n-315796771583b9894f056190",
       "cat": "Mundo",
       "type": "Crises e geopolítica",
-      "title": "Ataque dos EUA a Cuba fortalecerá a reivindicação da China sobre Taiwan?",
-      "source": "www.aljazeera.com",
+      "title": "Conselho de Segurança da ONU convoca reunião de emergência; ataques dos EUA a Cuba geram críticas",
+      "source": "www.dw.com",
       "date": "30/12",
-      "url": "https://www.aljazeera.com/video/inside-story/2026/12/30/will-the-us-strike-on-cuba-bolster-chinas-claim-on-taiwan?traffic_source=rss",
+      "url": "https://www.dw.com/zh/%E7%BE%8E%E5%8F%A4%E5%A4%A7%E4%BD%BF%E5%9C%A8%E5%AE%89%E7%90%86%E4%BC%9A%E6%BF%80%E8%BE%A9-%E8%8B%B1%E6%B3%95%E7%BD%95%E8%A7%81%E4%B8%8D%E6%8C%BA%E5%8D%8E%E5%BA%9C/a-80318109?maca=chi-rss-chi-all-1127-rdf",
       "youtube": [
-        "ATAQUE AMERICANO A CUBA PODE INFLUENCIAR ASTRATÉGIA CHINESA SOBRE TAIWAN"
+        "ONU CONVOCA REUNIÃO DE EMERGÊNCIA APÓS ATAQUE DOS EUA CONTRA TERRITÓRIO DE CUBA"
       ],
       "thumbnail": [
-        "ATAQUE AMERICANO A CUBA PODE INFLUENCIAR ASTRATÉGIA CHINESA SOBRE TAIWAN"
+        "ONU CONVOCA REUNIÃO DE EMERGÊNCIA APÓS ATAQUE DOS EUA CONTRA TERRITÓRIO DE CUBA"
       ]
     },
     {
-      "id": "n-4c42f51b4160faa30c172675",
+      "id": "n-cd16090f59c04d2ccf2f6d5a",
       "cat": "Mundo",
       "type": "Crises e geopolítica",
-      "title": "Novas negociações de paz na Ucrânia são possíveis em janeiro, diz Kremlin",
-      "source": "www.aljazeera.com",
+      "title": "Imprensa aponta que Estados Unidos buscam substituição de liderança em Cuba",
+      "source": "www.dw.com",
       "date": "30/12",
-      "url": "https://www.aljazeera.com/news/2026/12/30/new-ukraine-peace-talks-possible-in-january-kremlin-says?traffic_source=rss",
+      "url": "https://www.dw.com/zh/%E4%BF%83%E6%88%90%E5%8F%A4%E5%B7%B4%E6%B0%91%E4%B8%BB%E8%BD%AC%E5%9E%8B%E4%BD%86%E4%B8%8D%E8%BF%BD%E6%B1%82%E7%BB%9F%E9%A2%86%E6%9D%83/a-80320780?maca=chi-rss-chi-all-1127-rdf",
       "youtube": [
-        "KREMLIN INDICA POSSIBILIDADE DE RETOMADA DAS CONVERSAS DE PAZ NA UCRÂNIA EM JANEIRO"
+        "ESTADOS UNIDOS BUSCAM APOIAR NOVA LIDERANÇA POLÍTICA EM CUBA APÓS TENSÕES CRESCENTES"
       ],
       "thumbnail": [
-        "KREMLIN INDICA POSSIBILIDADE DE RETOMADA DAS CONVERSAS DE PAZ NA UCRÂNIA EM JANEIRO"
+        "ESTADOS UNIDOS BUSCAM APOIAR NOVA LIDERANÇA POLÍTICA EM CUBA APÓS TENSÕES CRESCENTES"
       ]
     },
     {
-      "id": "n-850193f39fd1d9e7d8f03b82",
+      "id": "n-e192e0094d6ff00eed7c6737",
       "cat": "Mundo",
       "type": "Crises e geopolítica",
-      "title": "Netanyahu nega conhecimento de compartilhamento de inteligência de Israel sobre drones iranianos em Cuba",
-      "source": "www.aljazeera.com",
+      "title": "Não nos renderemos ao império, desafia Díaz-Canel após ataque a Cuba",
+      "source": "www.bbc.com",
       "date": "30/12",
-      "url": "https://www.aljazeera.com/news/2026/12/30/netanyahu-denies-knowledge-of-israel-intel-sharing-on-iran-drones-in-cuba?traffic_source=rss",
+      "url": "https://www.bbc.com/mundo/articles/c6d99lxgevw9o?at_medium=RSS&at_campaign=rss",
       "youtube": [
-        "NETANYAHU NEGA ENVOLVIMENTO EM DADOS SOBRE DRONES IRANIANOS BASEADOS EM CUBA"
+        "DÍAZ-CANEL PROMETE RESISTÊNCIA CONTRA OS EUA APÓS ATAQUE MILITAR SOFRIDO POR CUBA"
       ],
       "thumbnail": [
-        "NETANYAHU NEGA ENVOLVIMENTO EM DADOS SOBRE DRONES IRANIANOS BASEADOS EM CUBA"
+        "DÍAZ-CANEL PROMETE RESISTÊNCIA CONTRA OS EUA APÓS ATAQUE MILITAR SOFRIDO POR CUBA"
       ]
     },
     {
-      "id": "n-cc86b2c714b5614da6066c6c",
+      "id": "n-bd54fe3dddc62e0ffc772870",
       "cat": "Mundo",
       "type": "Crises e geopolítica",
-      "title": "Suíça se oferece para negociar a crise EUA-Cuba enquanto crescem as críticas europeias",
-      "source": "www.aljazeera.com",
+      "title": "Por que os EUA não atacariam Cuba da mesma forma que fizeram com a Venezuela",
+      "source": "www.bbc.com",
       "date": "30/12",
-      "url": "https://www.aljazeera.com/news/2026/12/30/switzerland-offers-to-negotiate-us-cuba-crisis-as-european-criticism-grows?traffic_source=rss",
+      "url": "https://www.bbc.com/vietnamese/articles/ck7998yr3rr9o?at_medium=RSS&at_campaign=rss",
       "youtube": [
-        "SUÍÇA PROPÕE MEDIAÇÃO NA CRISE ENTRE WASHINGTON E HAVANA APÓS PRESSÃO EUROPEIA"
+        "ESPECIALISTAS ANALISAM DIFERENÇAS ESTRATÉGICAS NA POSTURA MILITAR DOS EUA EM CUBA"
       ],
       "thumbnail": [
-        "SUÍÇA PROPÕE MEDIAÇÃO NA CRISE ENTRE WASHINGTON E HAVANA APÓS PRESSÃO EUROPEIA"
+        "ESPECIALISTAS ANALISAM DIFERENÇAS ESTRATÉGICAS NA POSTURA MILITAR DOS EUA EM CUBA"
       ]
     },
     {
-      "id": "n-1ed763b2d8181782fe6bab13",
-      "cat": "Mundo",
-      "type": "Crises e geopolítica",
-      "title": "Rússia e Ucrânia trocam ataques mortais horas antes da trégua de Ano Novo",
-      "source": "www.channelnewsasia.com",
-      "date": "30/12",
-      "url": "https://www.channelnewsasia.com/world/ukraine-russia-war-exchange-strikes-new-year-truce-6742761",
-      "youtube": [
-        "RÚSSIA E UCRÂNIA REALIZAM ATAQUES FATAIS HORAS ANTES DA TRÉGUA DE ANO NOVO"
-      ],
-      "thumbnail": [
-        "RÚSSIA E UCRÂNIA REALIZAM ATAQUES FATAIS HORAS ANTES DA TRÉGUA DE ANO NOVO"
-      ]
-    },
-    {
-      "id": "n-fcd260d2b07c710cf5b3f79d",
-      "cat": "Mundo",
-      "type": "Crises e geopolítica",
-      "title": "Legisladores pedem que Israel liberte o cidadão americano-palestino Hatem Mohtaseb",
-      "source": "www.aljazeera.com",
-      "date": "30/12",
-      "url": "https://www.aljazeera.com/news/2026/12/30/lawmakers-call-on-israel-to-release-palestinian-us-citizen-hatem-mohtaseb?traffic_source=rss",
-      "youtube": [
-        "PARLAMENTARES EXIGEM QUE ISRAEL LIBERTE CIDADÃO AMERICANO DE ORIGEM PALESTINA"
-      ],
-      "thumbnail": [
-        "PARLAMENTARES EXIGEM QUE ISRAEL LIBERTE CIDADÃO AMERICANO DE ORIGEM PALESTINA"
-      ]
-    },
-    {
-      "id": "n-573ef6b2a16178dd4aef3943",
-      "cat": "Mundo",
-      "type": "Economia e impostos",
-      "title": "Mudanças no imposto de renda em 2026: 5 grandes atualizações que os contribuintes devem saber",
-      "source": "economictimes.indiatimes.com",
-      "date": "30/12",
-      "url": "https://economictimes.indiatimes.com/wealth/tax/income-tax-changes-in-2026-5-major-updates-taxpayers-should-know/slideshow/137158941.cms",
-      "youtube": [
-        "CONTRIBUINTES DEVEM SE ATENTAR A CINCO MUDANÇAS NO IMPOSTO DE RENDA DE 2026"
-      ],
-      "thumbnail": [
-        "CONTRIBUINTES DEVEM SE ATENTAR A CINCO MUDANÇAS NO IMPOSTO DE RENDA DE 2026"
-      ]
-    },
-    {
-      "id": "n-86b92de4ddd2086435b03e1d",
-      "cat": "Mundo",
-      "type": "Economia e impostos",
-      "title": "Por que os indianos agora compram sua primeira casa aos 40, e não aos 36: Como preços, inflação e casamentos tardios mudaram a linha do tempo",
-      "source": "economictimes.indiatimes.com",
-      "date": "30/12",
-      "url": "https://economictimes.indiatimes.com/wealth/save/indians-buying-homes-at-40-square-yards-report/slideshow/137158155.cms",
-      "youtube": [
-        "INFLAÇÃO E MUDANÇAS SOCIAIS ATRASAM COMPRA DA CASA PRÓPRIA POR JOVENS INDIANOS"
-      ],
-      "thumbnail": [
-        "INFLAÇÃO E MUDANÇAS SOCIAIS ATRASAM COMPRA DA CASA PRÓPRIA POR JOVENS INDIANOS"
-      ]
-    },
-    {
-      "id": "n-6b1e6849f8b6e0bc1b08b6a9",
-      "cat": "Mundo",
-      "type": "Escândalos e justiça",
-      "title": "Veredictos marcantes da Suprema Corte em 2026: decisões importantes que moldaram o ano",
-      "source": "economictimes.indiatimes.com",
-      "date": "30/12",
-      "url": "https://economictimes.indiatimes.com/news/india/supreme-courts-landmark-verdicts-of-2026-key-rulings-that-shaped-the-year/articleshow/137178585.cms",
-      "youtube": [
-        "DECISÕES HISTÓRICAS DA SUPREMA CORTE MARCAM O CENÁRIO JURÍDICO AO LONGO DE 2026"
-      ],
-      "thumbnail": [
-        "DECISÕES HISTÓRICAS DA SUPREMA CORTE MARCAM O CENÁRIO JURÍDICO AO LONGO DE 2026"
-      ]
-    },
-    {
-      "id": "n-2c97a4256d20fb9999448d92",
+      "id": "n-95603973d978d02c6d0056f3",
       "cat": "Mundo",
       "type": "Notícias",
-      "title": "Dólar mantém ganhos após ata da reunião do Fed",
-      "source": "www.channelnewsasia.com",
+      "title": "Após ataques aéreos russos, grande parte de Kiev fica sem energia; Zelensky exige resposta dos EUA",
+      "source": "www.spiegel.de",
       "date": "30/12",
-      "url": "https://www.channelnewsasia.com/business/dollar-holds-gains-after-fed-meeting-minutes-6743421",
+      "url": "https://www.spiegel.de/ausland/ukraine-russland-krieg-grosse-teile-von-kyjiw-ohne-strom-wolodymyr-selenskyj-fordert-us-reaktion-a-64d64c55-ceb8-48f6-976c-aa79f0e9c84e#ref=rss",
       "youtube": [
-        "MOEDA AMERICANA SEGUE VALORIZADA APÓS DIVULGAÇÃO DA ATA DO FEDERAL RESERVE"
+        "ZELENSKY COBRA RESPOSTA DOS EUA APÓS ATAQUES RUSSOS DEIXAREM KIEV SEM ELETRICIDADE"
       ],
       "thumbnail": [
-        "MOEDA AMERICANA SEGUE VALORIZADA APÓS DIVULGAÇÃO DA ATA DO FEDERAL RESERVE"
+        "ZELENSKY COBRA RESPOSTA DOS EUA APÓS ATAQUES RUSSOS DEIXAREM KIEV SEM ELETRICIDADE"
+      ]
+    },
+    {
+      "id": "n-849605187cd6ab019982b04b",
+      "cat": "Mundo",
+      "type": "Notícias",
+      "title": "Cuba não se ajoelhará diante do império, promete Miguel Díaz-Canel no rádio",
+      "source": "www.spiegel.de",
+      "date": "30/12",
+      "url": "https://www.spiegel.de/ausland/kuba-wird-nicht-vor-dem-imperium-knien-schwoert-der-praesident-im-radio-a-c162db71-58fe-4e2e-898b-385c44c0ebfd#ref=rss",
+      "youtube": [
+        "MIGUEL DÍAZ-CANEL AFIRMA EM RÁDIO QUE CUBA NÃO CEDERÁ ÀS PRESSÕES DO GOVERNO AMERICANO"
+      ],
+      "thumbnail": [
+        "MIGUEL DÍAZ-CANEL AFIRMA EM RÁDIO QUE CUBA NÃO CEDERÁ ÀS PRESSÕES DO GOVERNO AMERICANO"
+      ]
+    },
+    {
+      "id": "n-97774f004e17231ef28a5012",
+      "cat": "Mundo",
+      "type": "Crises e geopolítica",
+      "title": "Dados de 460 mil residências em Taiwan teriam vazado; atraso na notificação gera críticas",
+      "source": "www.dw.com",
+      "date": "30/12",
+      "url": "https://www.dw.com/zh/%E5%8F%B0%E6%B9%BEmydata%E5%B9%B3%E5%8F%B0%E9%81%AD%E6%94%BB%E5%87%BB-%E8%BF%9146%E4%B8%87%E6%88%B7%E6%88%B7%E7%B1%8D%E8%B5%84%E6%96%99%E7%96%91%E5%A4%96%E6%B3%84/a-80320004?maca=chi-rss-chi-all-1127-rdf",
+      "youtube": [
+        "VAZAMENTO DE DADOS EM TAIWAN ATINGE CENTENAS DE MILHARES DE FAMÍLIAS E GERA REVOLTA"
+      ],
+      "thumbnail": [
+        "VAZAMENTO DE DADOS EM TAIWAN ATINGE CENTENAS DE MILHARES DE FAMÍLIAS E GERA REVOLTA"
+      ]
+    },
+    {
+      "id": "n-eebaf20a3ebe8f379dc704c1",
+      "cat": "Mundo",
+      "type": "Notícias",
+      "title": "Um ano de 2026 marcado por crises",
+      "source": "www.dw.com",
+      "date": "30/12",
+      "url": "https://www.dw.com/fr/r%C3%A9trospective-2026-rdc-sahel-crise/a-80323343?maca=fra-rss-fre-all-1482-rdf",
+      "youtube": [
+        "RETROSPECTIVA DE 2026 DESTACA ANO MARCADO POR SUCESSÃO DE CRISE EM DIVERSOS PAÍSES"
+      ],
+      "thumbnail": [
+        "RETROSPECTIVA DE 2026 DESTACA ANO MARCADO POR SUCESSÃO DE CRISE EM DIVERSOS PAÍSES"
+      ]
+    },
+    {
+      "id": "n-6f3fe5266d2af62ce0c76739",
+      "cat": "Mundo",
+      "type": "Notícias",
+      "title": "O 'annus horribilis' para a imprensa no México",
+      "source": "elpais.com",
+      "date": "30/12",
+      "url": "https://elpais.com/mexico/2026-12-30/el-annus-horribilis-para-la-prensa-en-mexico.html",
+      "youtube": [
+        "IMPRENSA NO MÉXICO ENFRENTA ANO DE EXTREMA VIOLÊNCIA E DIFICULDADES PARA O JORNALISMO"
+      ],
+      "thumbnail": [
+        "IMPRENSA NO MÉXICO ENFRENTA ANO DE EXTREMA VIOLÊNCIA E DIFICULDADES PARA O JORNALISMO"
+      ]
+    },
+    {
+      "id": "n-c1998bc1385456db1bd89df0",
+      "cat": "Mundo",
+      "type": "Notícias",
+      "title": "Movimentos sociais pedem fim do uso de fogos de artifício em território alemão",
+      "source": "www.dw.com",
+      "date": "30/12",
+      "url": "https://www.dw.com/pt-br/cresce-press%C3%A3o-na-alemanha-para-proibir-venda-de-fogos-de-artif%C3%ADcio/a-80248980?maca=bra-rss-br-ale-1155-rdf",
+      "youtube": [
+        "DEBATE SOBRE PROIBIÇÃO DE FOGOS DE ARTIFÍCIO GANHA FORÇA NA ALEMANHA"
+      ],
+      "thumbnail": [
+        "DEBATE SOBRE PROIBIÇÃO DE FOGOS DE ARTIFÍCIO GANHA FORÇA NA ALEMANHA"
       ]
     }
   ],
@@ -394,34 +391,34 @@
     "n-5781ccd2fb7732685fee477a": {
       "unavailable": true
     },
-    "n-5399b363a45e199b434423c1": {
+    "n-315796771583b9894f056190": {
       "unavailable": true
     },
-    "n-4c42f51b4160faa30c172675": {
+    "n-cd16090f59c04d2ccf2f6d5a": {
       "unavailable": true
     },
-    "n-850193f39fd1d9e7d8f03b82": {
+    "n-e192e0094d6ff00eed7c6737": {
       "unavailable": true
     },
-    "n-cc86b2c714b5614da6066c6c": {
+    "n-bd54fe3dddc62e0ffc772870": {
       "unavailable": true
     },
-    "n-1ed763b2d8181782fe6bab13": {
+    "n-95603973d978d02c6d0056f3": {
       "unavailable": true
     },
-    "n-fcd260d2b07c710cf5b3f79d": {
+    "n-849605187cd6ab019982b04b": {
       "unavailable": true
     },
-    "n-573ef6b2a16178dd4aef3943": {
+    "n-97774f004e17231ef28a5012": {
       "unavailable": true
     },
-    "n-86b92de4ddd2086435b03e1d": {
+    "n-eebaf20a3ebe8f379dc704c1": {
       "unavailable": true
     },
-    "n-6b1e6849f8b6e0bc1b08b6a9": {
+    "n-6f3fe5266d2af62ce0c76739": {
       "unavailable": true
     },
-    "n-2c97a4256d20fb9999448d92": {
+    "n-c1998bc1385456db1bd89df0": {
       "unavailable": true
     }
   },
