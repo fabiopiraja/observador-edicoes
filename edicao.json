@@ -2,421 +2,423 @@
   "schema": 1,
   "status": "publicada",
   "date": "2026-12-31",
-  "updatedAt": "2026-12-31T10:02:56.862271-03:00",
-  "lead": "n-f9e7b0b6dc863cd8630f4bdf",
+  "updatedAt": "2026-12-31T11:03:12.946293-03:00",
+  "lead": "n-670469db5e3147d4245065a0",
   "cover": [
-    "n-4afa3bea9b4023969b770615",
-    "n-a532beb420218ab86089ab5d",
-    "n-7167660bf3db3972607f1c78",
-    "n-500a8f0978e227c2a900119f",
-    "n-f9e7b0b6dc863cd8630f4bdf",
+    "n-1bcac285cfdf81d8bedc2784",
+    "n-d5f10dd1587930e28ba4bb43",
+    "n-931e61811a4b255832df41df",
+    "n-f42edfa5147a6bce4f8b9538",
+    "n-670469db5e3147d4245065a0",
     "n-bf23d812582a4d4812d45a98",
-    "n-4d8f969a0f62d2cb3e3f46f6",
-    "n-7d142c6d159e435afe337756",
-    "n-c2d759d835e82ba3afb03023"
+    "n-d96be44c5f5b31b67d502593",
+    "n-34465d251a123a31a685d4d3",
+    "n-a8a5ba9ed137d527884fd9dd"
   ],
   "daily": {
     "Brasil": [
-      "n-f9e7b0b6dc863cd8630f4bdf",
-      "n-4afa3bea9b4023969b770615",
-      "n-a532beb420218ab86089ab5d",
-      "n-7167660bf3db3972607f1c78",
-      "n-500a8f0978e227c2a900119f"
+      "n-670469db5e3147d4245065a0",
+      "n-1bcac285cfdf81d8bedc2784",
+      "n-d5f10dd1587930e28ba4bb43",
+      "n-931e61811a4b255832df41df",
+      "n-f42edfa5147a6bce4f8b9538"
     ],
     "Mundo": [
       "n-bf23d812582a4d4812d45a98",
-      "n-4d8f969a0f62d2cb3e3f46f6",
-      "n-7d142c6d159e435afe337756",
-      "n-c2d759d835e82ba3afb03023",
-      "n-80910faba907f3f3a4b2d8ed"
+      "n-d96be44c5f5b31b67d502593",
+      "n-34465d251a123a31a685d4d3",
+      "n-a8a5ba9ed137d527884fd9dd",
+      "n-18821e00099270dc5c92c83d"
     ]
   },
   "videoTitles": [
-    "GOVERNO DEFINE IMPOSTOS E TENSÃO NA POLÍTICA: GASOLINA, ETANOL E O ATRIITO COM MARINA SILVA",
-    "MUNDO EM ALERTA: TRUMP E IRÃ / CHINA E BANIMENTO DE CARROS / LULA E NOVA EQUIPE",
-    "METAS DA CHINA E MUDANÇAS FISCAIS NO BRASIL: O CENÁRIO ECONÔMICO PARA O ANO QUE CHEGA"
+    "BALANÇO DE GOVERNO E MEDIDAS DE AUSTERIDADE / TRUMP, IRÃ E NOVAS TENSÕES GLOBAIS NO RADAR DE 2027"
   ],
   "coverThumbnails": [
-    "GOVERNO MANTÉM DESONERAÇÃO DO ETANOL MAS REDUZ BENEFÍCIO TRIBUTÁRIO NA GASOLINA EM DEZ CENTAVOS",
-    "MARINA SILVA ROMPE COM LULA E CRITICA EXCLUSÃO DO NOVO MINISTÉRIO APÓS MUDANÇAS NA EQUIPE",
-    "TENSÃO INTERNACIONAL: TRUMP AVALIA RETOMADA DE ATAQUES CONTRA O IRÃ EM NOVO CONFLITO ESTRATÉGICO",
-    "GUERRA NA UCRÂNIA ENTRA EM NOVO ANO E ESPECIALISTAS ANALISAM POSSÍVEL DESFECHO DO CONFLITO EM 2027"
+    "GOVERNO LULA: PROMESSAS ECONÔMICAS NÃO CUMPRIDAS MARCAM O BALANÇO DO MANDATO ATUAL",
+    "TENSÃO MUNDIAL: GOVERNO TRUMP ANALISA RETOMADA DE OPERAÇÕES MILITARES CONTRA O IRÃ",
+    "COMBUSTÍVEIS: GOVERNO FEDERAL PRORROGA DESONERAÇÃO DA GASOLINA COM REDUÇÃO DE DESCONTOS",
+    "GUERRA NA UCRÂNIA: CESSAR-FOGO É IMPLEMENTADO EM MEIO A TENSÕES NO LESTE EUROPEU"
   ],
   "news": [
     {
-      "id": "n-f9e7b0b6dc863cd8630f4bdf",
+      "id": "n-670469db5e3147d4245065a0",
       "cat": "Brasil",
       "type": "Política e instituições",
-      "title": "Governo mantém desoneração do etanol até o fim de janeiro, mas reduz benefício da gasolina em R$ 0,10 por litro",
-      "source": "g1.globo.com",
+      "title": "Dos juros à Eletrobras: as promessas econômicas que Lula 3 não cumpriu",
+      "source": "economia.uol.com.br",
       "date": "31/12",
-      "url": "https://g1.globo.com/economia/noticia/2026/12/31/governo-mantem-desoneracao-do-etanol-ate-o-fim-de-janeiro-mas-reduz-beneficio-da-gasolina-em-r-010-por-litro.ghtml",
+      "url": "https://economia.uol.com.br/noticias/redacao/2026/12/31/dos-juros-a-eletrobras-o-que-ficou-pendente-na-economia-no-governo-lula-3.htm",
       "youtube": [
-        "GOVERNO ESTENDE DESONERAÇÃO DO ETANOL E CORTA BENEFÍCIO DA GASOLINA EM DEZ CENTAVOS POR LITRO"
+        "BALANÇO ECONÔMICO: AS PROMESSAS NÃO CUMPRIDAS DO TERCEIRO MANDATO DO PRESIDENTE LULA"
       ],
       "thumbnail": [
-        "GOVERNO ESTENDE DESONERAÇÃO DO ETANOL E CORTA BENEFÍCIO DA GASOLINA EM DEZ CENTAVOS POR LITRO"
+        "BALANÇO ECONÔMICO: AS PROMESSAS NÃO CUMPRIDAS DO TERCEIRO MANDATO DO PRESIDENTE LULA"
       ]
     },
     {
-      "id": "n-4afa3bea9b4023969b770615",
+      "id": "n-1bcac285cfdf81d8bedc2784",
       "cat": "Brasil",
       "type": "Política e instituições",
-      "title": "\"Não posso concordar\": Marina Silva rebate Lula após ficar fora do governo",
-      "source": "www.terra.com.br",
+      "title": "Governo prorroga desoneração da gasolina até 31 de janeiro e reduz desconto",
+      "source": "economia.uol.com.br",
       "date": "31/12",
-      "url": "https://www.terra.com.br/noticias/brasil/policia/nao-posso-concordar-marina-silva-rebate-lula-apos-ficar-fora-do-governo,397e24978323e30cf4100caf9607a30bagisx7bt.html",
+      "url": "https://economia.uol.com.br/noticias/redacao/2026/12/31/governo-prorroga-desoneracao-da-gasolina-ate-31-de-janeiro-e-reduz-desconto.ghtm",
       "youtube": [
-        "MARINA SILVA CRITICA LULA APÓS FICAR FORA DO MINISTÉRIO E DIZ QUE NÃO PODE CONCORDAR"
+        "DESONERAÇÃO DOS COMBUSTÍVEIS: GOVERNO PRORROGA MEDIDA MAS REDUZ DESCONTO NA GASOLINA"
       ],
       "thumbnail": [
-        "MARINA SILVA CRITICA LULA APÓS FICAR FORA DO MINISTÉRIO E DIZ QUE NÃO PODE CONCORDAR"
+        "DESONERAÇÃO DOS COMBUSTÍVEIS: GOVERNO PRORROGA MEDIDA MAS REDUZ DESCONTO NA GASOLINA"
       ]
     },
     {
-      "id": "n-a532beb420218ab86089ab5d",
+      "id": "n-d5f10dd1587930e28ba4bb43",
       "cat": "Brasil",
-      "type": "Escândalos e justiça",
-      "title": "Com chuvas intensas, Justiça cobra medidas sobre barragem sob risco há 7 anos",
-      "source": "www.campograndenews.com.br",
+      "type": "Trabalho e empresas",
+      "title": "Novo modelo da CVM para empresas menores movimentou R$ 225 milhões na Bolsa em 2026",
+      "source": "www1.folha.uol.com.br",
       "date": "31/12",
-      "url": "https://www.campograndenews.com.br/meio-ambiente/com-chuvas-intensas-justica-cobra-medidas-sobre-barragem-sob-risco-ha-7-anos",
+      "url": "https://www1.folha.uol.com.br/colunas/painelsa/2026/12/novo-modelo-da-cvm-para-empresas-menores-movimentou-r-225-milhoes-na-bolsa-em-2026.shtml",
       "youtube": [
-        "JUSTIÇA EXIGE AÇÕES URGENTES EM BARRAGEM DE RISCO APÓS CHUVAS INTENSAS AMEAÇAREM SEGURANÇA"
+        "MERCADO FINANCEIRO: NOVO MODELO DA CVM PARA EMPRESAS GERA MOVIMENTAÇÃO MILIONÁRIA"
       ],
       "thumbnail": [
-        "JUSTIÇA EXIGE AÇÕES URGENTES EM BARRAGEM DE RISCO APÓS CHUVAS INTENSAS AMEAÇAREM SEGURANÇA"
+        "MERCADO FINANCEIRO: NOVO MODELO DA CVM PARA EMPRESAS GERA MOVIMENTAÇÃO MILIONÁRIA"
       ]
     },
     {
-      "id": "n-7167660bf3db3972607f1c78",
-      "cat": "Brasil",
-      "type": "Notícias",
-      "title": "Decreto delega competência para prática de atos ao Ministério do Planejamento e Orçamento",
-      "source": "www.terra.com.br",
-      "date": "31/12",
-      "url": "https://www.terra.com.br/noticias/brasil/politica/decreto-delega-competencia-para-pratica-de-atos-ao-ministerio-do-planejamento-e-orcamento,cbdf3b20cbfcf57d4ca50ef3947eda28v6mgzyfu.html",
-      "youtube": [
-        "NOVO DECRETO TRANSFERE COMPETÊNCIAS ADMINISTRATIVAS PARA O MINISTÉRIO DO PLANEJAMENTO E ORÇAMENTO"
-      ],
-      "thumbnail": [
-        "NOVO DECRETO TRANSFERE COMPETÊNCIAS ADMINISTRATIVAS PARA O MINISTÉRIO DO PLANEJAMENTO E ORÇAMENTO"
-      ]
-    },
-    {
-      "id": "n-500a8f0978e227c2a900119f",
+      "id": "n-931e61811a4b255832df41df",
       "cat": "Brasil",
       "type": "Notícias",
-      "title": "Prisão de operador do CV revela plano para dominar Terenos em onda de violência",
-      "source": "www.campograndenews.com.br",
-      "date": "31/12",
-      "url": "https://www.campograndenews.com.br/cidades/interior/prisao-de-operador-do-cv-revela-plano-para-dominar-terenos-em-onda-de-violencia",
-      "youtube": [
-        "PRISÃO DE LÍDER DO COMANDO VERMELHO EXPÕE PLANO PARA DOMINAR TERENOS COM ONDA VIOLENTA"
-      ],
-      "thumbnail": [
-        "PRISÃO DE LÍDER DO COMANDO VERMELHO EXPÕE PLANO PARA DOMINAR TERENOS COM ONDA VIOLENTA"
-      ]
-    },
-    {
-      "id": "n-f76e235fa4ccb846907491f3",
-      "cat": "Brasil",
-      "type": "Notícias",
-      "title": "Cadeia da carne escapa do aumento automático da carga tributária em MS",
-      "source": "www.campograndenews.com.br",
-      "date": "31/12",
-      "url": "https://www.campograndenews.com.br/economia/cadeia-da-carne-escapa-do-aumento-automatico-da-carga-tributaria-em-ms",
-      "youtube": [
-        "SETOR DA CARNE EVITA REAJUSTE AUTOMÁTICO DE IMPOSTOS NO MATO GROSSO DO SUL"
-      ],
-      "thumbnail": [
-        "SETOR DA CARNE EVITA REAJUSTE AUTOMÁTICO DE IMPOSTOS NO MATO GROSSO DO SUL"
-      ]
-    },
-    {
-      "id": "n-9be1a76e92c2e4b981fd6e21",
-      "cat": "Brasil",
-      "type": "Notícias",
-      "title": "Ministério da Saúde homologa novos polos do Programa Academia da Saúde",
-      "source": "www.otempo.com.br",
-      "date": "31/12",
-      "url": "https://www.otempo.com.br/politica/2026/12/31/ministerio-da-saude-homologa-novos-polos-do-programa-academia-da-saude",
-      "youtube": [
-        "SAÚDE HOMOLOGA NOVOS POLOS DO PROGRAMA ACADEMIA DA SAÚDE PARA FORTALECER ATENÇÃO BÁSICA"
-      ],
-      "thumbnail": [
-        "SAÚDE HOMOLOGA NOVOS POLOS DO PROGRAMA ACADEMIA DA SAÚDE PARA FORTALECER ATENÇÃO BÁSICA"
-      ]
-    },
-    {
-      "id": "n-7d94620fd3d6364671d661ba",
-      "cat": "Brasil",
-      "type": "Notícias",
-      "title": "Anac inscreve heliponto de uso privativo em Minas Gerais no cadastro de aeródromos",
-      "source": "www.otempo.com.br",
-      "date": "31/12",
-      "url": "https://www.otempo.com.br/politica/2026/12/31/anac-inscreve-heliponto-de-uso-privativo-em-minas-gerais-no-cadastro-de-aerodromos",
-      "youtube": [
-        "ANAC REGULARIZA HELIPONTO PRIVATIVO EM MINAS GERAIS NO CADASTRO OFICIAL DE AERÓDROMOS"
-      ],
-      "thumbnail": [
-        "ANAC REGULARIZA HELIPONTO PRIVATIVO EM MINAS GERAIS NO CADASTRO OFICIAL DE AERÓDROMOS"
-      ]
-    },
-    {
-      "id": "n-ae968f83693e283010e58217",
-      "cat": "Brasil",
-      "type": "Notícias",
-      "title": "Polícia prende dono de apartamento onde brasileira foi encontrada morta na Itália",
-      "source": "www.terra.com.br",
-      "date": "31/12",
-      "url": "https://www.terra.com.br/noticias/mundo/policia-prende-dono-de-apartamento-onde-brasileira-foi-encontrada-morta-na-italia,418edcf05850fe08d3f58913eb348294npmbuno4.html",
-      "youtube": [
-        "POLÍCIA ITALIANA PRENDE PROPRIETÁRIO DE IMÓVEL ONDE BRASILEIRA FOI ENCONTRADA MORTA"
-      ],
-      "thumbnail": [
-        "POLÍCIA ITALIANA PRENDE PROPRIETÁRIO DE IMÓVEL ONDE BRASILEIRA FOI ENCONTRADA MORTA"
-      ]
-    },
-    {
-      "id": "n-488619659289a00ba4f3ffe0",
-      "cat": "Brasil",
-      "type": "Notícias",
-      "title": "Dupla invade escritório de advocacia e furta de ternos a carabinas",
+      "title": "Prefeito Evandro Leitão anuncia construção do IJF 3 e descarta aumento da passagem de ônibus em 2027",
       "source": "g1.globo.com",
       "date": "31/12",
-      "url": "https://g1.globo.com/ms/mato-grosso-do-sul/noticia/2026/12/31/dupla-invade-escritorio-de-advocacia-duas-vezes-na-madrugada-e-furta-de-ternos-a-carabinas.ghtml",
+      "url": "https://g1.globo.com/ce/ceara/noticia/2026/12/31/prefeito-evandro-leitao-anuncia-construcao-do-ijf-3-e-descarta-aumento-da-passagem-de-onibus-em-2027.ghtml",
       "youtube": [
-        "CRIMINOSOS INVADEM ESCRITÓRIO DE ADVOCACIA E LEVAM TERNOS E CARABINAS EM FURTO OUSADO"
+        "GESTÃO MUNICIPAL: PREFEITO ANUNCIA NOVO HOSPITAL E MANTÉM TARIFA DE ÔNIBUS CONGELADA"
       ],
       "thumbnail": [
-        "CRIMINOSOS INVADEM ESCRITÓRIO DE ADVOCACIA E LEVAM TERNOS E CARABINAS EM FURTO OUSADO"
+        "GESTÃO MUNICIPAL: PREFEITO ANUNCIA NOVO HOSPITAL E MANTÉM TARIFA DE ÔNIBUS CONGELADA"
       ]
     },
     {
-      "id": "n-37826e350e5b10b56702ac86",
+      "id": "n-f42edfa5147a6bce4f8b9538",
       "cat": "Brasil",
       "type": "Notícias",
-      "title": "Após furto de 40 torneiras, rapaz é preso atrás de freezer em escola municipal",
-      "source": "www.campograndenews.com.br",
+      "title": "FIIs em 2027: logística e escritórios atraem atenção, mas liquidez será desafio",
+      "source": "www.infomoney.com.br",
       "date": "31/12",
-      "url": "https://www.campograndenews.com.br/cidades/capital/apos-furto-de-40-torneiras-rapaz-e-preso-atras-de-freezer-em-escola-municipal",
+      "url": "https://www.infomoney.com.br/mercados/fiis-em-2027-logistica-e-escritorios-atraem-atencao-mas-liquidez-sera-desafio/",
       "youtube": [
-        "JOVEM É PRESO ESCONDIDO ATRÁS DE FREEZER APÓS FURTAR QUARENTA TORNEIRAS EM ESCOLA"
+        "INVESTIMENTOS IMOBILIÁRIOS: PERSPECTIVAS E DESAFIOS PARA OS FUNDOS DE INVESTIMENTO EM 2027"
       ],
       "thumbnail": [
-        "JOVEM É PRESO ESCONDIDO ATRÁS DE FREEZER APÓS FURTAR QUARENTA TORNEIRAS EM ESCOLA"
+        "INVESTIMENTOS IMOBILIÁRIOS: PERSPECTIVAS E DESAFIOS PARA OS FUNDOS DE INVESTIMENTO EM 2027"
+      ]
+    },
+    {
+      "id": "n-cd286a635ac172d7a1139253",
+      "cat": "Brasil",
+      "type": "Notícias",
+      "title": "Só os FIIs de \"papel\" fecharam 2026 no azul — e dois gigantes explicam parte da alta",
+      "source": "www.infomoney.com.br",
+      "date": "31/12",
+      "url": "https://www.infomoney.com.br/onde-investir/desempenho-fiis-setores-2026-papel-tijolo/",
+      "youtube": [
+        "MERCADO DE CAPITAIS: FUNDOS DE PAPEL LIDERAM GANHOS E FECHAM O ANO COM DESEMPENHO POSITIVO"
+      ],
+      "thumbnail": [
+        "MERCADO DE CAPITAIS: FUNDOS DE PAPEL LIDERAM GANHOS E FECHAM O ANO COM DESEMPENHO POSITIVO"
+      ]
+    },
+    {
+      "id": "n-e16d81aa7c0bca1472d7f082",
+      "cat": "Brasil",
+      "type": "Política e instituições",
+      "title": "Após anuncio de Lula para o MEC, Fonteles relembra discurso",
+      "source": "g1.globo.com",
+      "date": "31/12",
+      "url": "https://g1.globo.com/pi/piaui/noticia/2026/12/31/rafael-lula-mec.ghtml",
+      "youtube": [
+        "POLÍTICA EDUCACIONAL: GOVERNADOR RELEMBRA POSICIONAMENTO APÓS ANÚNCIO DE MINISTRO DA EDUCAÇÃO"
+      ],
+      "thumbnail": [
+        "POLÍTICA EDUCACIONAL: GOVERNADOR RELEMBRA POSICIONAMENTO APÓS ANÚNCIO DE MINISTRO DA EDUCAÇÃO"
+      ]
+    },
+    {
+      "id": "n-a5ea1ebad0e4ca7be7a5a9e9",
+      "cat": "Brasil",
+      "type": "Política e instituições",
+      "title": "A resposta de Marina a Lula após ser preterida no Meio Ambiente: 'Concordar que estou cansada seria concordar que estou cansada de viver'",
+      "source": "www.terra.com.br",
+      "date": "31/12",
+      "url": "https://www.terra.com.br/noticias/brasil/a-resposta-de-marina-a-lula-apos-ser-preterida-no-meio-ambiente-concordar-que-estou-cansada-seria-concordar-que-estou-cansada-de-viver,d726cce4a7103a3e56400fe8c7295f1ewb6sor0e.html",
+      "youtube": [
+        "ESPAÇO NO GOVERNO: MARINA SILVA RESPONDE SOBRE MUDANÇAS NO COMANDO DA PASTA DO MEIO AMBIENTE"
+      ],
+      "thumbnail": [
+        "ESPAÇO NO GOVERNO: MARINA SILVA RESPONDE SOBRE MUDANÇAS NO COMANDO DA PASTA DO MEIO AMBIENTE"
+      ]
+    },
+    {
+      "id": "n-bcbba9d1837b696f6e0c92f7",
+      "cat": "Brasil",
+      "type": "Notícias",
+      "title": "CDI lidera ranking de investimentos de 2026 e bitcoin fica em último",
+      "source": "economia.uol.com.br",
+      "date": "31/12",
+      "url": "https://economia.uol.com.br/noticias/redacao/2026/12/31/cdi-lidera-ranking-de-investimentos-de-2026-e-bitcoin-fica-em-ultimo.htm",
+      "youtube": [
+        "RETROSPECTIVA FINANCEIRA: CDI SUPERA DEMAIS INVESTIMENTOS ENQUANTO BITCOIN AMARGA LANTERNA"
+      ],
+      "thumbnail": [
+        "RETROSPECTIVA FINANCEIRA: CDI SUPERA DEMAIS INVESTIMENTOS ENQUANTO BITCOIN AMARGA LANTERNA"
+      ]
+    },
+    {
+      "id": "n-db61ee57beb3a88270f03204",
+      "cat": "Brasil",
+      "type": "Notícias",
+      "title": "Caso Diógenes: piloto de lancha é suspeito de homicídio doloso",
+      "source": "www.terra.com.br",
+      "date": "31/12",
+      "url": "https://www.terra.com.br/esportes/santos/caso-diogenes-piloto-de-lancha-e-suspeito-de-homicidio-doloso,b3389d5e2c254777931f8cd0cb621bf4avhk8lph.html",
+      "youtube": [
+        "INVESTIGAÇÃO POLICIAL: PILOTO DE LANCHA RESPONDE POR HOMICÍDIO DOLOSO NO CASO DIÓGENES"
+      ],
+      "thumbnail": [
+        "INVESTIGAÇÃO POLICIAL: PILOTO DE LANCHA RESPONDE POR HOMICÍDIO DOLOSO NO CASO DIÓGENES"
+      ]
+    },
+    {
+      "id": "n-b85c772f24075f361c602cb3",
+      "cat": "Brasil",
+      "type": "Notícias",
+      "title": "Marido de secretária da Cidadania de Sorocaba é solto após prisão",
+      "source": "g1.globo.com",
+      "date": "31/12",
+      "url": "https://g1.globo.com/sp/sorocaba-jundiai/noticia/2026/12/31/soltura-marido-secretaria-cidadania-violencia-domestica-sorocaba.ghtml",
+      "youtube": [
+        "CASO POLICIAL: JUSTIÇA CONCEDE LIBERDADE AO MARIDO DE SECRETÁRIA APÓS PRISÃO EM SOROCABA"
+      ],
+      "thumbnail": [
+        "CASO POLICIAL: JUSTIÇA CONCEDE LIBERDADE AO MARIDO DE SECRETÁRIA APÓS PRISÃO EM SOROCABA"
       ]
     },
     {
       "id": "n-bf23d812582a4d4812d45a98",
       "cat": "Mundo",
       "type": "Política e instituições",
-      "title": "Governo Trump avalia retomar ataques ao Irã, diz imprensa dos EUA",
+      "title": "Governo Trump estuda retomar ataques ao Irã, diz imprensa americana",
       "source": "www.asahi.com",
       "date": "31/12",
       "url": "https://www.asahi.com/articles/ASVD01GHNVD0UHBI008M.html?ref=rss",
       "youtube": [
-        "GOVERNO TRUMP AVALIA RETOMADA DE ATAQUES CONTRA ALVOS NO IRÃ SEGUNDO MÍDIA AMERICANA"
+        "TENSÃO INTERNACIONAL: GOVERNO TRUMP AVALIA RETOMADA DE ATAQUES MILITARES CONTRA O IRÃ"
       ],
       "thumbnail": [
-        "GOVERNO TRUMP AVALIA RETOMADA DE ATAQUES CONTRA ALVOS NO IRÃ SEGUNDO MÍDIA AMERICANA"
+        "TENSÃO INTERNACIONAL: GOVERNO TRUMP AVALIA RETOMADA DE ATAQUES MILITARES CONTRA O IRÃ"
       ]
     },
     {
-      "id": "n-4d8f969a0f62d2cb3e3f46f6",
+      "id": "n-d96be44c5f5b31b67d502593",
       "cat": "Mundo",
       "type": "Crises e geopolítica",
-      "title": "Análise: 2027 é o ano em que a guerra da Rússia na Ucrânia finalmente termina?",
-      "source": "www.cnn.com",
+      "title": "Entra em vigor cessar-fogo de dois dias na Ucrânia",
+      "source": "www.dw.com",
       "date": "31/12",
-      "url": "https://www.cnn.com/2026/12/31/europe/ukraine-russia-2027-peace-prospects-analysis",
+      "url": "https://www.dw.com/de/news-kompakt-zweit%C3%A4gige-waffenruhe-in-der-ukraine-in-kraft-getreten/a-80323888?maca=de-rss-de-top-1016-rdf",
       "youtube": [
-        "ANALISTAS DISCUTEM POSSIBILIDADE DE FIM DA GUERRA NA UCRÂNIA DURANTE O ANO DE 2027"
+        "CONFLITO NO LESTE EUROPEU: TRÉGUA DE DOIS DIAS É INICIADA NA GUERRA ENTRE RÚSSIA E UCRÂNIA"
       ],
       "thumbnail": [
-        "ANALISTAS DISCUTEM POSSIBILIDADE DE FIM DA GUERRA NA UCRÂNIA DURANTE O ANO DE 2027"
+        "CONFLITO NO LESTE EUROPEU: TRÉGUA DE DOIS DIAS É INICIADA NA GUERRA ENTRE RÚSSIA E UCRÂNIA"
       ]
     },
     {
-      "id": "n-7d142c6d159e435afe337756",
+      "id": "n-34465d251a123a31a685d4d3",
+      "cat": "Mundo",
+      "type": "Crises e geopolítica",
+      "title": "A nova lei de chips dos EUA para frear a fuga para a China marca um divisor de águas e avança sem a assinatura de Trump",
+      "source": "www.terra.com.br",
+      "date": "31/12",
+      "url": "https://www.terra.com.br/byte/a-nova-lei-de-chips-dos-eua-para-frear-a-fuga-para-a-china-marca-um-divisor-de-aguas-e-avanca-sem-a-assinatura-de-trump,5fbd3c621d8fc57e0f4624240ba52b6e4mc5gdyb.html",
+      "youtube": [
+        "GUERRA TECNOLÓGICA: EUA AVANÇAM COM LEI DE SEMICONDUTORES PARA BARRAR AVANÇO DA CHINA"
+      ],
+      "thumbnail": [
+        "GUERRA TECNOLÓGICA: EUA AVANÇAM COM LEI DE SEMICONDUTORES PARA BARRAR AVANÇO DA CHINA"
+      ]
+    },
+    {
+      "id": "n-a8a5ba9ed137d527884fd9dd",
       "cat": "Mundo",
       "type": "Notícias",
-      "title": "Trump assina legislação para banir carros chineses pelo menos até 2042",
+      "title": "El expresidente Ricardo Martinelli es declarado culpable por el caso de Odebrecht en Panamá",
+      "source": "efe.com",
+      "date": "31/12",
+      "url": "https://efe.com/mundo/2026-12-31/ricardo-martinelli-declarado-culpable-caso-odebrecht-panama/",
+      "youtube": [
+        "ESCÂNDALO INTERNACIONAL: JUSTIÇA DO PANAMÁ CONDENA EX-PRESIDENTE NO CASO ODEBRECHT"
+      ],
+      "thumbnail": [
+        "ESCÂNDALO INTERNACIONAL: JUSTIÇA DO PANAMÁ CONDENA EX-PRESIDENTE NO CASO ODEBRECHT"
+      ]
+    },
+    {
+      "id": "n-18821e00099270dc5c92c83d",
+      "cat": "Mundo",
+      "type": "Notícias",
+      "title": "Kursk decreta luto oficial após número de mortos por ataques ucranianos subir para 21",
+      "source": "efe.com",
+      "date": "31/12",
+      "url": "https://efe.com/mundo/2026-12-31/ucrania-rusia-guerra-tregua-muertos/",
+      "youtube": [
+        "TRAGÉDIA EM KURSK: REGIÃO RUSSA DECRETA LUTO APÓS ATAQUES DEIXAREM MAIS DE 20 MORTOS"
+      ],
+      "thumbnail": [
+        "TRAGÉDIA EM KURSK: REGIÃO RUSSA DECRETA LUTO APÓS ATAQUES DEIXAREM MAIS DE 20 MORTOS"
+      ]
+    },
+    {
+      "id": "n-dea9147265f4ed5b40c7de35",
+      "cat": "Mundo",
+      "type": "Crises e geopolítica",
+      "title": "Sudão afirma que drone lançado da Etiópia matou cinegrafista da Al Jazeera",
       "source": "www.straitstimes.com",
       "date": "31/12",
-      "url": "https://www.straitstimes.com/asia/trump-signs-legislation-to-ban-chinese-cars-through-at-least-2042",
+      "url": "https://www.straitstimes.com/world/middle-east/al-jazeera-says-cameraman-killed-in-drone-attack-on-hotel-in-eastern-sudan",
       "youtube": [
-        "TRUMP PROÍBE IMPORTAÇÃO DE VEÍCULOS CHINESES NOS ESTADOS UNIDOS ATÉ O ANO DE 2042"
+        "CONFLITO NO CHIFRE DA ÁFRICA: DRONE MATA JORNALISTA NO SUDÃO EM ATAQUE VINDO DA ETIÓPIA"
       ],
       "thumbnail": [
-        "TRUMP PROÍBE IMPORTAÇÃO DE VEÍCULOS CHINESES NOS ESTADOS UNIDOS ATÉ O ANO DE 2042"
+        "CONFLITO NO CHIFRE DA ÁFRICA: DRONE MATA JORNALISTA NO SUDÃO EM ATAQUE VINDO DA ETIÓPIA"
       ]
     },
     {
-      "id": "n-c2d759d835e82ba3afb03023",
-      "cat": "Mundo",
-      "type": "Notícias",
-      "title": "Xi diz que a China atingiu as principais metas econômicas do ano e espera crescimento de cerca de 4,6%",
-      "source": "www.channelnewsasia.com",
-      "date": "31/12",
-      "url": "https://www.channelnewsasia.com/asia/xi-says-china-attains-major-economic-goals-6744661",
-      "youtube": [
-        "CHINA CUMPRE METAS ECONÔMICAS E PROJETA CRESCIMENTO DE 4,6% PARA O PRÓXIMO CICLO"
-      ],
-      "thumbnail": [
-        "CHINA CUMPRE METAS ECONÔMICAS E PROJETA CRESCIMENTO DE 4,6% PARA O PRÓXIMO CICLO"
-      ]
-    },
-    {
-      "id": "n-80910faba907f3f3a4b2d8ed",
-      "cat": "Mundo",
-      "type": "Notícias",
-      "title": "Avalanche na Índia deixa ao menos 28 mortos e 60 desaparecidos",
-      "source": "jovempan.com.br",
-      "date": "31/12",
-      "url": "https://jovempan.com.br/mundo/avalanche-india-mortos-desaparecidos/",
-      "youtube": [
-        "AVALANCHE DEVASTADORA NA ÍNDIA DEIXA DEZENAS DE MORTOS E DEIXA SESSENTA PESSOAS DESAPARECIDAS"
-      ],
-      "thumbnail": [
-        "AVALANCHE DEVASTADORA NA ÍNDIA DEIXA DEZENAS DE MORTOS E DEIXA SESSENTA PESSOAS DESAPARECIDAS"
-      ]
-    },
-    {
-      "id": "n-1845ed7c9aa18d7d587336b2",
+      "id": "n-123102619ddc85a1340fdfb7",
       "cat": "Mundo",
       "type": "Crises e geopolítica",
-      "title": "Jornalista da Al Jazeera morto no Sudão: Relembrando 25 colegas que tombaram",
-      "source": "www.aljazeera.com",
-      "date": "31/12",
-      "url": "https://www.aljazeera.com/news/2026/12/31/al-jazeera-journalist-killed-in-sudan-remembering-25-fallen-colleagues?traffic_source=rss",
-      "youtube": [
-        "JORNALISTA DA AL JAZEERA MORRE NO SUDÃO E RELEMBRA VÍTIMAS DA IMPRENSA NO CONFLITO"
-      ],
-      "thumbnail": [
-        "JORNALISTA DA AL JAZEERA MORRE NO SUDÃO E RELEMBRA VÍTIMAS DA IMPRENSA NO CONFLITO"
-      ]
-    },
-    {
-      "id": "n-c553ac2af66ae7a753d5d51a",
-      "cat": "Mundo",
-      "type": "Crises e geopolítica",
-      "title": "Manifestantes do Hezbollah bloqueiam estradas perto do banco central do Líbano",
-      "source": "www.aljazeera.com",
-      "date": "31/12",
-      "url": "https://www.aljazeera.com/news/2026/12/31/hezbollah-protesters-block-roads-near-lebanons-central-bank?traffic_source=rss",
-      "youtube": [],
-      "thumbnail": []
-    },
-    {
-      "id": "n-1e3d48f1a51ee50eb5d92051",
-      "cat": "Mundo",
-      "type": "Escândalos e justiça",
-      "title": "Camboja detém norte-coreano acusado de fraude de 1,2 bilhão de dólares em criptomoedas",
+      "title": "Ruanda intensifica papel no conflito no Congo apesar de apelos de paz, diz relatório da ONU",
       "source": "www.straitstimes.com",
       "date": "31/12",
-      "url": "https://www.straitstimes.com/asia/cambodia-detains-north-korean-on-1-2-billion-cryptocurrency-fraud-charges",
+      "url": "https://www.straitstimes.com/world/rwanda-deepens-role-in-congo-conflict-despite-peace-push-un-report-says",
       "youtube": [
-        "CAMBOJA PRENDE NORTE-COREANO ACUSADO DE GOLPE BILIONÁRIO EM CRIPTOMOEDAS E FRAUDE GLOBAL"
+        "INSTABILIDADE NO CONGO: RELATÓRIO DA ONU APONTA PAPEL CRESCENTE DE RUANDA NA GUERRA"
       ],
       "thumbnail": [
-        "CAMBOJA PRENDE NORTE-COREANO ACUSADO DE GOLPE BILIONÁRIO EM CRIPTOMOEDAS E FRAUDE GLOBAL"
+        "INSTABILIDADE NO CONGO: RELATÓRIO DA ONU APONTA PAPEL CRESCENTE DE RUANDA NA GUERRA"
       ]
     },
     {
-      "id": "n-2e039fdebfb1b8ad092d6b3b",
+      "id": "n-b95b62deffed729824c4f65b",
       "cat": "Mundo",
-      "type": "Notícias",
-      "title": "Cingapura mobiliza todos os recursos disponíveis para combater aumento de ataques cibernéticos: PM Wong",
-      "source": "www.channelnewsasia.com",
+      "type": "Política e instituições",
+      "title": "Nitin Gadkari pune oficiais do governo por rodovias precárias: 11 funcionários perdem cargos e empreiteiras são multadas",
+      "source": "economictimes.indiatimes.com",
       "date": "31/12",
-      "url": "https://www.channelnewsasia.com/singapore/pm-wong-new-year-message-resources-surge-cyberattacks-6744421",
+      "url": "https://economictimes.indiatimes.com/industry/transportation/roadways/nitin-gadkari-cracks-down-against-government-officers-over-bad-roads-11-officials-lose-jobs-some-for-certifying-defective-roads-contractors-fined-rs-485-crore-for-construction-failures/articleshow/137197182.cms",
       "youtube": [
-        "CINGAPURA MOBILIZA RECURSOS CONTRA ONDA DE ATAQUES CIBERNÉTICOS QUE AMEAÇAM INFRAESTRUTURA"
+        "INFRAESTRUTURA NA ÍNDIA: MINISTRO DEMITE SERVIDORES E MULTA EMPRESAS POR OBRAS DEFEITUOSAS"
       ],
       "thumbnail": [
-        "CINGAPURA MOBILIZA RECURSOS CONTRA ONDA DE ATAQUES CIBERNÉTICOS QUE AMEAÇAM INFRAESTRUTURA"
+        "INFRAESTRUTURA NA ÍNDIA: MINISTRO DEMITE SERVIDORES E MULTA EMPRESAS POR OBRAS DEFEITUOSAS"
       ]
     },
     {
-      "id": "n-bd93b50cda995419aee16d63",
+      "id": "n-b843f3caf96dfa50907f9f85",
       "cat": "Mundo",
       "type": "Notícias",
-      "title": "Xi Jinping expressa prontidão para manter contato próximo com Putin em 2027",
-      "source": "tass.com",
+      "title": "EUA investigam advogada suspeita de seduzir diplomatas em operação de espionagem a serviço da China, diz New York Times",
+      "source": "g1.globo.com",
       "date": "31/12",
-      "url": "https://tass.com/world/2243781",
+      "url": "https://g1.globo.com/mundo/noticia/2026/12/31/eua-investigam-advogada-suspeita-de-seduzir-diplomatas-em-operacao-de-espionagem-a-servico-da-china-diz-new-york-times.ghtml",
       "youtube": [
-        "XI JINPING REFORÇA DISPOSIÇÃO PARA MANTER CONTATO PRÓXIMO COM VLADIMIR PUTIN EM 2027"
+        "ESPIONAGEM INTERNACIONAL: EUA INVESTIGAM ADVOGADA SUSPEITA DE SEDUZIR DIPLOMATAS PARA A CHINA"
       ],
       "thumbnail": [
-        "XI JINPING REFORÇA DISPOSIÇÃO PARA MANTER CONTATO PRÓXIMO COM VLADIMIR PUTIN EM 2027"
+        "ESPIONAGEM INTERNACIONAL: EUA INVESTIGAM ADVOGADA SUSPEITA DE SEDUZIR DIPLOMATAS PARA A CHINA"
+      ]
+    },
+    {
+      "id": "n-d986026cdc9f61fe85cc04ad",
+      "cat": "Mundo",
+      "type": "Notícias",
+      "title": "Trump impõe tarifa de 15% sobre importações de cobre refinado a partir de 2027",
+      "source": "www.infomoney.com.br",
+      "date": "31/12",
+      "url": "https://www.infomoney.com.br/mercados/trump-impoe-tarifa-de-15-sobre-importacoes-de-cobre-refinado-a-partir-de-2027/",
+      "youtube": [
+        "POLÍTICA COMERCIAL: TRUMP ESTABELECE NOVA TARIFA DE 15% PARA IMPORTAÇÃO DE COBRE EM 2027"
+      ],
+      "thumbnail": [
+        "POLÍTICA COMERCIAL: TRUMP ESTABELECE NOVA TARIFA DE 15% PARA IMPORTAÇÃO DE COBRE EM 2027"
       ]
     }
   ],
   "photos": {
-    "n-f9e7b0b6dc863cd8630f4bdf": {
+    "n-670469db5e3147d4245065a0": {
       "unavailable": true
     },
-    "n-4afa3bea9b4023969b770615": {
+    "n-1bcac285cfdf81d8bedc2784": {
       "unavailable": true
     },
-    "n-a532beb420218ab86089ab5d": {
+    "n-d5f10dd1587930e28ba4bb43": {
       "unavailable": true
     },
-    "n-7167660bf3db3972607f1c78": {
+    "n-931e61811a4b255832df41df": {
       "unavailable": true
     },
-    "n-500a8f0978e227c2a900119f": {
+    "n-f42edfa5147a6bce4f8b9538": {
       "unavailable": true
     },
-    "n-f76e235fa4ccb846907491f3": {
+    "n-cd286a635ac172d7a1139253": {
       "unavailable": true
     },
-    "n-9be1a76e92c2e4b981fd6e21": {
+    "n-e16d81aa7c0bca1472d7f082": {
       "unavailable": true
     },
-    "n-7d94620fd3d6364671d661ba": {
+    "n-a5ea1ebad0e4ca7be7a5a9e9": {
       "unavailable": true
     },
-    "n-ae968f83693e283010e58217": {
+    "n-bcbba9d1837b696f6e0c92f7": {
       "unavailable": true
     },
-    "n-488619659289a00ba4f3ffe0": {
+    "n-db61ee57beb3a88270f03204": {
       "unavailable": true
     },
-    "n-37826e350e5b10b56702ac86": {
+    "n-b85c772f24075f361c602cb3": {
       "unavailable": true
     },
     "n-bf23d812582a4d4812d45a98": {
       "unavailable": true
     },
-    "n-4d8f969a0f62d2cb3e3f46f6": {
+    "n-d96be44c5f5b31b67d502593": {
       "unavailable": true
     },
-    "n-7d142c6d159e435afe337756": {
+    "n-34465d251a123a31a685d4d3": {
       "unavailable": true
     },
-    "n-c2d759d835e82ba3afb03023": {
+    "n-a8a5ba9ed137d527884fd9dd": {
       "unavailable": true
     },
-    "n-80910faba907f3f3a4b2d8ed": {
+    "n-18821e00099270dc5c92c83d": {
       "unavailable": true
     },
-    "n-1845ed7c9aa18d7d587336b2": {
+    "n-dea9147265f4ed5b40c7de35": {
       "unavailable": true
     },
-    "n-c553ac2af66ae7a753d5d51a": {
+    "n-123102619ddc85a1340fdfb7": {
       "unavailable": true
     },
-    "n-1e3d48f1a51ee50eb5d92051": {
+    "n-b95b62deffed729824c4f65b": {
       "unavailable": true
     },
-    "n-2e039fdebfb1b8ad092d6b3b": {
+    "n-b843f3caf96dfa50907f9f85": {
       "unavailable": true
     },
-    "n-bd93b50cda995419aee16d63": {
+    "n-d986026cdc9f61fe85cc04ad": {
       "unavailable": true
     }
   },
