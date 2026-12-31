@@ -2,425 +2,423 @@
   "schema": 1,
   "status": "publicada",
   "date": "2026-12-31",
-  "updatedAt": "2026-12-31T13:03:23.631841-03:00",
-  "lead": "n-11c933870565498e657a3a0a",
+  "updatedAt": "2026-12-31T18:03:19.158824-03:00",
+  "lead": "n-47db44cc11102807a55dda2d",
   "cover": [
-    "n-e0e6377c750cf88d283eb0b6",
-    "n-310bad28a9c01fadecbefc3d",
-    "n-316217a7c6f03c1b079bd095",
-    "n-4711710653d0e8b64b63dde3",
-    "n-11c933870565498e657a3a0a",
-    "n-05d133797bbd069a08b1cd91",
-    "n-fa583b9a3c3a5db08b0d8bc7",
-    "n-8dd6e856996f492c7734fb3b",
-    "n-dd624c2e18fa872df49bdbcc"
+    "n-e147065a2696e8b91ce4236e",
+    "n-df589b74f9bca1f37cb2896a",
+    "n-e8fffa72c0479fc6e01650be",
+    "n-b071a6d594e9f4ca4c90a7fd",
+    "n-47db44cc11102807a55dda2d",
+    "n-8971df033dd950ff78b41a4e",
+    "n-d33df28c19976d464c6972f1",
+    "n-8e31559b8f243a842f1696ba",
+    "n-18821e00099270dc5c92c83d"
   ],
   "daily": {
     "Brasil": [
-      "n-11c933870565498e657a3a0a",
-      "n-e0e6377c750cf88d283eb0b6",
-      "n-310bad28a9c01fadecbefc3d",
-      "n-316217a7c6f03c1b079bd095",
-      "n-4711710653d0e8b64b63dde3"
+      "n-47db44cc11102807a55dda2d",
+      "n-e147065a2696e8b91ce4236e",
+      "n-df589b74f9bca1f37cb2896a",
+      "n-e8fffa72c0479fc6e01650be",
+      "n-b071a6d594e9f4ca4c90a7fd"
     ],
     "Mundo": [
-      "n-05d133797bbd069a08b1cd91",
-      "n-fa583b9a3c3a5db08b0d8bc7",
-      "n-8dd6e856996f492c7734fb3b",
-      "n-dd624c2e18fa872df49bdbcc",
-      "n-8971df033dd950ff78b41a4e"
+      "n-8971df033dd950ff78b41a4e",
+      "n-d33df28c19976d464c6972f1",
+      "n-8e31559b8f243a842f1696ba",
+      "n-18821e00099270dc5c92c83d",
+      "n-7ac7960e6f0bb88c4f0253ac"
     ]
   },
   "videoTitles": [
-    "LULA BUSCA GOVERNABILIDADE E MUDANÇAS NA ECONOMIA | ESTADOS UNIDOS PROIBEM CARROS CHINESES",
-    "GOVERNO FEDERAL REDUZ SUBSÍDIO DA GASOLINA | TENSÃO ENTRE IRÃ E EUA SOBE NO ORIENTE MÉDIO",
-    "MARINA SILVA RESPONDE CRÍTICAS NO GOVERNO | RÚSSIA E UCRÂNIA REALIZAM TROCA DE PRISIONEIROS"
+    "TENSAO INTERNACIONAL / CUBA E EUA E ESCALADA NO IRÃ"
   ],
   "coverThumbnails": [
-    "OS DESAFIOS DE LULA PARA MANTER O PRAGMATISMO POLÍTICO E EQUILIBRAR CONTAS EM 2027",
-    "NOVA LEI DE TRUMP BLOQUEIA DE VEZ A ENTRADA DE VEÍCULOS CHINESES NO MERCADO AMERICANO",
-    "GOVERNO FEDERAL ADOTA NOVA POLÍTICA DE SUBSÍDIOS E CORTA DESONERAÇÃO DA GASOLINA",
-    "IRÃ PROMETE RESPOSTA APÓS ALERTAS DE ATAQUES E SUBIDA DA TENSÃO COM OS ESTADOS UNIDOS"
+    "CAPITAL CUBANA ENFRENTA OCUPAÇÃO MILITAR APÓS ATAQUE REALIZADO PELOS ESTADOS UNIDOS",
+    "POLÊMICA SOBRE SAÍDA DE MARINA SILVA DO GOVERNO LULA GERA REAÇÃO NA INTERNET",
+    "CASA BRANCA COMUNICA CONGRESSO SOBRE OPERAÇÃO MILITAR EM CUBA APÓS DISPAROS",
+    "IRÃ ACUSA ISRAEL PELO ASSASSINATO DE CIENTISTAS EM MEIO A TENSÃO NO ORIENTE"
   ],
   "news": [
     {
-      "id": "n-11c933870565498e657a3a0a",
+      "id": "n-47db44cc11102807a55dda2d",
       "cat": "Brasil",
-      "type": "Política e instituições",
-      "title": "Com sinais de mais pragmatismo, Lula chega a 2027 de olho nas contas públicas, no custo de vida e na governabilidade",
-      "source": "jovempan.com.br",
-      "date": "31/12",
-      "url": "https://jovempan.com.br/politica/com-sinais-de-mais-pragmatismo-lula-chega-a-2027-de-olho-nas-contas-publicas-no-custo-de-vida-e-na-governabilidade/",
-      "youtube": [
-        "LULA BUSCA MAIOR GOVERNABILIDADE E FOCO NO CONTROLE DAS CONTAS PÚBLICAS PARA 2027"
-      ],
-      "thumbnail": [
-        "LULA BUSCA MAIOR GOVERNABILIDADE E FOCO NO CONTROLE DAS CONTAS PÚBLICAS PARA 2027"
-      ]
-    },
-    {
-      "id": "n-e0e6377c750cf88d283eb0b6",
-      "cat": "Brasil",
-      "type": "Política e instituições",
-      "title": "Governo reduz desoneração sobre a gasolina para R$ 0,79 por litro",
-      "source": "www.infomoney.com.br",
-      "date": "31/12",
-      "url": "https://www.infomoney.com.br/mercados/governo-reduz-desoneracao-sobre-a-gasolina-para-r-079-por-litro/",
-      "youtube": [
-        "GOVERNO FEDERAL DIMINUI O SUBSÍDIO DA GASOLINA E AJUSTA PREÇO A PARTIR DE JANEIRO"
-      ],
-      "thumbnail": [
-        "GOVERNO FEDERAL DIMINUI O SUBSÍDIO DA GASOLINA E AJUSTA PREÇO A PARTIR DE JANEIRO"
-      ]
-    },
-    {
-      "id": "n-310bad28a9c01fadecbefc3d",
-      "cat": "Brasil",
-      "type": "Política e instituições",
-      "title": "A resposta de Marina Silva a Lula após ser preterida no Meio Ambiente: 'Concordar que estou cansada seria concordar que estou cansada de viver'",
-      "source": "www.bbc.com",
-      "date": "31/12",
-      "url": "https://www.bbc.com/portuguese/articles/c64gg9km0pkxo?at_medium=RSS&at_campaign=rss",
-      "youtube": [
-        "MARINA SILVA RESPONDE CRÍTICAS DE LULA SOBRE SEU DESEMPENHO NO GOVERNO FEDERAL"
-      ],
-      "thumbnail": [
-        "MARINA SILVA RESPONDE CRÍTICAS DE LULA SOBRE SEU DESEMPENHO NO GOVERNO FEDERAL"
-      ]
-    },
-    {
-      "id": "n-316217a7c6f03c1b079bd095",
-      "cat": "Brasil",
-      "type": "Política e instituições",
-      "title": "Os argumentos de Alexandre de Moraes para negar redução da pena de Jair Bolsonaro sob nova lei da dosimetria",
-      "source": "www.bbc.com",
-      "date": "30/12",
-      "url": "https://www.bbc.com/portuguese/articles/cq700z8yxg2jo?at_medium=RSS&at_campaign=rss",
-      "youtube": [
-        "MORAES NEGA REDUÇÃO DE PENA DE BOLSONARO APÓS ANÁLISE DE NOVA LEI DE DOSIMETRIA"
-      ],
-      "thumbnail": [
-        "MORAES NEGA REDUÇÃO DE PENA DE BOLSONARO APÓS ANÁLISE DE NOVA LEI DE DOSIMETRIA"
-      ]
-    },
-    {
-      "id": "n-4711710653d0e8b64b63dde3",
-      "cat": "Brasil",
-      "type": "Política e instituições",
-      "title": "Com Camilo e Fonteles, mas sem Haddad e Marina: como escolhas de Lula para ministérios posicionam peças para sua sucessão",
-      "source": "www.bbc.com",
-      "date": "30/12",
-      "url": "https://www.bbc.com/portuguese/articles/cmwy0wrgengjo?at_medium=RSS&at_campaign=rss",
-      "youtube": [
-        "ESCOLHAS DE LULA PARA MINISTÉRIOS JÁ DESENHAM ESTRATÉGIA POLÍTICA PARA A SUCESSÃO"
-      ],
-      "thumbnail": [
-        "ESCOLHAS DE LULA PARA MINISTÉRIOS JÁ DESENHAM ESTRATÉGIA POLÍTICA PARA A SUCESSÃO"
-      ]
-    },
-    {
-      "id": "n-f8faed9ece5d075a157cc79e",
-      "cat": "Brasil",
-      "type": "Política e instituições",
-      "title": "Governo Federal anuncia reforço e R$ 100 milhões para combate a incêndios no Pará",
-      "source": "g1.globo.com",
-      "date": "31/12",
-      "url": "https://g1.globo.com/pa/santarem-regiao/noticia/2026/12/31/governo-federal-anuncia-reforco-e-r-100-milhoes-para-combate-a-incendios-no-para.ghtml",
-      "youtube": [
-        "UNIÃO LIBERA CEM MILHÕES PARA COMBATE IMEDIATO AOS INCÊNDIOS FLORESTAIS NO PARÁ"
-      ],
-      "thumbnail": [
-        "UNIÃO LIBERA CEM MILHÕES PARA COMBATE IMEDIATO AOS INCÊNDIOS FLORESTAIS NO PARÁ"
-      ]
-    },
-    {
-      "id": "n-09e00df2aeca392cf806bf0c",
-      "cat": "Brasil",
-      "type": "Notícias",
-      "title": "Temporais deixam 2 mortos no RS e cancelam Réveillon de Porto Alegre",
-      "source": "jovempan.com.br",
-      "date": "31/12",
-      "url": "https://jovempan.com.br/brasil/temporais-mortos-rio-grande-do-sul-cancelamento-reveillon-porto-alegre/",
-      "youtube": [
-        "CHUVAS E TEMPORAIS CAUSAM MORTES NO RIO GRANDE DO SUL E CANCELAM RÉVEILLON"
-      ],
-      "thumbnail": [
-        "CHUVAS E TEMPORAIS CAUSAM MORTES NO RIO GRANDE DO SUL E CANCELAM RÉVEILLON"
-      ]
-    },
-    {
-      "id": "n-e6f37233c36da19fae5bbff1",
-      "cat": "Brasil",
-      "type": "Política e instituições",
-      "title": "Governo federal prevê R$ 49,5 milhões para reduzir filas do SUS em MS",
-      "source": "www.campograndenews.com.br",
-      "date": "31/12",
-      "url": "https://www.campograndenews.com.br/saude-e-bem-estar/governo-federal-preve-r-49-5-milhoes-para-reduzir-filas-do-sus-em-ms",
-      "youtube": [
-        "FEDERAL DESTINA QUASE CINQUENTA MILHÕES PARA ACELERAR FILAS DE ATENDIMENTO NO SUS"
-      ],
-      "thumbnail": [
-        "FEDERAL DESTINA QUASE CINQUENTA MILHÕES PARA ACELERAR FILAS DE ATENDIMENTO NO SUS"
-      ]
-    },
-    {
-      "id": "n-650d42b96f52a90c2bc25e05",
-      "cat": "Brasil",
-      "type": "Política e instituições",
-      "title": "Lula lamenta morte de Diógenes, goleiro do Santos, em acidente de lancha: 'É muito triste'",
-      "source": "tnonline.uol.com.br",
-      "date": "31/12",
-      "url": "https://tnonline.uol.com.br/noticias/esportes/lula-lamenta-morte-de-diogenes-goleiro-do-santos-em-acidente-de-lancha-e-muito-triste-1186453",
-      "youtube": [
-        "PRESIDENTE LULA LAMENTA FALECIMENTO DE GOLEIRO APÓS TRÁGICO ACIDENTE DE LANCHA"
-      ],
-      "thumbnail": [
-        "PRESIDENTE LULA LAMENTA FALECIMENTO DE GOLEIRO APÓS TRÁGICO ACIDENTE DE LANCHA"
-      ]
-    },
-    {
-      "id": "n-260396e6c6612146a02a00e9",
-      "cat": "Brasil",
-      "type": "Notícias",
-      "title": "André tem saída do Corinthians oficializada rumo ao Napoli e vai render R$ 33 milhões ao clube",
+      "type": "Crises e geopolítica",
+      "title": "Veículos militares e soldados ocupam ruas da capital cubana dias após ataque dos EUA",
       "source": "www.terra.com.br",
       "date": "31/12",
-      "url": "https://www.terra.com.br/esportes/corinthians/andre-tem-saida-do-corinthians-oficializada-rumo-ao-napoli-e-vai-render-r-33-milhoes-ao-clube,ab9a7b7452c5325dd117fe3044d70c6dfuwt7eaz.html",
+      "url": "https://www.terra.com.br/noticias/mundo/veiculos-militares-e-soldados-ocupam-ruas-da-capital-cubana-dias-apos-ataque-dos-eua,1c0d1b1be15da85afa7d7cad7c056926p09jtrco.html",
       "youtube": [
-        "CORINTHIANS OFICIALIZA VENDA DE JOGADOR ANDRÉ AO NAPOLI POR TRINTA E TRÊS MILHÕES"
+        "MILITARES E TANQUES OCUPAM RUAS DA CAPITAL DE CUBA APÓS ATAQUE REALIZADO PELOS ESTADOS UNIDOS"
       ],
       "thumbnail": [
-        "CORINTHIANS OFICIALIZA VENDA DE JOGADOR ANDRÉ AO NAPOLI POR TRINTA E TRÊS MILHÕES"
+        "MILITARES E TANQUES OCUPAM RUAS DA CAPITAL DE CUBA APÓS ATAQUE REALIZADO PELOS ESTADOS UNIDOS"
       ]
     },
     {
-      "id": "n-fbb56fefda2980aed9ddf279",
+      "id": "n-e147065a2696e8b91ce4236e",
+      "cat": "Brasil",
+      "type": "Política e instituições",
+      "title": "Lula recebe saraivada de críticas na internet após escantear Marina e chamá-la de 'cansada'",
+      "source": "noticias.uol.com.br",
+      "date": "31/12",
+      "url": "https://noticias.uol.com.br/ultimas-noticias/agencia-estado/2026/12/31/lula-recebe-saraivada-de-criticas-na-internet-apos-escantear-marina-e-chama-la-de-cansada.htm",
+      "youtube": [
+        "LULA ENFRENTA ONDA DE CRÍTICAS APÓS DISPENSAR MARINA SILVA E CHAMÁ-LA DE CANSADA NA INTERNET"
+      ],
+      "thumbnail": [
+        "LULA ENFRENTA ONDA DE CRÍTICAS APÓS DISPENSAR MARINA SILVA E CHAMÁ-LA DE CANSADA NA INTERNET"
+      ]
+    },
+    {
+      "id": "n-df589b74f9bca1f37cb2896a",
+      "cat": "Brasil",
+      "type": "Política e instituições",
+      "title": "Jorge Viana diz que não vai retroceder política ambiental após críticas a Lula por dispensar Marina",
+      "source": "www1.folha.uol.com.br",
+      "date": "31/12",
+      "url": "https://www1.folha.uol.com.br/ambiente/2026/12/jorge-viana-diz-que-nao-vai-retroceder-politica-ambiental-apos-criticas-a-lula-por-dispensar-marina.shtml",
+      "youtube": [
+        "JORGE VIANA GARANTE MANUTENÇÃO DA POLÍTICA AMBIENTAL APÓS POLÊMICA COM SAÍDA DE MARINA SILVA"
+      ],
+      "thumbnail": [
+        "JORGE VIANA GARANTE MANUTENÇÃO DA POLÍTICA AMBIENTAL APÓS POLÊMICA COM SAÍDA DE MARINA SILVA"
+      ]
+    },
+    {
+      "id": "n-e8fffa72c0479fc6e01650be",
+      "cat": "Brasil",
+      "type": "Política e instituições",
+      "title": "Moraes nega reduzir pena de Bolsonaro",
+      "source": "tnonline.uol.com.br",
+      "date": "31/12",
+      "url": "https://tnonline.uol.com.br/noticias/cotidiano/moraes-nega-reduzir-pena-de-bolsonaro-1186545",
+      "youtube": [
+        "MINISTRO ALEXANDRE DE MORAES VETA PEDIDO PARA REDUZIR A PENA IMPOSTA AO EX-PRESIDENTE BOLSONARO"
+      ],
+      "thumbnail": [
+        "MINISTRO ALEXANDRE DE MORAES VETA PEDIDO PARA REDUZIR A PENA IMPOSTA AO EX-PRESIDENTE BOLSONARO"
+      ]
+    },
+    {
+      "id": "n-b071a6d594e9f4ca4c90a7fd",
+      "cat": "Brasil",
+      "type": "Política e instituições",
+      "title": "Governo de MG sanciona teto de gastos para 2027",
+      "source": "g1.globo.com",
+      "date": "31/12",
+      "url": "https://g1.globo.com/mg/minas-gerais/noticia/2026/12/31/mateus-simoes-sanciona-teto-de-gastos-que-cleitinho-tera-de-cumprir-em-minas.ghtml",
+      "youtube": [
+        "GOVERNO DE MINAS GERAIS SANCIONA NOVO TETO DE GASTOS PÚBLICOS QUE VALERÁ PARA O ANO DE 2027"
+      ],
+      "thumbnail": [
+        "GOVERNO DE MINAS GERAIS SANCIONA NOVO TETO DE GASTOS PÚBLICOS QUE VALERÁ PARA O ANO DE 2027"
+      ]
+    },
+    {
+      "id": "n-a03ab419c0ff7985af75d7b9",
       "cat": "Brasil",
       "type": "Notícias",
-      "title": "Mulher de Diógenes nega salto ao mar: 'Não pulamos, fomos arremessados'",
+      "title": "Salário mínimo sobe para R$ 1.743 em janeiro",
       "source": "tnonline.uol.com.br",
       "date": "31/12",
-      "url": "https://tnonline.uol.com.br/noticias/esportes/mulher-de-diogenes-nega-salto-ao-mar-nao-pulamos-fomos-arremessados-1186473",
+      "url": "https://tnonline.uol.com.br/noticias/cotidiano/salario-minimo-sobe-para-r-1743-em-janeiro-1186547",
       "youtube": [
-        "ESPOSA DE GOLEIRO CONTESTA VERSÃO SOBRE ACIDENTE E DIZ QUE FORAM ARREMESSADOS"
+        "VALOR DO SALÁRIO MÍNIMO NACIONAL É REAJUSTADO PARA MIL SETECENTOS E QUARENTA E TRÊS REAIS"
       ],
       "thumbnail": [
-        "ESPOSA DE GOLEIRO CONTESTA VERSÃO SOBRE ACIDENTE E DIZ QUE FORAM ARREMESSADOS"
+        "VALOR DO SALÁRIO MÍNIMO NACIONAL É REAJUSTADO PARA MIL SETECENTOS E QUARENTA E TRÊS REAIS"
       ]
     },
     {
-      "id": "n-05d133797bbd069a08b1cd91",
-      "cat": "Mundo",
+      "id": "n-e6f3e5ea18d43b6e36615c8e",
+      "cat": "Brasil",
       "type": "Notícias",
-      "title": "Trump sanciona lei que proíbe carros chineses nos EUA até pelo menos 2042",
+      "title": "Maricá multa Enel em R$ 4 milhões e dá prazo à Águas do Rio",
+      "source": "g1.globo.com",
+      "date": "31/12",
+      "url": "https://g1.globo.com/rj/regiao-dos-lagos/noticia/2026/12/31/marica-multa-enel-em-r-4-milhoes-e-da-prazo-de-48h-para-aguas-do-rio-normalizar-abastecimento.ghtml",
+      "youtube": [
+        "PREFEITURA DE MARICÁ APLICA MULTA MILIONÁRIA NA ENEL E NOTIFICA CONCESSIONÁRIA ÁGUAS DO RIO"
+      ],
+      "thumbnail": [
+        "PREFEITURA DE MARICÁ APLICA MULTA MILIONÁRIA NA ENEL E NOTIFICA CONCESSIONÁRIA ÁGUAS DO RIO"
+      ]
+    },
+    {
+      "id": "n-b921b2d9e627d893d554f6cd",
+      "cat": "Brasil",
+      "type": "Emergências e tragédias",
+      "title": "Salto decreta estado de emergência por falta de água e escassez",
+      "source": "g1.globo.com",
+      "date": "31/12",
+      "url": "https://g1.globo.com/sp/sorocaba-jundiai/noticia/2026/12/31/estado-de-emergencia-em-salto.ghtml",
+      "youtube": [
+        "CIDADE DE SALTO DECRETA SITUAÇÃO DE EMERGÊNCIA DEVIDO À GRAVE ESCASSEZ DE ÁGUA NA REGIÃO"
+      ],
+      "thumbnail": [
+        "CIDADE DE SALTO DECRETA SITUAÇÃO DE EMERGÊNCIA DEVIDO À GRAVE ESCASSEZ DE ÁGUA NA REGIÃO"
+      ]
+    },
+    {
+      "id": "n-4ed0422f6864ceedc70bc52c",
+      "cat": "Brasil",
+      "type": "Trabalho e empresas",
+      "title": "Terceirizada da Arauco dispensa 200 trabalhadores, sem previsão de retorno",
+      "source": "www.campograndenews.com.br",
+      "date": "31/12",
+      "url": "https://www.campograndenews.com.br/economia/terceirizada-da-arauco-dispensa-200-trabalhadores-sem-previsao-de-retorno",
+      "youtube": [
+        "EMPRESA TERCEIRIZADA PELA ARAUCO DEMITE DUZENTOS FUNCIONÁRIOS SEM DATA PARA RETORNO AO TRABALHO"
+      ],
+      "thumbnail": [
+        "EMPRESA TERCEIRIZADA PELA ARAUCO DEMITE DUZENTOS FUNCIONÁRIOS SEM DATA PARA RETORNO AO TRABALHO"
+      ]
+    },
+    {
+      "id": "n-bc8f7ae90eb017b097107866",
+      "cat": "Brasil",
+      "type": "Notícias",
+      "title": "Arthur Maia deve voltar à Câmara dos Deputados em 2027; entenda",
+      "source": "g1.globo.com",
+      "date": "31/12",
+      "url": "https://g1.globo.com/ba/bahia/noticia/2026/12/31/arthur-maia-deve-voltar-a-camara-dos-deputados-em-2027-entenda.ghtml",
+      "youtube": [
+        "DEPUTADO ARTHUR MAIA TEM RETORNO PREVISTO À CÂMARA DOS DEPUTADOS A PARTIR DO ANO DE 2027"
+      ],
+      "thumbnail": [
+        "DEPUTADO ARTHUR MAIA TEM RETORNO PREVISTO À CÂMARA DOS DEPUTADOS A PARTIR DO ANO DE 2027"
+      ]
+    },
+    {
+      "id": "n-eb71da072b0017a672511b7b",
+      "cat": "Brasil",
+      "type": "Notícias",
+      "title": "Argélia, Namíbia, Gabão e Costa Rica abrem mercados para produtos do Brasil",
       "source": "www.infomoney.com.br",
       "date": "31/12",
-      "url": "https://www.infomoney.com.br/mundo/trump-sanciona-lei-que-proibe-carros-chineses-nos-eua-ate-pelo-menos-2042/",
+      "url": "https://www.infomoney.com.br/mercados/argelia-namibia-gabao-e-costa-rica-abrem-mercados-para-produtos-do-brasil/",
       "youtube": [
-        "TRUMP SANCIONA PROIBIÇÃO DA VENDA DE VEÍCULOS CHINESES NOS ESTADOS UNIDOS ATÉ 2042"
+        "QUATRO PAÍSES ABREM MERCADOS INTERNACIONAIS PARA A EXPORTAÇÃO DE PRODUTOS BRASILEIROS EM 2027"
       ],
       "thumbnail": [
-        "TRUMP SANCIONA PROIBIÇÃO DA VENDA DE VEÍCULOS CHINESES NOS ESTADOS UNIDOS ATÉ 2042"
-      ]
-    },
-    {
-      "id": "n-fa583b9a3c3a5db08b0d8bc7",
-      "cat": "Mundo",
-      "type": "Notícias",
-      "title": "China condena lei que proíbe venda de veículos chineses nos EUA e promete defender interesses",
-      "source": "tnonline.uol.com.br",
-      "date": "31/12",
-      "url": "https://tnonline.uol.com.br/noticias/economia/china-condena-lei-que-proibe-venda-de-veiculos-chineses-nos-eua-e-promete-defender-interesses-1186463",
-      "youtube": [
-        "CHINA REAGE A VETO DE VEÍCULOS E PROMETE DEFESA CONTRA RESTRIÇÕES AMERICANAS"
-      ],
-      "thumbnail": [
-        "CHINA REAGE A VETO DE VEÍCULOS E PROMETE DEFESA CONTRA RESTRIÇÕES AMERICANAS"
-      ]
-    },
-    {
-      "id": "n-8dd6e856996f492c7734fb3b",
-      "cat": "Mundo",
-      "type": "Crises e geopolítica",
-      "title": "Irã alerta que está 'pronto para o combate' enquanto Trump avalia grandes ataques dos EUA",
-      "source": "www.bbc.co.uk",
-      "date": "31/12",
-      "url": "https://www.bbc.co.uk/news/articles/c6zjjnpp0nmko?at_medium=RSS&at_campaign=rss",
-      "youtube": [
-        "IRÃ PROMETE RESPOSTA APÓS AMEAÇAS DE ATAQUES POR PARTE DO GOVERNO AMERICANO"
-      ],
-      "thumbnail": [
-        "IRÃ PROMETE RESPOSTA APÓS AMEAÇAS DE ATAQUES POR PARTE DO GOVERNO AMERICANO"
-      ]
-    },
-    {
-      "id": "n-dd624c2e18fa872df49bdbcc",
-      "cat": "Mundo",
-      "type": "Crises e geopolítica",
-      "title": "Rússia e Ucrânia realizam troca de prisioneiros",
-      "source": "tass.com",
-      "date": "31/12",
-      "url": "https://tass.com/defense/2243891",
-      "youtube": [
-        "RÚSSIA E UCRÂNIA REALIZAM NOVA TROCA DE PRISIONEIROS EM MEIO AO CONFLITO"
-      ],
-      "thumbnail": [
-        "RÚSSIA E UCRÂNIA REALIZAM NOVA TROCA DE PRISIONEIROS EM MEIO AO CONFLITO"
+        "QUATRO PAÍSES ABREM MERCADOS INTERNACIONAIS PARA A EXPORTAÇÃO DE PRODUTOS BRASILEIROS EM 2027"
       ]
     },
     {
       "id": "n-8971df033dd950ff78b41a4e",
       "cat": "Mundo",
       "type": "Política e instituições",
-      "title": "Trump informa formalmente o Congresso sobre ataques em Cuba um dia após a operação",
+      "title": "Trump informa formalmente o Congresso sobre ataques a Cuba um dia após a operação, diz jornal",
       "source": "tass.com",
       "date": "31/12",
       "url": "https://tass.com/world/2243805",
       "youtube": [
-        "TRUMP COMUNICA CONGRESSO SOBRE OPERAÇÃO MILITAR REALIZADA CONTRA ALVOS EM CUBA"
+        "DONALD TRUMP NOTIFICA O CONGRESSO SOBRE OPERAÇÃO MILITAR REALIZADA CONTRA ALVOS EM CUBA"
       ],
       "thumbnail": [
-        "TRUMP COMUNICA CONGRESSO SOBRE OPERAÇÃO MILITAR REALIZADA CONTRA ALVOS EM CUBA"
+        "DONALD TRUMP NOTIFICA O CONGRESSO SOBRE OPERAÇÃO MILITAR REALIZADA CONTRA ALVOS EM CUBA"
       ]
     },
     {
-      "id": "n-108296a2ccfbeabd46602551",
+      "id": "n-d33df28c19976d464c6972f1",
       "cat": "Mundo",
       "type": "Crises e geopolítica",
-      "title": "Israel interroga 3 oficiais suspeitos de usar palestinos como escudos humanos em Gaza",
-      "source": "jovempan.com.br",
-      "date": "31/12",
-      "url": "https://jovempan.com.br/mundo/israel-interroga-3-oficiais-suspeitos-de-usar-palestinos-como-escudos-humanos-em-gaza/",
-      "youtube": [
-        "ISRAEL INVESTIGA OFICIAIS ACUSADOS DE USAR CIVIS PALESTINOS COMO ESCUDOS HUMANOS"
-      ],
-      "thumbnail": [
-        "ISRAEL INVESTIGA OFICIAIS ACUSADOS DE USAR CIVIS PALESTINOS COMO ESCUDOS HUMANOS"
-      ]
-    },
-    {
-      "id": "n-1b80e295e85c2803f959b190",
-      "cat": "Mundo",
-      "type": "Crises e geopolítica",
-      "title": "Cinegrafista da Al Jazeera morre em ataque com drone no leste do Sudão",
-      "source": "elpais.com",
-      "date": "31/12",
-      "url": "https://elpais.com/internacional/2026-12-31/un-camara-de-al-jazeera-muere-en-un-ataque-con-dron-en-el-este-de-sudan.html",
-      "youtube": [
-        "CINEGRAFISTA DA AL JAZEERA É MORTO DURANTE ATAQUE DE DRONE NO LESTE DO SUDÃO"
-      ],
-      "thumbnail": [
-        "CINEGRAFISTA DA AL JAZEERA É MORTO DURANTE ATAQUE DE DRONE NO LESTE DO SUDÃO"
-      ]
-    },
-    {
-      "id": "n-8d89cdfc34ed3bb5326d0c4c",
-      "cat": "Mundo",
-      "type": "Protestos e conflitos sociais",
-      "title": "Protestos abalam cidade indiana após polêmica com 'prova de exame gerada por IA'",
+      "title": "Teerã diz que cientistas foram assassinados: a história de assassinatos de Israel no Irã",
       "source": "www.aljazeera.com",
       "date": "31/12",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/31/protests-rock-indian-city-over-ai-generated-exam?traffic_source=rss",
+      "url": "https://www.aljazeera.com/news/2026/12/31/iran-says-scientists-assassinated-how-israel-carried-out-killings-in-iran",
       "youtube": [
-        "PROTESTOS NA ÍNDIA QUESTIONAM UTILIZAÇÃO DE INTELIGÊNCIA ARTIFICIAL EM EXAMES"
+        "TEERÃ APONTA RESPONSABILIDADE DE ISRAEL NO ASSASSINATO DE CIENTISTAS IRANIANOS DESTAQUE NO ORIENTE"
       ],
       "thumbnail": [
-        "PROTESTOS NA ÍNDIA QUESTIONAM UTILIZAÇÃO DE INTELIGÊNCIA ARTIFICIAL EM EXAMES"
+        "TEERÃ APONTA RESPONSABILIDADE DE ISRAEL NO ASSASSINATO DE CIENTISTAS IRANIANOS DESTAQUE NO ORIENTE"
       ]
     },
     {
-      "id": "n-95da953ab560536f65568ed6",
+      "id": "n-8e31559b8f243a842f1696ba",
       "cat": "Mundo",
-      "type": "Escândalos e justiça",
-      "title": "Escândalo na Polônia: motoristas de bonde natalino são demitidos por tocar música nazista em vez de canções de natal",
-      "source": "www.clarin.com",
+      "type": "Crises e geopolítica",
+      "title": "Petróleo dispara 7% enquanto Trump avalia retomar ataques ao Irã",
+      "source": "www.channelnewsasia.com",
       "date": "31/12",
-      "url": "https://www.clarin.com/internacional/escandalo-polonia-despidieron-conductores-tranvia-navideno-puso-marcha-nazi-lugar-villancicos_0_dLYEF3OGkt.html",
+      "url": "https://www.channelnewsasia.com/business/oil-surges-7-trump-weighs-resuming-iran-strikes-6744011",
       "youtube": [
-        "ESCÂNDALO NA POLÔNIA ENVOLVE DEMISSÃO APÓS TOCAREM MARCHA NAZISTA EM BONDE"
+        "PREÇO DO PETRÓLEO DISPARA NOS MERCADOS INTERNACIONAIS APÓS AMEAÇA DE ATAQUES CONTRA O IRÃ"
       ],
       "thumbnail": [
-        "ESCÂNDALO NA POLÔNIA ENVOLVE DEMISSÃO APÓS TOCAREM MARCHA NAZISTA EM BONDE"
+        "PREÇO DO PETRÓLEO DISPARA NOS MERCADOS INTERNACIONAIS APÓS AMEAÇA DE ATAQUES CONTRA O IRÃ"
       ]
     },
     {
-      "id": "n-d764447907e20d1bbceef38f",
+      "id": "n-18821e00099270dc5c92c83d",
       "cat": "Mundo",
       "type": "Notícias",
-      "title": "Crescente Vermelho líbio resgata migrantes sudaneses após incidente mortal no mar",
-      "source": "www.straitstimes.com",
+      "title": "Declaram jornada de duelo em Kursk após ascender a 21 os mortos pelos ataques ucranianos",
+      "source": "efe.com",
       "date": "31/12",
-      "url": "https://www.straitstimes.com/world/middle-east/libyan-red-crescent-rescues-sudanese-migrants-after-deadly-incident-at-sea",
+      "url": "https://efe.com/mundo/2026-12-31/ucrania-rusia-guerra-tregua-muertos/",
       "youtube": [
-        "CRESCENTE VERMELHO RESGATA MIGRANTES SUDANESES APÓS TRAGÉDIA NO MAR DA LÍBIA"
+        "REGIÃO DE KURSK DECRETA LUTO OFICIAL APÓS NÚMERO DE MORTOS EM ATAQUES SUBIR PARA VINTE E UM"
       ],
       "thumbnail": [
-        "CRESCENTE VERMELHO RESGATA MIGRANTES SUDANESES APÓS TRAGÉDIA NO MAR DA LÍBIA"
+        "REGIÃO DE KURSK DECRETA LUTO OFICIAL APÓS NÚMERO DE MORTOS EM ATAQUES SUBIR PARA VINTE E UM"
+      ]
+    },
+    {
+      "id": "n-7ac7960e6f0bb88c4f0253ac",
+      "cat": "Mundo",
+      "type": "Crises e geopolítica",
+      "title": "700 prisioneiros libertados na última troca entre Rússia e Ucrânia de 2026",
+      "source": "www.aljazeera.com",
+      "date": "31/12",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/31/700-prisoners-freed-in-final-russia-ukraine-exchange-of-2026",
+      "youtube": [
+        "RÚSSIA E UCRÂNIA REALIZAM TROCA DE SETECENTOS PRISIONEIROS NO ÚLTIMO ACORDO DESTE ANO"
+      ],
+      "thumbnail": [
+        "RÚSSIA E UCRÂNIA REALIZAM TROCA DE SETECENTOS PRISIONEIROS NO ÚLTIMO ACORDO DESTE ANO"
+      ]
+    },
+    {
+      "id": "n-ea75dc2d87d520d3360e5690",
+      "cat": "Mundo",
+      "type": "Notícias",
+      "title": "Avalanche na Índia deixa dezenas de mortos; autoridades estimam até 60 vítimas",
+      "source": "www.terra.com.br",
+      "date": "31/12",
+      "url": "https://www.terra.com.br/noticias/mundo/avalanche-na-india-deixa-dezenas-de-mortos-autoridades-estimam-ate-60-vitimas,1facbe038955575c75d5666691eee7b96v39mkrb.html",
+      "youtube": [
+        "AVALANCHE DE GRANDES PROPORÇÕES ATINGE A ÍNDIA E PODE TER DEIXADO ATÉ SESSENTA PESSOAS MORTAS"
+      ],
+      "thumbnail": [
+        "AVALANCHE DE GRANDES PROPORÇÕES ATINGE A ÍNDIA E PODE TER DEIXADO ATÉ SESSENTA PESSOAS MORTAS"
+      ]
+    },
+    {
+      "id": "n-90d30977c887151432e4e9fc",
+      "cat": "Mundo",
+      "type": "Notícias",
+      "title": "Por que os EUA proibiram carros chineses?",
+      "source": "www.bbc.co.uk",
+      "date": "31/12",
+      "url": "https://www.bbc.co.uk/news/articles/c6kgxrvmg0m7o",
+      "youtube": [
+        "ESTADOS UNIDOS IMPLEMENTAM RESTRIÇÕES E PROÍBEM A IMPORTAÇÃO DE VEÍCULOS FABRICADOS NA CHINA"
+      ],
+      "thumbnail": [
+        "ESTADOS UNIDOS IMPLEMENTAM RESTRIÇÕES E PROÍBEM A IMPORTAÇÃO DE VEÍCULOS FABRICADOS NA CHINA"
+      ]
+    },
+    {
+      "id": "n-a8a5ba9ed137d527884fd9dd",
+      "cat": "Mundo",
+      "type": "Notícias",
+      "title": "Ex-presidente Ricardo Martinelli é declarado culpado pelo caso Odebrecht no Panamá",
+      "source": "efe.com",
+      "date": "31/12",
+      "url": "https://efe.com/mundo/2026-12-31/ricardo-martinelli-declarado-culpable-caso-odebrecht-panama/",
+      "youtube": [
+        "JUSTIÇA DO PANAMÁ CONDENA O EX-PRESIDENTE RICARDO MARTINELLI POR ENVOLVIMENTO NO CASO ODEBRECHT"
+      ],
+      "thumbnail": [
+        "JUSTIÇA DO PANAMÁ CONDENA O EX-PRESIDENTE RICARDO MARTINELLI POR ENVOLVIMENTO NO CASO ODEBRECHT"
+      ]
+    },
+    {
+      "id": "n-77c0381aec82e3010396d794",
+      "cat": "Mundo",
+      "type": "Notícias",
+      "title": "4000 policiais na operação de Ano Novo em Berlim: prefeito quer proteger socorristas",
+      "source": "www.bild.de",
+      "date": "31/12",
+      "url": "https://www.bild.de/news/inland/4000-polizisten-in-berliner-silvestereinsatz-regierender-buergermeister-will-retter-schuetzen-6b36a1e77dd7d28513a589f9",
+      "youtube": [
+        "POLÍCIA DE BERLIM MOBILIZA QUATRO MIL AGENTES PARA A SEGURANÇA DURANTE AS FESTAS DE ANO NOVO"
+      ],
+      "thumbnail": [
+        "POLÍCIA DE BERLIM MOBILIZA QUATRO MIL AGENTES PARA A SEGURANÇA DURANTE AS FESTAS DE ANO NOVO"
+      ]
+    },
+    {
+      "id": "n-2af563febf779647f954685a",
+      "cat": "Mundo",
+      "type": "Notícias",
+      "title": "Bancos holandeses enfrentam grande aumento em incidentes cibernéticos, diz banco central",
+      "source": "www.channelnewsasia.com",
+      "date": "31/12",
+      "url": "https://www.channelnewsasia.com/business/dutch-banks-face-big-increase-in-cyber-incidents-central-bank-says-6744531",
+      "youtube": [
+        "BANCO CENTRAL DA HOLANDA ALERTA SOBRE CRESCIMENTO ACENTUADO DE ATAQUES CIBERNÉTICOS AOS BANCOS"
+      ],
+      "thumbnail": [
+        "BANCO CENTRAL DA HOLANDA ALERTA SOBRE CRESCIMENTO ACENTUADO DE ATAQUES CIBERNÉTICOS AOS BANCOS"
       ]
     }
   ],
   "photos": {
-    "n-11c933870565498e657a3a0a": {
+    "n-47db44cc11102807a55dda2d": {
       "unavailable": true
     },
-    "n-e0e6377c750cf88d283eb0b6": {
+    "n-e147065a2696e8b91ce4236e": {
       "unavailable": true
     },
-    "n-310bad28a9c01fadecbefc3d": {
+    "n-df589b74f9bca1f37cb2896a": {
       "unavailable": true
     },
-    "n-316217a7c6f03c1b079bd095": {
+    "n-e8fffa72c0479fc6e01650be": {
       "unavailable": true
     },
-    "n-4711710653d0e8b64b63dde3": {
+    "n-b071a6d594e9f4ca4c90a7fd": {
       "unavailable": true
     },
-    "n-f8faed9ece5d075a157cc79e": {
+    "n-a03ab419c0ff7985af75d7b9": {
       "unavailable": true
     },
-    "n-09e00df2aeca392cf806bf0c": {
+    "n-e6f3e5ea18d43b6e36615c8e": {
       "unavailable": true
     },
-    "n-e6f37233c36da19fae5bbff1": {
+    "n-b921b2d9e627d893d554f6cd": {
       "unavailable": true
     },
-    "n-650d42b96f52a90c2bc25e05": {
+    "n-4ed0422f6864ceedc70bc52c": {
       "unavailable": true
     },
-    "n-260396e6c6612146a02a00e9": {
+    "n-bc8f7ae90eb017b097107866": {
       "unavailable": true
     },
-    "n-fbb56fefda2980aed9ddf279": {
-      "unavailable": true
-    },
-    "n-05d133797bbd069a08b1cd91": {
-      "unavailable": true
-    },
-    "n-fa583b9a3c3a5db08b0d8bc7": {
-      "unavailable": true
-    },
-    "n-8dd6e856996f492c7734fb3b": {
-      "unavailable": true
-    },
-    "n-dd624c2e18fa872df49bdbcc": {
+    "n-eb71da072b0017a672511b7b": {
       "unavailable": true
     },
     "n-8971df033dd950ff78b41a4e": {
       "unavailable": true
     },
-    "n-108296a2ccfbeabd46602551": {
+    "n-d33df28c19976d464c6972f1": {
       "unavailable": true
     },
-    "n-1b80e295e85c2803f959b190": {
+    "n-8e31559b8f243a842f1696ba": {
       "unavailable": true
     },
-    "n-8d89cdfc34ed3bb5326d0c4c": {
+    "n-18821e00099270dc5c92c83d": {
       "unavailable": true
     },
-    "n-95da953ab560536f65568ed6": {
+    "n-7ac7960e6f0bb88c4f0253ac": {
       "unavailable": true
     },
-    "n-d764447907e20d1bbceef38f": {
+    "n-ea75dc2d87d520d3360e5690": {
+      "unavailable": true
+    },
+    "n-90d30977c887151432e4e9fc": {
+      "unavailable": true
+    },
+    "n-a8a5ba9ed137d527884fd9dd": {
+      "unavailable": true
+    },
+    "n-77c0381aec82e3010396d794": {
+      "unavailable": true
+    },
+    "n-2af563febf779647f954685a": {
       "unavailable": true
     }
   },
