@@ -2,88 +2,194 @@
   "schema": 1,
   "status": "publicada",
   "date": "2026-12-31",
-  "updatedAt": "2026-12-31T11:03:12.946293-03:00",
-  "lead": "n-670469db5e3147d4245065a0",
+  "updatedAt": "2026-12-31T12:03:39.343616-03:00",
+  "lead": "n-1fb0eff28bb263399c8d6598",
   "cover": [
-    "n-1bcac285cfdf81d8bedc2784",
-    "n-d5f10dd1587930e28ba4bb43",
-    "n-931e61811a4b255832df41df",
-    "n-f42edfa5147a6bce4f8b9538",
-    "n-670469db5e3147d4245065a0",
-    "n-bf23d812582a4d4812d45a98",
-    "n-d96be44c5f5b31b67d502593",
-    "n-34465d251a123a31a685d4d3",
-    "n-a8a5ba9ed137d527884fd9dd"
+    "n-7ffe4de0b2dcbb949b133c5a",
+    "n-8cfc7b16b423cdd63ddd41a2",
+    "n-9399921d12392a44ba1d75f8",
+    "n-ab31b29f11ea288d41b67ed9",
+    "n-1fb0eff28bb263399c8d6598",
+    "n-8971df033dd950ff78b41a4e",
+    "n-30922584ab83ff0c246c8ceb",
+    "n-d500085e2e58bb9817acb786",
+    "n-38719184358a81b57aa1b8ab"
   ],
   "daily": {
     "Brasil": [
-      "n-670469db5e3147d4245065a0",
-      "n-1bcac285cfdf81d8bedc2784",
-      "n-d5f10dd1587930e28ba4bb43",
-      "n-931e61811a4b255832df41df",
-      "n-f42edfa5147a6bce4f8b9538"
+      "n-1fb0eff28bb263399c8d6598",
+      "n-7ffe4de0b2dcbb949b133c5a",
+      "n-8cfc7b16b423cdd63ddd41a2",
+      "n-9399921d12392a44ba1d75f8",
+      "n-ab31b29f11ea288d41b67ed9"
     ],
     "Mundo": [
-      "n-bf23d812582a4d4812d45a98",
-      "n-d96be44c5f5b31b67d502593",
-      "n-34465d251a123a31a685d4d3",
-      "n-a8a5ba9ed137d527884fd9dd",
-      "n-18821e00099270dc5c92c83d"
+      "n-8971df033dd950ff78b41a4e",
+      "n-30922584ab83ff0c246c8ceb",
+      "n-d500085e2e58bb9817acb786",
+      "n-38719184358a81b57aa1b8ab",
+      "n-a8a5ba9ed137d527884fd9dd"
     ]
   },
   "videoTitles": [
-    "BALANÇO DE GOVERNO E MEDIDAS DE AUSTERIDADE / TRUMP, IRÃ E NOVAS TENSÕES GLOBAIS NO RADAR DE 2027"
+    "TABULEIRO POLÍTICO DE LULA / AMEAÇA DE CONFLITO NO IRÃ E TENSÃO NOS EUA",
+    "POSSE DE LULA E NOVA OPOSIÇÃO / CONFLITO ENTRE RÚSSIA E UCRÂNIA"
   ],
   "coverThumbnails": [
-    "GOVERNO LULA: PROMESSAS ECONÔMICAS NÃO CUMPRIDAS MARCAM O BALANÇO DO MANDATO ATUAL",
-    "TENSÃO MUNDIAL: GOVERNO TRUMP ANALISA RETOMADA DE OPERAÇÕES MILITARES CONTRA O IRÃ",
-    "COMBUSTÍVEIS: GOVERNO FEDERAL PRORROGA DESONERAÇÃO DA GASOLINA COM REDUÇÃO DE DESCONTOS",
-    "GUERRA NA UCRÂNIA: CESSAR-FOGO É IMPLEMENTADO EM MEIO A TENSÕES NO LESTE EUROPEU"
+    "O NOVO DESENHO DO TABULEIRO POLÍTICO NACIONAL APÓS AS ÚLTIMAS ELEIÇÕES BRASILEIRAS",
+    "FORÇAS CONSERVADORAS SE ORGANIZAM PARA OPOSIÇÃO SISTEMÁTICA A LULA EM 2027",
+    "TRUMP NOTIFICA O CONGRESSO AMERICANO SOBRE OPERAÇÃO MILITAR REALIZADA CONTRA CUBA",
+    "RÚSSIA ACUSA UCRÂNIA DE QUEBRAR ACORDO DURANTE A TROCA DE CENTENAS DE PRISIONEIROS"
   ],
   "news": [
     {
-      "id": "n-670469db5e3147d4245065a0",
+      "id": "n-1fb0eff28bb263399c8d6598",
       "cat": "Brasil",
       "type": "Política e instituições",
-      "title": "Dos juros à Eletrobras: as promessas econômicas que Lula 3 não cumpriu",
-      "source": "economia.uol.com.br",
+      "title": "Da virada de Lula à força de MS, eleição redesenhou tabuleiro político nacional",
+      "source": "www.campograndenews.com.br",
       "date": "31/12",
-      "url": "https://economia.uol.com.br/noticias/redacao/2026/12/31/dos-juros-a-eletrobras-o-que-ficou-pendente-na-economia-no-governo-lula-3.htm",
+      "url": "https://www.campograndenews.com.br/politica/da-virada-de-lula-a-forca-de-ms-eleicao-redesenhou-tabuleiro-politico-nacional",
       "youtube": [
-        "BALANÇO ECONÔMICO: AS PROMESSAS NÃO CUMPRIDAS DO TERCEIRO MANDATO DO PRESIDENTE LULA"
+        "ELEIÇÕES E MUDANÇAS NO GOVERNO LULA REDESENHAM TODO O CENÁRIO POLÍTICO NACIONAL"
       ],
       "thumbnail": [
-        "BALANÇO ECONÔMICO: AS PROMESSAS NÃO CUMPRIDAS DO TERCEIRO MANDATO DO PRESIDENTE LULA"
+        "ELEIÇÕES E MUDANÇAS NO GOVERNO LULA REDESENHAM TODO O CENÁRIO POLÍTICO NACIONAL"
       ]
     },
     {
-      "id": "n-1bcac285cfdf81d8bedc2784",
+      "id": "n-7ffe4de0b2dcbb949b133c5a",
       "cat": "Brasil",
       "type": "Política e instituições",
-      "title": "Governo prorroga desoneração da gasolina até 31 de janeiro e reduz desconto",
-      "source": "economia.uol.com.br",
+      "title": "Direita fortalecida deve impulsionar oposição a Lula e pautas conservadoras em 2027",
+      "source": "veja.abril.com.br",
       "date": "31/12",
-      "url": "https://economia.uol.com.br/noticias/redacao/2026/12/31/governo-prorroga-desoneracao-da-gasolina-ate-31-de-janeiro-e-reduz-desconto.ghtm",
+      "url": "https://veja.abril.com.br/politica/direita-fortalecida-deve-impulsionar-oposicao-a-lula-e-pautas-conservadoras-em-2027/",
       "youtube": [
-        "DESONERAÇÃO DOS COMBUSTÍVEIS: GOVERNO PRORROGA MEDIDA MAS REDUZ DESCONTO NA GASOLINA"
+        "DIREITA FORTALECIDA PREPARA OPOSIÇÃO A LULA COM PAUTAS CONSERVADORAS PARA 2027"
       ],
       "thumbnail": [
-        "DESONERAÇÃO DOS COMBUSTÍVEIS: GOVERNO PRORROGA MEDIDA MAS REDUZ DESCONTO NA GASOLINA"
+        "DIREITA FORTALECIDA PREPARA OPOSIÇÃO A LULA COM PAUTAS CONSERVADORAS PARA 2027"
       ]
     },
     {
-      "id": "n-d5f10dd1587930e28ba4bb43",
+      "id": "n-8cfc7b16b423cdd63ddd41a2",
       "cat": "Brasil",
-      "type": "Trabalho e empresas",
-      "title": "Novo modelo da CVM para empresas menores movimentou R$ 225 milhões na Bolsa em 2026",
-      "source": "www1.folha.uol.com.br",
+      "type": "Notícias",
+      "title": "Produtor rural e deputado, veja quem é Domingos Neto, futuro ministro da Agricultura",
+      "source": "noticias.uol.com.br",
       "date": "31/12",
-      "url": "https://www1.folha.uol.com.br/colunas/painelsa/2026/12/novo-modelo-da-cvm-para-empresas-menores-movimentou-r-225-milhoes-na-bolsa-em-2026.shtml",
+      "url": "https://noticias.uol.com.br/ultimas-noticias/agencia-estado/2026/12/31/produtor-rural-e-deputado-veja-quem-e-domingos-neto-futuro-ministro-da-agricultura.htm",
       "youtube": [
-        "MERCADO FINANCEIRO: NOVO MODELO DA CVM PARA EMPRESAS GERA MOVIMENTAÇÃO MILIONÁRIA"
+        "DEPUTADO DOMINGOS NETO É O ESCOLHIDO PARA ASSUMIR O MINISTÉRIO DA AGRICULTURA"
       ],
       "thumbnail": [
-        "MERCADO FINANCEIRO: NOVO MODELO DA CVM PARA EMPRESAS GERA MOVIMENTAÇÃO MILIONÁRIA"
+        "DEPUTADO DOMINGOS NETO É O ESCOLHIDO PARA ASSUMIR O MINISTÉRIO DA AGRICULTURA"
+      ]
+    },
+    {
+      "id": "n-9399921d12392a44ba1d75f8",
+      "cat": "Brasil",
+      "type": "Notícias",
+      "title": "Morre Fahd Jamil, personagem de cinco décadas de poder na fronteira",
+      "source": "www.campograndenews.com.br",
+      "date": "31/12",
+      "url": "https://www.campograndenews.com.br/brasil/cidades/morre-fahd-jamil-personagem-de-cinco-decadas-de-poder-na-fronteira",
+      "youtube": [
+        "MORRE FAHD JAMIL, ÍCONE DE CINCO DÉCADAS DE INFLUÊNCIA NA REGIÃO DE FRONTEIRA"
+      ],
+      "thumbnail": [
+        "MORRE FAHD JAMIL, ÍCONE DE CINCO DÉCADAS DE INFLUÊNCIA NA REGIÃO DE FRONTEIRA"
+      ]
+    },
+    {
+      "id": "n-ab31b29f11ea288d41b67ed9",
+      "cat": "Brasil",
+      "type": "Notícias",
+      "title": "Morte de Fahd encerra era dos patriarcas do poder paralelo em Mato Grosso do Sul",
+      "source": "www.campograndenews.com.br",
+      "date": "31/12",
+      "url": "https://www.campograndenews.com.br/brasil/cidades/morte-de-fahd-encerra-era-dos-patriarcas-do-poder-paralelo-em-mato-grosso-do-sul",
+      "youtube": [
+        "FIM DE UMA ERA NO MATO GROSSO DO SUL APÓS MORTE DE LÍDER DO PODER PARALELO"
+      ],
+      "thumbnail": [
+        "FIM DE UMA ERA NO MATO GROSSO DO SUL APÓS MORTE DE LÍDER DO PODER PARALELO"
+      ]
+    },
+    {
+      "id": "n-44cb88a64b8de5503c4cec2d",
+      "cat": "Brasil",
+      "type": "Política e instituições",
+      "title": "Marina Silva rebate Lula: 'Concordar que estou cansada seria concordar que cansei de viver'",
+      "source": "noticias.uol.com.br",
+      "date": "31/12",
+      "url": "https://noticias.uol.com.br/ultimas-noticias/agencia-estado/2026/12/31/marina-silva-rebate-lula-concordar-que-estou-cansada-seria-concordar-que-cansei-de-viver.htm",
+      "youtube": [
+        "MARINA SILVA RESPONDE CRÍTICAS E REBATE FALA DE LULA SOBRE POSSÍVEL CANSAÇO"
+      ],
+      "thumbnail": [
+        "MARINA SILVA RESPONDE CRÍTICAS E REBATE FALA DE LULA SOBRE POSSÍVEL CANSAÇO"
+      ]
+    },
+    {
+      "id": "n-3fe0cf5291bcf1ce6693477a",
+      "cat": "Brasil",
+      "type": "Política e instituições",
+      "title": "Bolsa Família e BPC: governo prorroga até junho de 2027 prazo para cadastro de biometria",
+      "source": "valor.globo.com",
+      "date": "31/12",
+      "url": "https://valor.globo.com/brasil/noticia/2026/12/31/bolsa-famlia-e-bpc-governo-prorroga-at-junho-de-2027-prazo-para-cadastro-de-biometria.ghtml",
+      "youtube": [
+        "GOVERNO FEDERAL PRORROGA PRAZO DA BIOMETRIA PARA BENEFICIÁRIOS DO BOLSA FAMÍLIA E BPC"
+      ],
+      "thumbnail": [
+        "GOVERNO FEDERAL PRORROGA PRAZO DA BIOMETRIA PARA BENEFICIÁRIOS DO BOLSA FAMÍLIA E BPC"
+      ]
+    },
+    {
+      "id": "n-7d7b419142883a28a3636e5c",
+      "cat": "Brasil",
+      "type": "Notícias",
+      "title": "Vídeo: palco do Réveillon de Porto Alegre desaba após ser atingidos por fortes ventos",
+      "source": "veja.abril.com.br",
+      "date": "31/12",
+      "url": "https://veja.abril.com.br/brasil/video-palco-do-reveillon-de-porto-alegre-desaba-apos-ser-atingidos-por-fortes-ventos/",
+      "youtube": [
+        "PALCO DE RÉVEILLON EM PORTO ALEGRE VEM ABAIXO APÓS AÇÃO DE FORTES VENTOS"
+      ],
+      "thumbnail": [
+        "PALCO DE RÉVEILLON EM PORTO ALEGRE VEM ABAIXO APÓS AÇÃO DE FORTES VENTOS"
+      ]
+    },
+    {
+      "id": "n-455c39ed4467596cbd53d5aa",
+      "cat": "Brasil",
+      "type": "Política e instituições",
+      "title": "Roger Waters em Brasília para a posse de Lula, polêmica sobre o seu show",
+      "source": "www.ansa.it",
+      "date": "31/12",
+      "url": "https://www.ansa.it/sito/notizie/mondo/americalatina/2026/12/31/roger-waters-a-brasilia-per-linsediamento-di-lula-polemica-sul-suo-show_7c7f9e2b-cc5b-41f9-b153-5e3cc8301738.html",
+      "youtube": [
+        "POSSE DE LULA EM BRASÍLIA É MARCADA POR POLÊMICA COM SHOW DE ROGER WATERS"
+      ],
+      "thumbnail": [
+        "POSSE DE LULA EM BRASÍLIA É MARCADA POR POLÊMICA COM SHOW DE ROGER WATERS"
+      ]
+    },
+    {
+      "id": "n-4a24fd1c39dab5ccf91ed31d",
+      "cat": "Brasil",
+      "type": "Notícias",
+      "title": "Conab compra 60 mil t de milho para reforçar estoques públicos",
+      "source": "noticias.uol.com.br",
+      "date": "31/12",
+      "url": "https://noticias.uol.com.br/ultimas-noticias/agencia-estado/2026/12/31/conab-compra-60-mil-t-de-milho-para-reforcar-estoques-publicos.htm",
+      "youtube": [
+        "CONAB ADQUIRE 60 MIL TONELADAS DE MILHO PARA REFORÇAR OS ESTOQUES PÚBLICOS NACIONAIS"
+      ],
+      "thumbnail": [
+        "CONAB ADQUIRE 60 MIL TONELADAS DE MILHO PARA REFORÇAR OS ESTOQUES PÚBLICOS NACIONAIS"
       ]
     },
     {
@@ -95,330 +201,225 @@
       "date": "31/12",
       "url": "https://g1.globo.com/ce/ceara/noticia/2026/12/31/prefeito-evandro-leitao-anuncia-construcao-do-ijf-3-e-descarta-aumento-da-passagem-de-onibus-em-2027.ghtml",
       "youtube": [
-        "GESTÃO MUNICIPAL: PREFEITO ANUNCIA NOVO HOSPITAL E MANTÉM TARIFA DE ÔNIBUS CONGELADA"
+        "PREFEITO EVANDRO LEITÃO CONFIRMA NOVO HOSPITAL E SEGURA TARIFA DE ÔNIBUS EM 2027"
       ],
       "thumbnail": [
-        "GESTÃO MUNICIPAL: PREFEITO ANUNCIA NOVO HOSPITAL E MANTÉM TARIFA DE ÔNIBUS CONGELADA"
+        "PREFEITO EVANDRO LEITÃO CONFIRMA NOVO HOSPITAL E SEGURA TARIFA DE ÔNIBUS EM 2027"
       ]
     },
     {
-      "id": "n-f42edfa5147a6bce4f8b9538",
-      "cat": "Brasil",
-      "type": "Notícias",
-      "title": "FIIs em 2027: logística e escritórios atraem atenção, mas liquidez será desafio",
-      "source": "www.infomoney.com.br",
-      "date": "31/12",
-      "url": "https://www.infomoney.com.br/mercados/fiis-em-2027-logistica-e-escritorios-atraem-atencao-mas-liquidez-sera-desafio/",
-      "youtube": [
-        "INVESTIMENTOS IMOBILIÁRIOS: PERSPECTIVAS E DESAFIOS PARA OS FUNDOS DE INVESTIMENTO EM 2027"
-      ],
-      "thumbnail": [
-        "INVESTIMENTOS IMOBILIÁRIOS: PERSPECTIVAS E DESAFIOS PARA OS FUNDOS DE INVESTIMENTO EM 2027"
-      ]
-    },
-    {
-      "id": "n-cd286a635ac172d7a1139253",
-      "cat": "Brasil",
-      "type": "Notícias",
-      "title": "Só os FIIs de \"papel\" fecharam 2026 no azul — e dois gigantes explicam parte da alta",
-      "source": "www.infomoney.com.br",
-      "date": "31/12",
-      "url": "https://www.infomoney.com.br/onde-investir/desempenho-fiis-setores-2026-papel-tijolo/",
-      "youtube": [
-        "MERCADO DE CAPITAIS: FUNDOS DE PAPEL LIDERAM GANHOS E FECHAM O ANO COM DESEMPENHO POSITIVO"
-      ],
-      "thumbnail": [
-        "MERCADO DE CAPITAIS: FUNDOS DE PAPEL LIDERAM GANHOS E FECHAM O ANO COM DESEMPENHO POSITIVO"
-      ]
-    },
-    {
-      "id": "n-e16d81aa7c0bca1472d7f082",
-      "cat": "Brasil",
-      "type": "Política e instituições",
-      "title": "Após anuncio de Lula para o MEC, Fonteles relembra discurso",
-      "source": "g1.globo.com",
-      "date": "31/12",
-      "url": "https://g1.globo.com/pi/piaui/noticia/2026/12/31/rafael-lula-mec.ghtml",
-      "youtube": [
-        "POLÍTICA EDUCACIONAL: GOVERNADOR RELEMBRA POSICIONAMENTO APÓS ANÚNCIO DE MINISTRO DA EDUCAÇÃO"
-      ],
-      "thumbnail": [
-        "POLÍTICA EDUCACIONAL: GOVERNADOR RELEMBRA POSICIONAMENTO APÓS ANÚNCIO DE MINISTRO DA EDUCAÇÃO"
-      ]
-    },
-    {
-      "id": "n-a5ea1ebad0e4ca7be7a5a9e9",
-      "cat": "Brasil",
-      "type": "Política e instituições",
-      "title": "A resposta de Marina a Lula após ser preterida no Meio Ambiente: 'Concordar que estou cansada seria concordar que estou cansada de viver'",
-      "source": "www.terra.com.br",
-      "date": "31/12",
-      "url": "https://www.terra.com.br/noticias/brasil/a-resposta-de-marina-a-lula-apos-ser-preterida-no-meio-ambiente-concordar-que-estou-cansada-seria-concordar-que-estou-cansada-de-viver,d726cce4a7103a3e56400fe8c7295f1ewb6sor0e.html",
-      "youtube": [
-        "ESPAÇO NO GOVERNO: MARINA SILVA RESPONDE SOBRE MUDANÇAS NO COMANDO DA PASTA DO MEIO AMBIENTE"
-      ],
-      "thumbnail": [
-        "ESPAÇO NO GOVERNO: MARINA SILVA RESPONDE SOBRE MUDANÇAS NO COMANDO DA PASTA DO MEIO AMBIENTE"
-      ]
-    },
-    {
-      "id": "n-bcbba9d1837b696f6e0c92f7",
-      "cat": "Brasil",
-      "type": "Notícias",
-      "title": "CDI lidera ranking de investimentos de 2026 e bitcoin fica em último",
-      "source": "economia.uol.com.br",
-      "date": "31/12",
-      "url": "https://economia.uol.com.br/noticias/redacao/2026/12/31/cdi-lidera-ranking-de-investimentos-de-2026-e-bitcoin-fica-em-ultimo.htm",
-      "youtube": [
-        "RETROSPECTIVA FINANCEIRA: CDI SUPERA DEMAIS INVESTIMENTOS ENQUANTO BITCOIN AMARGA LANTERNA"
-      ],
-      "thumbnail": [
-        "RETROSPECTIVA FINANCEIRA: CDI SUPERA DEMAIS INVESTIMENTOS ENQUANTO BITCOIN AMARGA LANTERNA"
-      ]
-    },
-    {
-      "id": "n-db61ee57beb3a88270f03204",
-      "cat": "Brasil",
-      "type": "Notícias",
-      "title": "Caso Diógenes: piloto de lancha é suspeito de homicídio doloso",
-      "source": "www.terra.com.br",
-      "date": "31/12",
-      "url": "https://www.terra.com.br/esportes/santos/caso-diogenes-piloto-de-lancha-e-suspeito-de-homicidio-doloso,b3389d5e2c254777931f8cd0cb621bf4avhk8lph.html",
-      "youtube": [
-        "INVESTIGAÇÃO POLICIAL: PILOTO DE LANCHA RESPONDE POR HOMICÍDIO DOLOSO NO CASO DIÓGENES"
-      ],
-      "thumbnail": [
-        "INVESTIGAÇÃO POLICIAL: PILOTO DE LANCHA RESPONDE POR HOMICÍDIO DOLOSO NO CASO DIÓGENES"
-      ]
-    },
-    {
-      "id": "n-b85c772f24075f361c602cb3",
-      "cat": "Brasil",
-      "type": "Notícias",
-      "title": "Marido de secretária da Cidadania de Sorocaba é solto após prisão",
-      "source": "g1.globo.com",
-      "date": "31/12",
-      "url": "https://g1.globo.com/sp/sorocaba-jundiai/noticia/2026/12/31/soltura-marido-secretaria-cidadania-violencia-domestica-sorocaba.ghtml",
-      "youtube": [
-        "CASO POLICIAL: JUSTIÇA CONCEDE LIBERDADE AO MARIDO DE SECRETÁRIA APÓS PRISÃO EM SOROCABA"
-      ],
-      "thumbnail": [
-        "CASO POLICIAL: JUSTIÇA CONCEDE LIBERDADE AO MARIDO DE SECRETÁRIA APÓS PRISÃO EM SOROCABA"
-      ]
-    },
-    {
-      "id": "n-bf23d812582a4d4812d45a98",
+      "id": "n-8971df033dd950ff78b41a4e",
       "cat": "Mundo",
       "type": "Política e instituições",
-      "title": "Governo Trump estuda retomar ataques ao Irã, diz imprensa americana",
-      "source": "www.asahi.com",
+      "title": "Trump informa formalmente o Congresso sobre ataques em Cuba um dia após a operação",
+      "source": "tass.com",
       "date": "31/12",
-      "url": "https://www.asahi.com/articles/ASVD01GHNVD0UHBI008M.html?ref=rss",
+      "url": "https://tass.com/world/2243805",
       "youtube": [
-        "TENSÃO INTERNACIONAL: GOVERNO TRUMP AVALIA RETOMADA DE ATAQUES MILITARES CONTRA O IRÃ"
+        "TRUMP COMUNICA CONGRESSO SOBRE ATAQUES REALIZADOS CONTRA ALVOS EM CUBA"
       ],
       "thumbnail": [
-        "TENSÃO INTERNACIONAL: GOVERNO TRUMP AVALIA RETOMADA DE ATAQUES MILITARES CONTRA O IRÃ"
+        "TRUMP COMUNICA CONGRESSO SOBRE ATAQUES REALIZADOS CONTRA ALVOS EM CUBA"
       ]
     },
     {
-      "id": "n-d96be44c5f5b31b67d502593",
+      "id": "n-30922584ab83ff0c246c8ceb",
       "cat": "Mundo",
       "type": "Crises e geopolítica",
-      "title": "Entra em vigor cessar-fogo de dois dias na Ucrânia",
-      "source": "www.dw.com",
+      "title": "Rússia acusa Ucrânia de violar trégua de Ano-Novo durante troca de 700 prisioneiros de guerra",
+      "source": "www1.folha.uol.com.br",
       "date": "31/12",
-      "url": "https://www.dw.com/de/news-kompakt-zweit%C3%A4gige-waffenruhe-in-der-ukraine-in-kraft-getreten/a-80323888?maca=de-rss-de-top-1016-rdf",
+      "url": "https://www1.folha.uol.com.br/mundo/2026/12/russia-acusa-ucrania-de-violar-tregua-de-ano-novo-durante-troca-de-700-prisioneiros-de-guerra.shtml",
       "youtube": [
-        "CONFLITO NO LESTE EUROPEU: TRÉGUA DE DOIS DIAS É INICIADA NA GUERRA ENTRE RÚSSIA E UCRÂNIA"
+        "RÚSSIA APONTA VIOLAÇÃO DE TRÉGUA DE ANO-NOVO DURANTE TROCA DE 700 PRISIONEIROS"
       ],
       "thumbnail": [
-        "CONFLITO NO LESTE EUROPEU: TRÉGUA DE DOIS DIAS É INICIADA NA GUERRA ENTRE RÚSSIA E UCRÂNIA"
+        "RÚSSIA APONTA VIOLAÇÃO DE TRÉGUA DE ANO-NOVO DURANTE TROCA DE 700 PRISIONEIROS"
       ]
     },
     {
-      "id": "n-34465d251a123a31a685d4d3",
+      "id": "n-d500085e2e58bb9817acb786",
       "cat": "Mundo",
       "type": "Crises e geopolítica",
-      "title": "A nova lei de chips dos EUA para frear a fuga para a China marca um divisor de águas e avança sem a assinatura de Trump",
-      "source": "www.terra.com.br",
+      "title": "IrÃ£ diz estar mais pronto do que nunca para voltar Ã guerra contra os EUA",
+      "source": "www1.folha.uol.com.br",
       "date": "31/12",
-      "url": "https://www.terra.com.br/byte/a-nova-lei-de-chips-dos-eua-para-frear-a-fuga-para-a-china-marca-um-divisor-de-aguas-e-avanca-sem-a-assinatura-de-trump,5fbd3c621d8fc57e0f4624240ba52b6e4mc5gdyb.html",
+      "url": "https://www1.folha.uol.com.br/mundo/2026/12/ira-diz-estar-mais-pronto-do-que-nunca-para-voltar-a-guerra-contra-os-eua.shtml",
       "youtube": [
-        "GUERRA TECNOLÓGICA: EUA AVANÇAM COM LEI DE SEMICONDUTORES PARA BARRAR AVANÇO DA CHINA"
+        "IRÃ DECLARA ESTAR PREPARADO PARA CONFLITO DIRETO CONTRA OS ESTADOS UNIDOS"
       ],
       "thumbnail": [
-        "GUERRA TECNOLÓGICA: EUA AVANÇAM COM LEI DE SEMICONDUTORES PARA BARRAR AVANÇO DA CHINA"
+        "IRÃ DECLARA ESTAR PREPARADO PARA CONFLITO DIRETO CONTRA OS ESTADOS UNIDOS"
+      ]
+    },
+    {
+      "id": "n-38719184358a81b57aa1b8ab",
+      "cat": "Mundo",
+      "type": "Economia e impostos",
+      "title": "EUA proíbem carros chineses e tecnologias relacionadas pelos próximos 15 anos",
+      "source": "timesofindia.indiatimes.com",
+      "date": "31/12",
+      "url": "https://timesofindia.indiatimes.com/technology/tech-news/us-bans-chinese-cars-and-related-tech-for-next-15-years-china-calls-it-violation-of-market-economy-and-vows-to/articleshow/137201064.cms",
+      "youtube": [
+        "EUA PROÍBEM VEÍCULOS E TECNOLOGIAS CHINESAS POR UM PERÍODO DE 15 ANOS"
+      ],
+      "thumbnail": [
+        "EUA PROÍBEM VEÍCULOS E TECNOLOGIAS CHINESAS POR UM PERÍODO DE 15 ANOS"
       ]
     },
     {
       "id": "n-a8a5ba9ed137d527884fd9dd",
       "cat": "Mundo",
       "type": "Notícias",
-      "title": "El expresidente Ricardo Martinelli es declarado culpable por el caso de Odebrecht en Panamá",
+      "title": "O ex-presidente Ricardo Martinelli é declarado culpado pelo caso Odebrecht no Panamá",
       "source": "efe.com",
       "date": "31/12",
       "url": "https://efe.com/mundo/2026-12-31/ricardo-martinelli-declarado-culpable-caso-odebrecht-panama/",
       "youtube": [
-        "ESCÂNDALO INTERNACIONAL: JUSTIÇA DO PANAMÁ CONDENA EX-PRESIDENTE NO CASO ODEBRECHT"
+        "EX-PRESIDENTE RICARDO MARTINELLI É CONDENADO NO PANAMÁ POR CASO ODEBRECHT"
       ],
       "thumbnail": [
-        "ESCÂNDALO INTERNACIONAL: JUSTIÇA DO PANAMÁ CONDENA EX-PRESIDENTE NO CASO ODEBRECHT"
+        "EX-PRESIDENTE RICARDO MARTINELLI É CONDENADO NO PANAMÁ POR CASO ODEBRECHT"
       ]
     },
     {
-      "id": "n-18821e00099270dc5c92c83d",
+      "id": "n-926c2b2e27b16666b1f2550a",
       "cat": "Mundo",
-      "type": "Notícias",
-      "title": "Kursk decreta luto oficial após número de mortos por ataques ucranianos subir para 21",
-      "source": "efe.com",
+      "type": "Crises e geopolítica",
+      "title": "Finlândia analisa míssil russo Kh-101 após tese de falha",
+      "source": "www.gazetadopovo.com.br",
       "date": "31/12",
-      "url": "https://efe.com/mundo/2026-12-31/ucrania-rusia-guerra-tregua-muertos/",
+      "url": "https://www.gazetadopovo.com.br/mundo/o-que-os-chips-de-um-missil-russo-derrubado-na-finlandia-podem-revelar-sobre-a-tese-de-falha-tecnica/",
       "youtube": [
-        "TRAGÉDIA EM KURSK: REGIÃO RUSSA DECRETA LUTO APÓS ATAQUES DEIXAREM MAIS DE 20 MORTOS"
+        "FINLÂNDIA INVESTIGA MÍSSIL RUSSO APÓS SUSPEITA DE FALHA NO DISPOSITIVO"
       ],
       "thumbnail": [
-        "TRAGÉDIA EM KURSK: REGIÃO RUSSA DECRETA LUTO APÓS ATAQUES DEIXAREM MAIS DE 20 MORTOS"
+        "FINLÂNDIA INVESTIGA MÍSSIL RUSSO APÓS SUSPEITA DE FALHA NO DISPOSITIVO"
+      ]
+    },
+    {
+      "id": "n-a5aa4858fd105b2f7b1ecca1",
+      "cat": "Mundo",
+      "type": "Notícias",
+      "title": "Trump impõe tarifa de 15% ao cobre refinado em 2027",
+      "source": "www.gazetadopovo.com.br",
+      "date": "31/12",
+      "url": "https://www.gazetadopovo.com.br/mundo/trump-impoe-tarifa-de-15-ao-cobre-refinado-importado-a-partir-de-janeiro-de-2027/",
+      "youtube": [
+        "TRUMP DETERMINA NOVA TARIFA DE 15% SOBRE A IMPORTAÇÃO DE COBRE REFINADO"
+      ],
+      "thumbnail": [
+        "TRUMP DETERMINA NOVA TARIFA DE 15% SOBRE A IMPORTAÇÃO DE COBRE REFINADO"
       ]
     },
     {
       "id": "n-dea9147265f4ed5b40c7de35",
       "cat": "Mundo",
       "type": "Crises e geopolítica",
-      "title": "Sudão afirma que drone lançado da Etiópia matou cinegrafista da Al Jazeera",
+      "title": "Sudão diz que drone lançado da Etiópia matou cinegrafista da Al Jazeera",
       "source": "www.straitstimes.com",
       "date": "31/12",
       "url": "https://www.straitstimes.com/world/middle-east/al-jazeera-says-cameraman-killed-in-drone-attack-on-hotel-in-eastern-sudan",
       "youtube": [
-        "CONFLITO NO CHIFRE DA ÁFRICA: DRONE MATA JORNALISTA NO SUDÃO EM ATAQUE VINDO DA ETIÓPIA"
+        "DRONE LANÇADO DA ETIÓPIA ATINGE E MATA CINEGRAFISTA NO SUDÃO"
       ],
       "thumbnail": [
-        "CONFLITO NO CHIFRE DA ÁFRICA: DRONE MATA JORNALISTA NO SUDÃO EM ATAQUE VINDO DA ETIÓPIA"
+        "DRONE LANÇADO DA ETIÓPIA ATINGE E MATA CINEGRAFISTA NO SUDÃO"
       ]
     },
     {
-      "id": "n-123102619ddc85a1340fdfb7",
-      "cat": "Mundo",
-      "type": "Crises e geopolítica",
-      "title": "Ruanda intensifica papel no conflito no Congo apesar de apelos de paz, diz relatório da ONU",
-      "source": "www.straitstimes.com",
-      "date": "31/12",
-      "url": "https://www.straitstimes.com/world/rwanda-deepens-role-in-congo-conflict-despite-peace-push-un-report-says",
-      "youtube": [
-        "INSTABILIDADE NO CONGO: RELATÓRIO DA ONU APONTA PAPEL CRESCENTE DE RUANDA NA GUERRA"
-      ],
-      "thumbnail": [
-        "INSTABILIDADE NO CONGO: RELATÓRIO DA ONU APONTA PAPEL CRESCENTE DE RUANDA NA GUERRA"
-      ]
-    },
-    {
-      "id": "n-b95b62deffed729824c4f65b",
-      "cat": "Mundo",
-      "type": "Política e instituições",
-      "title": "Nitin Gadkari pune oficiais do governo por rodovias precárias: 11 funcionários perdem cargos e empreiteiras são multadas",
-      "source": "economictimes.indiatimes.com",
-      "date": "31/12",
-      "url": "https://economictimes.indiatimes.com/industry/transportation/roadways/nitin-gadkari-cracks-down-against-government-officers-over-bad-roads-11-officials-lose-jobs-some-for-certifying-defective-roads-contractors-fined-rs-485-crore-for-construction-failures/articleshow/137197182.cms",
-      "youtube": [
-        "INFRAESTRUTURA NA ÍNDIA: MINISTRO DEMITE SERVIDORES E MULTA EMPRESAS POR OBRAS DEFEITUOSAS"
-      ],
-      "thumbnail": [
-        "INFRAESTRUTURA NA ÍNDIA: MINISTRO DEMITE SERVIDORES E MULTA EMPRESAS POR OBRAS DEFEITUOSAS"
-      ]
-    },
-    {
-      "id": "n-b843f3caf96dfa50907f9f85",
+      "id": "n-271531a3a0f6d79357719db6",
       "cat": "Mundo",
       "type": "Notícias",
-      "title": "EUA investigam advogada suspeita de seduzir diplomatas em operação de espionagem a serviço da China, diz New York Times",
-      "source": "g1.globo.com",
+      "title": "Mídia: Israel testa com sucesso a versão aprimorada do Iron Dome",
+      "source": "www.ansa.it",
       "date": "31/12",
-      "url": "https://g1.globo.com/mundo/noticia/2026/12/31/eua-investigam-advogada-suspeita-de-seduzir-diplomatas-em-operacao-de-espionagem-a-servico-da-china-diz-new-york-times.ghtml",
+      "url": "https://www.ansa.it/sito/notizie/mondo/mediooriente/2026/12/31/media-israele-testa-con-successo-la-versione-potenziata-di-iron-dome_3c097e57-bdcf-4d35-ae26-35434bdc5972.html",
       "youtube": [
-        "ESPIONAGEM INTERNACIONAL: EUA INVESTIGAM ADVOGADA SUSPEITA DE SEDUZIR DIPLOMATAS PARA A CHINA"
+        "ISRAEL TESTA COM ÊXITO A VERSÃO ATUALIZADA DO SISTEMA DE DEFESA IRON DOME"
       ],
       "thumbnail": [
-        "ESPIONAGEM INTERNACIONAL: EUA INVESTIGAM ADVOGADA SUSPEITA DE SEDUZIR DIPLOMATAS PARA A CHINA"
+        "ISRAEL TESTA COM ÊXITO A VERSÃO ATUALIZADA DO SISTEMA DE DEFESA IRON DOME"
       ]
     },
     {
-      "id": "n-d986026cdc9f61fe85cc04ad",
+      "id": "n-64a5cf3cb7f813ed04b1030f",
       "cat": "Mundo",
       "type": "Notícias",
-      "title": "Trump impõe tarifa de 15% sobre importações de cobre refinado a partir de 2027",
-      "source": "www.infomoney.com.br",
+      "title": "A primeira-ministra do Japão alerta sobre mensagens fraudulentas enviadas em seu nome a governos estrangeiros",
+      "source": "elpais.com",
       "date": "31/12",
-      "url": "https://www.infomoney.com.br/mercados/trump-impoe-tarifa-de-15-sobre-importacoes-de-cobre-refinado-a-partir-de-2027/",
+      "url": "https://elpais.com/internacional/2026-12-31/la-primera-ministra-de-japon-alerta-de-mensajes-fraudulentos-mandados-en-su-nombre-a-gobiernos-extranjeros.html",
       "youtube": [
-        "POLÍTICA COMERCIAL: TRUMP ESTABELECE NOVA TARIFA DE 15% PARA IMPORTAÇÃO DE COBRE EM 2027"
+        "PRIMEIRA-MINISTRA JAPONESA ALERTA PARA GOLPE COM MENSAGENS EM SEU NOME"
       ],
       "thumbnail": [
-        "POLÍTICA COMERCIAL: TRUMP ESTABELECE NOVA TARIFA DE 15% PARA IMPORTAÇÃO DE COBRE EM 2027"
+        "PRIMEIRA-MINISTRA JAPONESA ALERTA PARA GOLPE COM MENSAGENS EM SEU NOME"
       ]
     }
   ],
   "photos": {
-    "n-670469db5e3147d4245065a0": {
+    "n-1fb0eff28bb263399c8d6598": {
       "unavailable": true
     },
-    "n-1bcac285cfdf81d8bedc2784": {
+    "n-7ffe4de0b2dcbb949b133c5a": {
       "unavailable": true
     },
-    "n-d5f10dd1587930e28ba4bb43": {
+    "n-8cfc7b16b423cdd63ddd41a2": {
+      "unavailable": true
+    },
+    "n-9399921d12392a44ba1d75f8": {
+      "unavailable": true
+    },
+    "n-ab31b29f11ea288d41b67ed9": {
+      "unavailable": true
+    },
+    "n-44cb88a64b8de5503c4cec2d": {
+      "unavailable": true
+    },
+    "n-3fe0cf5291bcf1ce6693477a": {
+      "unavailable": true
+    },
+    "n-7d7b419142883a28a3636e5c": {
+      "unavailable": true
+    },
+    "n-455c39ed4467596cbd53d5aa": {
+      "unavailable": true
+    },
+    "n-4a24fd1c39dab5ccf91ed31d": {
       "unavailable": true
     },
     "n-931e61811a4b255832df41df": {
       "unavailable": true
     },
-    "n-f42edfa5147a6bce4f8b9538": {
+    "n-8971df033dd950ff78b41a4e": {
       "unavailable": true
     },
-    "n-cd286a635ac172d7a1139253": {
+    "n-30922584ab83ff0c246c8ceb": {
       "unavailable": true
     },
-    "n-e16d81aa7c0bca1472d7f082": {
+    "n-d500085e2e58bb9817acb786": {
       "unavailable": true
     },
-    "n-a5ea1ebad0e4ca7be7a5a9e9": {
-      "unavailable": true
-    },
-    "n-bcbba9d1837b696f6e0c92f7": {
-      "unavailable": true
-    },
-    "n-db61ee57beb3a88270f03204": {
-      "unavailable": true
-    },
-    "n-b85c772f24075f361c602cb3": {
-      "unavailable": true
-    },
-    "n-bf23d812582a4d4812d45a98": {
-      "unavailable": true
-    },
-    "n-d96be44c5f5b31b67d502593": {
-      "unavailable": true
-    },
-    "n-34465d251a123a31a685d4d3": {
+    "n-38719184358a81b57aa1b8ab": {
       "unavailable": true
     },
     "n-a8a5ba9ed137d527884fd9dd": {
       "unavailable": true
     },
-    "n-18821e00099270dc5c92c83d": {
+    "n-926c2b2e27b16666b1f2550a": {
+      "unavailable": true
+    },
+    "n-a5aa4858fd105b2f7b1ecca1": {
       "unavailable": true
     },
     "n-dea9147265f4ed5b40c7de35": {
       "unavailable": true
     },
-    "n-123102619ddc85a1340fdfb7": {
+    "n-271531a3a0f6d79357719db6": {
       "unavailable": true
     },
-    "n-b95b62deffed729824c4f65b": {
-      "unavailable": true
-    },
-    "n-b843f3caf96dfa50907f9f85": {
-      "unavailable": true
-    },
-    "n-d986026cdc9f61fe85cc04ad": {
+    "n-64a5cf3cb7f813ed04b1030f": {
       "unavailable": true
     }
   },
