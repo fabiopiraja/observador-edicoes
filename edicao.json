@@ -2,46 +2,44 @@
   "schema": 1,
   "status": "publicada",
   "date": "2027-01-01",
-  "updatedAt": "2027-01-01T10:02:55.859368-03:00",
+  "updatedAt": "2027-01-01T11:02:58.096870-03:00",
   "lead": "n-bc0d0c4cdc64d3d661cdcecc",
   "cover": [
-    "n-a9a9d18228733c4866bc14d3",
-    "n-a517aeae5e7126b717ef30b6",
-    "n-f7caea68603c4cd88d7de0d4",
+    "n-ba1953475dbf66dcf5768f20",
+    "n-b7f5b1efdd860b68b2824b71",
     "n-6815b7ac292584a91abd323d",
+    "n-f7caea68603c4cd88d7de0d4",
     "n-bc0d0c4cdc64d3d661cdcecc",
     "n-96efecb7fe0dc29674c5e457",
-    "n-a739983eabf3e24c2fe7db41",
     "n-3994f8f21945f7c4cb3aeb6e",
-    "n-7abf2ec801b25a363f78f0a7"
+    "n-89fb431e07eeaa48c1efc33c",
+    "n-79ae1a0dc3fb6d78fdebcfc5"
   ],
   "daily": {
     "Brasil": [
       "n-bc0d0c4cdc64d3d661cdcecc",
-      "n-a9a9d18228733c4866bc14d3",
-      "n-a517aeae5e7126b717ef30b6",
-      "n-f7caea68603c4cd88d7de0d4",
-      "n-6815b7ac292584a91abd323d"
+      "n-ba1953475dbf66dcf5768f20",
+      "n-b7f5b1efdd860b68b2824b71",
+      "n-6815b7ac292584a91abd323d",
+      "n-f7caea68603c4cd88d7de0d4"
     ],
     "Mundo": [
       "n-96efecb7fe0dc29674c5e457",
-      "n-a739983eabf3e24c2fe7db41",
       "n-3994f8f21945f7c4cb3aeb6e",
-      "n-7abf2ec801b25a363f78f0a7",
-      "n-8be2c2a02470aa3d7c3ef287"
+      "n-89fb431e07eeaa48c1efc33c",
+      "n-79ae1a0dc3fb6d78fdebcfc5",
+      "n-7fc1065cd28b71a389db4ea3"
     ]
   },
   "videoTitles": [
-    "DESAFIOS DO GOVERNO LULA E IMPACTOS DA GUERRA COMERCIAL DOS EUA COM CANADÁ E CHINA",
-    "REESTRUTURAÇÃO MINISTERIAL DE LULA E A CRISE IMOBILIÁRIA NA CHINA",
-    "MUDANÇAS NO GOVERNO LULA E IMPACTOS DAS ELEIÇÕES GLOBAIS NO MERCADO BRASILEIRO",
-    "REESTRUTURAÇÃO DE LULA E TENSÕES GEOPOLÍTICAS COM A POLÍTICA EXTERNA DE TRUMP"
+    "FALÊNCIA NA CHINA E TARIFAS DOS EUA SOBRE O CANADÁ",
+    "RECORDE DE CHIPS E CRISE NO RIO GRANDE DO SUL"
   ],
   "coverThumbnails": [
-    "CONTAS NO LIMITE E OPOSIÇÃO FORTE: O CENÁRIO ADVERSO PARA O QUARTO MANDATO DO PRESIDENTE LULA",
-    "TRUMP ELEVA TARIFA SOBRE VEÍCULOS CANADENSES E ACIRRA GUERRA COMERCIAL COM A AMÉRICA DO NORTE",
-    "LULA REORGANIZA A ESTRUTURA DOS MINISTÉRIOS E PROMOVE MUDANÇAS NO COMANDO DO GOVERNO FEDERAL",
-    "NOVA LEI NOS ESTADOS UNIDOS VETA COMERCIALIZAÇÃO DE CARROS CHINESES PELOS PRÓXIMOS 15 ANOS"
+    "LULA ENFRENTA DESAFIOS FISCAIS E OPOSIÇÃO NO CONGRESSO EM 2027",
+    "GUERRA COMERCIAL: EUA ELEVAM TARIFAS DE AUTOMÓVEIS CANADENSES",
+    "EVERGRANDE ENTRA EM FALÊNCIA APÓS DECISÃO DA JUSTIÇA CHINESA",
+    "CHUVA DEVASTADORA NO RIO GRANDE DO SUL DEIXA RASTRO DE MORTE"
   ],
   "news": [
     {
@@ -52,78 +50,11 @@
       "source": "jovempan.com.br",
       "date": "01/01",
       "url": "https://jovempan.com.br/politica/contas-no-limite-e-congresso-a-direita-os-desafios-do-quarto-mandato-de-lula/",
-      "youtube": [],
-      "thumbnail": []
-    },
-    {
-      "id": "n-a9a9d18228733c4866bc14d3",
-      "cat": "Brasil",
-      "type": "Política e instituições",
-      "title": "Lula redesenha ministérios para o quarto mandato; veja quem ganha e quem perde espaço",
-      "source": "www.terra.com.br",
-      "date": "01/01",
-      "url": "https://www.terra.com.br/noticias/brasil/politica/lula-redesenha-ministerios-para-o-quarto-mandato-veja-quem-ganha-e-quem-perde-espaco,3265cfaba368b6df5941760dab206c00v3g0cw9y.html",
-      "youtube": [],
-      "thumbnail": []
-    },
-    {
-      "id": "n-a517aeae5e7126b717ef30b6",
-      "cat": "Brasil",
-      "type": "Política e instituições",
-      "title": "Lula revela seus 41 ministros, fora a paladina ambiental Marina Silva",
-      "source": "www.ansa.it",
-      "date": "31/12",
-      "url": "https://www.ansa.it/sito/notizie/mondo/americalatina/2026/12/31/lula-svela-i-suoi-41-ministri-fuori-la-paladina-ambientale-marina-silva_84485fa3-a91c-4c0a-8bef-4c7e5b557a54.html",
       "youtube": [
-        "LULA ANUNCIA 41 MINISTROS PARA NOVO GOVERNO COM A SAÍDA SURPREENDENTE DE MARINA SILVA DA EQUIPE"
+        "LULA ENFRENTA DESAFIOS FISCAIS E OPOSIÇÃO NO CONGRESSO EM SEU QUARTO MANDATO"
       ],
       "thumbnail": [
-        "LULA ANUNCIA 41 MINISTROS PARA NOVO GOVERNO COM A SAÍDA SURPREENDENTE DE MARINA SILVA DA EQUIPE"
-      ]
-    },
-    {
-      "id": "n-f7caea68603c4cd88d7de0d4",
-      "cat": "Brasil",
-      "type": "Política e instituições",
-      "title": "De Milei à França, 6 eleições de 2027 que podem afetar o Brasil e os mercados",
-      "source": "www.infomoney.com.br",
-      "date": "01/01",
-      "url": "https://www.infomoney.com.br/mundo/de-milei-a-franca-6-eleicoes-de-2027-que-podem-afetar-o-brasil-e-os-mercados/",
-      "youtube": [
-        "ELEIÇÕES INTERNACIONAIS EM 2027 PODEM GERAR IMPACTOS DIRETOS NA ECONOMIA E POLÍTICA BRASILEIRA"
-      ],
-      "thumbnail": [
-        "ELEIÇÕES INTERNACIONAIS EM 2027 PODEM GERAR IMPACTOS DIRETOS NA ECONOMIA E POLÍTICA BRASILEIRA"
-      ]
-    },
-    {
-      "id": "n-6815b7ac292584a91abd323d",
-      "cat": "Brasil",
-      "type": "Notícias",
-      "title": "Chuva no Rio Grande do Sul deixa 2 mortos, afeta quase 900 mil e Porto Alegre cancela réveillon",
-      "source": "tnonline.uol.com.br",
-      "date": "01/01",
-      "url": "https://tnonline.uol.com.br/noticias/cotidiano/chuva-no-rio-grande-do-sul-deixa-2-mortos-afeta-quase-900-mil-e-porto-alegre-cancela-reveillon-1186605",
-      "youtube": [
-        "TEMPORAIS NO RIO GRANDE DO SUL DEIXAM MORTOS E MILHARES DE AFETADOS NO INICIO DE 2027"
-      ],
-      "thumbnail": [
-        "TEMPORAIS NO RIO GRANDE DO SUL DEIXAM MORTOS E MILHARES DE AFETADOS NO INICIO DE 2027"
-      ]
-    },
-    {
-      "id": "n-726b2220a9d764c0b4e03e2d",
-      "cat": "Brasil",
-      "type": "Notícias",
-      "title": "Datafolha: pessimismo com 2027 é o maior desde 2020, mas 58% esperam melhora na vida pessoal",
-      "source": "tnonline.uol.com.br",
-      "date": "01/01",
-      "url": "https://tnonline.uol.com.br/noticias/economia/datafolha-pessimismo-com-2027-e-o-maior-desde-2020-mas-58-esperam-melhora-na-vida-pessoal-1186604",
-      "youtube": [
-        "PESQUISA DATAFOLHA MOSTRA PESSIMISMO RECORDES SOBRE 2027 APESAR DE EXPECTATIVA DE MELHORA PESSOAL"
-      ],
-      "thumbnail": [
-        "PESQUISA DATAFOLHA MOSTRA PESSIMISMO RECORDES SOBRE 2027 APESAR DE EXPECTATIVA DE MELHORA PESSOAL"
+        "LULA ENFRENTA DESAFIOS FISCAIS E OPOSIÇÃO NO CONGRESSO EM SEU QUARTO MANDATO"
       ]
     },
     {
@@ -135,10 +66,10 @@
       "date": "01/01",
       "url": "https://jovempan.com.br/economia/novo-salario-minimo-de-r-1-743-comeca-a-valer-nesta-sexta-feira/",
       "youtube": [
-        "SALÁRIO MÍNIMO SOBE PARA R$ 1.743 E ENTRA EM VIGOR NESTA SEXTA-FEIRA PARA TRABALHADORES"
+        "NOVO SALÁRIO MÍNIMO DE 1.743 REAIS PASSA A VIGORAR NESTA SEXTA-FEIRA"
       ],
       "thumbnail": [
-        "SALÁRIO MÍNIMO SOBE PARA R$ 1.743 E ENTRA EM VIGOR NESTA SEXTA-FEIRA PARA TRABALHADORES"
+        "NOVO SALÁRIO MÍNIMO DE 1.743 REAIS PASSA A VIGORAR NESTA SEXTA-FEIRA"
       ]
     },
     {
@@ -150,225 +81,285 @@
       "date": "01/01",
       "url": "https://jovempan.com.br/economia/novo-limite-de-faturamento-do-mei-entra-em-vigor-nesta-sexta-feira-1o-veja-o-que-muda/",
       "youtube": [
-        "NOVO LIMITE DE FATURAMENTO PARA O MEI PASSA A VALER E ALTERA REGRAS PARA EMPREENDEDORES"
+        "NOVO TETO DE FATURAMENTO PARA MEI ENTRA EM VIGOR NESTE PRIMEIRO DE JANEIRO"
       ],
       "thumbnail": [
-        "NOVO LIMITE DE FATURAMENTO PARA O MEI PASSA A VALER E ALTERA REGRAS PARA EMPREENDEDORES"
+        "NOVO TETO DE FATURAMENTO PARA MEI ENTRA EM VIGOR NESTE PRIMEIRO DE JANEIRO"
       ]
     },
     {
-      "id": "n-7d8bbb221de107a51ba6f6dd",
+      "id": "n-6815b7ac292584a91abd323d",
       "cat": "Brasil",
       "type": "Notícias",
-      "title": "LCIs e LCAs passam a pagar IR de 5% a partir desta sexta-feira (1º); entenda o que muda",
-      "source": "www1.folha.uol.com.br",
-      "date": "01/01",
-      "url": "https://www1.folha.uol.com.br/mercado/2027/01/lcis-e-lcas-passam-a-pagar-ir-de-5-a-partir-desta-sexta-feira-1o-entenda-o-que-muda.shtml",
-      "youtube": [
-        "INVESTIMENTOS EM LCIS E LCAS AGORA TERÃO TRIBUTAÇÃO DE IMPOSTO DE RENDA DE CINCO POR CENTO"
-      ],
-      "thumbnail": [
-        "INVESTIMENTOS EM LCIS E LCAS AGORA TERÃO TRIBUTAÇÃO DE IMPOSTO DE RENDA DE CINCO POR CENTO"
-      ]
-    },
-    {
-      "id": "n-656b49c6f8a5eae26dc65a59",
-      "cat": "Brasil",
-      "type": "Política e instituições",
-      "title": "Segurança pública em 2027: o que o governo pode mudar no combate às facções?",
-      "source": "www.infomoney.com.br",
-      "date": "01/01",
-      "url": "https://www.infomoney.com.br/politica/seguranca-publica-em-2027-o-que-o-governo-pode-mudar-no-combate-as-faccoes/",
-      "youtube": [
-        "GOVERNO FEDERAL PREPARA ESTRATÉGIAS PARA ENFRENTAR FACÇÕES CRIMINOSAS NO NOVO ANO DE 2027"
-      ],
-      "thumbnail": [
-        "GOVERNO FEDERAL PREPARA ESTRATÉGIAS PARA ENFRENTAR FACÇÕES CRIMINOSAS NO NOVO ANO DE 2027"
-      ]
-    },
-    {
-      "id": "n-2d328ec0d4d97b43989fd6ad",
-      "cat": "Brasil",
-      "type": "Notícias",
-      "title": "SP tem alta de homicídios em novembro em meio a apuração sobre corpos desovados; roubos caem",
+      "title": "Chuva no Rio Grande do Sul deixa 2 mortos, afeta quase 900 mil e Porto Alegre cancela réveillon",
       "source": "tnonline.uol.com.br",
       "date": "01/01",
-      "url": "https://tnonline.uol.com.br/noticias/cotidiano/sp-tem-alta-de-homicidios-em-novembro-em-meio-a-apuracao-sobre-corpos-desovados-roubos-caem-1186602",
+      "url": "https://tnonline.uol.com.br/noticias/cotidiano/chuva-no-rio-grande-do-sul-deixa-2-mortos-afeta-quase-900-mil-e-porto-alegre-cancela-reveillon-1186605",
       "youtube": [
-        "SÃO PAULO REGISTRA AUMENTO EM CASOS DE HOMICÍDIOS ENQUANTO ROUBOS APRESENTAM QUEDA NO ESTADO"
+        "TEMPORAIS NO RIO GRANDE DO SUL DEIXAM DOIS MORTOS E AFETAM 900 MIL"
       ],
       "thumbnail": [
-        "SÃO PAULO REGISTRA AUMENTO EM CASOS DE HOMICÍDIOS ENQUANTO ROUBOS APRESENTAM QUEDA NO ESTADO"
+        "TEMPORAIS NO RIO GRANDE DO SUL DEIXAM DOIS MORTOS E AFETAM 900 MIL"
+      ]
+    },
+    {
+      "id": "n-f7caea68603c4cd88d7de0d4",
+      "cat": "Brasil",
+      "type": "Política e instituições",
+      "title": "De Milei à França, 6 eleições de 2027 que podem afetar o Brasil e os mercados",
+      "source": "www.infomoney.com.br",
+      "date": "01/01",
+      "url": "https://www.infomoney.com.br/mundo/de-milei-a-franca-6-eleicoes-de-2027-que-podem-afetar-o-brasil-e-os-mercados/",
+      "youtube": [
+        "ELEIÇÕES INTERNACIONAIS EM 2027 PODEM IMPACTAR ECONOMIA E MERCADOS BRASILEIROS"
+      ],
+      "thumbnail": [
+        "ELEIÇÕES INTERNACIONAIS EM 2027 PODEM IMPACTAR ECONOMIA E MERCADOS BRASILEIROS"
+      ]
+    },
+    {
+      "id": "n-3f0bf3a27e40a465879e8777",
+      "cat": "Brasil",
+      "type": "Notícias",
+      "title": "Violência doméstica: mulheres esperam mais de 800 dias por julgamento",
+      "source": "g1.globo.com",
+      "date": "01/01",
+      "url": "https://g1.globo.com/sp/mogi-das-cruzes-suzano/noticia/2027/01/01/mulheres-esperam-mais-de-800-dias-pelo-primeiro-julgamento-de-casos-de-violencia-domestica-no-alto-tiete.ghtml",
+      "youtube": [
+        "MULHERES AGUARDAM MAIS DE 800 DIAS POR JULGAMENTOS DE VIOLÊNCIA DOMÉSTICA"
+      ],
+      "thumbnail": [
+        "MULHERES AGUARDAM MAIS DE 800 DIAS POR JULGAMENTOS DE VIOLÊNCIA DOMÉSTICA"
+      ]
+    },
+    {
+      "id": "n-a851c4e3308fbca8c7a9dff1",
+      "cat": "Brasil",
+      "type": "Trabalho e empresas",
+      "title": "Maioria das empresas não planeja sucessão da alta liderança, diz pesquisa",
+      "source": "valor.globo.com",
+      "date": "01/01",
+      "url": "https://valor.globo.com/carreira/noticia/2027/01/01/maioria-das-empresas-nao-planeja-sucessao-da-alta-lideranca-diz-pesquisa.ghtml",
+      "youtube": [
+        "PESQUISA REVELA QUE MAIORIA DAS EMPRESAS FALHA NO PLANEJAMENTO DE SUCESSÃO"
+      ],
+      "thumbnail": [
+        "PESQUISA REVELA QUE MAIORIA DAS EMPRESAS FALHA NO PLANEJAMENTO DE SUCESSÃO"
+      ]
+    },
+    {
+      "id": "n-ca587d335bb48c990ba85459",
+      "cat": "Brasil",
+      "type": "Notícias",
+      "title": "MS prepara homenagens e resgate da história para virar “cinquentão” em 2027",
+      "source": "www.campograndenews.com.br",
+      "date": "01/01",
+      "url": "https://www.campograndenews.com.br/brasil/cidades/ms-prepara-homenagens-e-resgate-da-historia-para-virar-cinquentao-em-2027",
+      "youtube": [
+        "MATO GROSSO DO SUL PREPARA CELEBRAÇÕES PELO SEU CINQUENTENÁRIO EM 2027"
+      ],
+      "thumbnail": [
+        "MATO GROSSO DO SUL PREPARA CELEBRAÇÕES PELO SEU CINQUENTENÁRIO EM 2027"
+      ]
+    },
+    {
+      "id": "n-bbb6904fc381039b528043a6",
+      "cat": "Brasil",
+      "type": "Notícias",
+      "title": "Alunas do ensino médio criam olimpíada de biologia para meninas",
+      "source": "www1.folha.uol.com.br",
+      "date": "01/01",
+      "url": "https://www1.folha.uol.com.br/educacao/2027/01/alunas-do-ensino-medio-criam-olimpiada-de-biologia-para-meninas.shtml",
+      "youtube": [
+        "ESTUDANTES CRIAM OLIMPÍADA DE BIOLOGIA EXCLUSIVA PARA ALUNAS DO ENSINO MÉDIO"
+      ],
+      "thumbnail": [
+        "ESTUDANTES CRIAM OLIMPÍADA DE BIOLOGIA EXCLUSIVA PARA ALUNAS DO ENSINO MÉDIO"
+      ]
+    },
+    {
+      "id": "n-c205c5e2595183a964f48f84",
+      "cat": "Brasil",
+      "type": "Notícias",
+      "title": "Por R$ 400, Réveillon do PCO brinda com espumante, Internacional e Bee Gees",
+      "source": "noticias.uol.com.br",
+      "date": "01/01",
+      "url": "https://noticias.uol.com.br/politica/ultimas-noticias/2027/01/01/por-r-400-reveillon-do-pco-brinda-com-espumante-internacional-e-bee-gees.htm",
+      "youtube": [
+        "FESTA DE RÉVEILLON DO PCO CUSTA 400 REAIS E INCLUI MÚSICA VARIADA"
+      ],
+      "thumbnail": [
+        "FESTA DE RÉVEILLON DO PCO CUSTA 400 REAIS E INCLUI MÚSICA VARIADA"
+      ]
+    },
+    {
+      "id": "n-c39db9d37abf713fe58fb4c4",
+      "cat": "Brasil",
+      "type": "Notícias",
+      "title": "Multidão celebra chegada de 2027 com shows e queima de fogos em São Luís",
+      "source": "g1.globo.com",
+      "date": "01/01",
+      "url": "https://g1.globo.com/ma/maranhao/noticia/2027/01/01/multidao-celebra-chegada-de-2027-com-shows-e-queima-de-fogos-em-sao-luis.ghtml",
+      "youtube": [
+        "MULTIDÃO CELEBRA A CHEGADA DE 2027 COM SHOWS EM SÃO LUÍS"
+      ],
+      "thumbnail": [
+        "MULTIDÃO CELEBRA A CHEGADA DE 2027 COM SHOWS EM SÃO LUÍS"
       ]
     },
     {
       "id": "n-96efecb7fe0dc29674c5e457",
       "cat": "Mundo",
       "type": "Crises e geopolítica",
-      "title": "EUA aumentam tarifa sobre autos canadenses para 35% de 25%, intensificando guerra comercial",
+      "title": "EUA aumentam tarifa sobre automóveis canadenses de 25% para 35%, intensificando guerra comercial",
       "source": "www.straitstimes.com",
       "date": "01/01",
       "url": "https://www.straitstimes.com/world/united-states/us-raises-tariff-on-canadian-passenger-vehicles-to-35-from-25",
       "youtube": [
-        "TRUMP ELEVA TAXAS DE IMPORTAÇÃO SOBRE VEÍCULOS DO CANADÁ EM MEIO A GUERRA COMERCIAL"
+        "EUA ELEVAM TARIFAS SOBRE CARROS CANADENSES PARA 35 POR CENTO E AGRAVAM CRISE"
       ],
       "thumbnail": [
-        "TRUMP ELEVA TAXAS DE IMPORTAÇÃO SOBRE VEÍCULOS DO CANADÁ EM MEIO A GUERRA COMERCIAL"
-      ]
-    },
-    {
-      "id": "n-a739983eabf3e24c2fe7db41",
-      "cat": "Mundo",
-      "type": "Notícias",
-      "title": "Trump sanciona lei que proíbe carros chineses nos EUA por no mínimo 15 anos",
-      "source": "tnonline.uol.com.br",
-      "date": "01/01",
-      "url": "https://tnonline.uol.com.br/noticias/economia/trump-sanciona-lei-que-proibe-carros-chineses-nos-eua-por-no-minimo-15-anos-1186598",
-      "youtube": [
-        "DONALD TRUMP ASSINA LEI QUE VETA VENDA DE VEÍCULOS CHINESES NOS ESTADOS UNIDOS POR 15 ANOS"
-      ],
-      "thumbnail": [
-        "DONALD TRUMP ASSINA LEI QUE VETA VENDA DE VEÍCULOS CHINESES NOS ESTADOS UNIDOS POR 15 ANOS"
+        "EUA ELEVAM TARIFAS SOBRE CARROS CANADENSES PARA 35 POR CENTO E AGRAVAM CRISE"
       ]
     },
     {
       "id": "n-3994f8f21945f7c4cb3aeb6e",
       "cat": "Mundo",
       "type": "Escândalos e justiça",
-      "title": "Tribunal da China declara falência da principal unidade imobiliária da Evergrande",
+      "title": "Tribunal chinês declara falência da principal unidade imobiliária da Evergrande",
       "source": "www.straitstimes.com",
       "date": "01/01",
       "url": "https://www.straitstimes.com/business/china-court-declares-evergrandes-main-property-unit-bankrupt",
       "youtube": [
-        "JUSTIÇA CHINESA DECRETA FALÊNCIA DA MAIOR UNIDADE IMOBILIÁRIA DA GIGANTE EVERGRANDE"
+        "JUSTIÇA CHINESA DECRETA FALÊNCIA DA PRINCIPAL UNIDADE IMOBILIÁRIA DA EVERGRANDE"
       ],
       "thumbnail": [
-        "JUSTIÇA CHINESA DECRETA FALÊNCIA DA MAIOR UNIDADE IMOBILIÁRIA DA GIGANTE EVERGRANDE"
+        "JUSTIÇA CHINESA DECRETA FALÊNCIA DA PRINCIPAL UNIDADE IMOBILIÁRIA DA EVERGRANDE"
       ]
     },
     {
-      "id": "n-7abf2ec801b25a363f78f0a7",
-      "cat": "Mundo",
-      "type": "Política e instituições",
-      "title": "Dentro do plano de Netanyahu para derrubar o governo israelense que acabou de destituí-lo",
-      "source": "www.cnn.com",
-      "date": "01/01",
-      "url": "https://www.cnn.com/2027/01/01/middleeast/netanyahu-protests-eisenkot-israel-government",
-      "youtube": [
-        "NETANYAHU ARTICULA PLANO PARA DERRUBAR GOVERNO ISRAELENSE APÓS PERDER O CARGO DE PRIMEIRO-MINISTRO"
-      ],
-      "thumbnail": [
-        "NETANYAHU ARTICULA PLANO PARA DERRUBAR GOVERNO ISRAELENSE APÓS PERDER O CARGO DE PRIMEIRO-MINISTRO"
-      ]
-    },
-    {
-      "id": "n-8be2c2a02470aa3d7c3ef287",
+      "id": "n-89fb431e07eeaa48c1efc33c",
       "cat": "Mundo",
       "type": "Crises e geopolítica",
-      "title": "Irã sediará ministros das Relações Exteriores de cinco nações para conversas sobre segurança regional",
-      "source": "www.aljazeera.com",
+      "title": "Alemanha 2027: Ucrânia, França e novas alianças",
+      "source": "www.dw.com",
       "date": "01/01",
-      "url": "https://www.aljazeera.com/news/2027/1/1/iran-to-host-foreign-ministers-of-five-nations-for-regional-security-talks?traffic_source=rss",
+      "url": "https://www.dw.com/en/germanys-foreign-policy-bets-on-ukraine-and-new-alliances/a-80314125?maca=en-rss-en-top-1022-rdf",
       "youtube": [
-        "IRÃ RECEBE CHANCELERES DE CINCO PAÍSES PARA DISCUTIR A SEGURANÇA NA REGIÃO DO ORIENTE MÉDIO"
+        "ALEMANHA ANALISA CENÁRIOS E NOVAS ALIANÇAS COM UCRÂNIA E FRANÇA EM 2027"
       ],
       "thumbnail": [
-        "IRÃ RECEBE CHANCELERES DE CINCO PAÍSES PARA DISCUTIR A SEGURANÇA NA REGIÃO DO ORIENTE MÉDIO"
+        "ALEMANHA ANALISA CENÁRIOS E NOVAS ALIANÇAS COM UCRÂNIA E FRANÇA EM 2027"
+      ]
+    },
+    {
+      "id": "n-79ae1a0dc3fb6d78fdebcfc5",
+      "cat": "Mundo",
+      "type": "Crises e geopolítica",
+      "title": "Exportações sul-coreanas aumentam 68% em 2026 e atingem recorde histórico devido aos chips",
+      "source": "efe.com",
+      "date": "01/01",
+      "url": "https://efe.com/economia/2027-01-01/exportaciones-surcoreanas-2026/",
+      "youtube": [
+        "EXPORTAÇÕES DE CHIPS LEVAM COREIA DO SUL A RECORDE HISTÓRICO EM 2026"
+      ],
+      "thumbnail": [
+        "EXPORTAÇÕES DE CHIPS LEVAM COREIA DO SUL A RECORDE HISTÓRICO EM 2026"
+      ]
+    },
+    {
+      "id": "n-7fc1065cd28b71a389db4ea3",
+      "cat": "Mundo",
+      "type": "Emergências e tragédias",
+      "title": "Cinco estados americanos declaram emergência após aumento de ataques cibernéticos via IA",
+      "source": "timesofindia.indiatimes.com",
+      "date": "01/01",
+      "url": "https://timesofindia.indiatimes.com/technology/tech-news/five-states-across-america-have-declared-emergency-after-increase-in-ai-driven-cyber-attacks-what-these-disaster-declarations-mean-services-disrupted-and-emergency-powers-mean/articleshow/137224601.cms",
+      "youtube": [
+        "ATAQUES CIBERNÉTICOS VIA IA LEVAM CINCO ESTADOS DOS EUA A EMERGÊNCIA"
+      ],
+      "thumbnail": [
+        "ATAQUES CIBERNÉTICOS VIA IA LEVAM CINCO ESTADOS DOS EUA A EMERGÊNCIA"
       ]
     },
     {
       "id": "n-9b213d8bd885439646e9714f",
       "cat": "Mundo",
       "type": "Crises e geopolítica",
-      "title": "Castro diz que Cuba pode 'superar todos os obstáculos' em primeira mensagem desde ataque dos EUA",
+      "title": "Castro diz que Cuba pode 'superar todos os obstáculos' em primeira mensagem após ataque dos EUA",
       "source": "www.straitstimes.com",
       "date": "01/01",
       "url": "https://www.straitstimes.com/world/raul-castro-says-cuba-can-overcome-all-obstacles-in-first-remarks-since-us-attack",
       "youtube": [
-        "CASTRO PROMETE SUPERAR OBSTÁCULOS APÓS ATAQUE DOS ESTADOS UNIDOS CONTRA O TERRITÓRIO CUBANO"
+        "CASTRO PROMETE RESISTÊNCIA DE CUBA APÓS ATAQUE DOS ESTADOS UNIDOS"
       ],
       "thumbnail": [
-        "CASTRO PROMETE SUPERAR OBSTÁCULOS APÓS ATAQUE DOS ESTADOS UNIDOS CONTRA O TERRITÓRIO CUBANO"
+        "CASTRO PROMETE RESISTÊNCIA DE CUBA APÓS ATAQUE DOS ESTADOS UNIDOS"
       ]
     },
     {
-      "id": "n-a4697552a4ec8c5ed9c0e5cb",
+      "id": "n-0c676ae6615c38bec5b5d162",
       "cat": "Mundo",
-      "type": "Notícias",
-      "title": "Paquistão registra ano mais mortal em mais de uma década com escalada da violência no Baluchistão",
-      "source": "timesofindia.indiatimes.com",
+      "type": "Crises e geopolítica",
+      "title": "Donald Trump sobre a guerra do Irã: \"O Irã está se comportando mal\"",
+      "source": "www.bild.de",
       "date": "01/01",
-      "url": "https://timesofindia.indiatimes.com/defence/international/pakistan-records-deadliest-year-in-over-a-decade-as-violence-escalates-in-balochistan/articleshow/137221902.cms",
+      "url": "https://www.bild.de/news/donald-trump-zum-iran-krieg-der-iran-benimmt-sich-daneben-6b377fe5276c1fdc4cfafac1",
       "youtube": [
-        "PAQUISTÃO ENCERRA ANO MAIS VIOLENTO DA DÉCADA COM CRISE DE SEGURANÇA NO BALUCHISTÃO"
+        "TRUMP ACUSA IRÃ DE COMPORTAMENTO INADEQUADO EM MEIO AO CONFLITO"
       ],
       "thumbnail": [
-        "PAQUISTÃO ENCERRA ANO MAIS VIOLENTO DA DÉCADA COM CRISE DE SEGURANÇA NO BALUCHISTÃO"
+        "TRUMP ACUSA IRÃ DE COMPORTAMENTO INADEQUADO EM MEIO AO CONFLITO"
       ]
     },
     {
-      "id": "n-e186576e6d33fbeb1a9b6598",
+      "id": "n-46ae4521ebb688a233906f77",
       "cat": "Mundo",
       "type": "Notícias",
-      "title": "Trump anuncia Lee Zeldin como embaixador interino dos EUA na ONU",
-      "source": "jovempan.com.br",
+      "title": "Reino Unido aprova lei histórica para criar uma geração livre do tabagismo",
+      "source": "noticias.uol.com.br",
       "date": "01/01",
-      "url": "https://jovempan.com.br/mundo/trump-anuncia-lee-zeldin-como-embaixador-interino-dos-eua-na-onu/",
+      "url": "https://noticias.uol.com.br/ultimas-noticias/agencia-estado/2027/01/01/reino-unido-aprova-lei-historica-para-criar-uma-geracao-livre-do-tabagismo.htm",
       "youtube": [
-        "DONALD TRUMP ESCOLHE LEE ZELDIN PARA O CARGO DE EMBAIXADOR INTERINO DOS ESTADOS UNIDOS NA ONU"
+        "REINO UNIDO APROVA LEGISLAÇÃO PARA FORMAR GERAÇÃO LIVRE DO CIGARRO"
       ],
       "thumbnail": [
-        "DONALD TRUMP ESCOLHE LEE ZELDIN PARA O CARGO DE EMBAIXADOR INTERINO DOS ESTADOS UNIDOS NA ONU"
+        "REINO UNIDO APROVA LEGISLAÇÃO PARA FORMAR GERAÇÃO LIVRE DO CIGARRO"
       ]
     },
     {
-      "id": "n-cee965ff7891ac1b59821c65",
+      "id": "n-3dc5c82852444a7fc6aed976",
       "cat": "Mundo",
-      "type": "Notícias",
-      "title": "Equipes de resgate buscam sobreviventes após avalanche soterrar vilarejo na Caxemira indiana",
-      "source": "g1.globo.com",
+      "type": "Crises e geopolítica",
+      "title": "Moçambique: bispos católicos exigem fim da guerra no norte",
+      "source": "www.dw.com",
       "date": "01/01",
-      "url": "https://g1.globo.com/mundo/noticia/2027/01/01/equipes-de-resgate-buscam-sobreviventes-avalanche-himalaia-caxemira.ghtml",
+      "url": "https://www.dw.com/pt-002/bispos-cat%C3%B3licos-exigem-fim-da-guerra-no-norte-de-mo%C3%A7ambique/a-80331145?maca=por-rss-br-africa-6151-rdf",
       "youtube": [
-        "BUSCAS CONTINUAM APÓS AVALANCHE DESTRUIR VILA NA REGIÃO DA CAXEMIRA INDIANA"
+        "BISPOS DE MOÇAMBIQUE REIVINDICAM O FIM DO CONFLITO ARMADO NO NORTE"
       ],
       "thumbnail": [
-        "BUSCAS CONTINUAM APÓS AVALANCHE DESTRUIR VILA NA REGIÃO DA CAXEMIRA INDIANA"
+        "BISPOS DE MOÇAMBIQUE REIVINDICAM O FIM DO CONFLITO ARMADO NO NORTE"
       ]
     },
     {
-      "id": "n-22e9123c6233b4df3d1e6f1b",
+      "id": "n-71edd9b1d57117545bf66d35",
       "cat": "Mundo",
       "type": "Notícias",
-      "title": "Lei inovadora para criar uma geração 'livre de fumo' no Reino Unido entra em vigor",
-      "source": "www.aljazeera.com",
+      "title": "Vinte e cinco anos com o euro, cimento da integração europeia e farol para a UE",
+      "source": "www.ansa.it",
       "date": "01/01",
-      "url": "https://www.aljazeera.com/news/2027/1/1/groundbreaking-law-to-create-smoke-free-generation-in-the-uk-comes-into-force?traffic_source=rss",
+      "url": "https://www.ansa.it/sito/notizie/economia/2027/01/01/venticinque-anni-con-leuro-cemento-dellintegrazione-europea-e-faro-per-lue_cf70fcdb-82f0-4344-b48a-2f93f31904ec.html",
       "youtube": [
-        "REINO UNIDO ENTRA EM VIGOR COM LEI PIONEIRA PARA ACABAR COM O TABAGISMO ENTRE JOVENS"
+        "EURO COMPLETA 25 ANOS COMO PILAR DA INTEGRAÇÃO NA UNIÃO EUROPEIA"
       ],
       "thumbnail": [
-        "REINO UNIDO ENTRA EM VIGOR COM LEI PIONEIRA PARA ACABAR COM O TABAGISMO ENTRE JOVENS"
+        "EURO COMPLETA 25 ANOS COMO PILAR DA INTEGRAÇÃO NA UNIÃO EUROPEIA"
       ]
     }
   ],
   "photos": {
     "n-bc0d0c4cdc64d3d661cdcecc": {
-      "unavailable": true
-    },
-    "n-a9a9d18228733c4866bc14d3": {
-      "unavailable": true
-    },
-    "n-a517aeae5e7126b717ef30b6": {
-      "unavailable": true
-    },
-    "n-f7caea68603c4cd88d7de0d4": {
-      "unavailable": true
-    },
-    "n-6815b7ac292584a91abd323d": {
-      "unavailable": true
-    },
-    "n-726b2220a9d764c0b4e03e2d": {
       "unavailable": true
     },
     "n-ba1953475dbf66dcf5768f20": {
@@ -377,43 +368,58 @@
     "n-b7f5b1efdd860b68b2824b71": {
       "unavailable": true
     },
-    "n-7d8bbb221de107a51ba6f6dd": {
+    "n-6815b7ac292584a91abd323d": {
       "unavailable": true
     },
-    "n-656b49c6f8a5eae26dc65a59": {
+    "n-f7caea68603c4cd88d7de0d4": {
       "unavailable": true
     },
-    "n-2d328ec0d4d97b43989fd6ad": {
+    "n-3f0bf3a27e40a465879e8777": {
+      "unavailable": true
+    },
+    "n-a851c4e3308fbca8c7a9dff1": {
+      "unavailable": true
+    },
+    "n-ca587d335bb48c990ba85459": {
+      "unavailable": true
+    },
+    "n-bbb6904fc381039b528043a6": {
+      "unavailable": true
+    },
+    "n-c205c5e2595183a964f48f84": {
+      "unavailable": true
+    },
+    "n-c39db9d37abf713fe58fb4c4": {
       "unavailable": true
     },
     "n-96efecb7fe0dc29674c5e457": {
       "unavailable": true
     },
-    "n-a739983eabf3e24c2fe7db41": {
-      "unavailable": true
-    },
     "n-3994f8f21945f7c4cb3aeb6e": {
       "unavailable": true
     },
-    "n-7abf2ec801b25a363f78f0a7": {
+    "n-89fb431e07eeaa48c1efc33c": {
       "unavailable": true
     },
-    "n-8be2c2a02470aa3d7c3ef287": {
+    "n-79ae1a0dc3fb6d78fdebcfc5": {
+      "unavailable": true
+    },
+    "n-7fc1065cd28b71a389db4ea3": {
       "unavailable": true
     },
     "n-9b213d8bd885439646e9714f": {
       "unavailable": true
     },
-    "n-a4697552a4ec8c5ed9c0e5cb": {
+    "n-0c676ae6615c38bec5b5d162": {
       "unavailable": true
     },
-    "n-e186576e6d33fbeb1a9b6598": {
+    "n-46ae4521ebb688a233906f77": {
       "unavailable": true
     },
-    "n-cee965ff7891ac1b59821c65": {
+    "n-3dc5c82852444a7fc6aed976": {
       "unavailable": true
     },
-    "n-22e9123c6233b4df3d1e6f1b": {
+    "n-71edd9b1d57117545bf66d35": {
       "unavailable": true
     }
   },
