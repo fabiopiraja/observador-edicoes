@@ -2,48 +2,59 @@
   "schema": 1,
   "status": "publicada",
   "date": "2027-01-01",
-  "updatedAt": "2027-01-01T09:02:55.022898-03:00",
-  "lead": "n-a9a9d18228733c4866bc14d3",
+  "updatedAt": "2027-01-01T10:02:55.859368-03:00",
+  "lead": "n-bc0d0c4cdc64d3d661cdcecc",
   "cover": [
-    "n-f7caea68603c4cd88d7de0d4",
-    "n-656b49c6f8a5eae26dc65a59",
-    "n-7d8bbb221de107a51ba6f6dd",
-    "n-095310740473b67deb334d54",
     "n-a9a9d18228733c4866bc14d3",
+    "n-a517aeae5e7126b717ef30b6",
+    "n-f7caea68603c4cd88d7de0d4",
+    "n-6815b7ac292584a91abd323d",
+    "n-bc0d0c4cdc64d3d661cdcecc",
     "n-96efecb7fe0dc29674c5e457",
-    "n-a841fe578428b6961204e53d",
+    "n-a739983eabf3e24c2fe7db41",
     "n-3994f8f21945f7c4cb3aeb6e",
-    "n-8be2c2a02470aa3d7c3ef287"
+    "n-7abf2ec801b25a363f78f0a7"
   ],
   "daily": {
     "Brasil": [
+      "n-bc0d0c4cdc64d3d661cdcecc",
       "n-a9a9d18228733c4866bc14d3",
+      "n-a517aeae5e7126b717ef30b6",
       "n-f7caea68603c4cd88d7de0d4",
-      "n-656b49c6f8a5eae26dc65a59",
-      "n-7d8bbb221de107a51ba6f6dd",
-      "n-095310740473b67deb334d54"
+      "n-6815b7ac292584a91abd323d"
     ],
     "Mundo": [
       "n-96efecb7fe0dc29674c5e457",
-      "n-a841fe578428b6961204e53d",
+      "n-a739983eabf3e24c2fe7db41",
       "n-3994f8f21945f7c4cb3aeb6e",
-      "n-8be2c2a02470aa3d7c3ef287",
-      "n-d88db09c82569082a10dd46e"
+      "n-7abf2ec801b25a363f78f0a7",
+      "n-8be2c2a02470aa3d7c3ef287"
     ]
   },
   "videoTitles": [
-    "LULA RECONFIGURA MINISTÉRIOS E EUA ELEVAM TARIFAS CONTRA O CANADÁ",
-    "GUERRA NA UCRÂNIA E A FALÊNCIA DA EVERGRANDE NA CHINA",
-    "ELEIÇÕES GLOBAIS DE 2027 E O NOVO CENÁRIO DA SEGURANÇA NO IRÃ",
-    "IMPACTO DAS TARIFAS AMERICANAS E O FUTURO DA SEGURANÇA NO BRASIL"
+    "DESAFIOS DO GOVERNO LULA E IMPACTOS DA GUERRA COMERCIAL DOS EUA COM CANADÁ E CHINA",
+    "REESTRUTURAÇÃO MINISTERIAL DE LULA E A CRISE IMOBILIÁRIA NA CHINA",
+    "MUDANÇAS NO GOVERNO LULA E IMPACTOS DAS ELEIÇÕES GLOBAIS NO MERCADO BRASILEIRO",
+    "REESTRUTURAÇÃO DE LULA E TENSÕES GEOPOLÍTICAS COM A POLÍTICA EXTERNA DE TRUMP"
   ],
   "coverThumbnails": [
-    "LULA ANUNCIA MUDANÇAS ESTRATÉGICAS NA ESPLANADA PARA SEU QUARTO MANDATO",
-    "GUERRA COMERCIAL: ESTADOS UNIDOS AUMENTAM TARIFAS SOBRE CARROS DO CANADÁ",
-    "MUNDO EM VOTAÇÃO: AS SEIS ELEIÇÕES QUE PODEM MUDAR A ECONOMIA DO BRASIL",
-    "TRÉGUA DESCUMPRIDA: RÚSSIA E UCRÂNIA REGISTRAM NOVAS MORTES DE CIVIS"
+    "CONTAS NO LIMITE E OPOSIÇÃO FORTE: O CENÁRIO ADVERSO PARA O QUARTO MANDATO DO PRESIDENTE LULA",
+    "TRUMP ELEVA TARIFA SOBRE VEÍCULOS CANADENSES E ACIRRA GUERRA COMERCIAL COM A AMÉRICA DO NORTE",
+    "LULA REORGANIZA A ESTRUTURA DOS MINISTÉRIOS E PROMOVE MUDANÇAS NO COMANDO DO GOVERNO FEDERAL",
+    "NOVA LEI NOS ESTADOS UNIDOS VETA COMERCIALIZAÇÃO DE CARROS CHINESES PELOS PRÓXIMOS 15 ANOS"
   ],
   "news": [
+    {
+      "id": "n-bc0d0c4cdc64d3d661cdcecc",
+      "cat": "Brasil",
+      "type": "Política e instituições",
+      "title": "Contas no limite e Congresso à direita: os desafios do quarto mandato de Lula",
+      "source": "jovempan.com.br",
+      "date": "01/01",
+      "url": "https://jovempan.com.br/politica/contas-no-limite-e-congresso-a-direita-os-desafios-do-quarto-mandato-de-lula/",
+      "youtube": [],
+      "thumbnail": []
+    },
     {
       "id": "n-a9a9d18228733c4866bc14d3",
       "cat": "Brasil",
@@ -52,11 +63,22 @@
       "source": "www.terra.com.br",
       "date": "01/01",
       "url": "https://www.terra.com.br/noticias/brasil/politica/lula-redesenha-ministerios-para-o-quarto-mandato-veja-quem-ganha-e-quem-perde-espaco,3265cfaba368b6df5941760dab206c00v3g0cw9y.html",
+      "youtube": [],
+      "thumbnail": []
+    },
+    {
+      "id": "n-a517aeae5e7126b717ef30b6",
+      "cat": "Brasil",
+      "type": "Política e instituições",
+      "title": "Lula revela seus 41 ministros, fora a paladina ambiental Marina Silva",
+      "source": "www.ansa.it",
+      "date": "31/12",
+      "url": "https://www.ansa.it/sito/notizie/mondo/americalatina/2026/12/31/lula-svela-i-suoi-41-ministri-fuori-la-paladina-ambientale-marina-silva_84485fa3-a91c-4c0a-8bef-4c7e5b557a54.html",
       "youtube": [
-        "LULA REORGANIZA MINISTÉRIOS NO QUARTO MANDATO DEFININDO NOVOS NOMES E PERDAS DE ESPAÇO POLÍTICO"
+        "LULA ANUNCIA 41 MINISTROS PARA NOVO GOVERNO COM A SAÍDA SURPREENDENTE DE MARINA SILVA DA EQUIPE"
       ],
       "thumbnail": [
-        "LULA REORGANIZA MINISTÉRIOS NO QUARTO MANDATO DEFININDO NOVOS NOMES E PERDAS DE ESPAÇO POLÍTICO"
+        "LULA ANUNCIA 41 MINISTROS PARA NOVO GOVERNO COM A SAÍDA SURPREENDENTE DE MARINA SILVA DA EQUIPE"
       ]
     },
     {
@@ -68,25 +90,70 @@
       "date": "01/01",
       "url": "https://www.infomoney.com.br/mundo/de-milei-a-franca-6-eleicoes-de-2027-que-podem-afetar-o-brasil-e-os-mercados/",
       "youtube": [
-        "SEIS ELEIÇÕES INTERNACIONAIS DE 2027 QUE DEVEM IMPACTAR A ECONOMIA E O BRASIL ESTE ANO"
+        "ELEIÇÕES INTERNACIONAIS EM 2027 PODEM GERAR IMPACTOS DIRETOS NA ECONOMIA E POLÍTICA BRASILEIRA"
       ],
       "thumbnail": [
-        "SEIS ELEIÇÕES INTERNACIONAIS DE 2027 QUE DEVEM IMPACTAR A ECONOMIA E O BRASIL ESTE ANO"
+        "ELEIÇÕES INTERNACIONAIS EM 2027 PODEM GERAR IMPACTOS DIRETOS NA ECONOMIA E POLÍTICA BRASILEIRA"
       ]
     },
     {
-      "id": "n-656b49c6f8a5eae26dc65a59",
+      "id": "n-6815b7ac292584a91abd323d",
       "cat": "Brasil",
-      "type": "Política e instituições",
-      "title": "Segurança pública em 2027: o que o governo pode mudar no combate às facções?",
-      "source": "www.infomoney.com.br",
+      "type": "Notícias",
+      "title": "Chuva no Rio Grande do Sul deixa 2 mortos, afeta quase 900 mil e Porto Alegre cancela réveillon",
+      "source": "tnonline.uol.com.br",
       "date": "01/01",
-      "url": "https://www.infomoney.com.br/politica/seguranca-publica-em-2027-o-que-o-governo-pode-mudar-no-combate-as-faccoes/",
+      "url": "https://tnonline.uol.com.br/noticias/cotidiano/chuva-no-rio-grande-do-sul-deixa-2-mortos-afeta-quase-900-mil-e-porto-alegre-cancela-reveillon-1186605",
       "youtube": [
-        "GOVERNO AVALIA NOVAS ESTRATÉGIAS PARA COMBATER FACÇÕES CRIMINOSAS NO PAÍS AO LONGO DE 2027"
+        "TEMPORAIS NO RIO GRANDE DO SUL DEIXAM MORTOS E MILHARES DE AFETADOS NO INICIO DE 2027"
       ],
       "thumbnail": [
-        "GOVERNO AVALIA NOVAS ESTRATÉGIAS PARA COMBATER FACÇÕES CRIMINOSAS NO PAÍS AO LONGO DE 2027"
+        "TEMPORAIS NO RIO GRANDE DO SUL DEIXAM MORTOS E MILHARES DE AFETADOS NO INICIO DE 2027"
+      ]
+    },
+    {
+      "id": "n-726b2220a9d764c0b4e03e2d",
+      "cat": "Brasil",
+      "type": "Notícias",
+      "title": "Datafolha: pessimismo com 2027 é o maior desde 2020, mas 58% esperam melhora na vida pessoal",
+      "source": "tnonline.uol.com.br",
+      "date": "01/01",
+      "url": "https://tnonline.uol.com.br/noticias/economia/datafolha-pessimismo-com-2027-e-o-maior-desde-2020-mas-58-esperam-melhora-na-vida-pessoal-1186604",
+      "youtube": [
+        "PESQUISA DATAFOLHA MOSTRA PESSIMISMO RECORDES SOBRE 2027 APESAR DE EXPECTATIVA DE MELHORA PESSOAL"
+      ],
+      "thumbnail": [
+        "PESQUISA DATAFOLHA MOSTRA PESSIMISMO RECORDES SOBRE 2027 APESAR DE EXPECTATIVA DE MELHORA PESSOAL"
+      ]
+    },
+    {
+      "id": "n-ba1953475dbf66dcf5768f20",
+      "cat": "Brasil",
+      "type": "Notícias",
+      "title": "Novo salário mínimo de R$ 1.743 começa a valer nesta sexta-feira",
+      "source": "jovempan.com.br",
+      "date": "01/01",
+      "url": "https://jovempan.com.br/economia/novo-salario-minimo-de-r-1-743-comeca-a-valer-nesta-sexta-feira/",
+      "youtube": [
+        "SALÁRIO MÍNIMO SOBE PARA R$ 1.743 E ENTRA EM VIGOR NESTA SEXTA-FEIRA PARA TRABALHADORES"
+      ],
+      "thumbnail": [
+        "SALÁRIO MÍNIMO SOBE PARA R$ 1.743 E ENTRA EM VIGOR NESTA SEXTA-FEIRA PARA TRABALHADORES"
+      ]
+    },
+    {
+      "id": "n-b7f5b1efdd860b68b2824b71",
+      "cat": "Brasil",
+      "type": "Notícias",
+      "title": "Novo limite de faturamento do MEI entra em vigor nesta sexta-feira (1º); veja o que muda",
+      "source": "jovempan.com.br",
+      "date": "01/01",
+      "url": "https://jovempan.com.br/economia/novo-limite-de-faturamento-do-mei-entra-em-vigor-nesta-sexta-feira-1o-veja-o-que-muda/",
+      "youtube": [
+        "NOVO LIMITE DE FATURAMENTO PARA O MEI PASSA A VALER E ALTERA REGRAS PARA EMPREENDEDORES"
+      ],
+      "thumbnail": [
+        "NOVO LIMITE DE FATURAMENTO PARA O MEI PASSA A VALER E ALTERA REGRAS PARA EMPREENDEDORES"
       ]
     },
     {
@@ -98,190 +165,115 @@
       "date": "01/01",
       "url": "https://www1.folha.uol.com.br/mercado/2027/01/lcis-e-lcas-passam-a-pagar-ir-de-5-a-partir-desta-sexta-feira-1o-entenda-o-que-muda.shtml",
       "youtube": [
-        "INVESTIMENTOS EM LCIS E LCAS AGORA POSSUEM IMPOSTO DE RENDA DE CINCO POR CENTO NO BRASIL"
+        "INVESTIMENTOS EM LCIS E LCAS AGORA TERÃO TRIBUTAÇÃO DE IMPOSTO DE RENDA DE CINCO POR CENTO"
       ],
       "thumbnail": [
-        "INVESTIMENTOS EM LCIS E LCAS AGORA POSSUEM IMPOSTO DE RENDA DE CINCO POR CENTO NO BRASIL"
+        "INVESTIMENTOS EM LCIS E LCAS AGORA TERÃO TRIBUTAÇÃO DE IMPOSTO DE RENDA DE CINCO POR CENTO"
       ]
     },
     {
-      "id": "n-095310740473b67deb334d54",
+      "id": "n-656b49c6f8a5eae26dc65a59",
       "cat": "Brasil",
       "type": "Política e instituições",
-      "title": "Lula inicia 4º mandato com vagas abertas em tribunais e cobrança por igualdade de gênero",
-      "source": "www.estadao.com.br",
+      "title": "Segurança pública em 2027: o que o governo pode mudar no combate às facções?",
+      "source": "www.infomoney.com.br",
       "date": "01/01",
-      "url": "https://www.estadao.com.br/politica/lula-inicia-4-mandato-com-vagas-abertas-em-tribunais-e-cobranca-por-igualdade-de-genero/",
+      "url": "https://www.infomoney.com.br/politica/seguranca-publica-em-2027-o-que-o-governo-pode-mudar-no-combate-as-faccoes/",
       "youtube": [
-        "PRESIDENTE LULA COMEÇA NOVO MANDATO COM DESAFIOS EM TRIBUNAIS E PRESSÃO POR MAIS MULHERES"
+        "GOVERNO FEDERAL PREPARA ESTRATÉGIAS PARA ENFRENTAR FACÇÕES CRIMINOSAS NO NOVO ANO DE 2027"
       ],
       "thumbnail": [
-        "PRESIDENTE LULA COMEÇA NOVO MANDATO COM DESAFIOS EM TRIBUNAIS E PRESSÃO POR MAIS MULHERES"
+        "GOVERNO FEDERAL PREPARA ESTRATÉGIAS PARA ENFRENTAR FACÇÕES CRIMINOSAS NO NOVO ANO DE 2027"
       ]
     },
     {
-      "id": "n-5c80cfd006d6c80283c4b6dc",
-      "cat": "Brasil",
-      "type": "Política e instituições",
-      "title": "O ‘prêmio de consolação’ que Marina Silva pode receber de Lula",
-      "source": "www.estadao.com.br",
-      "date": "01/01",
-      "url": "https://www.estadao.com.br/politica/coluna-do-estadao/o-premio-de-consolacao-que-marina-silva-pode-receber-de-lula/",
-      "youtube": [
-        "POSSÍVEL NOVO CARGO PARA MARINA SILVA APÓS SAÍDA DO MINISTÉRIO DO MEIO AMBIENTE NO GOVERNO"
-      ],
-      "thumbnail": [
-        "POSSÍVEL NOVO CARGO PARA MARINA SILVA APÓS SAÍDA DO MINISTÉRIO DO MEIO AMBIENTE NO GOVERNO"
-      ]
-    },
-    {
-      "id": "n-1c92ba4aa67e9c51d3385fdf",
-      "cat": "Brasil",
-      "type": "Política e instituições",
-      "title": "Estímulos do governo esbarram em dívidas e não impulsionam o consumo",
-      "source": "www.estadao.com.br",
-      "date": "01/01",
-      "url": "https://www.estadao.com.br/economia/estimulos-do-governo-esbarram-em-dividas-e-nao-impulsionam-o-consumo/",
-      "youtube": [
-        "MEDIDAS DE ESTÍMULO DO GOVERNO FALHAM AO TENTAR IMPULSIONAR CONSUMO EM MEIO AO ENDIVIDAMENTO"
-      ],
-      "thumbnail": [
-        "MEDIDAS DE ESTÍMULO DO GOVERNO FALHAM AO TENTAR IMPULSIONAR CONSUMO EM MEIO AO ENDIVIDAMENTO"
-      ]
-    },
-    {
-      "id": "n-e83125332cf4e23aca999733",
-      "cat": "Brasil",
-      "type": "Economia e impostos",
-      "title": "Petróleo e exportação devem ajudar PIB em 2027, mas há risco de recessão",
-      "source": "economia.uol.com.br",
-      "date": "01/01",
-      "url": "https://economia.uol.com.br/noticias/redacao/2027/01/01/petroleo-e-exportacao-devem-ajudar-o-pib-em-2027-mas-ha-risco-de-recessao.htm",
-      "youtube": [
-        "PROJEÇÕES PARA O PIB BRASILEIRO EM 2027 INDICAM FORÇA DAS EXPORTAÇÕES MAS ALERTA DE QUEDA"
-      ],
-      "thumbnail": [
-        "PROJEÇÕES PARA O PIB BRASILEIRO EM 2027 INDICAM FORÇA DAS EXPORTAÇÕES MAS ALERTA DE QUEDA"
-      ]
-    },
-    {
-      "id": "n-4e634d79d3194142a4f8330c",
+      "id": "n-2d328ec0d4d97b43989fd6ad",
       "cat": "Brasil",
       "type": "Notícias",
-      "title": "Do presidente ao goleiro: América muda quase tudo para tentar se reerguer em 2027",
-      "source": "www.otempo.com.br",
+      "title": "SP tem alta de homicídios em novembro em meio a apuração sobre corpos desovados; roubos caem",
+      "source": "tnonline.uol.com.br",
       "date": "01/01",
-      "url": "https://www.otempo.com.br/sports/america/2027/1/1/do-presidente-ao-goleiro-america-muda-quase-tudo-para-tentar-se-reerguer-em-2027",
+      "url": "https://tnonline.uol.com.br/noticias/cotidiano/sp-tem-alta-de-homicidios-em-novembro-em-meio-a-apuracao-sobre-corpos-desovados-roubos-caem-1186602",
       "youtube": [
-        "AMÉRICA MINEIRA PASSA POR REFORMULAÇÃO TOTAL NA GESTÃO E ELENCO BUSCANDO REAÇÃO EM 2027"
+        "SÃO PAULO REGISTRA AUMENTO EM CASOS DE HOMICÍDIOS ENQUANTO ROUBOS APRESENTAM QUEDA NO ESTADO"
       ],
       "thumbnail": [
-        "AMÉRICA MINEIRA PASSA POR REFORMULAÇÃO TOTAL NA GESTÃO E ELENCO BUSCANDO REAÇÃO EM 2027"
-      ]
-    },
-    {
-      "id": "n-c590f4f9846e5596cc9791f7",
-      "cat": "Brasil",
-      "type": "Notícias",
-      "title": "Calendário da inovação 2027: veja quais são os principais eventos de tecnologia e negócios deste ano",
-      "source": "valor.globo.com",
-      "date": "01/01",
-      "url": "https://valor.globo.com/inovacao/noticia/2027/01/01/calendario-da-inovacao-2027-veja-quais-sao-os-principais-eventos-de-tecnologia-e-negocios-deste-ano.ghtml",
-      "youtube": [
-        "PRINCIPAIS EVENTOS DE TECNOLOGIA E INOVAÇÃO AGENDADOS PARA O SETOR EMPRESARIAL EM 2027"
-      ],
-      "thumbnail": [
-        "PRINCIPAIS EVENTOS DE TECNOLOGIA E INOVAÇÃO AGENDADOS PARA O SETOR EMPRESARIAL EM 2027"
-      ]
-    },
-    {
-      "id": "n-37562df3e54472f07d429fad",
-      "cat": "Brasil",
-      "type": "Notícias",
-      "title": "Dez acontecimentos que marcaram o setor automotivo no Brasil e no mundo",
-      "source": "www.terra.com.br",
-      "date": "01/01",
-      "url": "https://www.terra.com.br/noticias/dez-acontecimentos-que-marcaram-o-setor-automotivo-no-brasil-e-no-mundo,c791c1541b97c9420cb70a439b16f27es39i4e55.html",
-      "youtube": [
-        "BALANÇO DOS DEZ PRINCIPAIS FATOS QUE MOLDARAM A INDÚSTRIA AUTOMOTIVA NO ANO QUE PASSOU"
-      ],
-      "thumbnail": [
-        "BALANÇO DOS DEZ PRINCIPAIS FATOS QUE MOLDARAM A INDÚSTRIA AUTOMOTIVA NO ANO QUE PASSOU"
+        "SÃO PAULO REGISTRA AUMENTO EM CASOS DE HOMICÍDIOS ENQUANTO ROUBOS APRESENTAM QUEDA NO ESTADO"
       ]
     },
     {
       "id": "n-96efecb7fe0dc29674c5e457",
       "cat": "Mundo",
       "type": "Crises e geopolítica",
-      "title": "EUA aumentam tarifa sobre automóveis canadenses para 35%, intensificando guerra comercial",
+      "title": "EUA aumentam tarifa sobre autos canadenses para 35% de 25%, intensificando guerra comercial",
       "source": "www.straitstimes.com",
       "date": "01/01",
       "url": "https://www.straitstimes.com/world/united-states/us-raises-tariff-on-canadian-passenger-vehicles-to-35-from-25",
       "youtube": [
-        "EUA ELEVAM TARIFAS PARA CARROS CANADENSES E ACIRRAM TENSÃO COMERCIAL ENTRE OS DOIS PAÍSES"
+        "TRUMP ELEVA TAXAS DE IMPORTAÇÃO SOBRE VEÍCULOS DO CANADÁ EM MEIO A GUERRA COMERCIAL"
       ],
       "thumbnail": [
-        "EUA ELEVAM TARIFAS PARA CARROS CANADENSES E ACIRRAM TENSÃO COMERCIAL ENTRE OS DOIS PAÍSES"
+        "TRUMP ELEVA TAXAS DE IMPORTAÇÃO SOBRE VEÍCULOS DO CANADÁ EM MEIO A GUERRA COMERCIAL"
       ]
     },
     {
-      "id": "n-a841fe578428b6961204e53d",
+      "id": "n-a739983eabf3e24c2fe7db41",
       "cat": "Mundo",
-      "type": "Crises e geopolítica",
-      "title": "Ucrânia relata seis civis mortos durante trégua de Ano Novo com a Rússia",
-      "source": "www.aljazeera.com",
+      "type": "Notícias",
+      "title": "Trump sanciona lei que proíbe carros chineses nos EUA por no mínimo 15 anos",
+      "source": "tnonline.uol.com.br",
       "date": "01/01",
-      "url": "https://www.aljazeera.com/news/2027/1/1/ukraine-reports-six-civilians-killed-during-new-year-truce-with-russia?traffic_source=rss",
+      "url": "https://tnonline.uol.com.br/noticias/economia/trump-sanciona-lei-que-proibe-carros-chineses-nos-eua-por-no-minimo-15-anos-1186598",
       "youtube": [
-        "TRÉGUA DE ANO NOVO É VIOLADA COM MORTE DE SEIS CIVIS EM CONFLITO NA UCRÂNIA"
+        "DONALD TRUMP ASSINA LEI QUE VETA VENDA DE VEÍCULOS CHINESES NOS ESTADOS UNIDOS POR 15 ANOS"
       ],
       "thumbnail": [
-        "TRÉGUA DE ANO NOVO É VIOLADA COM MORTE DE SEIS CIVIS EM CONFLITO NA UCRÂNIA"
+        "DONALD TRUMP ASSINA LEI QUE VETA VENDA DE VEÍCULOS CHINESES NOS ESTADOS UNIDOS POR 15 ANOS"
       ]
     },
     {
       "id": "n-3994f8f21945f7c4cb3aeb6e",
       "cat": "Mundo",
       "type": "Escândalos e justiça",
-      "title": "Tribunal chinês declara falência da principal unidade imobiliária da Evergrande",
+      "title": "Tribunal da China declara falência da principal unidade imobiliária da Evergrande",
       "source": "www.straitstimes.com",
       "date": "01/01",
       "url": "https://www.straitstimes.com/business/china-court-declares-evergrandes-main-property-unit-bankrupt",
       "youtube": [
-        "JUSTIÇA CHINESA DECRETA FALÊNCIA DA PRINCIPAL UNIDADE IMOBILIÁRIA DA GIGANTE EVERGRANDE"
+        "JUSTIÇA CHINESA DECRETA FALÊNCIA DA MAIOR UNIDADE IMOBILIÁRIA DA GIGANTE EVERGRANDE"
       ],
       "thumbnail": [
-        "JUSTIÇA CHINESA DECRETA FALÊNCIA DA PRINCIPAL UNIDADE IMOBILIÁRIA DA GIGANTE EVERGRANDE"
+        "JUSTIÇA CHINESA DECRETA FALÊNCIA DA MAIOR UNIDADE IMOBILIÁRIA DA GIGANTE EVERGRANDE"
+      ]
+    },
+    {
+      "id": "n-7abf2ec801b25a363f78f0a7",
+      "cat": "Mundo",
+      "type": "Política e instituições",
+      "title": "Dentro do plano de Netanyahu para derrubar o governo israelense que acabou de destituí-lo",
+      "source": "www.cnn.com",
+      "date": "01/01",
+      "url": "https://www.cnn.com/2027/01/01/middleeast/netanyahu-protests-eisenkot-israel-government",
+      "youtube": [
+        "NETANYAHU ARTICULA PLANO PARA DERRUBAR GOVERNO ISRAELENSE APÓS PERDER O CARGO DE PRIMEIRO-MINISTRO"
+      ],
+      "thumbnail": [
+        "NETANYAHU ARTICULA PLANO PARA DERRUBAR GOVERNO ISRAELENSE APÓS PERDER O CARGO DE PRIMEIRO-MINISTRO"
       ]
     },
     {
       "id": "n-8be2c2a02470aa3d7c3ef287",
       "cat": "Mundo",
       "type": "Crises e geopolítica",
-      "title": "Irã sediará chanceleres de cinco nações para conversas sobre segurança regional",
+      "title": "Irã sediará ministros das Relações Exteriores de cinco nações para conversas sobre segurança regional",
       "source": "www.aljazeera.com",
       "date": "01/01",
       "url": "https://www.aljazeera.com/news/2027/1/1/iran-to-host-foreign-ministers-of-five-nations-for-regional-security-talks?traffic_source=rss",
       "youtube": [
-        "IRÃ RECEBE MINISTROS DE CINCO NAÇÕES PARA DEBATER SEGURANÇA NA REGIÃO DO ORIENTE MÉDIO"
+        "IRÃ RECEBE CHANCELERES DE CINCO PAÍSES PARA DISCUTIR A SEGURANÇA NA REGIÃO DO ORIENTE MÉDIO"
       ],
       "thumbnail": [
-        "IRÃ RECEBE MINISTROS DE CINCO NAÇÕES PARA DEBATER SEGURANÇA NA REGIÃO DO ORIENTE MÉDIO"
-      ]
-    },
-    {
-      "id": "n-d88db09c82569082a10dd46e",
-      "cat": "Mundo",
-      "type": "Notícias",
-      "title": "Pequim promete 'contramedidas' após os EUA proibirem vendas de carros chineses",
-      "source": "www.channelnewsasia.com",
-      "date": "01/01",
-      "url": "https://www.channelnewsasia.com/east-asia/us-chinese-car-sales-ban-beijing-countermeasures-6745651",
-      "youtube": [
-        "CHINA PROMETE RETALIAÇÃO CONTRA EUA APÓS VETO A VENDAS DE VEÍCULOS DE FABRICAÇÃO CHINESA"
-      ],
-      "thumbnail": [
-        "CHINA PROMETE RETALIAÇÃO CONTRA EUA APÓS VETO A VENDAS DE VEÍCULOS DE FABRICAÇÃO CHINESA"
+        "IRÃ RECEBE CHANCELERES DE CINCO PAÍSES PARA DISCUTIR A SEGURANÇA NA REGIÃO DO ORIENTE MÉDIO"
       ]
     },
     {
@@ -293,135 +285,135 @@
       "date": "01/01",
       "url": "https://www.straitstimes.com/world/raul-castro-says-cuba-can-overcome-all-obstacles-in-first-remarks-since-us-attack",
       "youtube": [
-        "CASTRO PROMETE SUPERAÇÃO DE OBSTÁCULOS APÓS ATAQUE DOS EUA EM MENSAGEM AOS CUBANOS"
+        "CASTRO PROMETE SUPERAR OBSTÁCULOS APÓS ATAQUE DOS ESTADOS UNIDOS CONTRA O TERRITÓRIO CUBANO"
       ],
       "thumbnail": [
-        "CASTRO PROMETE SUPERAÇÃO DE OBSTÁCULOS APÓS ATAQUE DOS EUA EM MENSAGEM AOS CUBANOS"
+        "CASTRO PROMETE SUPERAR OBSTÁCULOS APÓS ATAQUE DOS ESTADOS UNIDOS CONTRA O TERRITÓRIO CUBANO"
       ]
     },
     {
-      "id": "n-79ae1a0dc3fb6d78fdebcfc5",
-      "cat": "Mundo",
-      "type": "Crises e geopolítica",
-      "title": "Exportações sul-coreanas aumentam 68% em 2026 e atingem máximo histórico devido aos chips",
-      "source": "efe.com",
-      "date": "01/01",
-      "url": "https://efe.com/economia/2027-01-01/exportaciones-surcoreanas-2026/",
-      "youtube": [
-        "EXPORTAÇÕES DE CHIPS PELA COREIA DO SUL BATEM RECORDE E CRESCEM SESSENTA E OITO POR CENTO"
-      ],
-      "thumbnail": [
-        "EXPORTAÇÕES DE CHIPS PELA COREIA DO SUL BATEM RECORDE E CRESCEM SESSENTA E OITO POR CENTO"
-      ]
-    },
-    {
-      "id": "n-223508c3e256c097a49f47a2",
+      "id": "n-a4697552a4ec8c5ed9c0e5cb",
       "cat": "Mundo",
       "type": "Notícias",
-      "title": "2027: O superano eleitoral da Europa",
-      "source": "www.dw.com",
+      "title": "Paquistão registra ano mais mortal em mais de uma década com escalada da violência no Baluchistão",
+      "source": "timesofindia.indiatimes.com",
       "date": "01/01",
-      "url": "https://www.dw.com/de/2027-europas-superwahljahr/a-80262973?maca=de-rss-de-top-1016-rdf",
+      "url": "https://timesofindia.indiatimes.com/defence/international/pakistan-records-deadliest-year-in-over-a-decade-as-violence-escalates-in-balochistan/articleshow/137221902.cms",
       "youtube": [
-        "ANO DE 2027 É DEFINIDO COMO SUPERANO ELEITORAL COM ELEIÇÕES DECISIVAS POR TODA A EUROPA"
+        "PAQUISTÃO ENCERRA ANO MAIS VIOLENTO DA DÉCADA COM CRISE DE SEGURANÇA NO BALUCHISTÃO"
       ],
       "thumbnail": [
-        "ANO DE 2027 É DEFINIDO COMO SUPERANO ELEITORAL COM ELEIÇÕES DECISIVAS POR TODA A EUROPA"
+        "PAQUISTÃO ENCERRA ANO MAIS VIOLENTO DA DÉCADA COM CRISE DE SEGURANÇA NO BALUCHISTÃO"
       ]
     },
     {
-      "id": "n-df58922500af0e1970de6855",
+      "id": "n-e186576e6d33fbeb1a9b6598",
       "cat": "Mundo",
       "type": "Notícias",
-      "title": "Reino Unido é o primeiro país da Europa a proibir venda de cigarros para as novas gerações",
+      "title": "Trump anuncia Lee Zeldin como embaixador interino dos EUA na ONU",
+      "source": "jovempan.com.br",
+      "date": "01/01",
+      "url": "https://jovempan.com.br/mundo/trump-anuncia-lee-zeldin-como-embaixador-interino-dos-eua-na-onu/",
+      "youtube": [
+        "DONALD TRUMP ESCOLHE LEE ZELDIN PARA O CARGO DE EMBAIXADOR INTERINO DOS ESTADOS UNIDOS NA ONU"
+      ],
+      "thumbnail": [
+        "DONALD TRUMP ESCOLHE LEE ZELDIN PARA O CARGO DE EMBAIXADOR INTERINO DOS ESTADOS UNIDOS NA ONU"
+      ]
+    },
+    {
+      "id": "n-cee965ff7891ac1b59821c65",
+      "cat": "Mundo",
+      "type": "Notícias",
+      "title": "Equipes de resgate buscam sobreviventes após avalanche soterrar vilarejo na Caxemira indiana",
       "source": "g1.globo.com",
       "date": "01/01",
-      "url": "https://g1.globo.com/mundo/noticia/2027/01/01/reino-unido-proibe-venda-de-cigarros.ghtml",
+      "url": "https://g1.globo.com/mundo/noticia/2027/01/01/equipes-de-resgate-buscam-sobreviventes-avalanche-himalaia-caxemira.ghtml",
       "youtube": [
-        "REINO UNIDO VETA VENDA DE CIGARROS PARA NOVAS GERAÇÕES EM MEDIDA PIONEIRA NA EUROPA"
+        "BUSCAS CONTINUAM APÓS AVALANCHE DESTRUIR VILA NA REGIÃO DA CAXEMIRA INDIANA"
       ],
       "thumbnail": [
-        "REINO UNIDO VETA VENDA DE CIGARROS PARA NOVAS GERAÇÕES EM MEDIDA PIONEIRA NA EUROPA"
+        "BUSCAS CONTINUAM APÓS AVALANCHE DESTRUIR VILA NA REGIÃO DA CAXEMIRA INDIANA"
       ]
     },
     {
-      "id": "n-980e0e3f1bb6eb68d56f1a05",
+      "id": "n-22e9123c6233b4df3d1e6f1b",
       "cat": "Mundo",
       "type": "Notícias",
-      "title": "Mattarella: 'Conflitos de dramaticidade inusitada e ameaças nucleares'",
-      "source": "www.ansa.it",
+      "title": "Lei inovadora para criar uma geração 'livre de fumo' no Reino Unido entra em vigor",
+      "source": "www.aljazeera.com",
       "date": "01/01",
-      "url": "https://www.ansa.it/sito/notizie/politica/2027/01/01/mattarella-conflitti-di-inusitata-drammaticita-e-minacce-nucleari_f1a5ef3a-8fca-4823-9d61-75e37a9dc1b9.html",
+      "url": "https://www.aljazeera.com/news/2027/1/1/groundbreaking-law-to-create-smoke-free-generation-in-the-uk-comes-into-force?traffic_source=rss",
       "youtube": [
-        "MATTARELLA ALERTA PARA A DRAMÁTICA SITUAÇÃO DOS CONFLITOS MUNDIAIS E AMEAÇAS NUCLEARES"
+        "REINO UNIDO ENTRA EM VIGOR COM LEI PIONEIRA PARA ACABAR COM O TABAGISMO ENTRE JOVENS"
       ],
       "thumbnail": [
-        "MATTARELLA ALERTA PARA A DRAMÁTICA SITUAÇÃO DOS CONFLITOS MUNDIAIS E AMEAÇAS NUCLEARES"
+        "REINO UNIDO ENTRA EM VIGOR COM LEI PIONEIRA PARA ACABAR COM O TABAGISMO ENTRE JOVENS"
       ]
     }
   ],
   "photos": {
+    "n-bc0d0c4cdc64d3d661cdcecc": {
+      "unavailable": true
+    },
     "n-a9a9d18228733c4866bc14d3": {
+      "unavailable": true
+    },
+    "n-a517aeae5e7126b717ef30b6": {
       "unavailable": true
     },
     "n-f7caea68603c4cd88d7de0d4": {
       "unavailable": true
     },
-    "n-656b49c6f8a5eae26dc65a59": {
+    "n-6815b7ac292584a91abd323d": {
+      "unavailable": true
+    },
+    "n-726b2220a9d764c0b4e03e2d": {
+      "unavailable": true
+    },
+    "n-ba1953475dbf66dcf5768f20": {
+      "unavailable": true
+    },
+    "n-b7f5b1efdd860b68b2824b71": {
       "unavailable": true
     },
     "n-7d8bbb221de107a51ba6f6dd": {
       "unavailable": true
     },
-    "n-095310740473b67deb334d54": {
+    "n-656b49c6f8a5eae26dc65a59": {
       "unavailable": true
     },
-    "n-5c80cfd006d6c80283c4b6dc": {
-      "unavailable": true
-    },
-    "n-1c92ba4aa67e9c51d3385fdf": {
-      "unavailable": true
-    },
-    "n-e83125332cf4e23aca999733": {
-      "unavailable": true
-    },
-    "n-4e634d79d3194142a4f8330c": {
-      "unavailable": true
-    },
-    "n-c590f4f9846e5596cc9791f7": {
-      "unavailable": true
-    },
-    "n-37562df3e54472f07d429fad": {
+    "n-2d328ec0d4d97b43989fd6ad": {
       "unavailable": true
     },
     "n-96efecb7fe0dc29674c5e457": {
       "unavailable": true
     },
-    "n-a841fe578428b6961204e53d": {
+    "n-a739983eabf3e24c2fe7db41": {
       "unavailable": true
     },
     "n-3994f8f21945f7c4cb3aeb6e": {
       "unavailable": true
     },
-    "n-8be2c2a02470aa3d7c3ef287": {
+    "n-7abf2ec801b25a363f78f0a7": {
       "unavailable": true
     },
-    "n-d88db09c82569082a10dd46e": {
+    "n-8be2c2a02470aa3d7c3ef287": {
       "unavailable": true
     },
     "n-9b213d8bd885439646e9714f": {
       "unavailable": true
     },
-    "n-79ae1a0dc3fb6d78fdebcfc5": {
+    "n-a4697552a4ec8c5ed9c0e5cb": {
       "unavailable": true
     },
-    "n-223508c3e256c097a49f47a2": {
+    "n-e186576e6d33fbeb1a9b6598": {
       "unavailable": true
     },
-    "n-df58922500af0e1970de6855": {
+    "n-cee965ff7891ac1b59821c65": {
       "unavailable": true
     },
-    "n-980e0e3f1bb6eb68d56f1a05": {
+    "n-22e9123c6233b4df3d1e6f1b": {
       "unavailable": true
     }
   },
