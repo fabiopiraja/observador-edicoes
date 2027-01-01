@@ -2,148 +2,164 @@
   "schema": 1,
   "status": "publicada",
   "date": "2027-01-01",
-  "updatedAt": "2027-01-01T06:02:58.279616-03:00",
-  "lead": "n-a517aeae5e7126b717ef30b6",
+  "updatedAt": "2027-01-01T07:02:53.298218-03:00",
+  "lead": "n-1cd8bab25662f85c30803ca2",
   "cover": [
-    "n-bcbfe23e8f4f3072dacc4bee",
-    "n-192770d883fce5b7e8ffa089",
-    "n-0fa16408c05f4079761821bc",
-    "n-8e3cfe7b43651a8b0abec6eb",
-    "n-a517aeae5e7126b717ef30b6",
-    "n-37733d43a48d94ea6c38e3e0",
+    "n-426ce0b55e1e375a9a74daaf",
+    "n-03578ba62830c8c39ddcee06",
+    "n-bf9b2ec32904bcd4014e1678",
+    "n-45b8614e016a64f40dd618e8",
+    "n-1cd8bab25662f85c30803ca2",
     "n-221e382a149d3e0e2b8fd649",
-    "n-4835704706821835aea1eda4",
+    "n-b0fd77e0ab738ca181725e14",
+    "n-37733d43a48d94ea6c38e3e0",
     "n-e1f036ecd4766e88e9e68ef7"
   ],
   "daily": {
     "Brasil": [
-      "n-a517aeae5e7126b717ef30b6",
-      "n-bcbfe23e8f4f3072dacc4bee",
-      "n-192770d883fce5b7e8ffa089",
-      "n-0fa16408c05f4079761821bc",
-      "n-8e3cfe7b43651a8b0abec6eb"
+      "n-1cd8bab25662f85c30803ca2",
+      "n-426ce0b55e1e375a9a74daaf",
+      "n-03578ba62830c8c39ddcee06",
+      "n-bf9b2ec32904bcd4014e1678",
+      "n-45b8614e016a64f40dd618e8"
     ],
     "Mundo": [
-      "n-37733d43a48d94ea6c38e3e0",
       "n-221e382a149d3e0e2b8fd649",
-      "n-4835704706821835aea1eda4",
+      "n-b0fd77e0ab738ca181725e14",
+      "n-37733d43a48d94ea6c38e3e0",
       "n-e1f036ecd4766e88e9e68ef7",
       "n-79ae1a0dc3fb6d78fdebcfc5"
     ]
   },
   "videoTitles": [
-    "MINISTÉRIO DE LULA E AÇÕES DA ECONOMIA NO BRASIL / NOVO GOVERNO E IMPACTO NOS SALÁRIOS",
-    "BRASIL SOB NOVO COMANDO POLÍTICO E REFORMA NO SALÁRIO MÍNIMO / LULA E O DESAFIO FISCAL"
+    "DESAFIOS DO GOVERNO LULA NO BRASIL / CRISE NA FRONTEIRA E AVANÇO DA GUERRA NO SUDÃO",
+    "OPOSIÇÃO AO GOVERNO LULA E ESCOLHA DE MINISTRO / MUDANÇA NA GEOPOLÍTICA COM ELEIÇÕES NOS EUA"
   ],
   "coverThumbnails": [
-    "LULA ANUNCIA NOVA EQUIPE MINISTERIAL COM EXCLUSÃO DE MARINA SILVA DO PRIMEIRO ESCALÃO",
-    "SALÁRIO MÍNIMO DE R$ 1.743 ENTRA EM VIGOR E ALTERA PAGAMENTOS DE APOSENTADOS DO INSS",
-    "ELEIÇÕES E NOVA MAIORIA NO CONGRESSO AMERICANO DOMINAM O CENÁRIO POLÍTICO EM 2027"
+    "LULA INICIA QUARTO MANDATO PRESIDENCIAL SOB O PESO DE PROMESSAS ANTIGAS NÃO CUMPRIDAS",
+    "NOMEAÇÃO DE MARCO AURÉLIO DE CARVALHO PARA A JUSTIÇA GERA DESGASTE NO GOVERNO LULA",
+    "TRUMP ADIA ATAQUE MILITAR AO IRÃ APÓS DISCURSO AGRESSIVO EM MEIO À CRISE NO MÉDIO ORIENTE",
+    "VITÓRIA DEMOCRATA NOS ESTADOS UNIDOS RECONFIGURA A AGENDA ELEITORAL E A POLÍTICA PARA CUBA"
   ],
   "news": [
     {
-      "id": "n-a517aeae5e7126b717ef30b6",
+      "id": "n-1cd8bab25662f85c30803ca2",
       "cat": "Brasil",
       "type": "Política e instituições",
-      "title": "Lula revela seus 41 ministros, fora a paladina ambiental Marina Silva",
-      "source": "www.ansa.it",
-      "date": "31/12",
-      "url": "https://www.ansa.it/sito/notizie/mondo/americalatina/2026/12/31/lula-svela-i-suoi-41-ministri-fuori-la-paladina-ambientale-marina-silva_84485fa3-a91c-4c0a-8bef-4c7e5b557a54.html",
+      "title": "Lula 4 vai começar com promessas ainda não cumpridas de terceiro mandato",
+      "source": "noticias.uol.com.br",
+      "date": "01/01",
+      "url": "https://noticias.uol.com.br/politica/ultimas-noticias/2027/01/01/lula-4-dara-inicio-com-promessas-nao-cumpridas-de-2023.ghtm",
       "youtube": [
-        "LULA ANUNCIA 41 MINISTROS E MARINA SILVA FICA FORA DA NOVA EQUIPE DE GOVERNO"
+        "LULA INICIA QUARTO MANDATO SOB COBRANÇA POR PROMESSAS PENDENTES DO GOVERNO ANTERIOR"
       ],
       "thumbnail": [
-        "LULA ANUNCIA 41 MINISTROS E MARINA SILVA FICA FORA DA NOVA EQUIPE DE GOVERNO"
+        "LULA INICIA QUARTO MANDATO SOB COBRANÇA POR PROMESSAS PENDENTES DO GOVERNO ANTERIOR"
       ]
     },
     {
-      "id": "n-bcbfe23e8f4f3072dacc4bee",
+      "id": "n-426ce0b55e1e375a9a74daaf",
       "cat": "Brasil",
       "type": "Política e instituições",
-      "title": "Expectativas modestas para Lula 4",
-      "source": "www1.folha.uol.com.br",
+      "title": "Lula nomeia Marco Aurélio de Carvalho ministro da Justiça; entenda a polêmica",
+      "source": "www.gazetadopovo.com.br",
       "date": "31/12",
-      "url": "https://www1.folha.uol.com.br/opiniao/2026/12/expectativas-modestas-para-lula-4.shtml",
+      "url": "https://www.gazetadopovo.com.br/republica/lula-nomeia-advogado-do-proprio-filho-para-chefiar-o-ministerio-da-justica/",
       "youtube": [
-        "ANALISTAS APONTAM EXPECTATIVAS MODESTAS PARA O INÍCIO DO QUARTO MANDATO DO PRESIDENTE LULA"
+        "POLÊMICA ENVOLVE NOMEAÇÃO DE MARCO AURÉLIO DE CARVALHO PARA COMANDAR MINISTÉRIO DA JUSTIÇA"
       ],
       "thumbnail": [
-        "ANALISTAS APONTAM EXPECTATIVAS MODESTAS PARA O INÍCIO DO QUARTO MANDATO DO PRESIDENTE LULA"
+        "POLÊMICA ENVOLVE NOMEAÇÃO DE MARCO AURÉLIO DE CARVALHO PARA COMANDAR MINISTÉRIO DA JUSTIÇA"
       ]
     },
     {
-      "id": "n-192770d883fce5b7e8ffa089",
+      "id": "n-03578ba62830c8c39ddcee06",
       "cat": "Brasil",
-      "type": "Notícias",
-      "title": "Salário mínimo sobe para R$ 1.743 nesta sexta (1º) e muda aposentadorias do INSS",
-      "source": "www1.folha.uol.com.br",
-      "date": "01/01",
-      "url": "https://www1.folha.uol.com.br/mercado/2027/01/salario-minimo-sobe-para-r-1743-nesta-sexta-1o-e-muda-aposentadorias-do-inss.shtml",
+      "type": "Política e instituições",
+      "title": "Governo Lula reduz desconto na gasolina e prorroga desoneração",
+      "source": "www.gazetadopovo.com.br",
+      "date": "31/12",
+      "url": "https://www.gazetadopovo.com.br/republica/governo-lula-reduz-desconto-na-gasolina-e-mantem-desoneracao-ate-janeiro/",
       "youtube": [
-        "SALÁRIO MÍNIMO SOBE PARA R$ 1.743 E ALTERA VALORES DE APOSENTADORIAS DO INSS EM JANEIRO"
+        "GOVERNO FEDERAL AJUSTA DESCONTOS NA GASOLINA E MANTÉM POLÍTICA DE DESONERAÇÃO DE IMPOSTOS"
       ],
       "thumbnail": [
-        "SALÁRIO MÍNIMO SOBE PARA R$ 1.743 E ALTERA VALORES DE APOSENTADORIAS DO INSS EM JANEIRO"
+        "GOVERNO FEDERAL AJUSTA DESCONTOS NA GASOLINA E MANTÉM POLÍTICA DE DESONERAÇÃO DE IMPOSTOS"
       ]
     },
     {
-      "id": "n-0fa16408c05f4079761821bc",
+      "id": "n-bf9b2ec32904bcd4014e1678",
       "cat": "Brasil",
-      "type": "Notícias",
-      "title": "IPVA 2027: calendário já está disponível em 21 estados; veja datas e quais têm desconto",
-      "source": "g1.globo.com",
-      "date": "01/01",
-      "url": "https://g1.globo.com/carros/noticia/2027/01/01/ipva-2027-calendario.ghtml",
+      "type": "Escândalos e justiça",
+      "title": "Oposição condena escolha de advogado de Lulinha para a Justiça",
+      "source": "www.gazetadopovo.com.br",
+      "date": "31/12",
+      "url": "https://www.gazetadopovo.com.br/republica/advogado-de-lulinha-na-justica-coroa-uso-da-maquina-estatal-em-causa-propria/",
       "youtube": [
-        "CALENDÁRIO DO IPVA 2027 É DIVULGADO EM 21 ESTADOS COM OPÇÕES DE DESCONTO PARA PAGAMENTO"
+        "OPOSIÇÃO CRITICA INDICAÇÃO DE ADVOGADO LIGADO À FAMÍLIA DO PRESIDENTE PARA PASTA JUDICIAL"
       ],
       "thumbnail": [
-        "CALENDÁRIO DO IPVA 2027 É DIVULGADO EM 21 ESTADOS COM OPÇÕES DE DESCONTO PARA PAGAMENTO"
+        "OPOSIÇÃO CRITICA INDICAÇÃO DE ADVOGADO LIGADO À FAMÍLIA DO PRESIDENTE PARA PASTA JUDICIAL"
       ]
     },
     {
-      "id": "n-8e3cfe7b43651a8b0abec6eb",
+      "id": "n-45b8614e016a64f40dd618e8",
       "cat": "Brasil",
-      "type": "Trabalho e empresas",
-      "title": "Ano novo, regras novas: o que muda para MEIs, pequenas empresas, autônomos e quem quer se aposentar",
-      "source": "g1.globo.com",
-      "date": "01/01",
-      "url": "https://g1.globo.com/trabalho-e-carreira/noticia/2027/01/01/o-que-muda-para-meis-pequenas-empresas-autonomos-e-quem-quer-se-aposentar.ghtml",
+      "type": "Escândalos e justiça",
+      "title": "Ministro da Justiça distribui cargos a integrantes do Prerrogativas",
+      "source": "www.gazetadopovo.com.br",
+      "date": "31/12",
+      "url": "https://www.gazetadopovo.com.br/republica/novo-ministro-da-justica-distribui-cargos-a-integrantes-do-prerrogativas/",
       "youtube": [
-        "MUDANÇAS NAS REGRAS PARA MEIS E EMPRESAS ENTRAM EM VIGOR NESTE PRIMEIRO DIA DO ANO"
+        "MINISTÉRIO DA JUSTIÇA NOMEIA MEMBROS DO GRUPO PRERROGATIVAS PARA CARGOS ESTRATÉGICOS"
       ],
       "thumbnail": [
-        "MUDANÇAS NAS REGRAS PARA MEIS E EMPRESAS ENTRAM EM VIGOR NESTE PRIMEIRO DIA DO ANO"
+        "MINISTÉRIO DA JUSTIÇA NOMEIA MEMBROS DO GRUPO PRERROGATIVAS PARA CARGOS ESTRATÉGICOS"
       ]
     },
     {
-      "id": "n-4ebc73d39d66b1bd7f135d9b",
+      "id": "n-0998fe81f97173210ea3c576",
       "cat": "Brasil",
-      "type": "Crises e geopolítica",
-      "title": "BRB: Acordo e nova empresa tentam salvar banco da crise em 2027",
-      "source": "g1.globo.com",
-      "date": "01/01",
-      "url": "https://g1.globo.com/df/distrito-federal/noticia/2027/01/01/brb-comeca-2027-com-luz-no-fim-do-tunel-mas-ainda-endividado-e-sem-divulgar-balancos-entenda.ghtml",
+      "type": "Política e instituições",
+      "title": "PF prepara operação nacional para segurança da posse de Lula",
+      "source": "www.gazetadopovo.com.br",
+      "date": "31/12",
+      "url": "https://www.gazetadopovo.com.br/republica/pf-prepara-operacao-nacional-para-reforcar-seguranca-da-posse-de-lula/",
       "youtube": [
-        "BANCO BRB TENTA REESTRUTURAÇÃO COM ACORDO E CRIAÇÃO DE NOVA EMPRESA PARA SUPERAR CRISE"
+        "POLÍCIA FEDERAL ORGANIZA ESQUEMA ESPECIAL DE SEGURANÇA PARA A POSSE PRESIDENCIAL"
       ],
       "thumbnail": [
-        "BANCO BRB TENTA REESTRUTURAÇÃO COM ACORDO E CRIAÇÃO DE NOVA EMPRESA PARA SUPERAR CRISE"
+        "POLÍCIA FEDERAL ORGANIZA ESQUEMA ESPECIAL DE SEGURANÇA PARA A POSSE PRESIDENCIAL"
       ]
     },
     {
-      "id": "n-9636800acb990832c746c861",
+      "id": "n-e7c1b13ae8046543735c8700",
       "cat": "Brasil",
-      "type": "Crises e geopolítica",
-      "title": "Agrishow 2027: Presidente projeta retomada após crise no agro",
-      "source": "g1.globo.com",
+      "type": "Política e instituições",
+      "title": "Fachin, para limpar a sujeira no STF, inspire-se no 5º trabalho de Hércules",
+      "source": "noticias.uol.com.br",
       "date": "01/01",
-      "url": "https://g1.globo.com/sp/ribeirao-preto-franca/noticia/2027/01/01/presidente-da-agrishow-ve-retomada-em-2027-apos-um-dos-piores-ciclos-do-agro-nada-que-possa-atrapalhar.ghtml",
+      "url": "https://noticias.uol.com.br/colunas/walter-maierovitch/2027/01/01/stf-fachin-limpeza.htm",
       "youtube": [
-        "PRESIDENTE DO BRASIL PROJETA RETOMADA DO SETOR DO AGRONEGÓCIO DURANTE A AGRISHOW 2027"
+        "DESAFIOS INSTITUCIONAIS NO SUPREMO TRIBUNAL FEDERAL EXIGEM POSTURA MAIS RIGOROSA"
       ],
       "thumbnail": [
-        "PRESIDENTE DO BRASIL PROJETA RETOMADA DO SETOR DO AGRONEGÓCIO DURANTE A AGRISHOW 2027"
+        "DESAFIOS INSTITUCIONAIS NO SUPREMO TRIBUNAL FEDERAL EXIGEM POSTURA MAIS RIGOROSA"
+      ]
+    },
+    {
+      "id": "n-0b8e93fc6658fc71dcbc15e6",
+      "cat": "Brasil",
+      "type": "Política e instituições",
+      "title": "Fachin atende governo e suspende R$ 1,2 bilhão em precatórios",
+      "source": "www.gazetadopovo.com.br",
+      "date": "31/12",
+      "url": "https://www.gazetadopovo.com.br/republica/fachin-acolhe-pedido-do-governo-lula-e-suspende-r-12-bilhao-em-precatorios/",
+      "youtube": [
+        "MINISTRO FACHIN SUSPENDE PAGAMENTO DE MAIS DE UM BILHÃO EM PRECATÓRIOS APÓS PEDIDO"
+      ],
+      "thumbnail": [
+        "MINISTRO FACHIN SUSPENDE PAGAMENTO DE MAIS DE UM BILHÃO EM PRECATÓRIOS APÓS PEDIDO"
       ]
     },
     {
@@ -155,160 +171,175 @@
       "date": "01/01",
       "url": "https://g1.globo.com/am/amazonas/noticia/2027/01/01/massacre-do-compaj-completa-dez-anos-chacina-em-presidio-no-am-com-56-mortos-foi-a-maior-desde-carandiru.ghtml",
       "youtube": [
-        "DEZ ANOS APÓS MASSACRE NO COMPAJ, BRASIL AINDA ENFRENTA CRISE DE VIOLÊNCIA EM PRESÍDIOS"
+        "DÉCADA APÓS MASSACRE DO COMPAJ, SEGURANÇA NO SISTEMA PRISIONAL AINDA É TENSÃO NACIONAL"
       ],
       "thumbnail": [
-        "DEZ ANOS APÓS MASSACRE NO COMPAJ, BRASIL AINDA ENFRENTA CRISE DE VIOLÊNCIA EM PRESÍDIOS"
+        "DÉCADA APÓS MASSACRE DO COMPAJ, SEGURANÇA NO SISTEMA PRISIONAL AINDA É TENSÃO NACIONAL"
       ]
     },
     {
-      "id": "n-cac927db35c3f161cde36fe2",
+      "id": "n-8e3cfe7b43651a8b0abec6eb",
       "cat": "Brasil",
-      "type": "Economia e impostos",
-      "title": "Preço médio da gasolina pode subir para R$ 6,49 em BH após corte parcial de tributos federais",
-      "source": "www.otempo.com.br",
-      "date": "31/12",
-      "url": "https://www.otempo.com.br/economia/2026/12/31/preco-medio-da-gasolina-pode-subir-para-r-6-49-em-bh-apos-corte-parcial-de-tributos-federais",
-      "youtube": [
-        "GASOLINA PODE ATINGIR R$ 6,49 EM BELO HORIZONTE APÓS ALTERAÇÕES EM TRIBUTOS FEDERAIS"
-      ],
-      "thumbnail": [
-        "GASOLINA PODE ATINGIR R$ 6,49 EM BELO HORIZONTE APÓS ALTERAÇÕES EM TRIBUTOS FEDERAIS"
-      ]
-    },
-    {
-      "id": "n-e879c02660a376ef0f9f5ab8",
-      "cat": "Brasil",
-      "type": "Notícias",
-      "title": "Temporal deixa mais de 300 mil imóveis sem energia no RS na véspera do Ano-Novo",
-      "source": "www.otempo.com.br",
-      "date": "31/12",
-      "url": "https://www.otempo.com.br/brasil/2026/12/31/temporal-deixa-mais-de-300-mil-imoveis-sem-energia-no-rs-na-vespera-do-ano-novo",
-      "youtube": [
-        "TEMPORAL ATINGE O RIO GRANDE DO SUL E DEIXA 300 MIL IMÓVEIS SEM ENERGIA ELÉTRICA"
-      ],
-      "thumbnail": [
-        "TEMPORAL ATINGE O RIO GRANDE DO SUL E DEIXA 300 MIL IMÓVEIS SEM ENERGIA ELÉTRICA"
-      ]
-    },
-    {
-      "id": "n-42a33e287f9f1d3ca41559d8",
-      "cat": "Brasil",
-      "type": "Notícias",
-      "title": "Daniel Vorcaro tem alta e deixa hospital em Brasília após dois dias internado com dores abdominais",
-      "source": "www.estadao.com.br",
-      "date": "31/12",
-      "url": "https://www.estadao.com.br/politica/daniel-vorcaro-tem-alta-e-deixa-hospital-em-brasilia-apos-dois-dias-internado-com-dores-abdominais-npr/",
-      "youtube": [
-        "DANIEL VORCARO RECEBE ALTA MÉDICA APÓS DOIS DIAS DE INTERNAÇÃO EM HOSPITAL DE BRASÍLIA"
-      ],
-      "thumbnail": [
-        "DANIEL VORCARO RECEBE ALTA MÉDICA APÓS DOIS DIAS DE INTERNAÇÃO EM HOSPITAL DE BRASÍLIA"
-      ]
-    },
-    {
-      "id": "n-37733d43a48d94ea6c38e3e0",
-      "cat": "Mundo",
-      "type": "Crises e geopolítica",
-      "title": "2027: nova maioria democrata nos EUA e eleições fundamentais enquanto o noticiário olha para Cuba",
-      "source": "efe.com",
+      "type": "Trabalho e empresas",
+      "title": "Ano novo, regras novas: o que muda para MEIs, pequenas empresas, autônomos e quem quer se aposentar",
+      "source": "g1.globo.com",
       "date": "01/01",
-      "url": "https://efe.com/mundo/2027-01-01/2027-mayoria-democrata-eeuu-comicios-clave-cuba/",
+      "url": "https://g1.globo.com/trabalho-e-carreira/noticia/2027/01/01/o-que-muda-para-meis-pequenas-empresas-autonomos-e-quem-quer-se-aposentar.ghtml",
       "youtube": [
-        "NOVA MAIORIA DEMOCRATA NO CONGRESSO DOS EUA E ATENÇÃO POLÍTICA VOLTADA PARA CUBA EM 2027"
+        "NOVA LEGISLAÇÃO ENTRA EM VIGOR E ALTERA ROTINA DE MEIS E REGRAS DE APOSENTADORIA"
       ],
       "thumbnail": [
-        "NOVA MAIORIA DEMOCRATA NO CONGRESSO DOS EUA E ATENÇÃO POLÍTICA VOLTADA PARA CUBA EM 2027"
+        "NOVA LEGISLAÇÃO ENTRA EM VIGOR E ALTERA ROTINA DE MEIS E REGRAS DE APOSENTADORIA"
+      ]
+    },
+    {
+      "id": "n-7567f64849882da6f93c73ff",
+      "cat": "Brasil",
+      "type": "Notícias",
+      "title": "Norte concentra 58% do dinheiro apreendido pela PF em casos eleitorais",
+      "source": "noticias.uol.com.br",
+      "date": "01/01",
+      "url": "https://noticias.uol.com.br/colunas/artur-rodrigues/2027/01/01/norte-concentra-58-do-dinheiro-apreendido-pela-pf-em-casos-eleitorais.htm",
+      "youtube": [
+        "REGIÃO NORTE LÍDERA APREENSÕES DE DINHEIRO VINCULADO A ILÍCITOS ELEITORAIS PELA PF"
+      ],
+      "thumbnail": [
+        "REGIÃO NORTE LÍDERA APREENSÕES DE DINHEIRO VINCULADO A ILÍCITOS ELEITORAIS PELA PF"
       ]
     },
     {
       "id": "n-221e382a149d3e0e2b8fd649",
       "cat": "Mundo",
       "type": "Crises e geopolítica",
-      "title": "Guerra do Irã: Donald Trump critica Teerã e adia ataque",
+      "title": "Guerra com Irã: Donald Trump critica Teerã e adia ataque",
       "source": "www.spiegel.de",
       "date": "01/01",
       "url": "https://www.spiegel.de/ausland/iran-krieg-donald-trump-wettert-gegen-teheran-und-vertagt-angriff-a-de07650b-8fcd-48e7-a54c-82af58756770#ref=rss",
       "youtube": [
-        "TRUMP CRITICA O GOVERNO DO IRÃ E DECIDE ADIAR ATAQUE MILITAR NA REGIÃO"
+        "TENSÃO NO ORIENTE MÉDIO AUMENTA APÓS TRUMP ADIAR ATAQUE MILITAR CONTRA O GOVERNO DO IRÃ"
       ],
       "thumbnail": [
-        "TRUMP CRITICA O GOVERNO DO IRÃ E DECIDE ADIAR ATAQUE MILITAR NA REGIÃO"
+        "TENSÃO NO ORIENTE MÉDIO AUMENTA APÓS TRUMP ADIAR ATAQUE MILITAR CONTRA O GOVERNO DO IRÃ"
       ]
     },
     {
-      "id": "n-4835704706821835aea1eda4",
+      "id": "n-b0fd77e0ab738ca181725e14",
       "cat": "Mundo",
       "type": "Crises e geopolítica",
-      "title": "Ucrânia: Volodymyr Zelensky promete sucessos, adesão à UE e primeiros caças Gripen",
-      "source": "www.spiegel.de",
+      "title": "Alemanha 2027: Ucrânia, França e novas alianças",
+      "source": "www.dw.com",
       "date": "01/01",
-      "url": "https://www.spiegel.de/ausland/ukraine-wolodymyr-selenskyj-verspricht-erfolge-und-eu-mitgliedschaft-a-1ce05ddc-ce68-4ec7-b1ab-74874ab75ee3#ref=rss",
+      "url": "https://www.dw.com/en/germanys-foreign-policy-bets-on-ukraine-and-new-alliances/a-80314125?maca=en-rss-en-top-1022-xml-atom",
       "youtube": [
-        "ZELENSKY PROMETE ADESÃO À UNIÃO EUROPEIA E RECEBIMENTO DE CAÇAS GRIPEN PELA UCRÂNIA"
+        "NOVO CENÁRIO GEOPOLÍTICO NA EUROPA REORGANIZA ALIANÇAS E POSICIONAMENTO SOBRE A UCRÂNIA"
       ],
       "thumbnail": [
-        "ZELENSKY PROMETE ADESÃO À UNIÃO EUROPEIA E RECEBIMENTO DE CAÇAS GRIPEN PELA UCRÂNIA"
+        "NOVO CENÁRIO GEOPOLÍTICO NA EUROPA REORGANIZA ALIANÇAS E POSICIONAMENTO SOBRE A UCRÂNIA"
+      ]
+    },
+    {
+      "id": "n-37733d43a48d94ea6c38e3e0",
+      "cat": "Mundo",
+      "type": "Crises e geopolítica",
+      "title": "2027: nova maioria democrata nos EUA e eleições-chave enquanto a atualidade olha para Cuba",
+      "source": "efe.com",
+      "date": "01/01",
+      "url": "https://efe.com/mundo/2027-01-01/2027-mayoria-democrata-eeuu-comicios-clave-cuba/",
+      "youtube": [
+        "MAIORIA DEMOCRATA NOS ESTADOS UNIDOS DEFINE NOVO RUMO PARA ELEIÇÕES E RELAÇÕES COM CUBA"
+      ],
+      "thumbnail": [
+        "MAIORIA DEMOCRATA NOS ESTADOS UNIDOS DEFINE NOVO RUMO PARA ELEIÇÕES E RELAÇÕES COM CUBA"
       ]
     },
     {
       "id": "n-e1f036ecd4766e88e9e68ef7",
       "cat": "Mundo",
       "type": "Crises e geopolítica",
-      "title": "À medida que a guerra no Sudão se desloca para a fronteira com a Etiópia, aumentam os temores de um conflito mais amplo",
+      "title": "Conforme guerra no Sudão muda para a fronteira com a Etiópia, aumentam os temores de conflito mais amplo",
       "source": "www.aljazeera.com",
       "date": "01/01",
       "url": "https://www.aljazeera.com/news/2027/1/1/as-sudan-war-shifts-to-ethiopian-border-fears-of-a-wider-conflict-mount?traffic_source=rss",
       "youtube": [
-        "CONFLITO NO SUDÃO CHEGA À FRONTEIRA DA ETIÓPIA E GERA ALERTA DE GUERRA REGIONAL"
+        "EXPANSÃO DA GUERRA NO SUDÃO ATÉ A FRONTEIRA ETÍOPE GERA ALERTA DE CONFLITO REGIONAL"
       ],
       "thumbnail": [
-        "CONFLITO NO SUDÃO CHEGA À FRONTEIRA DA ETIÓPIA E GERA ALERTA DE GUERRA REGIONAL"
+        "EXPANSÃO DA GUERRA NO SUDÃO ATÉ A FRONTEIRA ETÍOPE GERA ALERTA DE CONFLITO REGIONAL"
       ]
     },
     {
       "id": "n-79ae1a0dc3fb6d78fdebcfc5",
       "cat": "Mundo",
       "type": "Crises e geopolítica",
-      "title": "As exportações sul-coreanas aumentam 68% em 2026 e atingem seu máximo histórico devido aos chips",
+      "title": "Exportações sul-coreanas aumentam 68% em 2026 e atingem seu máximo histórico devido aos chips",
       "source": "efe.com",
       "date": "01/01",
       "url": "https://efe.com/economia/2027-01-01/exportaciones-surcoreanas-2026/",
       "youtube": [
-        "EXPORTAÇÕES DE CHIPS PELA COREIA DO SUL BATEM RECORDE HISTÓRICO APÓS ALTA DE 68 POR CENTO"
+        "BOOM NOS SEMICONDUTORES FAZ EXPORTAÇÕES DA COREIA DO SUL ATINGIREM PATAMAR HISTÓRICO"
       ],
       "thumbnail": [
-        "EXPORTAÇÕES DE CHIPS PELA COREIA DO SUL BATEM RECORDE HISTÓRICO APÓS ALTA DE 68 POR CENTO"
+        "BOOM NOS SEMICONDUTORES FAZ EXPORTAÇÕES DA COREIA DO SUL ATINGIREM PATAMAR HISTÓRICO"
+      ]
+    },
+    {
+      "id": "n-4957a1c51813b9001d4f5753",
+      "cat": "Mundo",
+      "type": "Crises e geopolítica",
+      "title": "Wall Street fecha 2026 em positivo em um ano marcado pela guerra e pela IA",
+      "source": "efe.com",
+      "date": "01/01",
+      "url": "https://efe.com/economia/2027-01-01/wall-street-cierre-positivo-2026-guerra-inteligencia-artificial/",
+      "youtube": [
+        "WALL STREET FINALIZA ANO MARCADO POR CONFLITOS GLOBAIS E AVANÇO DA INTELIGÊNCIA ARTIFICIAL"
+      ],
+      "thumbnail": [
+        "WALL STREET FINALIZA ANO MARCADO POR CONFLITOS GLOBAIS E AVANÇO DA INTELIGÊNCIA ARTIFICIAL"
       ]
     },
     {
       "id": "n-96c35a162be7d58396f57eea",
       "cat": "Mundo",
       "type": "Protestos e conflitos sociais",
-      "title": "Apoiadores do Hezbollah protestam contra o desarmamento na véspera de Ano Novo em Beirute",
+      "title": "Apoiadores do Hezbollah protestam contra desarmamento na véspera de Ano Novo em Beirute",
       "source": "www.aljazeera.com",
       "date": "01/01",
       "url": "https://www.aljazeera.com/video/newsfeed/2027/1/1/hezbollah-supporters-protest-disarmament-on-new-years-eve-in-beirut?traffic_source=rss",
       "youtube": [
-        "APOIADORES DO HEZBOLLAH PROTESTAM EM BEIRUTE CONTRA O DESARMAMENTO DO GRUPO PARAMILITAR"
+        "APOIADORES DO HEZBOLLAH REALIZAM PROTESTOS EM BEIRUTE CONTRA EXIGÊNCIAS DE DESARMAMENTO"
       ],
       "thumbnail": [
-        "APOIADORES DO HEZBOLLAH PROTESTAM EM BEIRUTE CONTRA O DESARMAMENTO DO GRUPO PARAMILITAR"
+        "APOIADORES DO HEZBOLLAH REALIZAM PROTESTOS EM BEIRUTE CONTRA EXIGÊNCIAS DE DESARMAMENTO"
       ]
     },
     {
-      "id": "n-a7dab443030c33184f9327cc",
+      "id": "n-ed9865363bc0628e9a813082",
       "cat": "Mundo",
-      "type": "Emergências e tragédias",
-      "title": "Virgínia torna-se o quarto estado dos EUA a declarar emergência após ataques cibernéticos; veja o que levou a governadora Abigail Spanberger a levantar bandeira vermelha",
-      "source": "timesofindia.indiatimes.com",
+      "type": "Notícias",
+      "title": "Donald Trump: presidente dos EUA espera a saída da família Castro de Cuba",
+      "source": "www.spiegel.de",
       "date": "01/01",
-      "url": "https://timesofindia.indiatimes.com/technology/tech-news/virginia-becomes-the-fourth-us-state-to-declare-emergency-after-cyberattacks-heres-what-made-the-governor-abigail-spanberger-raise-red-flag-and-announce-stopping-of-all-activities/articleshow/137218371.cms",
+      "url": "https://www.spiegel.de/ausland/donald-trump-us-praesident-erwartet-ausreise-der-castro-familie-aus-kuba-a-8d77dd9d-83ed-4a8e-a866-224da56798b3#ref=rss",
       "youtube": [
-        "VIRGÍNIA DECLARA ESTADO DE EMERGÊNCIA APÓS OCORRÊNCIA DE GRAVES ATAQUES CIBERNÉTICOS"
+        "TRUMP PRESSIONA PELA SAÍDA DEFINITIVA DA FAMÍLIA CASTRO DO PODER EM CUBA"
       ],
       "thumbnail": [
-        "VIRGÍNIA DECLARA ESTADO DE EMERGÊNCIA APÓS OCORRÊNCIA DE GRAVES ATAQUES CIBERNÉTICOS"
+        "TRUMP PRESSIONA PELA SAÍDA DEFINITIVA DA FAMÍLIA CASTRO DO PODER EM CUBA"
+      ]
+    },
+    {
+      "id": "n-a5ed04b39058daac72cb34d4",
+      "cat": "Mundo",
+      "type": "Crises e geopolítica",
+      "title": "Guerra Rússia-Ucrânia: o quanto a situação de 2026 foi inesperada e como se desenvolverá em 2027?",
+      "source": "www.bbc.com",
+      "date": "31/12",
+      "url": "https://www.bbc.com/zhongwen/articles/cq8eep1234jzo/simp",
+      "youtube": [
+        "BALANÇO DA GUERRA UCRANIANA APONTA SURPRESAS EM 2026 E INCERTEZAS PARA O ANO DE 2027"
+      ],
+      "thumbnail": [
+        "BALANÇO DA GUERRA UCRANIANA APONTA SURPRESAS EM 2026 E INCERTEZAS PARA O ANO DE 2027"
       ]
     },
     {
@@ -320,84 +351,54 @@
       "date": "01/01",
       "url": "https://www1.folha.uol.com.br/mundo/2027/01/advogada-teria-usado-sexo-para-espionar-diplomatas-dos-eua-na-china.shtml",
       "youtube": [
-        "ADVOGADA É ACUSADA DE ESPIONAGEM CONTRA DIPLOMATAS AMERICANOS NA CHINA USANDO SEDUÇÃO"
+        "ADVOGADA É ACUSADA DE USO DE ESPIONAGEM SEXUAL CONTRA DIPLOMATAS AMERICANOS NA CHINA"
       ],
       "thumbnail": [
-        "ADVOGADA É ACUSADA DE ESPIONAGEM CONTRA DIPLOMATAS AMERICANOS NA CHINA USANDO SEDUÇÃO"
-      ]
-    },
-    {
-      "id": "n-6716b4dc5601b7a09e8272f3",
-      "cat": "Mundo",
-      "type": "Notícias",
-      "title": "Número de mortos em avalanche na Caxemira indiana chega a 30, pelo menos 26 ainda estão desaparecidos",
-      "source": "www.straitstimes.com",
-      "date": "01/01",
-      "url": "https://www.straitstimes.com/asia/south-asia/indian-kashmir-avalanche-toll-at-30-at-least-26-still-missing",
-      "youtube": [
-        "AVALANCHE NA REGIÃO DA CAXEMIRA DEIXA TRINTA MORTOS E DEZENAS DE DESAPARECIDOS"
-      ],
-      "thumbnail": [
-        "AVALANCHE NA REGIÃO DA CAXEMIRA DEIXA TRINTA MORTOS E DEZENAS DE DESAPARECIDOS"
-      ]
-    },
-    {
-      "id": "n-551e571e74e33a3949126251",
-      "cat": "Mundo",
-      "type": "Notícias",
-      "title": "Transformar a ansiedade do povo em esperança para o futuro, diz a primeira-ministra Takaichi em mensagem de Ano Novo",
-      "source": "www.asahi.com",
-      "date": "01/01",
-      "url": "https://www.asahi.com/articles/ASVD03415VD0UTFK001M.html?ref=rss",
-      "youtube": [
-        "PRIMEIRA-MINISTRA TAKAICHI FOCA EM ESPERANÇA PARA O FUTURO EM MENSAGEM DE ANO NOVO"
-      ],
-      "thumbnail": [
-        "PRIMEIRA-MINISTRA TAKAICHI FOCA EM ESPERANÇA PARA O FUTURO EM MENSAGEM DE ANO NOVO"
+        "ADVOGADA É ACUSADA DE USO DE ESPIONAGEM SEXUAL CONTRA DIPLOMATAS AMERICANOS NA CHINA"
       ]
     }
   ],
   "photos": {
-    "n-a517aeae5e7126b717ef30b6": {
+    "n-1cd8bab25662f85c30803ca2": {
       "unavailable": true
     },
-    "n-bcbfe23e8f4f3072dacc4bee": {
+    "n-426ce0b55e1e375a9a74daaf": {
       "unavailable": true
     },
-    "n-192770d883fce5b7e8ffa089": {
+    "n-03578ba62830c8c39ddcee06": {
       "unavailable": true
     },
-    "n-0fa16408c05f4079761821bc": {
+    "n-bf9b2ec32904bcd4014e1678": {
       "unavailable": true
     },
-    "n-8e3cfe7b43651a8b0abec6eb": {
+    "n-45b8614e016a64f40dd618e8": {
       "unavailable": true
     },
-    "n-4ebc73d39d66b1bd7f135d9b": {
+    "n-0998fe81f97173210ea3c576": {
       "unavailable": true
     },
-    "n-9636800acb990832c746c861": {
+    "n-e7c1b13ae8046543735c8700": {
+      "unavailable": true
+    },
+    "n-0b8e93fc6658fc71dcbc15e6": {
       "unavailable": true
     },
     "n-10b0c947c307ca2ca7dc4948": {
       "unavailable": true
     },
-    "n-cac927db35c3f161cde36fe2": {
+    "n-8e3cfe7b43651a8b0abec6eb": {
       "unavailable": true
     },
-    "n-e879c02660a376ef0f9f5ab8": {
-      "unavailable": true
-    },
-    "n-42a33e287f9f1d3ca41559d8": {
-      "unavailable": true
-    },
-    "n-37733d43a48d94ea6c38e3e0": {
+    "n-7567f64849882da6f93c73ff": {
       "unavailable": true
     },
     "n-221e382a149d3e0e2b8fd649": {
       "unavailable": true
     },
-    "n-4835704706821835aea1eda4": {
+    "n-b0fd77e0ab738ca181725e14": {
+      "unavailable": true
+    },
+    "n-37733d43a48d94ea6c38e3e0": {
       "unavailable": true
     },
     "n-e1f036ecd4766e88e9e68ef7": {
@@ -406,19 +407,19 @@
     "n-79ae1a0dc3fb6d78fdebcfc5": {
       "unavailable": true
     },
+    "n-4957a1c51813b9001d4f5753": {
+      "unavailable": true
+    },
     "n-96c35a162be7d58396f57eea": {
       "unavailable": true
     },
-    "n-a7dab443030c33184f9327cc": {
+    "n-ed9865363bc0628e9a813082": {
+      "unavailable": true
+    },
+    "n-a5ed04b39058daac72cb34d4": {
       "unavailable": true
     },
     "n-56a5960518defeb322443c6b": {
-      "unavailable": true
-    },
-    "n-6716b4dc5601b7a09e8272f3": {
-      "unavailable": true
-    },
-    "n-551e571e74e33a3949126251": {
       "unavailable": true
     }
   },
