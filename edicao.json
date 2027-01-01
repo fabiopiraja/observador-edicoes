@@ -2,44 +2,45 @@
   "schema": 1,
   "status": "publicada",
   "date": "2027-01-01",
-  "updatedAt": "2027-01-01T00:03:08.129709-03:00",
+  "updatedAt": "2027-01-01T01:02:50.893739-03:00",
   "lead": "n-67ef319de8f480e3fa2976b1",
   "cover": [
-    "n-9ea3011b6894d4cb7ebf505d",
     "n-838d2b73945a6a0b562ee676",
-    "n-d7baf6c9f239275b52461c6d",
-    "n-1785000c7b4fa89602dfa4f1",
+    "n-bbd65b75c24b8e03a6736ef8",
+    "n-7d90d2604714e1987b786c91",
+    "n-af568c8687ea104aa3cd8d46",
     "n-67ef319de8f480e3fa2976b1",
-    "n-6cd4a9492cc6d2bdecfe85c8",
-    "n-38478df07025024f07a412f7",
-    "n-29d8dd37c4977d3b6d1da438",
-    "n-89d0d71b1d145a2ae25c2c1e"
+    "n-eeb8e77f44f2f1d16ec19454",
+    "n-d5431c18844ffe5338123647",
+    "n-9f753630f2c3821c1194ef6d",
+    "n-29d8dd37c4977d3b6d1da438"
   ],
   "daily": {
     "Brasil": [
       "n-67ef319de8f480e3fa2976b1",
-      "n-9ea3011b6894d4cb7ebf505d",
       "n-838d2b73945a6a0b562ee676",
-      "n-d7baf6c9f239275b52461c6d",
-      "n-1785000c7b4fa89602dfa4f1"
+      "n-bbd65b75c24b8e03a6736ef8",
+      "n-7d90d2604714e1987b786c91",
+      "n-af568c8687ea104aa3cd8d46"
     ],
     "Mundo": [
-      "n-6cd4a9492cc6d2bdecfe85c8",
-      "n-38478df07025024f07a412f7",
+      "n-eeb8e77f44f2f1d16ec19454",
+      "n-d5431c18844ffe5338123647",
+      "n-9f753630f2c3821c1194ef6d",
       "n-29d8dd37c4977d3b6d1da438",
-      "n-89d0d71b1d145a2ae25c2c1e",
-      "n-401741a2b62ef99ebc03ec89"
+      "n-e584c10e0f7f933390f6fc98"
     ]
   },
   "videoTitles": [
-    "REFORMA DO STF E PROIBIÇÃO DE CARROS CHINESES NOS EUA",
-    "POLÍTICA BRASILEIRA E TENSÕES NO ORIENTE MÉDIO",
-    "MUDANÇAS NO SUPREMO E A POSIÇÃO DA CHINA SOBRE VEÍCULOS"
+    "REFORMA NO STF E MUDANÇAS POLÍTICAS: OS DESAFIOS PARA 2027",
+    "ECONOMIA E JUSTIÇA: O IMPACTO DAS NOVAS REGRAS NO BRASIL E NO MUNDO",
+    "POLÍTICA NACIONAL E CENÁRIO INTERNACIONAL: DESAFIOS DE LULA E LÍDERES MUNDIAIS"
   ],
   "coverThumbnails": [
-    "FUX PROPÕE MUDANÇAS RADICAIS NO STF PARA ACABAR COM TURMAS E LIMITAR DECISÕES INDIVIDUAIS",
-    "ESTADOS UNIDOS SANCIONAM LEI QUE PROÍBE A VENDA DE VEÍCULOS CHINESES POR 15 ANOS",
-    "EX-MINISTRA DO MEIO AMBIENTE SE POSICIONA APÓS DECLARAÇÃO DE LULA SOBRE CANSAÇO"
+    "FUX DEFENDE FIM DAS TURMAS NO SUPREMO E LIMITAÇÃO DE PODERES INDIVIDUAIS AOS MINISTROS",
+    "CARROS IMPORTADOS TERÃO IMPOSTO DE ATÉ VINTE E CINCO POR CENTO NO BRASIL EM 2027",
+    "PUTIN MANDA MENSAGEM DE GUERRA E AFIRMA QUE A RÚSSIA VENCERÁ A UCRÂNIA EM 2027",
+    "MILEI PROMETE GRANDE SALTO PARA A ARGENTINA APÓS ANO DE ESPERA POR RECUPERAÇÃO"
   ],
   "news": [
     {
@@ -51,25 +52,10 @@
       "date": "31/12",
       "url": "https://g1.globo.com/politica/noticia/2026/12/31/fux-propoe-acabar-com-turmas-do-stf-limitar-decisoes-individuais-de-ministros-e-mudanca-nas-regras-de-julgamentos.ghtml",
       "youtube": [
-        "FUX PROPÕE REFORMA NO STF PARA ACABAR COM TURMAS E LIMITAR DECISÕES INDIVIDUAIS DOS MINISTROS"
+        "FUX DEFENDE FIM DAS TURMAS NO STF E MAIS RESTRIÇÕES A DECISÕES INDIVIDUAIS DE MINISTROS"
       ],
       "thumbnail": [
-        "FUX PROPÕE REFORMA NO STF PARA ACABAR COM TURMAS E LIMITAR DECISÕES INDIVIDUAIS DOS MINISTROS"
-      ]
-    },
-    {
-      "id": "n-9ea3011b6894d4cb7ebf505d",
-      "cat": "Brasil",
-      "type": "Política e instituições",
-      "title": "Luiz Fux apresenta proposta para reformar regimento interno do STF",
-      "source": "g1.globo.com",
-      "date": "31/12",
-      "url": "https://g1.globo.com/jornal-nacional/noticia/2026/12/31/fachin-defende-choque-republicano-no-judiciario-fux-propoe-limitar-decisoes-monocraticas-no-stf.ghtml",
-      "youtube": [
-        "LUIZ FUX APRESENTA PLANO PARA MUDAR O REGIMENTO INTERNO E MODERNIZAR JULGAMENTOS NO SUPREMO"
-      ],
-      "thumbnail": [
-        "LUIZ FUX APRESENTA PLANO PARA MUDAR O REGIMENTO INTERNO E MODERNIZAR JULGAMENTOS NO SUPREMO"
+        "FUX DEFENDE FIM DAS TURMAS NO STF E MAIS RESTRIÇÕES A DECISÕES INDIVIDUAIS DE MINISTROS"
       ]
     },
     {
@@ -81,40 +67,10 @@
       "date": "31/12",
       "url": "https://veja.abril.com.br/politica/fachin-cobra-choque-republicano-e-defende-mudancas-no-stf-para-2027/",
       "youtube": [
-        "FACHIN DEFENDE CHOQUE REPUBLICANO E COBRA MUDANÇAS ESTRUTURAIS NO JUDICIÁRIO BRASILEIRO PARA 2027"
+        "MINISTRO FACHIN PEDE CHOQUE REPUBLICANO E REFORMA PROFUNDA NA ESTRUTURA DO SUPREMO TRIBUNAL"
       ],
       "thumbnail": [
-        "FACHIN DEFENDE CHOQUE REPUBLICANO E COBRA MUDANÇAS ESTRUTURAIS NO JUDICIÁRIO BRASILEIRO PARA 2027"
-      ]
-    },
-    {
-      "id": "n-d7baf6c9f239275b52461c6d",
-      "cat": "Brasil",
-      "type": "Política e instituições",
-      "title": "Ex-ministra do Meio Ambiente do Brasil diz que não está ‘cansada’ após comentário de Lula",
-      "source": "www.straitstimes.com",
-      "date": "01/01",
-      "url": "https://www.straitstimes.com/world/brazils-former-environment-minister-says-not-tired-after-lula-comment",
-      "youtube": [
-        "EX-MINISTRA DO MEIO AMBIENTE NEGA ESTAR CANSADA APÓS COMENTÁRIO FEITO PELO PRESIDENTE LULA"
-      ],
-      "thumbnail": [
-        "EX-MINISTRA DO MEIO AMBIENTE NEGA ESTAR CANSADA APÓS COMENTÁRIO FEITO PELO PRESIDENTE LULA"
-      ]
-    },
-    {
-      "id": "n-1785000c7b4fa89602dfa4f1",
-      "cat": "Brasil",
-      "type": "Política e instituições",
-      "title": "Lula exclui ex-ministra do Meio Ambiente do novo gabinete",
-      "source": "www.aljazeera.com",
-      "date": "31/12",
-      "url": "https://www.aljazeera.com/news/2026/12/31/lula-excludes-former-environment-minister-from-new-cabinet?traffic_source=rss",
-      "youtube": [
-        "LULA EXCLUI ANTIGA MINISTRA DO MEIO AMBIENTE DA COMPOSIÇÃO DO SEU NOVO GABINETE MINISTERIAL"
-      ],
-      "thumbnail": [
-        "LULA EXCLUI ANTIGA MINISTRA DO MEIO AMBIENTE DA COMPOSIÇÃO DO SEU NOVO GABINETE MINISTERIAL"
+        "MINISTRO FACHIN PEDE CHOQUE REPUBLICANO E REFORMA PROFUNDA NA ESTRUTURA DO SUPREMO TRIBUNAL"
       ]
     },
     {
@@ -126,10 +82,10 @@
       "date": "31/12",
       "url": "https://www.uol.com.br/carros/colunas/paula-gama/2026/12/31/carro-importado-mais-caro-em-2027-governo-regulamenta-cobranca-de-ate-25.htm",
       "youtube": [
-        "GOVERNO FEDERAL DEFINE IMPOSTO DE ATÉ VINTE E CINCO POR CENTO PARA VEÍCULOS IMPORTADOS EM 2027"
+        "GOVERNO FEDERAL ESTABELECE NOVA TRIBUTAÇÃO DE ATÉ VINTE E CINCO POR CENTO PARA CARROS IMPORTADOS"
       ],
       "thumbnail": [
-        "GOVERNO FEDERAL DEFINE IMPOSTO DE ATÉ VINTE E CINCO POR CENTO PARA VEÍCULOS IMPORTADOS EM 2027"
+        "GOVERNO FEDERAL ESTABELECE NOVA TRIBUTAÇÃO DE ATÉ VINTE E CINCO POR CENTO PARA CARROS IMPORTADOS"
       ]
     },
     {
@@ -141,220 +97,265 @@
       "date": "31/12",
       "url": "https://www.correiobraziliense.com.br/direito-e-justica/2026/12/7560814-fim-da-escala-6x1-pressiona-custos-e-pode-provocar-a-revisao-de-contratos.html",
       "youtube": [
-        "FIM DA ESCALA DE TRABALHO SEIS POR UM GERA PRESSÃO EM CUSTOS E PODE REVISAR CONTRATOS"
+        "FIM DA ESCALA DE TRABALHO SEIS POR UM GERA PRESSÃO NOS CUSTOS E REVISÃO DE CONTRATOS"
       ],
       "thumbnail": [
-        "FIM DA ESCALA DE TRABALHO SEIS POR UM GERA PRESSÃO EM CUSTOS E PODE REVISAR CONTRATOS"
+        "FIM DA ESCALA DE TRABALHO SEIS POR UM GERA PRESSÃO NOS CUSTOS E REVISÃO DE CONTRATOS"
       ]
     },
     {
-      "id": "n-57d32469c140ec27e8ea30aa",
+      "id": "n-af568c8687ea104aa3cd8d46",
       "cat": "Brasil",
-      "type": "Escândalos e justiça",
-      "title": "Tragédia em Búzios: veja as 3 frentes de investigação da morte de goleiro do Santos",
-      "source": "www.infomoney.com.br",
-      "date": "01/01",
-      "url": "https://www.infomoney.com.br/brasil/tragedia-em-buzios-veja-as-3-frentes-de-investigacao-da-morte-de-goleiro-do-santos/",
+      "type": "Política e instituições",
+      "title": "Lula terá desafio de mobilizar apoiadores e preparar sucessão política",
+      "source": "www.otempo.com.br",
+      "date": "31/12",
+      "url": "https://www.otempo.com.br/canal-o-tempo/programas/primeira-analise/2026/12/31/lula-tera-desafio-de-mobilizar-apoiadores-e-preparar-sucessao-politica",
       "youtube": [
-        "TRAGÉDIA EM BÚZIOS: POLÍCIA INVESTIGA MORTE DE GOLEIRO DO SANTOS EM TRÊS FRENTES DISTINTAS"
+        "LULA ENFRENTA DESAFIO PARA MOBILIZAR BASE E DEFINIR RUMOS DA SUCESSÃO POLÍTICA NO PAÍS"
       ],
       "thumbnail": [
-        "TRAGÉDIA EM BÚZIOS: POLÍCIA INVESTIGA MORTE DE GOLEIRO DO SANTOS EM TRÊS FRENTES DISTINTAS"
+        "LULA ENFRENTA DESAFIO PARA MOBILIZAR BASE E DEFINIR RUMOS DA SUCESSÃO POLÍTICA NO PAÍS"
       ]
     },
     {
-      "id": "n-8a42435a8777cd0f29fb7bf7",
+      "id": "n-1c9d511dee59c42da6897d4c",
       "cat": "Brasil",
-      "type": "Notícias",
-      "title": "Alckmin anuncia coordenador de programa contra violência no ES como secretário-executivo na Segurança",
-      "source": "www1.folha.uol.com.br",
+      "type": "Política e instituições",
+      "title": "Moraes libera, e Bolsonaro receberá irmãos de Michelle em domiciliar para réveillon",
+      "source": "www.otempo.com.br",
       "date": "31/12",
-      "url": "https://www1.folha.uol.com.br/cotidiano/2026/12/alckmin-anuncia-coordenador-de-programa-contra-violencia-no-es-como-secretario-executivo-na-seguranca.shtml",
+      "url": "https://www.otempo.com.br/politica/judiciario/2026/12/31/moraes-libera-e-bolsonaro-recebera-irmaos-de-michelle-em-domiciliar-para-reveillon",
       "youtube": [
-        "ALCKMIN NOMEIA ESPECIALISTA EM SEGURANÇA PÚBLICA PARA O CARGO DE SECRETÁRIO-EXECUTIVO DA PASTA"
+        "MORAES AUTORIZA VISITA DE FAMILIARES A BOLSONARO DURANTE PRISÃO DOMICILIAR NO REVEILLON"
       ],
       "thumbnail": [
-        "ALCKMIN NOMEIA ESPECIALISTA EM SEGURANÇA PÚBLICA PARA O CARGO DE SECRETÁRIO-EXECUTIVO DA PASTA"
+        "MORAES AUTORIZA VISITA DE FAMILIARES A BOLSONARO DURANTE PRISÃO DOMICILIAR NO REVEILLON"
       ]
     },
     {
-      "id": "n-16a6fd17ec0b306480dee6a5",
+      "id": "n-11312ab26551880af2d5e32d",
       "cat": "Brasil",
-      "type": "Notícias",
-      "title": "Vendaval de 112 km/h provoca destruição em Foz do Iguaçu (PR)",
-      "source": "g1.globo.com",
+      "type": "Política e instituições",
+      "title": "Quem entra e quem sai da Esplanada no novo governo Lula",
+      "source": "www.dw.com",
       "date": "31/12",
-      "url": "https://g1.globo.com/jornal-nacional/noticia/2026/12/31/vendaval-de-112-kmh-provoca-destruicao-em-foz-do-iguacu-e-deixa-mais-de-90-mil-imoveis-sem-luz.ghtml",
+      "url": "https://www.dw.com/pt-br/quem-entra-e-quem-sai-da-esplanada-no-novo-governo-lula/a-80326670?maca=bra-rss-br-top-1029-rdf",
       "youtube": [
-        "VENTOS DE MAIS DE CEM QUILÔMETROS POR HORA CAUSAM DESTRUIÇÃO EM FOZ DO IGUAÇU NO PARANÁ"
+        "ENTENDA AS MUDANÇAS E A NOVA COMPOSIÇÃO DOS MINISTÉRIOS NA ESPLANADA NO GOVERNO LULA"
       ],
       "thumbnail": [
-        "VENTOS DE MAIS DE CEM QUILÔMETROS POR HORA CAUSAM DESTRUIÇÃO EM FOZ DO IGUAÇU NO PARANÁ"
+        "ENTENDA AS MUDANÇAS E A NOVA COMPOSIÇÃO DOS MINISTÉRIOS NA ESPLANADA NO GOVERNO LULA"
       ]
     },
     {
-      "id": "n-507d185a3eda2fe2ade71098",
+      "id": "n-d7baf6c9f239275b52461c6d",
       "cat": "Brasil",
-      "type": "Notícias",
-      "title": "Estudantes criam aplicativo para detectar queimadas no Pantanal",
-      "source": "www.campograndenews.com.br",
-      "date": "31/12",
-      "url": "https://www.campograndenews.com.br/educacao-e-tecnologia/estudantes-criam-aplicativo-para-detectar-queimadas-no-pantanal",
-      "youtube": [
-        "ESTUDANTES BRASILEIROS DESENVOLVEM APLICATIVO PARA DETECTAR QUEIMADAS NO BIOMA DO PANTANAL"
-      ],
-      "thumbnail": [
-        "ESTUDANTES BRASILEIROS DESENVOLVEM APLICATIVO PARA DETECTAR QUEIMADAS NO BIOMA DO PANTANAL"
-      ]
-    },
-    {
-      "id": "n-6cd4a9492cc6d2bdecfe85c8",
-      "cat": "Mundo",
-      "type": "Notícias",
-      "title": "Trump sanciona lei que proíbe carros chineses nos EUA por no mínimo 15 anos",
-      "source": "www.terra.com.br",
-      "date": "01/01",
-      "url": "https://www.terra.com.br/noticias/brasil/politica/trump-sanciona-lei-que-proibe-carros-chineses-nos-eua-por-no-minimo-15-anos,a63b2cc3ae9d57be73fb057da57badb4u7nbwimn.html",
-      "youtube": [
-        "DONALD TRUMP SANCIONA LEI QUE PROÍBE A VENDA DE CARROS CHINESES NOS ESTADOS UNIDOS POR 15 ANOS"
-      ],
-      "thumbnail": [
-        "DONALD TRUMP SANCIONA LEI QUE PROÍBE A VENDA DE CARROS CHINESES NOS ESTADOS UNIDOS POR 15 ANOS"
-      ]
-    },
-    {
-      "id": "n-38478df07025024f07a412f7",
-      "cat": "Mundo",
-      "type": "Notícias",
-      "title": "China repudia lei que proíbe venda de veículos do país nos EUA",
-      "source": "jovempan.com.br",
-      "date": "31/12",
-      "url": "https://jovempan.com.br/mundo/china-repudia-lei-que-proibe-venda-de-veiculos-do-pais-nos-eua/",
-      "youtube": [
-        "GOVERNO DA CHINA REPUDIA DECISÃO DOS ESTADOS UNIDOS DE PROIBIR A VENDA DE VEÍCULOS CHINESES"
-      ],
-      "thumbnail": [
-        "GOVERNO DA CHINA REPUDIA DECISÃO DOS ESTADOS UNIDOS DE PROIBIR A VENDA DE VEÍCULOS CHINESES"
-      ]
-    },
-    {
-      "id": "n-29d8dd37c4977d3b6d1da438",
-      "cat": "Mundo",
-      "type": "Crises e geopolítica",
-      "title": "Trump diz que ‘nada é iminente’ sobre o Irã enquanto os EUA avaliam próximos passos no conflito",
-      "source": "www.aljazeera.com",
-      "date": "01/01",
-      "url": "https://www.aljazeera.com/news/liveblog/2027/1/1/iran-war-live-tehran-warns-of-immediate-response-as-trump-mulls-strikes?traffic_source=rss",
-      "youtube": [
-        "TRUMP NEGA AÇÃO IMINENTE CONTRA O IRÃ ENQUANTO ESTADOS UNIDOS ANALISAM PRÓXIMOS PASSOS NO CONFLITO"
-      ],
-      "thumbnail": [
-        "TRUMP NEGA AÇÃO IMINENTE CONTRA O IRÃ ENQUANTO ESTADOS UNIDOS ANALISAM PRÓXIMOS PASSOS NO CONFLITO"
-      ]
-    },
-    {
-      "id": "n-89d0d71b1d145a2ae25c2c1e",
-      "cat": "Mundo",
-      "type": "Crises e geopolítica",
-      "title": "Ministro das Relações Exteriores do Irã diz que Teerã está ‘pronta para a guerra’ enquanto os EUA avaliam próximos passos",
-      "source": "www.aljazeera.com",
-      "date": "01/01",
-      "url": "https://www.aljazeera.com/news/2027/1/1/iranian-foreign-minister-says-tehran-ready-for-war-as-us-mulls-next-steps?traffic_source=rss",
-      "youtube": [
-        "IRÃ DECLARA ESTAR PRONTO PARA GUERRA ENQUANTO EUA AVALIAM MEDIDAS APÓS TENSÕES NO ORIENTE MÉDIO"
-      ],
-      "thumbnail": [
-        "IRÃ DECLARA ESTAR PRONTO PARA GUERRA ENQUANTO EUA AVALIAM MEDIDAS APÓS TENSÕES NO ORIENTE MÉDIO"
-      ]
-    },
-    {
-      "id": "n-401741a2b62ef99ebc03ec89",
-      "cat": "Mundo",
-      "type": "Crises e geopolítica",
-      "title": "Putin vai reduzir suas perdas na Ucrânia?",
+      "type": "Política e instituições",
+      "title": "Ex-ministra do Meio Ambiente do Brasil diz que não está 'cansada' após comentário de Lula",
       "source": "www.straitstimes.com",
       "date": "01/01",
-      "url": "https://www.straitstimes.com/world/will-putin-cut-his-losses-in-ukraine",
+      "url": "https://www.straitstimes.com/world/brazils-former-environment-minister-says-not-tired-after-lula-comment",
       "youtube": [
-        "ANÁLISE SOBRE POSSÍVEL REDUÇÃO DE PERDAS DA RÚSSIA NO CONFLITO CONTRA A UCRÂNIA EM 2027"
+        "EX-MINISTRA DO MEIO AMBIENTE RESPONDE COMENTÁRIO DE LULA E NEGA ESTAR CANSADA DO CARGO"
       ],
       "thumbnail": [
-        "ANÁLISE SOBRE POSSÍVEL REDUÇÃO DE PERDAS DA RÚSSIA NO CONFLITO CONTRA A UCRÂNIA EM 2027"
+        "EX-MINISTRA DO MEIO AMBIENTE RESPONDE COMENTÁRIO DE LULA E NEGA ESTAR CANSADA DO CARGO"
+      ]
+    },
+    {
+      "id": "n-bb8b1acc3c74cad745078396",
+      "cat": "Brasil",
+      "type": "Trabalho e empresas",
+      "title": "Médicos da rede pública de São Bernardo denunciam atraso de salários e sindicato fala em paralisação",
+      "source": "www.otempo.com.br",
+      "date": "31/12",
+      "url": "https://www.otempo.com.br/sao-paulo/2026/12/31/medicos-da-rede-publica-de-sao-bernardo-denunciam-atraso-de-salarios-e-sindicato-fala-em-paralisacao",
+      "youtube": [
+        "MÉDICOS DE SÃO BERNARDO DO CAMPO PROTESTAM CONTRA ATRASOS SALARIAIS E AMEAÇAM PARALISAÇÃO"
+      ],
+      "thumbnail": [
+        "MÉDICOS DE SÃO BERNARDO DO CAMPO PROTESTAM CONTRA ATRASOS SALARIAIS E AMEAÇAM PARALISAÇÃO"
+      ]
+    },
+    {
+      "id": "n-25b6b419bcae6e5b24165e9d",
+      "cat": "Brasil",
+      "type": "Crises e geopolítica",
+      "title": "Ministério da Defesa encerra disposição de capitão de mar e guerra",
+      "source": "www.otempo.com.br",
+      "date": "31/12",
+      "url": "https://www.otempo.com.br/politica/2026/12/31/ministerio-da-defesa-encerra-disposicao-de-capitao-de-mar-e-guerra",
+      "youtube": [
+        "MINISTÉRIO DA DEFESA ENCERRA DISPOSIÇÃO DE OFICIAL SUPERIOR DA MARINHA EM CARGO PÚBLICO"
+      ],
+      "thumbnail": [
+        "MINISTÉRIO DA DEFESA ENCERRA DISPOSIÇÃO DE OFICIAL SUPERIOR DA MARINHA EM CARGO PÚBLICO"
+      ]
+    },
+    {
+      "id": "n-ef1a9948a6e1c62fc1f5259c",
+      "cat": "Brasil",
+      "type": "Política e instituições",
+      "title": "Governo federal prorroga convênio para pesquisa no Amazonas até 2027",
+      "source": "www.otempo.com.br",
+      "date": "31/12",
+      "url": "https://www.otempo.com.br/politica/2026/12/31/governo-federal-prorroga-convenio-para-pesquisa-no-amazonas-ate-2027",
+      "youtube": [
+        "GOVERNO FEDERAL ESTENDE VIGÊNCIA DE CONVÊNIO DESTINADO ÀS PESQUISAS CIENTÍFICAS NO AMAZONAS"
+      ],
+      "thumbnail": [
+        "GOVERNO FEDERAL ESTENDE VIGÊNCIA DE CONVÊNIO DESTINADO ÀS PESQUISAS CIENTÍFICAS NO AMAZONAS"
+      ]
+    },
+    {
+      "id": "n-eeb8e77f44f2f1d16ec19454",
+      "cat": "Mundo",
+      "type": "Crises e geopolítica",
+      "title": "Putin diz que 'juntos venceremos' enquanto a Rússia recebe 2027 em meio à guerra com a Ucrânia",
+      "source": "economictimes.indiatimes.com",
+      "date": "01/01",
+      "url": "https://economictimes.indiatimes.com/news/international/world-news/putin-says-together-we-will-prevail-as-russia-welcomes-2027-amid-war-with-ukraine/articleshow/137213673.cms",
+      "youtube": [
+        "PUTIN MANDA MENSAGEM DE GUERRA E AFIRMA QUE A RÚSSIA VENCERÁ O CONFLITO CONTRA A UCRÂNIA"
+      ],
+      "thumbnail": [
+        "PUTIN MANDA MENSAGEM DE GUERRA E AFIRMA QUE A RÚSSIA VENCERÁ O CONFLITO CONTRA A UCRÂNIA"
       ]
     },
     {
       "id": "n-d5431c18844ffe5338123647",
       "cat": "Mundo",
       "type": "Notícias",
-      "title": "A mensagem de Ano Novo de Milei: disse que milhões ainda esperam “que a recuperação chegue à sua casa” e que em 2027 a Argentina dará o grande salto para o futuro",
+      "title": "A mensagem de Ano Novo de Milei: disse que milhões ainda esperam “que a recuperação chegue em casa” e que em 2027 a Argentina dará o grande salto para o futuro",
       "source": "www.clarin.com",
       "date": "01/01",
       "url": "https://www.clarin.com/politica/mensaje-ano-nuevo-milei-dijo-millones-esperan-recuperacion-llegue-casa-2027-argentina-dara-gran-salto-futuro_0_j9RcwLG5HT.html",
       "youtube": [
-        "MILEI PROMETE GRANDE SALTO PARA A ARGENTINA EM 2027 DURANTE MENSAGEM OFICIAL DE ANO NOVO"
+        "MILEI PROMETE AVANÇO ECONÔMICO NA ARGENTINA EM 2027 E RECONHECE ESPERA POR RECUPERAÇÃO"
       ],
       "thumbnail": [
-        "MILEI PROMETE GRANDE SALTO PARA A ARGENTINA EM 2027 DURANTE MENSAGEM OFICIAL DE ANO NOVO"
+        "MILEI PROMETE AVANÇO ECONÔMICO NA ARGENTINA EM 2027 E RECONHECE ESPERA POR RECUPERAÇÃO"
+      ]
+    },
+    {
+      "id": "n-9f753630f2c3821c1194ef6d",
+      "cat": "Mundo",
+      "type": "Crises e geopolítica",
+      "title": "Cidadão americano de origem palestina detido por Israel inicia greve de fome, diz família",
+      "source": "www.straitstimes.com",
+      "date": "01/01",
+      "url": "https://www.straitstimes.com/world/middle-east/palestinian-us-citizen-detained-by-israel-begins-hunger-strike-family-says",
+      "youtube": [
+        "FAMÍLIA DE CIDADÃO AMERICANO DETIDO POR ISRAEL CONFIRMA GREVE DE FOME POR LIBERDADE"
+      ],
+      "thumbnail": [
+        "FAMÍLIA DE CIDADÃO AMERICANO DETIDO POR ISRAEL CONFIRMA GREVE DE FOME POR LIBERDADE"
+      ]
+    },
+    {
+      "id": "n-29d8dd37c4977d3b6d1da438",
+      "cat": "Mundo",
+      "type": "Crises e geopolítica",
+      "title": "Trump diz que 'nada é iminente' sobre o Irã enquanto os EUA avaliam próximos passos no conflito",
+      "source": "www.aljazeera.com",
+      "date": "01/01",
+      "url": "https://www.aljazeera.com/news/liveblog/2027/1/1/iran-war-live-tehran-warns-of-immediate-response-as-trump-mulls-strikes?traffic_source=rss",
+      "youtube": [
+        "TRUMP ANALISA PRÓXIMOS PASSOS NO CONFLITO CONTRA O IRÃ E DESCARTA AÇÕES IMEDIATAS AGORA"
+      ],
+      "thumbnail": [
+        "TRUMP ANALISA PRÓXIMOS PASSOS NO CONFLITO CONTRA O IRÃ E DESCARTA AÇÕES IMEDIATAS AGORA"
+      ]
+    },
+    {
+      "id": "n-e584c10e0f7f933390f6fc98",
+      "cat": "Mundo",
+      "type": "Notícias",
+      "title": "Lei do Reino Unido proíbe a venda de cigarros e tabaco para menores de 18 anos a partir de hoje",
+      "source": "www.bbc.co.uk",
+      "date": "01/01",
+      "url": "https://www.bbc.co.uk/news/articles/cvy0ee88rwpxo?at_medium=RSS&at_campaign=rss",
+      "youtube": [
+        "REINO UNIDO VETA VENDA DE TABACO E CIGARROS PARA JOVENS COM MENOS DE DEZOITO ANOS"
+      ],
+      "thumbnail": [
+        "REINO UNIDO VETA VENDA DE TABACO E CIGARROS PARA JOVENS COM MENOS DE DEZOITO ANOS"
       ]
     },
     {
       "id": "n-9fd483965572d118f274fb64",
       "cat": "Mundo",
       "type": "Crises e geopolítica",
-      "title": "Apostando na greve de Cuba: O que sabemos",
+      "title": "Apostando na greve em Cuba: O que sabemos",
       "source": "www.aljazeera.com",
       "date": "01/01",
       "url": "https://www.aljazeera.com/news/2027/1/1/betting-on-the-cuba-strike-what-we-know?traffic_source=rss",
       "youtube": [
-        "O QUE SABEMOS SOBRE O MOVIMENTO GREVISTA QUE ATINGE A ILHA DE CUBA NESTE INÍCIO DE ANO"
+        "GREVE EM CUBA GERA INCERTEZAS E ANALISTAS AVALIAM O IMPACTO POLÍTICO NO PAÍS CARIBENHO"
       ],
       "thumbnail": [
-        "O QUE SABEMOS SOBRE O MOVIMENTO GREVISTA QUE ATINGE A ILHA DE CUBA NESTE INÍCIO DE ANO"
+        "GREVE EM CUBA GERA INCERTEZAS E ANALISTAS AVALIAM O IMPACTO POLÍTICO NO PAÍS CARIBENHO"
       ]
     },
     {
-      "id": "n-468688a2056fd2911806e71b",
-      "cat": "Mundo",
-      "type": "Crises e geopolítica",
-      "title": "Maduro ia destituir Delcy Rodríguez dois dias depois do ataque que o tirou do poder",
-      "source": "elpais.com",
-      "date": "31/12",
-      "url": "https://elpais.com/america/2026-12-31/maduro-iba-a-destituir-a-delcy-rodriguez-dos-dias-despues-del-ataque-que-lo-saco-del-poder.html",
-      "youtube": [
-        "MADURO PLANEJAVA DEMITIR DELCY RODRÍGUEZ DIAS ANTES DE SER AFASTADO DO PODER NA VENEZUELA"
-      ],
-      "thumbnail": [
-        "MADURO PLANEJAVA DEMITIR DELCY RODRÍGUEZ DIAS ANTES DE SER AFASTADO DO PODER NA VENEZUELA"
-      ]
-    },
-    {
-      "id": "n-4f400812df89e81c8678ca58",
-      "cat": "Mundo",
-      "type": "Escândalos e justiça",
-      "title": "Jewel Howard-Taylor: Tribunal da Libéria ordena que ex-vice-presidente volte para a prisão por acusações de drogas",
-      "source": "www.bbc.co.uk",
-      "date": "31/12",
-      "url": "https://www.bbc.co.uk/news/articles/crpddzjznj4yo?at_medium=RSS&at_campaign=rss",
-      "youtube": [
-        "TRIBUNAL DA LIBÉRIA DETERMINA O RETORNO DA EX-VICE-PRESIDENTE À PRISÃO POR ACUSAÇÕES DE DROGAS"
-      ],
-      "thumbnail": [
-        "TRIBUNAL DA LIBÉRIA DETERMINA O RETORNO DA EX-VICE-PRESIDENTE À PRISÃO POR ACUSAÇÕES DE DROGAS"
-      ]
-    },
-    {
-      "id": "n-3496cf84a5c0a520944ed62a",
+      "id": "n-98de813e63d3c3713dbecd0a",
       "cat": "Mundo",
       "type": "Notícias",
-      "title": "Mudanças em Bissau aproximam partidos políticos do poder militar",
-      "source": "www.dw.com",
+      "title": "Naturgy freia o Fisco nos tribunais em um litígio de 400 milhões pelo imposto sobre as energéticas",
+      "source": "cincodias.elpais.com",
       "date": "31/12",
-      "url": "https://www.dw.com/pt-002/bissau-remodela%C3%A7%C3%A3o-do-governo-aproxima-partidos-do-poder-militar/a-80326093?maca=por-rss-br-africa-6151-rdf",
+      "url": "https://cincodias.elpais.com/companias/2026-12-31/naturgy-frena-en-los-tribunales-a-hacienda-en-un-litigio-de-400-millones-por-el-impuesto-a-las-energeticas.html",
       "youtube": [
-        "REMODELAÇÃO GOVERNAMENTAL EM GUINÉ-BISSAU APROXIMA PARTIDOS POLÍTICOS DA INFLUÊNCIA DO PODER MILITAR"
+        "NATURGY VENCE DISPUTA JUDICIAL CONTRA O FISCO SOBRE IMPOSTO DO SETOR DE ENERGIA"
       ],
       "thumbnail": [
-        "REMODELAÇÃO GOVERNAMENTAL EM GUINÉ-BISSAU APROXIMA PARTIDOS POLÍTICOS DA INFLUÊNCIA DO PODER MILITAR"
+        "NATURGY VENCE DISPUTA JUDICIAL CONTRA O FISCO SOBRE IMPOSTO DO SETOR DE ENERGIA"
+      ]
+    },
+    {
+      "id": "n-533b7a84d05802bbaf0e8e7b",
+      "cat": "Mundo",
+      "type": "Crises e geopolítica",
+      "title": "Trump pede investigações federais usando lei da era da Guerra Fria que ilegalizou o Partido Comunista",
+      "source": "www.straitstimes.com",
+      "date": "01/01",
+      "url": "https://www.straitstimes.com/world/trump-urges-federal-probes-using-cold-war-era-law-that-outlawed-communist-party",
+      "youtube": [
+        "TRUMP QUER RESGATAR LEI DA GUERRA FRIA PARA INVESTIGAÇÕES FEDERAIS POLÊMICAS NO PAÍS"
+      ],
+      "thumbnail": [
+        "TRUMP QUER RESGATAR LEI DA GUERRA FRIA PARA INVESTIGAÇÕES FEDERAIS POLÊMICAS NO PAÍS"
+      ]
+    },
+    {
+      "id": "n-869168baf923667d3fa666dd",
+      "cat": "Mundo",
+      "type": "Notícias",
+      "title": "Dezenas de fatalidades registradas após avalanche na região da Caxemira",
+      "source": "www.dw.com",
+      "date": "31/12",
+      "url": "https://www.dw.com/pt-br/avalanche-deixa-dezenas-de-mortos-na-caxemira-indiana/a-80328330?maca=bra-rss-br-top-1029-rdf",
+      "youtube": [
+        "AVALANCHE NA CAXEMIRA INDIANA PROVOCA DEZENAS DE MORTES E DEIXA RASTRO DE DESTRUIÇÃO"
+      ],
+      "thumbnail": [
+        "AVALANCHE NA CAXEMIRA INDIANA PROVOCA DEZENAS DE MORTES E DEIXA RASTRO DE DESTRUIÇÃO"
+      ]
+    },
+    {
+      "id": "n-a01a86399dd98c8e73ca4ec9",
+      "cat": "Mundo",
+      "type": "Notícias",
+      "title": "Guerras, crises, eleições: Sete questões que decidirão sobre nosso mundo em 2027",
+      "source": "www.spiegel.de",
+      "date": "01/01",
+      "url": "https://www.spiegel.de/ausland/7-fragen-die-2027-ueber-unsere-welt-entscheiden-a-a1e37d21-7335-4ae3-acae-08a4426602b1#ref=rss",
+      "youtube": [
+        "GUERRAS E CRISES MUNDIAIS DEFINIRÃO O CENÁRIO GEOPOLÍTICO GLOBAL AO LONGO DE 2027"
+      ],
+      "thumbnail": [
+        "GUERRAS E CRISES MUNDIAIS DEFINIRÃO O CENÁRIO GEOPOLÍTICO GLOBAL AO LONGO DE 2027"
       ]
     }
   ],
@@ -362,16 +363,7 @@
     "n-67ef319de8f480e3fa2976b1": {
       "unavailable": true
     },
-    "n-9ea3011b6894d4cb7ebf505d": {
-      "unavailable": true
-    },
     "n-838d2b73945a6a0b562ee676": {
-      "unavailable": true
-    },
-    "n-d7baf6c9f239275b52461c6d": {
-      "unavailable": true
-    },
-    "n-1785000c7b4fa89602dfa4f1": {
       "unavailable": true
     },
     "n-bbd65b75c24b8e03a6736ef8": {
@@ -380,46 +372,55 @@
     "n-7d90d2604714e1987b786c91": {
       "unavailable": true
     },
-    "n-57d32469c140ec27e8ea30aa": {
+    "n-af568c8687ea104aa3cd8d46": {
       "unavailable": true
     },
-    "n-8a42435a8777cd0f29fb7bf7": {
+    "n-1c9d511dee59c42da6897d4c": {
       "unavailable": true
     },
-    "n-16a6fd17ec0b306480dee6a5": {
+    "n-11312ab26551880af2d5e32d": {
       "unavailable": true
     },
-    "n-507d185a3eda2fe2ade71098": {
+    "n-d7baf6c9f239275b52461c6d": {
       "unavailable": true
     },
-    "n-6cd4a9492cc6d2bdecfe85c8": {
+    "n-bb8b1acc3c74cad745078396": {
       "unavailable": true
     },
-    "n-38478df07025024f07a412f7": {
+    "n-25b6b419bcae6e5b24165e9d": {
       "unavailable": true
     },
-    "n-29d8dd37c4977d3b6d1da438": {
+    "n-ef1a9948a6e1c62fc1f5259c": {
       "unavailable": true
     },
-    "n-89d0d71b1d145a2ae25c2c1e": {
-      "unavailable": true
-    },
-    "n-401741a2b62ef99ebc03ec89": {
+    "n-eeb8e77f44f2f1d16ec19454": {
       "unavailable": true
     },
     "n-d5431c18844ffe5338123647": {
       "unavailable": true
     },
+    "n-9f753630f2c3821c1194ef6d": {
+      "unavailable": true
+    },
+    "n-29d8dd37c4977d3b6d1da438": {
+      "unavailable": true
+    },
+    "n-e584c10e0f7f933390f6fc98": {
+      "unavailable": true
+    },
     "n-9fd483965572d118f274fb64": {
       "unavailable": true
     },
-    "n-468688a2056fd2911806e71b": {
+    "n-98de813e63d3c3713dbecd0a": {
       "unavailable": true
     },
-    "n-4f400812df89e81c8678ca58": {
+    "n-533b7a84d05802bbaf0e8e7b": {
       "unavailable": true
     },
-    "n-3496cf84a5c0a520944ed62a": {
+    "n-869168baf923667d3fa666dd": {
+      "unavailable": true
+    },
+    "n-a01a86399dd98c8e73ca4ec9": {
       "unavailable": true
     }
   },
