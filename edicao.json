@@ -2,423 +2,424 @@
   "schema": 1,
   "status": "publicada",
   "date": "2026-12-31",
-  "updatedAt": "2026-12-31T18:03:19.158824-03:00",
-  "lead": "n-47db44cc11102807a55dda2d",
+  "updatedAt": "2026-12-31T23:02:57.358556-03:00",
+  "lead": "n-9ea3011b6894d4cb7ebf505d",
   "cover": [
-    "n-e147065a2696e8b91ce4236e",
-    "n-df589b74f9bca1f37cb2896a",
-    "n-e8fffa72c0479fc6e01650be",
-    "n-b071a6d594e9f4ca4c90a7fd",
-    "n-47db44cc11102807a55dda2d",
-    "n-8971df033dd950ff78b41a4e",
-    "n-d33df28c19976d464c6972f1",
-    "n-8e31559b8f243a842f1696ba",
-    "n-18821e00099270dc5c92c83d"
+    "n-67ef319de8f480e3fa2976b1",
+    "n-bbd65b75c24b8e03a6736ef8",
+    "n-b1c7eab2c9c69da64cca5fc4",
+    "n-0ae20f825e854defddeea2c5",
+    "n-9ea3011b6894d4cb7ebf505d",
+    "n-259bbed0872f8666da7c5083",
+    "n-e8ab3ccdac63beb13430b652",
+    "n-3cbf83b09c5220143a8a87e4",
+    "n-38478df07025024f07a412f7"
   ],
   "daily": {
     "Brasil": [
-      "n-47db44cc11102807a55dda2d",
-      "n-e147065a2696e8b91ce4236e",
-      "n-df589b74f9bca1f37cb2896a",
-      "n-e8fffa72c0479fc6e01650be",
-      "n-b071a6d594e9f4ca4c90a7fd"
+      "n-9ea3011b6894d4cb7ebf505d",
+      "n-67ef319de8f480e3fa2976b1",
+      "n-bbd65b75c24b8e03a6736ef8",
+      "n-b1c7eab2c9c69da64cca5fc4",
+      "n-0ae20f825e854defddeea2c5"
     ],
     "Mundo": [
-      "n-8971df033dd950ff78b41a4e",
-      "n-d33df28c19976d464c6972f1",
-      "n-8e31559b8f243a842f1696ba",
-      "n-18821e00099270dc5c92c83d",
-      "n-7ac7960e6f0bb88c4f0253ac"
+      "n-259bbed0872f8666da7c5083",
+      "n-e8ab3ccdac63beb13430b652",
+      "n-3cbf83b09c5220143a8a87e4",
+      "n-38478df07025024f07a412f7",
+      "n-6296d65c01c4b99e7123730b"
     ]
   },
   "videoTitles": [
-    "TENSAO INTERNACIONAL / CUBA E EUA E ESCALADA NO IRÃ"
+    "POLÍTICA EXTERNA DE LULA E UCRÂNIA / TENSÃO NO ORIENTE MÉDIO",
+    "SITUAÇÃO DOS HOMICÍDIOS EM SÃO PAULO / TENSÃO COM CHINA E EUA"
   ],
   "coverThumbnails": [
-    "CAPITAL CUBANA ENFRENTA OCUPAÇÃO MILITAR APÓS ATAQUE REALIZADO PELOS ESTADOS UNIDOS",
-    "POLÊMICA SOBRE SAÍDA DE MARINA SILVA DO GOVERNO LULA GERA REAÇÃO NA INTERNET",
-    "CASA BRANCA COMUNICA CONGRESSO SOBRE OPERAÇÃO MILITAR EM CUBA APÓS DISPAROS",
-    "IRÃ ACUSA ISRAEL PELO ASSASSINATO DE CIENTISTAS EM MEIO A TENSÃO NO ORIENTE"
+    "FUX APRESENTA PLANO PARA ALTERAR REGRAS DO REGIMENTO INTERNO E MUDAR ATUAÇÃO DO STF",
+    "MINISTRO LUIZ FUX PROPÕE FIM DAS TURMAS DO SUPREMO E LIMITAÇÕES PARA DECISÕES SINGULARES",
+    "IRÃ DECLARA PRONTIDÃO PARA GUERRA APÓS AMEAÇAS DE TRUMP E CRISE NO PETRÓLEO GLOBAL",
+    "INVESTIGAÇÃO SOBRE DESOVA DE CORPOS EM SÃO PAULO COINCIDE COM ALTA NOS HOMICÍDIOS"
   ],
   "news": [
     {
-      "id": "n-47db44cc11102807a55dda2d",
+      "id": "n-9ea3011b6894d4cb7ebf505d",
       "cat": "Brasil",
-      "type": "Crises e geopolítica",
-      "title": "Veículos militares e soldados ocupam ruas da capital cubana dias após ataque dos EUA",
-      "source": "www.terra.com.br",
+      "type": "Política e instituições",
+      "title": "Luiz Fux apresenta proposta para reformar regimento interno do STF",
+      "source": "g1.globo.com",
       "date": "31/12",
-      "url": "https://www.terra.com.br/noticias/mundo/veiculos-militares-e-soldados-ocupam-ruas-da-capital-cubana-dias-apos-ataque-dos-eua,1c0d1b1be15da85afa7d7cad7c056926p09jtrco.html",
+      "url": "https://g1.globo.com/jornal-nacional/noticia/2026/12/31/fachin-defende-choque-republicano-no-judiciario-fux-propoe-limitar-decisoes-monocraticas-no-stf.ghtml",
       "youtube": [
-        "MILITARES E TANQUES OCUPAM RUAS DA CAPITAL DE CUBA APÓS ATAQUE REALIZADO PELOS ESTADOS UNIDOS"
+        "FUX PROPÕE REFORMA NO REGIMENTO INTERNO DO STF E ALTERAÇÕES NAS DECISÕES INDIVIDUAIS"
       ],
       "thumbnail": [
-        "MILITARES E TANQUES OCUPAM RUAS DA CAPITAL DE CUBA APÓS ATAQUE REALIZADO PELOS ESTADOS UNIDOS"
+        "FUX PROPÕE REFORMA NO REGIMENTO INTERNO DO STF E ALTERAÇÕES NAS DECISÕES INDIVIDUAIS"
       ]
     },
     {
-      "id": "n-e147065a2696e8b91ce4236e",
+      "id": "n-67ef319de8f480e3fa2976b1",
       "cat": "Brasil",
       "type": "Política e instituições",
-      "title": "Lula recebe saraivada de críticas na internet após escantear Marina e chamá-la de 'cansada'",
+      "title": "Fux propõe acabar com Turmas do STF, limitar decisões individuais de ministros e mudança nas regras de julgamentos",
+      "source": "g1.globo.com",
+      "date": "31/12",
+      "url": "https://g1.globo.com/politica/noticia/2026/12/31/fux-propoe-acabar-com-turmas-do-stf-limitar-decisoes-individuais-de-ministros-e-mudanca-nas-regras-de-julgamentos.ghtml",
+      "youtube": [
+        "PROPOSTA NO STF BUSCA ACABAR COM TURMAS E LIMITAR PODERES INDIVIDUAIS DOS MINISTROS"
+      ],
+      "thumbnail": [
+        "PROPOSTA NO STF BUSCA ACABAR COM TURMAS E LIMITAR PODERES INDIVIDUAIS DOS MINISTROS"
+      ]
+    },
+    {
+      "id": "n-bbd65b75c24b8e03a6736ef8",
+      "cat": "Brasil",
+      "type": "Política e instituições",
+      "title": "Carro importado mais caro em 2027? Governo define cobrança de até 25%",
+      "source": "www.uol.com.br",
+      "date": "31/12",
+      "url": "https://www.uol.com.br/carros/colunas/paula-gama/2026/12/31/carro-importado-mais-caro-em-2027-governo-regulamenta-cobranca-de-ate-25.htm",
+      "youtube": [
+        "GOVERNO FEDERAL DEFINE TRIBUTAÇÃO DE ATÉ 25% EM CARROS IMPORTADOS A PARTIR DE 2027"
+      ],
+      "thumbnail": [
+        "GOVERNO FEDERAL DEFINE TRIBUTAÇÃO DE ATÉ 25% EM CARROS IMPORTADOS A PARTIR DE 2027"
+      ]
+    },
+    {
+      "id": "n-b1c7eab2c9c69da64cca5fc4",
+      "cat": "Brasil",
+      "type": "Escândalos e justiça",
+      "title": "SP tem alta de homicídios em novembro em meio a investigação sobre corpos desovados; roubos caem",
+      "source": "www.terra.com.br",
+      "date": "31/12",
+      "url": "https://www.terra.com.br/noticias/brasil/cidades/sp-tem-alta-de-homicidios-em-novembro-em-meio-a-investigacao-sobre-corpos-desovados-roubos-caem,70e57bbee67bda0b05e4e38c8b6da09ee69sxa2y.html",
+      "youtube": [
+        "SÃO PAULO REGISTRA AUMENTO DE HOMICÍDIOS E INVESTIGA DESOVA DE CORPOS NO ESTADO"
+      ],
+      "thumbnail": [
+        "SÃO PAULO REGISTRA AUMENTO DE HOMICÍDIOS E INVESTIGA DESOVA DE CORPOS NO ESTADO"
+      ]
+    },
+    {
+      "id": "n-0ae20f825e854defddeea2c5",
+      "cat": "Brasil",
+      "type": "Política e instituições",
+      "title": "Lula e sua política de Cuba em primeiro lugar",
+      "source": "www.gazetadopovo.com.br",
+      "date": "31/12",
+      "url": "https://www.gazetadopovo.com.br/vozes/leonardo-coutinho/lula-e-sua-politica-de-cuba-em-primeiro-lugar/",
+      "youtube": [
+        "POLÍTICA EXTERNA DE LULA PRIORIZA RELAÇÕES COM CUBA E GERA QUESTIONAMENTOS POLÍTICOS"
+      ],
+      "thumbnail": [
+        "POLÍTICA EXTERNA DE LULA PRIORIZA RELAÇÕES COM CUBA E GERA QUESTIONAMENTOS POLÍTICOS"
+      ]
+    },
+    {
+      "id": "n-562b5030bea513c73caf8fee",
+      "cat": "Brasil",
+      "type": "Crises e geopolítica",
+      "title": "Petróleo disparou mais de 40% em 2026, impulsionado pela guerra no Oriente Médio",
       "source": "noticias.uol.com.br",
       "date": "31/12",
-      "url": "https://noticias.uol.com.br/ultimas-noticias/agencia-estado/2026/12/31/lula-recebe-saraivada-de-criticas-na-internet-apos-escantear-marina-e-chama-la-de-cansada.htm",
+      "url": "https://noticias.uol.com.br/ultimas-noticias/afp/2026/12/31/petroleo-disparou-mais-de-40-em-2026-impulsionado-pela-guerra-no-oriente-medio.htm",
       "youtube": [
-        "LULA ENFRENTA ONDA DE CRÍTICAS APÓS DISPENSAR MARINA SILVA E CHAMÁ-LA DE CANSADA NA INTERNET"
+        "CONFLITOS NO ORIENTE MÉDIO IMPULSIONAM ALTA DE 40% NOS PREÇOS DO PETRÓLEO EM 2026"
       ],
       "thumbnail": [
-        "LULA ENFRENTA ONDA DE CRÍTICAS APÓS DISPENSAR MARINA SILVA E CHAMÁ-LA DE CANSADA NA INTERNET"
+        "CONFLITOS NO ORIENTE MÉDIO IMPULSIONAM ALTA DE 40% NOS PREÇOS DO PETRÓLEO EM 2026"
       ]
     },
     {
-      "id": "n-df589b74f9bca1f37cb2896a",
+      "id": "n-593ce862a8534f07b5c3d745",
+      "cat": "Brasil",
+      "type": "Notícias",
+      "title": "Mercado de trabalho perde fôlego e fecha novembro no vermelho",
+      "source": "www.correiobraziliense.com.br",
+      "date": "31/12",
+      "url": "https://www.correiobraziliense.com.br/economia/2026/12/7561629-mercado-de-trabalho-perde-folego-e-fecha-novembro-no-vermelho.html",
+      "youtube": [
+        "MERCADO DE TRABALHO BRASILEIRO ENFRAQUECE E REGISTRA FECHAMENTO DE VAGAS EM NOVEMBRO"
+      ],
+      "thumbnail": [
+        "MERCADO DE TRABALHO BRASILEIRO ENFRAQUECE E REGISTRA FECHAMENTO DE VAGAS EM NOVEMBRO"
+      ]
+    },
+    {
+      "id": "n-16a6fd17ec0b306480dee6a5",
+      "cat": "Brasil",
+      "type": "Notícias",
+      "title": "Vendaval de 112 km/h provoca destruição em Foz do Iguaçu (PR)",
+      "source": "g1.globo.com",
+      "date": "31/12",
+      "url": "https://g1.globo.com/jornal-nacional/noticia/2026/12/31/vendaval-de-112-kmh-provoca-destruicao-em-foz-do-iguacu-e-deixa-mais-de-90-mil-imoveis-sem-luz.ghtml",
+      "youtube": [
+        "VENDAVAL COM VENTOS DE 112 KM/H CAUSA DESTRUIÇÃO EM FOZ DO IGUAÇU NO PARANÁ"
+      ],
+      "thumbnail": [
+        "VENDAVAL COM VENTOS DE 112 KM/H CAUSA DESTRUIÇÃO EM FOZ DO IGUAÇU NO PARANÁ"
+      ]
+    },
+    {
+      "id": "n-7ae6d76548b0fd40a18001bd",
+      "cat": "Brasil",
+      "type": "Notícias",
+      "title": "Casos de censura e judicialização de opiniões marcam o cenário político em 2026",
+      "source": "www.gazetadopovo.com.br",
+      "date": "31/12",
+      "url": "https://www.gazetadopovo.com.br/vida-e-cidadania/judiciario-encerra-o-ano-de-2026-com-serie-de-punicoes-a-opinioes-e-criticas/",
+      "youtube": [
+        "JUDICIALIZAÇÃO DE OPINIÕES E CENSURA DEFINEM O ANO POLÍTICO BRASILEIRO DE 2026"
+      ],
+      "thumbnail": [
+        "JUDICIALIZAÇÃO DE OPINIÕES E CENSURA DEFINEM O ANO POLÍTICO BRASILEIRO DE 2026"
+      ]
+    },
+    {
+      "id": "n-48ed3912dcb5d7d9eb63409b",
       "cat": "Brasil",
       "type": "Política e instituições",
-      "title": "Jorge Viana diz que não vai retroceder política ambiental após críticas a Lula por dispensar Marina",
-      "source": "www1.folha.uol.com.br",
-      "date": "31/12",
-      "url": "https://www1.folha.uol.com.br/ambiente/2026/12/jorge-viana-diz-que-nao-vai-retroceder-politica-ambiental-apos-criticas-a-lula-por-dispensar-marina.shtml",
+      "title": "STF lança guia de liberdade religiosa para povos de terreiro e ignora cristofobia",
+      "source": "www.gazetadopovo.com.br",
+      "date": "30/12",
+      "url": "https://www.gazetadopovo.com.br/vida-e-cidadania/stf-publica-guia-de-liberdade-religiosa-voltado-apenas-para-povos-de-terreiro/",
       "youtube": [
-        "JORGE VIANA GARANTE MANUTENÇÃO DA POLÍTICA AMBIENTAL APÓS POLÊMICA COM SAÍDA DE MARINA SILVA"
+        "GUIA DO STF SOBRE LIBERDADE RELIGIOSA GERA POLÊMICA POR IGNORAR CASOS DE CRISTOFOBIA"
       ],
       "thumbnail": [
-        "JORGE VIANA GARANTE MANUTENÇÃO DA POLÍTICA AMBIENTAL APÓS POLÊMICA COM SAÍDA DE MARINA SILVA"
+        "GUIA DO STF SOBRE LIBERDADE RELIGIOSA GERA POLÊMICA POR IGNORAR CASOS DE CRISTOFOBIA"
       ]
     },
     {
-      "id": "n-e8fffa72c0479fc6e01650be",
+      "id": "n-ab0ed584fa796dcae5512f10",
       "cat": "Brasil",
       "type": "Política e instituições",
-      "title": "Moraes nega reduzir pena de Bolsonaro",
-      "source": "tnonline.uol.com.br",
+      "title": "Partidos que apoiaram Flávio agora compõem ministério do Lula",
+      "source": "www.gazetadopovo.com.br",
       "date": "31/12",
-      "url": "https://tnonline.uol.com.br/noticias/cotidiano/moraes-nega-reduzir-pena-de-bolsonaro-1186545",
+      "url": "https://www.gazetadopovo.com.br/vozes/alexandre-garcia/seis-partidos-que-apoiaram-flavio-agora-integram-o-ministerio-do-lula/",
       "youtube": [
-        "MINISTRO ALEXANDRE DE MORAES VETA PEDIDO PARA REDUZIR A PENA IMPOSTA AO EX-PRESIDENTE BOLSONARO"
+        "EX-ALIADOS DE FLÁVIO ASSUMEM CARGOS NO MINISTÉRIO DO GOVERNO LULA NESTE ANO"
       ],
       "thumbnail": [
-        "MINISTRO ALEXANDRE DE MORAES VETA PEDIDO PARA REDUZIR A PENA IMPOSTA AO EX-PRESIDENTE BOLSONARO"
+        "EX-ALIADOS DE FLÁVIO ASSUMEM CARGOS NO MINISTÉRIO DO GOVERNO LULA NESTE ANO"
       ]
     },
     {
-      "id": "n-b071a6d594e9f4ca4c90a7fd",
-      "cat": "Brasil",
-      "type": "Política e instituições",
-      "title": "Governo de MG sanciona teto de gastos para 2027",
-      "source": "g1.globo.com",
-      "date": "31/12",
-      "url": "https://g1.globo.com/mg/minas-gerais/noticia/2026/12/31/mateus-simoes-sanciona-teto-de-gastos-que-cleitinho-tera-de-cumprir-em-minas.ghtml",
-      "youtube": [
-        "GOVERNO DE MINAS GERAIS SANCIONA NOVO TETO DE GASTOS PÚBLICOS QUE VALERÁ PARA O ANO DE 2027"
-      ],
-      "thumbnail": [
-        "GOVERNO DE MINAS GERAIS SANCIONA NOVO TETO DE GASTOS PÚBLICOS QUE VALERÁ PARA O ANO DE 2027"
-      ]
-    },
-    {
-      "id": "n-a03ab419c0ff7985af75d7b9",
-      "cat": "Brasil",
-      "type": "Notícias",
-      "title": "Salário mínimo sobe para R$ 1.743 em janeiro",
-      "source": "tnonline.uol.com.br",
-      "date": "31/12",
-      "url": "https://tnonline.uol.com.br/noticias/cotidiano/salario-minimo-sobe-para-r-1743-em-janeiro-1186547",
-      "youtube": [
-        "VALOR DO SALÁRIO MÍNIMO NACIONAL É REAJUSTADO PARA MIL SETECENTOS E QUARENTA E TRÊS REAIS"
-      ],
-      "thumbnail": [
-        "VALOR DO SALÁRIO MÍNIMO NACIONAL É REAJUSTADO PARA MIL SETECENTOS E QUARENTA E TRÊS REAIS"
-      ]
-    },
-    {
-      "id": "n-e6f3e5ea18d43b6e36615c8e",
-      "cat": "Brasil",
-      "type": "Notícias",
-      "title": "Maricá multa Enel em R$ 4 milhões e dá prazo à Águas do Rio",
-      "source": "g1.globo.com",
-      "date": "31/12",
-      "url": "https://g1.globo.com/rj/regiao-dos-lagos/noticia/2026/12/31/marica-multa-enel-em-r-4-milhoes-e-da-prazo-de-48h-para-aguas-do-rio-normalizar-abastecimento.ghtml",
-      "youtube": [
-        "PREFEITURA DE MARICÁ APLICA MULTA MILIONÁRIA NA ENEL E NOTIFICA CONCESSIONÁRIA ÁGUAS DO RIO"
-      ],
-      "thumbnail": [
-        "PREFEITURA DE MARICÁ APLICA MULTA MILIONÁRIA NA ENEL E NOTIFICA CONCESSIONÁRIA ÁGUAS DO RIO"
-      ]
-    },
-    {
-      "id": "n-b921b2d9e627d893d554f6cd",
-      "cat": "Brasil",
-      "type": "Emergências e tragédias",
-      "title": "Salto decreta estado de emergência por falta de água e escassez",
-      "source": "g1.globo.com",
-      "date": "31/12",
-      "url": "https://g1.globo.com/sp/sorocaba-jundiai/noticia/2026/12/31/estado-de-emergencia-em-salto.ghtml",
-      "youtube": [
-        "CIDADE DE SALTO DECRETA SITUAÇÃO DE EMERGÊNCIA DEVIDO À GRAVE ESCASSEZ DE ÁGUA NA REGIÃO"
-      ],
-      "thumbnail": [
-        "CIDADE DE SALTO DECRETA SITUAÇÃO DE EMERGÊNCIA DEVIDO À GRAVE ESCASSEZ DE ÁGUA NA REGIÃO"
-      ]
-    },
-    {
-      "id": "n-4ed0422f6864ceedc70bc52c",
-      "cat": "Brasil",
-      "type": "Trabalho e empresas",
-      "title": "Terceirizada da Arauco dispensa 200 trabalhadores, sem previsão de retorno",
-      "source": "www.campograndenews.com.br",
-      "date": "31/12",
-      "url": "https://www.campograndenews.com.br/economia/terceirizada-da-arauco-dispensa-200-trabalhadores-sem-previsao-de-retorno",
-      "youtube": [
-        "EMPRESA TERCEIRIZADA PELA ARAUCO DEMITE DUZENTOS FUNCIONÁRIOS SEM DATA PARA RETORNO AO TRABALHO"
-      ],
-      "thumbnail": [
-        "EMPRESA TERCEIRIZADA PELA ARAUCO DEMITE DUZENTOS FUNCIONÁRIOS SEM DATA PARA RETORNO AO TRABALHO"
-      ]
-    },
-    {
-      "id": "n-bc8f7ae90eb017b097107866",
-      "cat": "Brasil",
-      "type": "Notícias",
-      "title": "Arthur Maia deve voltar à Câmara dos Deputados em 2027; entenda",
-      "source": "g1.globo.com",
-      "date": "31/12",
-      "url": "https://g1.globo.com/ba/bahia/noticia/2026/12/31/arthur-maia-deve-voltar-a-camara-dos-deputados-em-2027-entenda.ghtml",
-      "youtube": [
-        "DEPUTADO ARTHUR MAIA TEM RETORNO PREVISTO À CÂMARA DOS DEPUTADOS A PARTIR DO ANO DE 2027"
-      ],
-      "thumbnail": [
-        "DEPUTADO ARTHUR MAIA TEM RETORNO PREVISTO À CÂMARA DOS DEPUTADOS A PARTIR DO ANO DE 2027"
-      ]
-    },
-    {
-      "id": "n-eb71da072b0017a672511b7b",
-      "cat": "Brasil",
-      "type": "Notícias",
-      "title": "Argélia, Namíbia, Gabão e Costa Rica abrem mercados para produtos do Brasil",
+      "id": "n-259bbed0872f8666da7c5083",
+      "cat": "Mundo",
+      "type": "Crises e geopolítica",
+      "title": "Irã diz estar pronto para nova guerra enquanto Trump avalia retomar ataques",
       "source": "www.infomoney.com.br",
       "date": "31/12",
-      "url": "https://www.infomoney.com.br/mercados/argelia-namibia-gabao-e-costa-rica-abrem-mercados-para-produtos-do-brasil/",
+      "url": "https://www.infomoney.com.br/mundo/ira-diz-estar-pronto-para-nova-guerra-enquanto-trump-avalia-retomar-ataques/",
       "youtube": [
-        "QUATRO PAÍSES ABREM MERCADOS INTERNACIONAIS PARA A EXPORTAÇÃO DE PRODUTOS BRASILEIROS EM 2027"
+        "IRÃ PREPARA-SE PARA CONFLITO MILITAR APÓS AMEAÇAS DE RETOMADA DE ATAQUES POR TRUMP"
       ],
       "thumbnail": [
-        "QUATRO PAÍSES ABREM MERCADOS INTERNACIONAIS PARA A EXPORTAÇÃO DE PRODUTOS BRASILEIROS EM 2027"
+        "IRÃ PREPARA-SE PARA CONFLITO MILITAR APÓS AMEAÇAS DE RETOMADA DE ATAQUES POR TRUMP"
       ]
     },
     {
-      "id": "n-8971df033dd950ff78b41a4e",
-      "cat": "Mundo",
-      "type": "Política e instituições",
-      "title": "Trump informa formalmente o Congresso sobre ataques a Cuba um dia após a operação, diz jornal",
-      "source": "tass.com",
-      "date": "31/12",
-      "url": "https://tass.com/world/2243805",
-      "youtube": [
-        "DONALD TRUMP NOTIFICA O CONGRESSO SOBRE OPERAÇÃO MILITAR REALIZADA CONTRA ALVOS EM CUBA"
-      ],
-      "thumbnail": [
-        "DONALD TRUMP NOTIFICA O CONGRESSO SOBRE OPERAÇÃO MILITAR REALIZADA CONTRA ALVOS EM CUBA"
-      ]
-    },
-    {
-      "id": "n-d33df28c19976d464c6972f1",
+      "id": "n-e8ab3ccdac63beb13430b652",
       "cat": "Mundo",
       "type": "Crises e geopolítica",
-      "title": "Teerã diz que cientistas foram assassinados: a história de assassinatos de Israel no Irã",
+      "title": "Trump resgata lei anticomunista de 70 anos para reprimir apoiadores de Cuba nos EUA",
+      "source": "www1.folha.uol.com.br",
+      "date": "31/12",
+      "url": "https://www1.folha.uol.com.br/mundo/2026/12/trump-resgata-lei-anticomunista-de-70-anos-para-reprimir-apoiadores-de-cuba-nos-eua.shtml",
+      "youtube": [
+        "TRUMP REATIVA LEI ANTICOMUNISTA ANTIGA PARA REPRIMIR APOIADORES DE CUBA NOS ESTADOS UNIDOS"
+      ],
+      "thumbnail": [
+        "TRUMP REATIVA LEI ANTICOMUNISTA ANTIGA PARA REPRIMIR APOIADORES DE CUBA NOS ESTADOS UNIDOS"
+      ]
+    },
+    {
+      "id": "n-3cbf83b09c5220143a8a87e4",
+      "cat": "Mundo",
+      "type": "Crises e geopolítica",
+      "title": "Ucrânia destaca ganhos no campo de batalha em 2026 enquanto avanço da Rússia estagna",
+      "source": "www.straitstimes.com",
+      "date": "31/12",
+      "url": "https://www.straitstimes.com/world/europe/ukraine-touts-2026-battlefield-gains-as-russian-advance-stalls",
+      "youtube": [
+        "UCRÂNIA RELATA AVANÇOS MILITARES EM 2026 ENQUANTO OFENSIVA DA RÚSSIA PERDE FORÇA"
+      ],
+      "thumbnail": [
+        "UCRÂNIA RELATA AVANÇOS MILITARES EM 2026 ENQUANTO OFENSIVA DA RÚSSIA PERDE FORÇA"
+      ]
+    },
+    {
+      "id": "n-38478df07025024f07a412f7",
+      "cat": "Mundo",
+      "type": "Notícias",
+      "title": "China repudia lei que proíbe venda de veículos do país nos EUA",
+      "source": "jovempan.com.br",
+      "date": "31/12",
+      "url": "https://jovempan.com.br/mundo/china-repudia-lei-que-proibe-venda-de-veiculos-do-pais-nos-eua/",
+      "youtube": [
+        "CHINA REAGE CONTRA LEGISLAÇÃO AMERICANA QUE PROÍBE COMERCIALIZAÇÃO DE VEÍCULOS CHINESES"
+      ],
+      "thumbnail": [
+        "CHINA REAGE CONTRA LEGISLAÇÃO AMERICANA QUE PROÍBE COMERCIALIZAÇÃO DE VEÍCULOS CHINESES"
+      ]
+    },
+    {
+      "id": "n-6296d65c01c4b99e7123730b",
+      "cat": "Mundo",
+      "type": "Notícias",
+      "title": "Crise no Golfo: preços do petróleo sobem fortemente",
+      "source": "www.spiegel.de",
+      "date": "31/12",
+      "url": "https://www.spiegel.de/ausland/krise-am-golf-oelpreise-legen-kraeftig-zu-sorge-um-erneute-iran-eskalation-a-7e058637-c4c0-4604-8a14-64fb941755e2#ref=rss",
+      "youtube": [
+        "TENSÕES NO GOLFO PERSA PROVOCAM ALTA ACENTUADA NOS PREÇOS INTERNACIONAIS DO PETRÓLEO"
+      ],
+      "thumbnail": [
+        "TENSÕES NO GOLFO PERSA PROVOCAM ALTA ACENTUADA NOS PREÇOS INTERNACIONAIS DO PETRÓLEO"
+      ]
+    },
+    {
+      "id": "n-8a06b44cfab3edf027c4b976",
+      "cat": "Mundo",
+      "type": "Crises e geopolítica",
+      "title": "Xi faz discurso de Ano Novo, menciona emprego e cuidados com idosos e apela para Taiwan",
+      "source": "www.asahi.com",
+      "date": "31/12",
+      "url": "https://www.asahi.com/articles/ASVD04F32VD0UHBI00VM.html?ref=rss",
+      "youtube": [
+        "XI JINPING ABORDA DESAFIOS SOCIAIS NA CHINA E LANÇA MENSAGEM PARA A ILHA DE TAIWAN"
+      ],
+      "thumbnail": [
+        "XI JINPING ABORDA DESAFIOS SOCIAIS NA CHINA E LANÇA MENSAGEM PARA A ILHA DE TAIWAN"
+      ]
+    },
+    {
+      "id": "n-695bdd3381b77578abc15b92",
+      "cat": "Mundo",
+      "type": "Crises e geopolítica",
+      "title": "Manifestantes do Hezbollah bloqueiam estradas perto do banco central do Líbano",
       "source": "www.aljazeera.com",
       "date": "31/12",
-      "url": "https://www.aljazeera.com/news/2026/12/31/iran-says-scientists-assassinated-how-israel-carried-out-killings-in-iran",
+      "url": "https://www.aljazeera.com/news/2026/12/31/hezbollah-protesters-block-roads-near-lebanons-central-bank",
       "youtube": [
-        "TEERÃ APONTA RESPONSABILIDADE DE ISRAEL NO ASSASSINATO DE CIENTISTAS IRANIANOS DESTAQUE NO ORIENTE"
+        "APOIADORES DO HEZBOLLAH BLOQUEIAM ACESSOS AO BANCO CENTRAL DO LÍBANO EM PROTESTO"
       ],
       "thumbnail": [
-        "TEERÃ APONTA RESPONSABILIDADE DE ISRAEL NO ASSASSINATO DE CIENTISTAS IRANIANOS DESTAQUE NO ORIENTE"
+        "APOIADORES DO HEZBOLLAH BLOQUEIAM ACESSOS AO BANCO CENTRAL DO LÍBANO EM PROTESTO"
       ]
     },
     {
-      "id": "n-8e31559b8f243a842f1696ba",
-      "cat": "Mundo",
-      "type": "Crises e geopolítica",
-      "title": "Petróleo dispara 7% enquanto Trump avalia retomar ataques ao Irã",
-      "source": "www.channelnewsasia.com",
-      "date": "31/12",
-      "url": "https://www.channelnewsasia.com/business/oil-surges-7-trump-weighs-resuming-iran-strikes-6744011",
-      "youtube": [
-        "PREÇO DO PETRÓLEO DISPARA NOS MERCADOS INTERNACIONAIS APÓS AMEAÇA DE ATAQUES CONTRA O IRÃ"
-      ],
-      "thumbnail": [
-        "PREÇO DO PETRÓLEO DISPARA NOS MERCADOS INTERNACIONAIS APÓS AMEAÇA DE ATAQUES CONTRA O IRÃ"
-      ]
-    },
-    {
-      "id": "n-18821e00099270dc5c92c83d",
+      "id": "n-d23066cb7d254f9c24ecfae1",
       "cat": "Mundo",
       "type": "Notícias",
-      "title": "Declaram jornada de duelo em Kursk após ascender a 21 os mortos pelos ataques ucranianos",
-      "source": "efe.com",
+      "title": "Trump aumenta para 35% as tarifas sobre carros e componentes do Canadá",
+      "source": "www.ansa.it",
       "date": "31/12",
-      "url": "https://efe.com/mundo/2026-12-31/ucrania-rusia-guerra-tregua-muertos/",
+      "url": "https://www.ansa.it/sito/notizie/topnews/2026/12/31/trump-rialza-al-35-i-dazi-su-auto-e-componentistica-dal-canada_0216eac7-ec5f-4b2a-a4a8-9767866ef67f.html",
       "youtube": [
-        "REGIÃO DE KURSK DECRETA LUTO OFICIAL APÓS NÚMERO DE MORTOS EM ATAQUES SUBIR PARA VINTE E UM"
+        "TRUMP ELEVA TAXAS PARA 35% SOBRE IMPORTAÇÃO DE CARROS E PEÇAS VINDA DO CANADÁ"
       ],
       "thumbnail": [
-        "REGIÃO DE KURSK DECRETA LUTO OFICIAL APÓS NÚMERO DE MORTOS EM ATAQUES SUBIR PARA VINTE E UM"
+        "TRUMP ELEVA TAXAS PARA 35% SOBRE IMPORTAÇÃO DE CARROS E PEÇAS VINDA DO CANADÁ"
       ]
     },
     {
-      "id": "n-7ac7960e6f0bb88c4f0253ac",
+      "id": "n-d97a23f2bc6ece04a9da7c11",
       "cat": "Mundo",
-      "type": "Crises e geopolítica",
-      "title": "700 prisioneiros libertados na última troca entre Rússia e Ucrânia de 2026",
+      "type": "Notícias",
+      "title": "Trump nomeia chefe da EPA, Lee Zeldin, como embaixador interino dos EUA nas Nações Unidas",
       "source": "www.aljazeera.com",
       "date": "31/12",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/31/700-prisoners-freed-in-final-russia-ukraine-exchange-of-2026",
+      "url": "https://www.aljazeera.com/news/2026/12/31/trump-taps-epa-chief-lee-zeldin-as-acting-us-ambassador-to-united-nations?traffic_source=rss",
       "youtube": [
-        "RÚSSIA E UCRÂNIA REALIZAM TROCA DE SETECENTOS PRISIONEIROS NO ÚLTIMO ACORDO DESTE ANO"
+        "TRUMP INDICA CHEFE DA EPA PARA ASSUMIR EMBAIXADA DOS ESTADOS UNIDOS NA ONU"
       ],
       "thumbnail": [
-        "RÚSSIA E UCRÂNIA REALIZAM TROCA DE SETECENTOS PRISIONEIROS NO ÚLTIMO ACORDO DESTE ANO"
+        "TRUMP INDICA CHEFE DA EPA PARA ASSUMIR EMBAIXADA DOS ESTADOS UNIDOS NA ONU"
       ]
     },
     {
-      "id": "n-ea75dc2d87d520d3360e5690",
+      "id": "n-fdbd6a6fc17026a56654ec04",
       "cat": "Mundo",
-      "type": "Notícias",
-      "title": "Avalanche na Índia deixa dezenas de mortos; autoridades estimam até 60 vítimas",
-      "source": "www.terra.com.br",
+      "type": "Crises e geopolítica",
+      "title": "Presidente colombiano alerta para ofensiva intensificada após novo ataque com drones",
+      "source": "www.aljazeera.com",
       "date": "31/12",
-      "url": "https://www.terra.com.br/noticias/mundo/avalanche-na-india-deixa-dezenas-de-mortos-autoridades-estimam-ate-60-vitimas,1facbe038955575c75d5666691eee7b96v39mkrb.html",
+      "url": "https://www.aljazeera.com/news/2026/12/31/colombian-president-warns-of-intensified-offensive-after-new-drone-attack?traffic_source=rss",
       "youtube": [
-        "AVALANCHE DE GRANDES PROPORÇÕES ATINGE A ÍNDIA E PODE TER DEIXADO ATÉ SESSENTA PESSOAS MORTAS"
+        "PRESIDENTE DA COLÔMBIA ANUNCIA INTENSIFICAÇÃO DE OFENSIVA APÓS NOVO ATAQUE DE DRONES"
       ],
       "thumbnail": [
-        "AVALANCHE DE GRANDES PROPORÇÕES ATINGE A ÍNDIA E PODE TER DEIXADO ATÉ SESSENTA PESSOAS MORTAS"
-      ]
-    },
-    {
-      "id": "n-90d30977c887151432e4e9fc",
-      "cat": "Mundo",
-      "type": "Notícias",
-      "title": "Por que os EUA proibiram carros chineses?",
-      "source": "www.bbc.co.uk",
-      "date": "31/12",
-      "url": "https://www.bbc.co.uk/news/articles/c6kgxrvmg0m7o",
-      "youtube": [
-        "ESTADOS UNIDOS IMPLEMENTAM RESTRIÇÕES E PROÍBEM A IMPORTAÇÃO DE VEÍCULOS FABRICADOS NA CHINA"
-      ],
-      "thumbnail": [
-        "ESTADOS UNIDOS IMPLEMENTAM RESTRIÇÕES E PROÍBEM A IMPORTAÇÃO DE VEÍCULOS FABRICADOS NA CHINA"
-      ]
-    },
-    {
-      "id": "n-a8a5ba9ed137d527884fd9dd",
-      "cat": "Mundo",
-      "type": "Notícias",
-      "title": "Ex-presidente Ricardo Martinelli é declarado culpado pelo caso Odebrecht no Panamá",
-      "source": "efe.com",
-      "date": "31/12",
-      "url": "https://efe.com/mundo/2026-12-31/ricardo-martinelli-declarado-culpable-caso-odebrecht-panama/",
-      "youtube": [
-        "JUSTIÇA DO PANAMÁ CONDENA O EX-PRESIDENTE RICARDO MARTINELLI POR ENVOLVIMENTO NO CASO ODEBRECHT"
-      ],
-      "thumbnail": [
-        "JUSTIÇA DO PANAMÁ CONDENA O EX-PRESIDENTE RICARDO MARTINELLI POR ENVOLVIMENTO NO CASO ODEBRECHT"
-      ]
-    },
-    {
-      "id": "n-77c0381aec82e3010396d794",
-      "cat": "Mundo",
-      "type": "Notícias",
-      "title": "4000 policiais na operação de Ano Novo em Berlim: prefeito quer proteger socorristas",
-      "source": "www.bild.de",
-      "date": "31/12",
-      "url": "https://www.bild.de/news/inland/4000-polizisten-in-berliner-silvestereinsatz-regierender-buergermeister-will-retter-schuetzen-6b36a1e77dd7d28513a589f9",
-      "youtube": [
-        "POLÍCIA DE BERLIM MOBILIZA QUATRO MIL AGENTES PARA A SEGURANÇA DURANTE AS FESTAS DE ANO NOVO"
-      ],
-      "thumbnail": [
-        "POLÍCIA DE BERLIM MOBILIZA QUATRO MIL AGENTES PARA A SEGURANÇA DURANTE AS FESTAS DE ANO NOVO"
-      ]
-    },
-    {
-      "id": "n-2af563febf779647f954685a",
-      "cat": "Mundo",
-      "type": "Notícias",
-      "title": "Bancos holandeses enfrentam grande aumento em incidentes cibernéticos, diz banco central",
-      "source": "www.channelnewsasia.com",
-      "date": "31/12",
-      "url": "https://www.channelnewsasia.com/business/dutch-banks-face-big-increase-in-cyber-incidents-central-bank-says-6744531",
-      "youtube": [
-        "BANCO CENTRAL DA HOLANDA ALERTA SOBRE CRESCIMENTO ACENTUADO DE ATAQUES CIBERNÉTICOS AOS BANCOS"
-      ],
-      "thumbnail": [
-        "BANCO CENTRAL DA HOLANDA ALERTA SOBRE CRESCIMENTO ACENTUADO DE ATAQUES CIBERNÉTICOS AOS BANCOS"
+        "PRESIDENTE DA COLÔMBIA ANUNCIA INTENSIFICAÇÃO DE OFENSIVA APÓS NOVO ATAQUE DE DRONES"
       ]
     }
   ],
   "photos": {
-    "n-47db44cc11102807a55dda2d": {
+    "n-9ea3011b6894d4cb7ebf505d": {
       "unavailable": true
     },
-    "n-e147065a2696e8b91ce4236e": {
+    "n-67ef319de8f480e3fa2976b1": {
       "unavailable": true
     },
-    "n-df589b74f9bca1f37cb2896a": {
+    "n-bbd65b75c24b8e03a6736ef8": {
       "unavailable": true
     },
-    "n-e8fffa72c0479fc6e01650be": {
+    "n-b1c7eab2c9c69da64cca5fc4": {
       "unavailable": true
     },
-    "n-b071a6d594e9f4ca4c90a7fd": {
+    "n-0ae20f825e854defddeea2c5": {
       "unavailable": true
     },
-    "n-a03ab419c0ff7985af75d7b9": {
+    "n-562b5030bea513c73caf8fee": {
       "unavailable": true
     },
-    "n-e6f3e5ea18d43b6e36615c8e": {
+    "n-593ce862a8534f07b5c3d745": {
       "unavailable": true
     },
-    "n-b921b2d9e627d893d554f6cd": {
+    "n-16a6fd17ec0b306480dee6a5": {
       "unavailable": true
     },
-    "n-4ed0422f6864ceedc70bc52c": {
+    "n-7ae6d76548b0fd40a18001bd": {
       "unavailable": true
     },
-    "n-bc8f7ae90eb017b097107866": {
+    "n-48ed3912dcb5d7d9eb63409b": {
       "unavailable": true
     },
-    "n-eb71da072b0017a672511b7b": {
+    "n-ab0ed584fa796dcae5512f10": {
       "unavailable": true
     },
-    "n-8971df033dd950ff78b41a4e": {
+    "n-259bbed0872f8666da7c5083": {
       "unavailable": true
     },
-    "n-d33df28c19976d464c6972f1": {
+    "n-e8ab3ccdac63beb13430b652": {
       "unavailable": true
     },
-    "n-8e31559b8f243a842f1696ba": {
+    "n-3cbf83b09c5220143a8a87e4": {
       "unavailable": true
     },
-    "n-18821e00099270dc5c92c83d": {
+    "n-38478df07025024f07a412f7": {
       "unavailable": true
     },
-    "n-7ac7960e6f0bb88c4f0253ac": {
+    "n-6296d65c01c4b99e7123730b": {
       "unavailable": true
     },
-    "n-ea75dc2d87d520d3360e5690": {
+    "n-8a06b44cfab3edf027c4b976": {
       "unavailable": true
     },
-    "n-90d30977c887151432e4e9fc": {
+    "n-695bdd3381b77578abc15b92": {
       "unavailable": true
     },
-    "n-a8a5ba9ed137d527884fd9dd": {
+    "n-d23066cb7d254f9c24ecfae1": {
       "unavailable": true
     },
-    "n-77c0381aec82e3010396d794": {
+    "n-d97a23f2bc6ece04a9da7c11": {
       "unavailable": true
     },
-    "n-2af563febf779647f954685a": {
+    "n-fdbd6a6fc17026a56654ec04": {
       "unavailable": true
     }
   },
