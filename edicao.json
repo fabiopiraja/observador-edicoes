@@ -2,91 +2,60 @@
   "schema": 1,
   "status": "publicada",
   "date": "2027-01-01",
-  "updatedAt": "2027-01-01T13:02:56.761162-03:00",
-  "lead": "n-93642f5a43caf71b266a6496",
+  "updatedAt": "2027-01-01T14:02:51.276638-03:00",
+  "lead": "n-e64d6541af42ffd8e9981af5",
   "cover": [
-    "n-cd550b339ecb759e0bb95672",
-    "n-29b4094bf9c826c968b201bc",
     "n-ba67570b8485523abc2bf9a2",
-    "n-3b22094f9a6ddb58d407c878",
+    "n-5ea29b902b47512a8405a88b",
+    "n-5c018905a6e0d3701265faf8",
+    "n-29b4094bf9c826c968b201bc",
+    "n-e64d6541af42ffd8e9981af5",
     "n-93642f5a43caf71b266a6496",
-    "n-5b0fb563b2dc5789b5a57730",
-    "n-0dedd65c1b7f06836d73ad50",
-    "n-bf578c90be41d74d7a5598e6",
-    "n-257ed69d1078c415a262862e"
+    "n-f518fd0d797064e7a7d5a5fb",
+    "n-5145d1dc2679b27a03885e89",
+    "n-30601ab10b5fb1681d0242db"
   ],
   "daily": {
     "Brasil": [
-      "n-93642f5a43caf71b266a6496",
-      "n-cd550b339ecb759e0bb95672",
-      "n-29b4094bf9c826c968b201bc",
+      "n-e64d6541af42ffd8e9981af5",
       "n-ba67570b8485523abc2bf9a2",
-      "n-3b22094f9a6ddb58d407c878"
+      "n-5ea29b902b47512a8405a88b",
+      "n-5c018905a6e0d3701265faf8",
+      "n-29b4094bf9c826c968b201bc"
     ],
     "Mundo": [
-      "n-5b0fb563b2dc5789b5a57730",
-      "n-0dedd65c1b7f06836d73ad50",
-      "n-bf578c90be41d74d7a5598e6",
-      "n-257ed69d1078c415a262862e",
+      "n-93642f5a43caf71b266a6496",
+      "n-f518fd0d797064e7a7d5a5fb",
+      "n-5145d1dc2679b27a03885e89",
+      "n-30601ab10b5fb1681d0242db",
       "n-9d41a15301d4fd64e2a80bcd"
     ]
   },
   "videoTitles": [
-    "ATAQUES EM GAZA E POSSE PRESIDENCIAL NO BRASIL | LULA E EISENKOT NO PODER",
-    "CRISE NO STF E GUERRA EM GAZA | MUDANÇAS NO GOVERNO E TENSÃO ISRAELENSE",
-    "LULA INICIA QUARTO MANDATO | ALTERAÇÕES NO SUPREMO E NO GOVERNO FEDERAL",
-    "DESAFIOS DE LULA E A SITUAÇÃO EM GAZA | REORGANIZAÇÃO DO DISTRITO FEDERAL"
+    "FUX PROPÕE REFORMA NO STF / LULA COBRA IGUALDADE EM NOVO MANDATO",
+    "IMPACTOS FISCAIS NO BRASIL / TARIFA DE TRUMP SOBRE CARROS DO CANADÁ",
+    "VIOLÊNCIA EM GAZA / PROIBIÇÃO DO TABACO NO REINO UNIDO"
   ],
   "coverThumbnails": [
-    "ESCALADA DE VIOLÊNCIA EM GAZA DEIXA 18 MORTOS SOB O GOVERNO DE EISENKOT",
-    "FESTIVAL DO BRASIL MARCA A POSSE DO PRESIDENTE LULA E OS 50 ANOS DA BANDA A COR DO SOM",
-    "ISRAEL REGISTRA 15 PALESTINOS MORTOS EM GAZA NO PRIMEIRO DIA DO ANO NOVO",
-    "MINISTRO LUIZ FUX DEFENDE O FIM DAS TURMAS DE JULGAMENTO NO SUPREMO TRIBUNAL FEDERAL"
+    "STF EM DEBATE: MINISTRO FUX BUSCA FIM DAS TURMAS E MAIOR PODER AO PLENÁRIO",
+    "TRAGÉDIA EM GAZA: ATAQUES ISRAELENSES DEIXAM 18 MORTOS SOB COMANDO DE EISENKOT",
+    "ECONOMIA EM PAUTA: MUDANÇAS DO PACOTE FISCAL COMEÇAM A VALER NESTA SEXTA",
+    "SAÚDE PÚBLICA: REINO UNIDO VETA VENDA DE CIGARROS PARA JOVENS EM LEI GERACIONAL"
   ],
   "news": [
     {
-      "id": "n-93642f5a43caf71b266a6496",
-      "cat": "Brasil",
-      "type": "Crises e geopolítica",
-      "title": "Ataques israelenses matam pelo menos 18 em Gaza, maior número de vítimas em um dia sob Eisenkot",
-      "source": "www.terra.com.br",
-      "date": "01/01",
-      "url": "https://www.terra.com.br/noticias/mundo/ataques-israelenses-matam-pelo-menos-18-em-gaza-maior-numero-de-vitimas-em-um-dia-sob-eisenkot,a87f1ef89bcb4a7f38dce3e0091ff63cyq6dnmdr.html",
-      "youtube": [
-        "ATAQUES ISRAELENSES EM GAZA DEIXAM 18 MORTOS SOB O GOVERNO DE EISENKOT"
-      ],
-      "thumbnail": [
-        "ATAQUES ISRAELENSES EM GAZA DEIXAM 18 MORTOS SOB O GOVERNO DE EISENKOT"
-      ]
-    },
-    {
-      "id": "n-cd550b339ecb759e0bb95672",
+      "id": "n-e64d6541af42ffd8e9981af5",
       "cat": "Brasil",
       "type": "Política e instituições",
-      "title": "Banda A Cor do Som inicia a festa dos 50 anos como atração do Festival do Brasil na posse do presidente Lula",
-      "source": "g1.globo.com",
+      "title": "Fux propõe acabar com Turmas no STF e submeter todas decisões ao plenário",
+      "source": "valor.globo.com",
       "date": "01/01",
-      "url": "https://g1.globo.com/pop-arte/musica/blog/mauro-ferreira/post/2027/01/01/banda-a-cor-do-som-inicia-a-festa-dos-50-anos-como-atracao-do-festival-do-brasil-na-posse-do-presidente-lula.ghtml",
+      "url": "https://valor.globo.com/politica/noticia/2027/01/01/fux-prope-acabar-com-turmas-no-stf-e-submeter-todas-decises-ao-plenrio.ghtml",
       "youtube": [
-        "BANDA A COR DO SOM ABRE FESTIVAL NA POSSE DO PRESIDENTE LULA"
+        "FUX DEFENDE FIM DAS TURMAS NO STF E QUER PLENÁRIO EM TODAS AS DECISÕES JUDICIAIS"
       ],
       "thumbnail": [
-        "BANDA A COR DO SOM ABRE FESTIVAL NA POSSE DO PRESIDENTE LULA"
-      ]
-    },
-    {
-      "id": "n-29b4094bf9c826c968b201bc",
-      "cat": "Brasil",
-      "type": "Política e instituições",
-      "title": "Lula inicia 4º mandato com vagas abertas em tribunais e cobrança por igualdade de gênero",
-      "source": "www.terra.com.br",
-      "date": "01/01",
-      "url": "https://www.terra.com.br/noticias/brasil/politica/lula-inicia-4-mandato-com-vagas-abertas-em-tribunais-e-cobranca-por-igualdade-de-genero,9e61cd7f1b5c0cdd83a6cfc9e5a16f2ecn2u259s.html",
-      "youtube": [
-        "LULA COMEÇA QUARTO MANDATO COM VAGAS EM TRIBUNAIS E METAS DE GÊNERO"
-      ],
-      "thumbnail": [
-        "LULA COMEÇA QUARTO MANDATO COM VAGAS EM TRIBUNAIS E METAS DE GÊNERO"
+        "FUX DEFENDE FIM DAS TURMAS NO STF E QUER PLENÁRIO EM TODAS AS DECISÕES JUDICIAIS"
       ]
     },
     {
@@ -98,205 +67,190 @@
       "date": "01/01",
       "url": "https://veja.abril.com.br/politica/a-proposta-de-fux-para-acabar-com-as-turmas-do-stf/",
       "youtube": [
-        "MINISTRO LUIZ FUX PROPÕE FIM DAS TURMAS NO SUPREMO TRIBUNAL FEDERAL"
+        "PROPOSTA DE LUIZ FUX PODE ALTERAR O FUNCIONAMENTO DAS TURMAS DO SUPREMO TRIBUNAL FEDERAL"
       ],
       "thumbnail": [
-        "MINISTRO LUIZ FUX PROPÕE FIM DAS TURMAS NO SUPREMO TRIBUNAL FEDERAL"
+        "PROPOSTA DE LUIZ FUX PODE ALTERAR O FUNCIONAMENTO DAS TURMAS DO SUPREMO TRIBUNAL FEDERAL"
       ]
     },
     {
-      "id": "n-3b22094f9a6ddb58d407c878",
+      "id": "n-5ea29b902b47512a8405a88b",
+      "cat": "Brasil",
+      "type": "Economia e impostos",
+      "title": "Pacote fiscal: veja mudanças que começam a valer nesta sexta-feira",
+      "source": "agenciabrasil.ebc.com.br",
+      "date": "01/01",
+      "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/pacote-fiscal-veja-mudancas-que-comecam-valer-nesta-sexta-feira",
+      "youtube": [
+        "MUDANÇAS DO NOVO PACOTE FISCAL ENTRAM EM VIGOR NESTA SEXTA-FEIRA EM TODO O BRASIL"
+      ],
+      "thumbnail": [
+        "MUDANÇAS DO NOVO PACOTE FISCAL ENTRAM EM VIGOR NESTA SEXTA-FEIRA EM TODO O BRASIL"
+      ]
+    },
+    {
+      "id": "n-5c018905a6e0d3701265faf8",
       "cat": "Brasil",
       "type": "Notícias",
-      "title": "Celina Leão exonera comissionados do GDF e bloqueia 20% das vagas por decreto",
-      "source": "www.correiobraziliense.com.br",
+      "title": "Salário mínimo de R$ 1.743 passa a valer nesta sexta",
+      "source": "agenciabrasil.ebc.com.br",
       "date": "01/01",
-      "url": "https://www.correiobraziliense.com.br/cidades-df/2027/01/7562001-celina-leao-exonera-comissionados-do-gdf-e-bloqueia-20-das-vagas.html",
+      "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2027-01/salario-minimo-de-r-1743-passa-valer-nesta-sexta",
       "youtube": [
-        "GOVERNO DO DISTRITO FEDERAL EXONERA COMISSIONADOS E BLOQUEIA VAGAS"
+        "NOVO SALÁRIO MÍNIMO DE R$ 1.743 ENTRA EM VIGOR NESTE PRIMEIRO DIA DE JANEIRO"
       ],
       "thumbnail": [
-        "GOVERNO DO DISTRITO FEDERAL EXONERA COMISSIONADOS E BLOQUEIA VAGAS"
+        "NOVO SALÁRIO MÍNIMO DE R$ 1.743 ENTRA EM VIGOR NESTE PRIMEIRO DIA DE JANEIRO"
       ]
     },
     {
-      "id": "n-5af51e17f648d5bed0eb6fcd",
-      "cat": "Brasil",
-      "type": "Escândalos e justiça",
-      "title": "Caso MMX: Como a Justiça incluiu marcas do restaurante Mr. Lam na falência",
-      "source": "veja.abril.com.br",
-      "date": "01/01",
-      "url": "https://veja.abril.com.br/economia/caso-mmx-como-a-justica-incluiu-marcas-do-restaurante-mr-lam-na-falencia/",
-      "youtube": [
-        "JUSTIÇA INCLUI MARCAS DO RESTAURANTE MR. LAM EM PROCESSO DE FALÊNCIA"
-      ],
-      "thumbnail": [
-        "JUSTIÇA INCLUI MARCAS DO RESTAURANTE MR. LAM EM PROCESSO DE FALÊNCIA"
-      ]
-    },
-    {
-      "id": "n-1189b7ae6680cb7c44a542e9",
+      "id": "n-29b4094bf9c826c968b201bc",
       "cat": "Brasil",
       "type": "Política e instituições",
-      "title": "Governo de MG autoriza criação de Colégio Tiradentes em Montes Claros e outras cidades da região",
-      "source": "g1.globo.com",
-      "date": "01/01",
-      "url": "https://g1.globo.com/mg/grande-minas/noticia/2027/01/01/governo-de-mg-autoriza-criacao-de-colegio-tiradentes-em-montes-claros-e-outras-cidades-da-regiao.ghtml",
-      "youtube": [
-        "MINAS GERAIS CRIA NOVAS UNIDADES DO COLÉGIO TIRADENTES NO INTERIOR"
-      ],
-      "thumbnail": [
-        "MINAS GERAIS CRIA NOVAS UNIDADES DO COLÉGIO TIRADENTES NO INTERIOR"
-      ]
-    },
-    {
-      "id": "n-fc7c2e99fb21920dfc8a4a00",
-      "cat": "Brasil",
-      "type": "Notícias",
-      "title": "Dnit assume Malha Oeste neste mês até nova concessão da ferrovia",
-      "source": "www.campograndenews.com.br",
-      "date": "01/01",
-      "url": "https://www.campograndenews.com.br/economia/dnit-assume-malha-oeste-neste-mes-ate-nova-concessao-da-ferrovia",
-      "youtube": [
-        "DNIT ASSUME GESTÃO DA FERROVIA MALHA OESTE ATÉ A NOVA CONCESSÃO"
-      ],
-      "thumbnail": [
-        "DNIT ASSUME GESTÃO DA FERROVIA MALHA OESTE ATÉ A NOVA CONCESSÃO"
-      ]
-    },
-    {
-      "id": "n-c4a94f5db8553e604d139a0e",
-      "cat": "Brasil",
-      "type": "Notícias",
-      "title": "Mega da Virada arrecada R$ 2,5 bi; veja para onde vai o dinheiro",
-      "source": "g1.globo.com",
-      "date": "01/01",
-      "url": "https://g1.globo.com/loterias/noticia/2027/01/01/mega-da-virada-arrecadacao-destino-dinheiro-apostas.ghtml",
-      "youtube": [
-        "MEGA DA VIRADA ARRECADA BILHÕES E DESTINA VERBAS PARA ÁREAS SOCIAIS"
-      ],
-      "thumbnail": [
-        "MEGA DA VIRADA ARRECADA BILHÕES E DESTINA VERBAS PARA ÁREAS SOCIAIS"
-      ]
-    },
-    {
-      "id": "n-fe858c28ec57e0f2f7185e9e",
-      "cat": "Brasil",
-      "type": "Notícias",
-      "title": "Petrobras reduz preço do querosene de aviação em 20,9% a partir desta sexta",
-      "source": "jovempan.com.br",
-      "date": "01/01",
-      "url": "https://jovempan.com.br/economia/petrobras-reduz-preco-do-querosene-de-aviacao-em-209-a-partir-desta-sexta/",
-      "youtube": [
-        "PETROBRAS APLICA REDUÇÃO NO PREÇO DO QUEROSENE DE AVIAÇÃO"
-      ],
-      "thumbnail": [
-        "PETROBRAS APLICA REDUÇÃO NO PREÇO DO QUEROSENE DE AVIAÇÃO"
-      ]
-    },
-    {
-      "id": "n-0ad73c600607b489b8f85d6d",
-      "cat": "Brasil",
-      "type": "Escândalos e justiça",
-      "title": "MP denuncia motorista de UTV por morte de empresário de Boa Vista",
-      "source": "g1.globo.com",
-      "date": "01/01",
-      "url": "https://g1.globo.com/rr/roraima/noticia/2027/01/01/motorista-de-utv-que-matou-empresario-em-boa-vista-e-denunciado-por-homicidio-qualificado.ghtml",
-      "youtube": [
-        "MINISTÉRIO PÚBLICO DENUNCIA MOTORISTA DE UTV APÓS MORTE EM BOA VISTA"
-      ],
-      "thumbnail": [
-        "MINISTÉRIO PÚBLICO DENUNCIA MOTORISTA DE UTV APÓS MORTE EM BOA VISTA"
-      ]
-    },
-    {
-      "id": "n-5b0fb563b2dc5789b5a57730",
-      "cat": "Mundo",
-      "type": "Crises e geopolítica",
-      "title": "Israel mata ao menos 15 palestinos em Gaza, incluindo duas crianças, no primeiro dia do ano",
-      "source": "operamundi.uol.com.br",
-      "date": "01/01",
-      "url": "https://operamundi.uol.com.br/guerra-israel-x-palestina/israel-mata-ao-menos-15-palestinos-em-gaza-incluindo-duas-criancas-no-primeiro-dia-do-ano/",
-      "youtube": [
-        "ISRAEL MATA 15 PALESTINOS EM GAZA NO PRIMEIRO DIA DO ANO"
-      ],
-      "thumbnail": [
-        "ISRAEL MATA 15 PALESTINOS EM GAZA NO PRIMEIRO DIA DO ANO"
-      ]
-    },
-    {
-      "id": "n-0dedd65c1b7f06836d73ad50",
-      "cat": "Mundo",
-      "type": "Crises e geopolítica",
-      "title": "Zelenski: Ucrânia terá Gripen em fevereiro e negocia F-16",
-      "source": "www.gazetadopovo.com.br",
-      "date": "01/01",
-      "url": "https://www.gazetadopovo.com.br/mundo/cacas-suecos-em-fevereiro-e-100-f-16-em-negociacao-o-plano-de-kiev-em-meio-a-apagoes-e-tregua-violada/",
-      "youtube": [
-        "UCRÂNIA RECEBERÁ CAÇAS GRIPEN EM FEVEREIRO E NEGOCIA MODELOS F-16"
-      ],
-      "thumbnail": [
-        "UCRÂNIA RECEBERÁ CAÇAS GRIPEN EM FEVEREIRO E NEGOCIA MODELOS F-16"
-      ]
-    },
-    {
-      "id": "n-bf578c90be41d74d7a5598e6",
-      "cat": "Mundo",
-      "type": "Crises e geopolítica",
-      "title": "Restrições dos EUA à exportação de chips para China devem se tornar lei, o que pode provocar novas tensões comerciais",
+      "title": "Lula inicia 4º mandato com vagas abertas em tribunais e cobrança por igualdade de gênero",
       "source": "www.terra.com.br",
       "date": "01/01",
-      "url": "https://www.terra.com.br/economia/restricoes-dos-eua-a-exportacao-de-chips-para-china-devem-se-tornar-lei-o-que-pode-provocar-novas-tensoes-comerciais,4adedf20a79f620671a1a7fe46a36006v4yiay3w.html",
+      "url": "https://www.terra.com.br/noticias/brasil/politica/lula-inicia-4-mandato-com-vagas-abertas-em-tribunais-e-cobranca-por-igualdade-de-genero,9e61cd7f1b5c0cdd83a6cfc9e5a16f2ecn2u259s.html",
       "youtube": [
-        "EUA PODEM TORNAR LEI RESTRIÇÕES À EXPORTAÇÃO DE CHIPS PARA A CHINA"
+        "LULA INICIA QUARTO MANDATO SOB PRESSÃO POR EQUIDADE E VAGAS ABERTAS NO JUDICIÁRIO"
       ],
       "thumbnail": [
-        "EUA PODEM TORNAR LEI RESTRIÇÕES À EXPORTAÇÃO DE CHIPS PARA A CHINA"
+        "LULA INICIA QUARTO MANDATO SOB PRESSÃO POR EQUIDADE E VAGAS ABERTAS NO JUDICIÁRIO"
       ]
     },
     {
-      "id": "n-257ed69d1078c415a262862e",
+      "id": "n-bd3a848d9f747db0ca9d95e1",
+      "cat": "Brasil",
+      "type": "Notícias",
+      "title": "Cartões de crédito terão novas regras a partir de janeiro",
+      "source": "jovempan.com.br",
+      "date": "01/01",
+      "url": "https://jovempan.com.br/economia/cartoes-de-credito-terao-novas-regras-a-partir-de-janeiro/",
+      "youtube": [
+        "NOVAS REGRAS PARA O USO DO CARTÃO DE CRÉDITO COMEÇAM A VALER NESTE MÊS"
+      ],
+      "thumbnail": [
+        "NOVAS REGRAS PARA O USO DO CARTÃO DE CRÉDITO COMEÇAM A VALER NESTE MÊS"
+      ]
+    },
+    {
+      "id": "n-1970a0a907e12fa338ee0054",
+      "cat": "Brasil",
+      "type": "Notícias",
+      "title": "Salário mínimo de R$ 1.743 passa a valer a partir desta sexta-feira",
+      "source": "valor.globo.com",
+      "date": "01/01",
+      "url": "https://valor.globo.com/brasil/noticia/2027/01/01/salario-minimo-de-r-1743-passa-a-valer-a-partir-desta-sexta-feira.ghtml",
+      "youtube": [
+        "GOVERNO FEDERAL IMPLEMENTA NOVO SALÁRIO MÍNIMO DE R$ 1.743 PARA TODO O PAÍS"
+      ],
+      "thumbnail": [
+        "GOVERNO FEDERAL IMPLEMENTA NOVO SALÁRIO MÍNIMO DE R$ 1.743 PARA TODO O PAÍS"
+      ]
+    },
+    {
+      "id": "n-aea7c07b538669cac7438e47",
+      "cat": "Brasil",
+      "type": "Notícias",
+      "title": "Com Defesa em paz, Múcio diz que, aos 78, vai 'para casa ser irresponsável'",
+      "source": "noticias.uol.com.br",
+      "date": "01/01",
+      "url": "https://noticias.uol.com.br/colunas/daniela-lima/2027/01/01/com-defesa-em-paz-mucio-diz-que-aos-78-vai-para-casa-ser-irresponsavel.htm",
+      "youtube": [
+        "JOSÉ MÚCIO DEIXA O MINISTÉRIO DA DEFESA E ANUNCIA APOSENTADORIA AOS 78 ANOS"
+      ],
+      "thumbnail": [
+        "JOSÉ MÚCIO DEIXA O MINISTÉRIO DA DEFESA E ANUNCIA APOSENTADORIA AOS 78 ANOS"
+      ]
+    },
+    {
+      "id": "n-6330a5f293683d345cf8658d",
+      "cat": "Brasil",
+      "type": "Notícias",
+      "title": "2027 será um ano melhor na opinião de 58% e pior para 21%, diz Datafolha",
+      "source": "valor.globo.com",
+      "date": "01/01",
+      "url": "https://valor.globo.com/politica/noticia/2027/01/01/2027-sera-um-ano-melhor-na-opiniao-de-58percent-e-pior-para-21percent-diz-datafolha.ghtml",
+      "youtube": [
+        "PESQUISA DATAFOLHA APONTA QUE MAIORIA DOS BRASILEIROS ESTÁ OTIMISTA COM O ANO DE 2027"
+      ],
+      "thumbnail": [
+        "PESQUISA DATAFOLHA APONTA QUE MAIORIA DOS BRASILEIROS ESTÁ OTIMISTA COM O ANO DE 2027"
+      ]
+    },
+    {
+      "id": "n-1bdf47f7a6a87ff2f17b57da",
+      "cat": "Brasil",
+      "type": "Notícias",
+      "title": "Rodrigo Caetano é anunciado como novo CEO do Botafogo",
+      "source": "www.infomoney.com.br",
+      "date": "01/01",
+      "url": "https://www.infomoney.com.br/esportes/rodrigo-caetano-e-anunciado-como-novo-ceo-do-botafogo/",
+      "youtube": [
+        "BOTAFOGO CONFIRMA RODRIGO CAETANO COMO NOVO CEO PARA A TEMPORADA DE 2027"
+      ],
+      "thumbnail": [
+        "BOTAFOGO CONFIRMA RODRIGO CAETANO COMO NOVO CEO PARA A TEMPORADA DE 2027"
+      ]
+    },
+    {
+      "id": "n-cd550b339ecb759e0bb95672",
+      "cat": "Brasil",
+      "type": "Política e instituições",
+      "title": "Banda A Cor do Som inicia a festa dos 50 anos como atração do Festival do Brasil na posse do presidente Lula",
+      "source": "g1.globo.com",
+      "date": "01/01",
+      "url": "https://g1.globo.com/pop-arte/musica/blog/mauro-ferreira/post/2027/01/01/banda-a-cor-do-som-inicia-a-festa-dos-50-anos-como-atracao-do-festival-do-brasil-na-posse-do-presidente-lula.ghtml",
+      "youtube": [
+        "BANDA A COR DO SOM CELEBRA 50 ANOS EM FESTIVAL DURANTE POSSE DO PRESIDENTE LULA"
+      ],
+      "thumbnail": [
+        "BANDA A COR DO SOM CELEBRA 50 ANOS EM FESTIVAL DURANTE POSSE DO PRESIDENTE LULA"
+      ]
+    },
+    {
+      "id": "n-93642f5a43caf71b266a6496",
       "cat": "Mundo",
       "type": "Crises e geopolítica",
-      "title": "Irã sediará cúpula regional enquanto EUA avaliam novos ataques",
-      "source": "www.straitstimes.com",
+      "title": "Ataques israelenses matam pelo menos 18 em Gaza, maior número de vítimas em um dia sob Eisenkot",
+      "source": "www.terra.com.br",
       "date": "01/01",
-      "url": "https://www.straitstimes.com/world/middle-east/iran-to-host-regional-summit-as-us-weighs-new-attacks",
+      "url": "https://www.terra.com.br/noticias/mundo/ataques-israelenses-matam-pelo-menos-18-em-gaza-maior-numero-de-vitimas-em-um-dia-sob-eisenkot,a87f1ef89bcb4a7f38dce3e0091ff63cyq6dnmdr.html",
       "youtube": [
-        "IRÃ SEDIA CÚPULA REGIONAL EM MEIO A AMEAÇAS DE NOVOS ATAQUES AMERICANOS"
+        "ATAQUES ISRAELENSES EM GAZA DEIXAM 18 MORTOS SOB O COMANDO DE EISENKOT"
       ],
       "thumbnail": [
-        "IRÃ SEDIA CÚPULA REGIONAL EM MEIO A AMEAÇAS DE NOVOS ATAQUES AMERICANOS"
+        "ATAQUES ISRAELENSES EM GAZA DEIXAM 18 MORTOS SOB O COMANDO DE EISENKOT"
       ]
     },
     {
-      "id": "n-9d41a15301d4fd64e2a80bcd",
-      "cat": "Mundo",
-      "type": "Crises e geopolítica",
-      "title": "A primeira manifestação de Raúl Castro após o ataque dos EUA a Cuba",
-      "source": "veja.abril.com.br",
-      "date": "01/01",
-      "url": "https://veja.abril.com.br/mundo/a-primeira-manifestacao-de-raul-castro-apos-o-ataque-dos-eua-a-cuba/",
-      "youtube": [
-        "RAÚL CASTRO FAZ PRIMEIRO PRONUNCIAMENTO APÓS ATAQUE DOS EUA A CUBA"
-      ],
-      "thumbnail": [
-        "RAÚL CASTRO FAZ PRIMEIRO PRONUNCIAMENTO APÓS ATAQUE DOS EUA A CUBA"
-      ]
-    },
-    {
-      "id": "n-a90513ff2f149df68a6aa8f7",
+      "id": "n-f518fd0d797064e7a7d5a5fb",
       "cat": "Mundo",
       "type": "Notícias",
-      "title": "Jihadistas decapitam 34 cristãos em Moçambique e 16 seguem desaparecidos",
-      "source": "www.gazetadopovo.com.br",
+      "title": "Reino Unido se torna primeiro país da Europa a aplicar proibição geracional da venda de tabaco",
+      "source": "noticias.uol.com.br",
       "date": "01/01",
-      "url": "https://www.gazetadopovo.com.br/mundo/jihadistas-decapitam-34-cristaos-em-mocambique-e-16-seguem-desaparecidos/",
+      "url": "https://noticias.uol.com.br/ultimas-noticias/reuters/2027/01/01/reino-unido-se-torna-primeiro-pais-da-europa-a-aplicarproibicao-geracional-da-venda-de-tabaco.htm",
       "youtube": [
-        "JIHADISTAS DECAPITAM 34 CRISTÃOS EM MOÇAMBIQUE DURANTE ATAQUE VIOLENTO"
+        "REINO UNIDO VETA VENDA DE TABACO PARA JOVENS E INICIA PROIBIÇÃO GERACIONAL"
       ],
       "thumbnail": [
-        "JIHADISTAS DECAPITAM 34 CRISTÃOS EM MOÇAMBIQUE DURANTE ATAQUE VIOLENTO"
+        "REINO UNIDO VETA VENDA DE TABACO PARA JOVENS E INICIA PROIBIÇÃO GERACIONAL"
+      ]
+    },
+    {
+      "id": "n-5145d1dc2679b27a03885e89",
+      "cat": "Mundo",
+      "type": "Notícias",
+      "title": "Trump anuncia tarifas de 35% sobre automóveis do Canadá",
+      "source": "valor.globo.com",
+      "date": "01/01",
+      "url": "https://valor.globo.com/mundo/noticia/2027/01/01/trump-anuncia-tarifas-de-35-pontos-percentuais-sobre-automveis-do-canad.ghtml",
+      "youtube": [
+        "DONALD TRUMP IMPÕE TARIFA DE 35 POR CENTO SOBRE CARROS IMPORTADOS DO CANADÁ"
+      ],
+      "thumbnail": [
+        "DONALD TRUMP IMPÕE TARIFA DE 35 POR CENTO SOBRE CARROS IMPORTADOS DO CANADÁ"
       ]
     },
     {
@@ -308,25 +262,70 @@
       "date": "01/01",
       "url": "https://operamundi.uol.com.br/estados-unidos/trump-anuncia-tarifa-adicional-de-10-sobre-carros-do-canada/",
       "youtube": [
-        "DONALD TRUMP ANUNCIA TAXAÇÃO ADICIONAL EM CARROS IMPORTADOS DO CANADÁ"
+        "NOVA TARIFA ADICIONAL SOBRE VEÍCULOS CANADENSES É ANUNCIADA POR DONALD TRUMP"
       ],
       "thumbnail": [
-        "DONALD TRUMP ANUNCIA TAXAÇÃO ADICIONAL EM CARROS IMPORTADOS DO CANADÁ"
+        "NOVA TARIFA ADICIONAL SOBRE VEÍCULOS CANADENSES É ANUNCIADA POR DONALD TRUMP"
       ]
     },
     {
-      "id": "n-4881f8a3708c746573e87bd8",
+      "id": "n-9d41a15301d4fd64e2a80bcd",
       "cat": "Mundo",
-      "type": "Notícias",
-      "title": "Reino Unido implementa proibição definitiva de venda de cigarros para maiores de 18 anos",
-      "source": "www.bbc.com",
+      "type": "Crises e geopolítica",
+      "title": "A primeira manifestação de Raúl Castro após o ataque dos EUA a Cuba",
+      "source": "veja.abril.com.br",
       "date": "01/01",
-      "url": "https://www.bbc.com/portuguese/articles/cqy775d25yy6o?at_medium=RSS&at_campaign=rss",
+      "url": "https://veja.abril.com.br/mundo/a-primeira-manifestacao-de-raul-castro-apos-o-ataque-dos-eua-a-cuba/",
       "youtube": [
-        "REINO UNIDO PROÍBE A VENDA DE CIGARROS PARA JOVENS ADULTOS"
+        "RAÚL CASTRO FAZ PRIMEIRO PRONUNCIAMENTO APÓS ATAQUE MILITAR DOS EUA A CUBA"
       ],
       "thumbnail": [
-        "REINO UNIDO PROÍBE A VENDA DE CIGARROS PARA JOVENS ADULTOS"
+        "RAÚL CASTRO FAZ PRIMEIRO PRONUNCIAMENTO APÓS ATAQUE MILITAR DOS EUA A CUBA"
+      ]
+    },
+    {
+      "id": "n-ad1319a4d1ac7096046d9214",
+      "cat": "Mundo",
+      "type": "Crises e geopolítica",
+      "title": "Hundreds of thousands march in Istanbul in solidarity with Gaza",
+      "source": "www.aljazeera.com",
+      "date": "01/01",
+      "url": "https://www.aljazeera.com/video/newsfeed/2027/1/1/hundreds-of-thousands-march-in-istanbul-in-solidarity-with-gaza-2",
+      "youtube": [
+        "MULTIDÕES OCUPAM ISTAMBUL EM PROTESTO DE SOLIDARIEDADE AO POVO DE GAZA"
+      ],
+      "thumbnail": [
+        "MULTIDÕES OCUPAM ISTAMBUL EM PROTESTO DE SOLIDARIEDADE AO POVO DE GAZA"
+      ]
+    },
+    {
+      "id": "n-b135ef0fbb688cf7928cd12a",
+      "cat": "Mundo",
+      "type": "Crises e geopolítica",
+      "title": "Irã sediará reunião com cinco países regionais: por que isso importa",
+      "source": "www.aljazeera.com",
+      "date": "01/01",
+      "url": "https://www.aljazeera.com/news/2027/1/1/iran-to-host-meeting-with-five-regional-countries-why-it-matters",
+      "youtube": [
+        "IRÃ CONVOCA CÚPULA REGIONAL COM CINCO PAÍSES EM MEIO A TENSÕES DIPLOMÁTICAS"
+      ],
+      "thumbnail": [
+        "IRÃ CONVOCA CÚPULA REGIONAL COM CINCO PAÍSES EM MEIO A TENSÕES DIPLOMÁTICAS"
+      ]
+    },
+    {
+      "id": "n-e9b1995964ca95cf85e4996a",
+      "cat": "Mundo",
+      "type": "Crises e geopolítica",
+      "title": "Ukraine reports six civilians killed during new year truce with Russia",
+      "source": "www.aljazeera.com",
+      "date": "01/01",
+      "url": "https://www.aljazeera.com/news/2027/1/1/ukraine-reports-six-civilians-killed-during-new-year-truce-with-russia",
+      "youtube": [
+        "TRÉGUA DE ANO NOVO É ROMPIDA COM A MORTE DE SEIS CIVIS NA UCRÂNIA"
+      ],
+      "thumbnail": [
+        "TRÉGUA DE ANO NOVO É ROMPIDA COM A MORTE DE SEIS CIVIS NA UCRÂNIA"
       ]
     },
     {
@@ -338,90 +337,90 @@
       "date": "01/01",
       "url": "https://www.dw.com/pt-br/ano-de-elei%C3%A7%C3%B5es-decisivas-pode-ter-profundo-impacto-na-ue/a-80270547?maca=bra-rss-br-top-1029-rdf",
       "youtube": [
-        "ELEIÇÕES DECISIVAS PODEM MUDAR O RUMO DA UNIÃO EUROPEIA EM 2027"
+        "ELEIÇÕES DECISIVAS NA UNIÃO EUROPEIA PODEM ALTERAR RUMOS POLÍTICOS DO BLOCO"
       ],
       "thumbnail": [
-        "ELEIÇÕES DECISIVAS PODEM MUDAR O RUMO DA UNIÃO EUROPEIA EM 2027"
+        "ELEIÇÕES DECISIVAS NA UNIÃO EUROPEIA PODEM ALTERAR RUMOS POLÍTICOS DO BLOCO"
       ]
     },
     {
-      "id": "n-c8200f0235714690c1323171",
+      "id": "n-41d5a29218aa1adf97529d3c",
       "cat": "Mundo",
-      "type": "Política e instituições",
-      "title": "Milei falou em uma transmissão após o brinde de Ano Novo e garantiu: \"Vamos ganhar as eleições sem precisar fazer um Plano Platita\"",
-      "source": "www.clarin.com",
+      "type": "Notícias",
+      "title": "Japan funds seabed rare earth mining to cut China reliance",
+      "source": "www.dw.com",
       "date": "01/01",
-      "url": "https://www.clarin.com/politica/milei-hablo-streaming-brindis-ano-nuevo-aseguro-vamos-ganar-elecciones-tener-hacer-plan-platita_0_Uyrq0gE6E3.html",
+      "url": "https://www.dw.com/en/can-japan-break-chinas-grip-on-rare-earths/a-80330758?maca=en-rss-en-top-1022-xml-atom",
       "youtube": [
-        "MILEI PROMETE VITÓRIA NAS ELEIÇÕES ARGENTINAS SEM PLANOS DE SUBSÍDIOS"
+        "JAPÃO INVESTE EM MINERAÇÃO MARINHA PARA REDUZIR DEPENDÊNCIA DE TERRAS RARAS CHINESAS"
       ],
       "thumbnail": [
-        "MILEI PROMETE VITÓRIA NAS ELEIÇÕES ARGENTINAS SEM PLANOS DE SUBSÍDIOS"
+        "JAPÃO INVESTE EM MINERAÇÃO MARINHA PARA REDUZIR DEPENDÊNCIA DE TERRAS RARAS CHINESAS"
       ]
     }
   ],
   "photos": {
-    "n-93642f5a43caf71b266a6496": {
-      "unavailable": true
-    },
-    "n-cd550b339ecb759e0bb95672": {
-      "unavailable": true
-    },
-    "n-29b4094bf9c826c968b201bc": {
+    "n-e64d6541af42ffd8e9981af5": {
       "unavailable": true
     },
     "n-ba67570b8485523abc2bf9a2": {
       "unavailable": true
     },
-    "n-3b22094f9a6ddb58d407c878": {
+    "n-5ea29b902b47512a8405a88b": {
       "unavailable": true
     },
-    "n-5af51e17f648d5bed0eb6fcd": {
+    "n-5c018905a6e0d3701265faf8": {
       "unavailable": true
     },
-    "n-1189b7ae6680cb7c44a542e9": {
+    "n-29b4094bf9c826c968b201bc": {
       "unavailable": true
     },
-    "n-fc7c2e99fb21920dfc8a4a00": {
+    "n-bd3a848d9f747db0ca9d95e1": {
       "unavailable": true
     },
-    "n-c4a94f5db8553e604d139a0e": {
+    "n-1970a0a907e12fa338ee0054": {
       "unavailable": true
     },
-    "n-fe858c28ec57e0f2f7185e9e": {
+    "n-aea7c07b538669cac7438e47": {
       "unavailable": true
     },
-    "n-0ad73c600607b489b8f85d6d": {
+    "n-6330a5f293683d345cf8658d": {
       "unavailable": true
     },
-    "n-5b0fb563b2dc5789b5a57730": {
+    "n-1bdf47f7a6a87ff2f17b57da": {
       "unavailable": true
     },
-    "n-0dedd65c1b7f06836d73ad50": {
+    "n-cd550b339ecb759e0bb95672": {
       "unavailable": true
     },
-    "n-bf578c90be41d74d7a5598e6": {
+    "n-93642f5a43caf71b266a6496": {
       "unavailable": true
     },
-    "n-257ed69d1078c415a262862e": {
+    "n-f518fd0d797064e7a7d5a5fb": {
       "unavailable": true
     },
-    "n-9d41a15301d4fd64e2a80bcd": {
-      "unavailable": true
-    },
-    "n-a90513ff2f149df68a6aa8f7": {
+    "n-5145d1dc2679b27a03885e89": {
       "unavailable": true
     },
     "n-30601ab10b5fb1681d0242db": {
       "unavailable": true
     },
-    "n-4881f8a3708c746573e87bd8": {
+    "n-9d41a15301d4fd64e2a80bcd": {
+      "unavailable": true
+    },
+    "n-ad1319a4d1ac7096046d9214": {
+      "unavailable": true
+    },
+    "n-b135ef0fbb688cf7928cd12a": {
+      "unavailable": true
+    },
+    "n-e9b1995964ca95cf85e4996a": {
       "unavailable": true
     },
     "n-9ae4e745b7315cd7637389e4": {
       "unavailable": true
     },
-    "n-c8200f0235714690c1323171": {
+    "n-41d5a29218aa1adf97529d3c": {
       "unavailable": true
     }
   },
