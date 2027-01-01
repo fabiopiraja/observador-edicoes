@@ -2,120 +2,89 @@
   "schema": 1,
   "status": "publicada",
   "date": "2027-01-01",
-  "updatedAt": "2027-01-01T04:03:03.016489-03:00",
+  "updatedAt": "2027-01-01T05:02:51.872608-03:00",
   "lead": "n-a517aeae5e7126b717ef30b6",
   "cover": [
-    "n-c6c7fba5010a542fb3a85eb2",
-    "n-11312ab26551880af2d5e32d",
-    "n-e6943ee432f25616693c8e34",
-    "n-4ebc73d39d66b1bd7f135d9b",
+    "n-bcbfe23e8f4f3072dacc4bee",
+    "n-8e3cfe7b43651a8b0abec6eb",
+    "n-cac927db35c3f161cde36fe2",
+    "n-10b0c947c307ca2ca7dc4948",
     "n-a517aeae5e7126b717ef30b6",
+    "n-cc4aa89bef3e937eb78b09b3",
     "n-0f3603c9110f4b5b6f6ced4e",
-    "n-36ffdf4f023b71978fad9fde",
-    "n-95ef6ed5eb0c2d7dc249fd6c",
-    "n-e93739136e633ff584ef8a4a"
+    "n-033a58b4c3c0bc60cf42a8f9",
+    "n-b30d901da83d45f919571556"
   ],
   "daily": {
     "Brasil": [
       "n-a517aeae5e7126b717ef30b6",
-      "n-c6c7fba5010a542fb3a85eb2",
-      "n-11312ab26551880af2d5e32d",
-      "n-e6943ee432f25616693c8e34",
-      "n-4ebc73d39d66b1bd7f135d9b"
+      "n-bcbfe23e8f4f3072dacc4bee",
+      "n-8e3cfe7b43651a8b0abec6eb",
+      "n-cac927db35c3f161cde36fe2",
+      "n-10b0c947c307ca2ca7dc4948"
     ],
     "Mundo": [
+      "n-cc4aa89bef3e937eb78b09b3",
       "n-0f3603c9110f4b5b6f6ced4e",
-      "n-36ffdf4f023b71978fad9fde",
-      "n-95ef6ed5eb0c2d7dc249fd6c",
-      "n-e93739136e633ff584ef8a4a",
-      "n-d5431c18844ffe5338123647"
+      "n-033a58b4c3c0bc60cf42a8f9",
+      "n-b30d901da83d45f919571556",
+      "n-400c697ac2f5f03c9023653b"
     ]
   },
   "videoTitles": [
-    "LULA MONTA MINISTÉRIO / TENSÃO ENTRE EUA E CUBA E RIVALIDADE TAIWAN CHINA",
-    "POSSE PRESIDENCIAL E EQUIPE DE LULA / IMPACTOS DA GUERRA COMERCIAL DOS EUA",
-    "LULA REVELA MINISTROS / TROCA DE PRISIONEIROS RÚSSIA E UCRÂNIA"
+    "LULA ANUNCIA NOVOS MINISTROS E TRUMP PROÍBE CARROS CHINESES NOS ESTADOS UNIDOS",
+    "AUMENTO DO PREÇO DA GASOLINA E AMEAÇAS DE TRUMP CONTRA O REGIME DE CUBA"
   ],
   "coverThumbnails": [
-    "LULA ANUNCIA EQUIPE E DEIXA MARINA SILVA FORA DO NOVO GOVERNO",
-    "TRUMP AMEAÇA NOVOS ATAQUES CONTRA CUBA E CRITICA REGIME DO PAÍS",
-    "GLOBO PREPARA COBERTURA DA POSSE PRESIDENCIAL AO VIVO DE BRASÍLIA",
-    "GUERRA COMERCIAL: ESTADOS UNIDOS AUMENTAM TARIFAS PARA CARROS DO CANADÁ"
+    "LULA REVELA EQUIPE DE 41 MINISTROS E MARINA SILVA FICA FORA DO NOVO GOVERNO",
+    "TRUMP ASSINA LEI QUE VETA CARROS CHINESES NOS EUA PELOS PRÓXIMOS QUINZE ANOS",
+    "ANO NOVO COMEÇA COM MUDANÇAS NAS REGRAS PARA MEIS E PARA APOSENTADORIA NO BRASIL",
+    "DONALD TRUMP AMEAÇA NOVOS ATAQUES CONTRA CUBA EM DISCURSO SOBRE O FUTURO DO REGIME"
   ],
   "news": [
     {
       "id": "n-a517aeae5e7126b717ef30b6",
       "cat": "Brasil",
       "type": "Política e instituições",
-      "title": "Lula revela seus 41 ministros; fora a defensora ambiental Marina Silva",
+      "title": "Lula revela seus 41 ministros, fora a defensora ambiental Marina Silva",
       "source": "www.ansa.it",
       "date": "31/12",
       "url": "https://www.ansa.it/sito/notizie/mondo/americalatina/2026/12/31/lula-svela-i-suoi-41-ministri-fuori-la-paladina-ambientale-marina-silva_84485fa3-a91c-4c0a-8bef-4c7e5b557a54.html",
       "youtube": [
-        "LULA ANUNCIA EQUIPE COM 41 MINISTROS E DEIXA MARINA SILVA FORA DA ESPLANADA"
+        "LULA ANUNCIA 41 MINISTROS E MARINA SILVA FICA FORA DA NOVA EQUIPE DE GOVERNO"
       ],
       "thumbnail": [
-        "LULA ANUNCIA EQUIPE COM 41 MINISTROS E DEIXA MARINA SILVA FORA DA ESPLANADA"
+        "LULA ANUNCIA 41 MINISTROS E MARINA SILVA FICA FORA DA NOVA EQUIPE DE GOVERNO"
       ]
     },
     {
-      "id": "n-c6c7fba5010a542fb3a85eb2",
+      "id": "n-bcbfe23e8f4f3072dacc4bee",
       "cat": "Brasil",
       "type": "Política e instituições",
-      "title": "Globo prepara cobertura multiplataforma da posse presidencial de Lula, com transmissão ao vivo de Brasília",
-      "source": "www.otempo.com.br",
+      "title": "Expectativas modestas para Lula 4",
+      "source": "www1.folha.uol.com.br",
       "date": "31/12",
-      "url": "https://www.otempo.com.br/opiniao/thiaggo-camilo/2026/12/31/globo-prepara-cobertura-multiplataforma-da-posse-presidencial-de-lula-com-transmissao-ao-vivo-de-brasilia",
+      "url": "https://www1.folha.uol.com.br/opiniao/2026/12/expectativas-modestas-para-lula-4.shtml",
       "youtube": [
-        "COBERTURA MULTIPLATAFORMA DA GLOBO VAI TRANSMITIR POSSE PRESIDENCIAL DE LULA EM BRASÍLIA"
+        "EXPECTATIVAS MODESTAS MARCAM O INÍCIO DO QUARTO MANDATO DO PRESIDENTE LUIZ INÁCIO LULA DA SILVA"
       ],
       "thumbnail": [
-        "COBERTURA MULTIPLATAFORMA DA GLOBO VAI TRANSMITIR POSSE PRESIDENCIAL DE LULA EM BRASÍLIA"
+        "EXPECTATIVAS MODESTAS MARCAM O INÍCIO DO QUARTO MANDATO DO PRESIDENTE LUIZ INÁCIO LULA DA SILVA"
       ]
     },
     {
-      "id": "n-11312ab26551880af2d5e32d",
+      "id": "n-8e3cfe7b43651a8b0abec6eb",
       "cat": "Brasil",
-      "type": "Política e instituições",
-      "title": "Quem entra e quem sai da Esplanada no novo governo Lula",
-      "source": "www.dw.com",
-      "date": "31/12",
-      "url": "https://www.dw.com/pt-br/quem-entra-e-quem-sai-da-esplanada-no-novo-governo-lula/a-80326670?maca=bra-rss-br-top-1029-rdf",
-      "youtube": [
-        "CONFIRA OS NOMES QUE ENTRAM E OS QUE SAEM DOS CARGOS NA ESPLANADA DO GOVERNO LULA"
-      ],
-      "thumbnail": [
-        "CONFIRA OS NOMES QUE ENTRAM E OS QUE SAEM DOS CARGOS NA ESPLANADA DO GOVERNO LULA"
-      ]
-    },
-    {
-      "id": "n-e6943ee432f25616693c8e34",
-      "cat": "Brasil",
-      "type": "Política e instituições",
-      "title": "Meio direita, meio esquerda, Lula 4 desperta otimismo ou pessimismo",
-      "source": "www.estadao.com.br",
-      "date": "31/12",
-      "url": "https://www.estadao.com.br/politica/eliane-cantanhede/meio-direita-meio-esquerda-lula-4-desperta-otimismo-ou-pessimismo/",
-      "youtube": [
-        "COM PERFIL MISTO O NOVO MANDATO DE LULA DESPERTA DIVERGÊNCIAS SOBRE O FUTURO DO BRASIL"
-      ],
-      "thumbnail": [
-        "COM PERFIL MISTO O NOVO MANDATO DE LULA DESPERTA DIVERGÊNCIAS SOBRE O FUTURO DO BRASIL"
-      ]
-    },
-    {
-      "id": "n-4ebc73d39d66b1bd7f135d9b",
-      "cat": "Brasil",
-      "type": "Crises e geopolítica",
-      "title": "BRB: Acordo e nova empresa tentam salvar banco da crise em 2027",
+      "type": "Trabalho e empresas",
+      "title": "Ano novo, regras novas: o que muda para MEIs, pequenas empresas, autônomos e quem quer se aposentar",
       "source": "g1.globo.com",
       "date": "01/01",
-      "url": "https://g1.globo.com/df/distrito-federal/noticia/2027/01/01/brb-comeca-2027-com-luz-no-fim-do-tunel-mas-ainda-endividado-e-sem-divulgar-balancos-entenda.ghtml",
+      "url": "https://g1.globo.com/trabalho-e-carreira/noticia/2027/01/01/o-que-muda-para-meis-pequenas-empresas-autonomos-e-quem-quer-se-aposentar.ghtml",
       "youtube": [
-        "NOVA ESTRUTURA E ACORDO TENTAM REVERTER A CRISE DO BANCO BRB NESTE ANO DE 2027"
+        "ANO NOVO TRAZ MUDANÇAS NAS REGRAS PARA MEIS AUTÔNOMOS E APOSENTADORIA NESTE INÍCIO DE 2027"
       ],
       "thumbnail": [
-        "NOVA ESTRUTURA E ACORDO TENTAM REVERTER A CRISE DO BANCO BRB NESTE ANO DE 2027"
+        "ANO NOVO TRAZ MUDANÇAS NAS REGRAS PARA MEIS AUTÔNOMOS E APOSENTADORIA NESTE INÍCIO DE 2027"
       ]
     },
     {
@@ -127,10 +96,40 @@
       "date": "31/12",
       "url": "https://www.otempo.com.br/economia/2026/12/31/preco-medio-da-gasolina-pode-subir-para-r-6-49-em-bh-apos-corte-parcial-de-tributos-federais",
       "youtube": [
-        "GASOLINA PODE CHEGAR A R$ 6,49 EM BELO HORIZONTE APÓS CORTE DE TRIBUTOS FEDERAIS"
+        "COM CORTE DE TRIBUTOS FEDERAIS GASOLINA PODE CHEGAR A SEIS REAIS E QUARENTA E NOVE CENTAVOS"
       ],
       "thumbnail": [
-        "GASOLINA PODE CHEGAR A R$ 6,49 EM BELO HORIZONTE APÓS CORTE DE TRIBUTOS FEDERAIS"
+        "COM CORTE DE TRIBUTOS FEDERAIS GASOLINA PODE CHEGAR A SEIS REAIS E QUARENTA E NOVE CENTAVOS"
+      ]
+    },
+    {
+      "id": "n-10b0c947c307ca2ca7dc4948",
+      "cat": "Brasil",
+      "type": "Crises e geopolítica",
+      "title": "Massacre do Compaj: 10 anos da guerra de facções nos presídios",
+      "source": "g1.globo.com",
+      "date": "01/01",
+      "url": "https://g1.globo.com/am/amazonas/noticia/2027/01/01/massacre-do-compaj-completa-dez-anos-chacina-em-presidio-no-am-com-56-mortos-foi-a-maior-desde-carandiru.ghtml",
+      "youtube": [
+        "DEZ ANOS APÓS O MASSACRE DO COMPAJ RELEMBRAMOS A VIOLENTA GUERRA DE FACÇÕES NOS PRESÍDIOS"
+      ],
+      "thumbnail": [
+        "DEZ ANOS APÓS O MASSACRE DO COMPAJ RELEMBRAMOS A VIOLENTA GUERRA DE FACÇÕES NOS PRESÍDIOS"
+      ]
+    },
+    {
+      "id": "n-4ebc73d39d66b1bd7f135d9b",
+      "cat": "Brasil",
+      "type": "Crises e geopolítica",
+      "title": "BRB: Acordo e nova empresa tentam salvar banco da crise em 2027",
+      "source": "g1.globo.com",
+      "date": "01/01",
+      "url": "https://g1.globo.com/df/distrito-federal/noticia/2027/01/01/brb-comeca-2027-com-luz-no-fim-do-tunel-mas-ainda-endividado-e-sem-divulgar-balancos-entenda.ghtml",
+      "youtube": [
+        "BRB BUSCA SALVAÇÃO COM NOVO ACORDO E CRIAÇÃO DE EMPRESA PARA SUPERAR A CRISE NO BANCO"
+      ],
+      "thumbnail": [
+        "BRB BUSCA SALVAÇÃO COM NOVO ACORDO E CRIAÇÃO DE EMPRESA PARA SUPERAR A CRISE NO BANCO"
       ]
     },
     {
@@ -142,11 +141,37 @@
       "date": "31/12",
       "url": "https://www.estadao.com.br/sao-paulo/sp-tem-alta-de-homicidios-em-novembro-em-meio-a-investigacao-de-corpos-desovados-roubos-caem-npr/",
       "youtube": [
-        "SÃO PAULO REGISTRA AUMENTO DE HOMICÍDIOS ENQUANTO INVESTIGA CASOS DE CORPOS DESOVADOS"
+        "SÃO PAULO REGISTRA AUMENTO DE HOMICÍDIOS E INVESTIGA DESOVA DE CORPOS DURANTE O MÊS DE NOVEMBRO"
       ],
       "thumbnail": [
-        "SÃO PAULO REGISTRA AUMENTO DE HOMICÍDIOS ENQUANTO INVESTIGA CASOS DE CORPOS DESOVADOS"
+        "SÃO PAULO REGISTRA AUMENTO DE HOMICÍDIOS E INVESTIGA DESOVA DE CORPOS DURANTE O MÊS DE NOVEMBRO"
       ]
+    },
+    {
+      "id": "n-c762bf0260527b99dc5ead9f",
+      "cat": "Brasil",
+      "type": "Política e instituições",
+      "title": "Após governo dar início a processo de reciprocidade, UE diz que continuará dialogando com o Brasil",
+      "source": "www.estadao.com.br",
+      "date": "31/12",
+      "url": "https://www.estadao.com.br/economia/apos-governo-dar-inicio-a-processo-de-reciprocidade-ue-diz-que-continuara-dialogando-com-o-brasil/",
+      "youtube": [
+        "UNIÃO EUROPEIA MANTÉM DIÁLOGO COM BRASIL APÓS INÍCIO DE MEDIDAS DE RECIPROCIDADE PELO GOVERNO"
+      ],
+      "thumbnail": [
+        "UNIÃO EUROPEIA MANTÉM DIÁLOGO COM BRASIL APÓS INÍCIO DE MEDIDAS DE RECIPROCIDADE PELO GOVERNO"
+      ]
+    },
+    {
+      "id": "n-c6c7fba5010a542fb3a85eb2",
+      "cat": "Brasil",
+      "type": "Política e instituições",
+      "title": "Globo prepara cobertura multiplataforma da posse presidencial de Lula, com transmissão ao vivo de Brasília",
+      "source": "www.otempo.com.br",
+      "date": "31/12",
+      "url": "https://www.otempo.com.br/opiniao/thiaggo-camilo/2026/12/31/globo-prepara-cobertura-multiplataforma-da-posse-presidencial-de-lula-com-transmissao-ao-vivo-de-brasilia",
+      "youtube": [],
+      "thumbnail": []
     },
     {
       "id": "n-e879c02660a376ef0f9f5ab8",
@@ -157,55 +182,40 @@
       "date": "31/12",
       "url": "https://www.otempo.com.br/brasil/2026/12/31/temporal-deixa-mais-de-300-mil-imoveis-sem-energia-no-rs-na-vespera-do-ano-novo",
       "youtube": [
-        "TEMPORAL ATINGE RIO GRANDE DO SUL E DEIXA 300 MIL IMÓVEIS SEM LUZ NA VIRADA"
+        "TEMPORAL NO RIO GRANDE DO SUL DEIXA CENTENAS DE MILHARES SEM ENERGIA NA VÉSPERA DE ANO NOVO"
       ],
       "thumbnail": [
-        "TEMPORAL ATINGE RIO GRANDE DO SUL E DEIXA 300 MIL IMÓVEIS SEM LUZ NA VIRADA"
+        "TEMPORAL NO RIO GRANDE DO SUL DEIXA CENTENAS DE MILHARES SEM ENERGIA NA VÉSPERA DE ANO NOVO"
       ]
     },
     {
-      "id": "n-cbe23671d9ee7b99dae1aa6a",
+      "id": "n-bf03294f287e6c292d7b9170",
       "cat": "Brasil",
       "type": "Notícias",
-      "title": "27 companhias dão adeus à B3 em 2026 - e 4 já preparam saída em 2027",
-      "source": "tnonline.uol.com.br",
-      "date": "31/12",
-      "url": "https://tnonline.uol.com.br/noticias/economia/27-companhias-dao-adeus-a-b3-em-2026---e-4-ja-preparam-saida-em-2027-1186590",
-      "youtube": [
-        "BOLSA BRASILEIRA PERDE 27 EMPRESAS EM 2026 E TEM MAIS QUATRO DE SAÍDA EM 2027"
-      ],
-      "thumbnail": [
-        "BOLSA BRASILEIRA PERDE 27 EMPRESAS EM 2026 E TEM MAIS QUATRO DE SAÍDA EM 2027"
-      ]
-    },
-    {
-      "id": "n-f7a5dbe986a946f73af2f6fd",
-      "cat": "Brasil",
-      "type": "Notícias",
-      "title": "Ministério lança guia tarifário para orientar exportadores em 34 mercados internacionais",
-      "source": "tnonline.uol.com.br",
-      "date": "31/12",
-      "url": "https://tnonline.uol.com.br/noticias/economia/ministerio-lanca-guia-tarifario-para-orientar-exportadores-em-34-mercados-internacionais-1186586",
-      "youtube": [
-        "GOVERNO LANÇA GUIA PARA APOIAR EXPORTADORES EM 34 MERCADOS INTERNACIONAIS DIFERENTES"
-      ],
-      "thumbnail": [
-        "GOVERNO LANÇA GUIA PARA APOIAR EXPORTADORES EM 34 MERCADOS INTERNACIONAIS DIFERENTES"
-      ]
-    },
-    {
-      "id": "n-5dd8db925f34a2ac1667090a",
-      "cat": "Brasil",
-      "type": "Notícias",
-      "title": "Posse dos políticos eleitos no DF: confira a lista e as datas",
-      "source": "g1.globo.com",
+      "title": "Flamengo e Fluminense terão novo acordo milionário no Maracanã",
+      "source": "www.terra.com.br",
       "date": "01/01",
-      "url": "https://g1.globo.com/df/distrito-federal/noticia/2027/01/01/veja-quais-politicos-eleitos-pelo-df-tomarao-posse-neste-ano-lista-inclui-22-reeleitos-e-14-novos-nomes.ghtml",
+      "url": "https://www.terra.com.br/esportes/futebol/flamengo-e-fluminense-terao-novo-acordo-milionario-no-maracana,8bb7ce12556f371cc981cd9277582022rkp6xqsu.html",
       "youtube": [
-        "CONFIRA OS NOMES E AS DATAS DAS POSSES DOS POLÍTICOS ELEITOS NO DISTRITO FEDERAL"
+        "FLAMENGO E FLUMINENSE FECHAM NOVO ACORDO MILIONÁRIO PARA A GESTÃO DO ESTÁDIO DO MARACANÃ"
       ],
       "thumbnail": [
-        "CONFIRA OS NOMES E AS DATAS DAS POSSES DOS POLÍTICOS ELEITOS NO DISTRITO FEDERAL"
+        "FLAMENGO E FLUMINENSE FECHAM NOVO ACORDO MILIONÁRIO PARA A GESTÃO DO ESTÁDIO DO MARACANÃ"
+      ]
+    },
+    {
+      "id": "n-cc4aa89bef3e937eb78b09b3",
+      "cat": "Mundo",
+      "type": "Notícias",
+      "title": "Trump sanciona lei que proíbe carros chineses nos EUA por no mínimo 15 anos",
+      "source": "www.estadao.com.br",
+      "date": "31/12",
+      "url": "https://www.estadao.com.br/internacional/trump-sanciona-lei-que-proibe-carros-chineses-nos-eua-por-no-minimo-15-anos/",
+      "youtube": [
+        "DONALD TRUMP PROÍBE IMPORTAÇÃO DE CARROS CHINESES NOS ESTADOS UNIDOS POR PELO MENOS QUINZE ANOS"
+      ],
+      "thumbnail": [
+        "DONALD TRUMP PROÍBE IMPORTAÇÃO DE CARROS CHINESES NOS ESTADOS UNIDOS POR PELO MENOS QUINZE ANOS"
       ]
     },
     {
@@ -217,66 +227,25 @@
       "date": "01/01",
       "url": "https://www.clarin.com/mundo/donald-trump-descarto-nuevos-ataques-cuba-lanzo-advertencia-futuro-regimen_0_ktrFhVhJse.html",
       "youtube": [
-        "TRUMP ADVERTE CUBA SOBRE POSSÍVEIS ATAQUES E CRITICA FUTURO DO REGIME ATUAL"
+        "TRUMP AMEAÇA NOVOS ATAQUES CONTRA CUBA E FAZ ALERTA SOBRE O FUTURO DO REGIME NA ILHA"
       ],
       "thumbnail": [
-        "TRUMP ADVERTE CUBA SOBRE POSSÍVEIS ATAQUES E CRITICA FUTURO DO REGIME ATUAL"
+        "TRUMP AMEAÇA NOVOS ATAQUES CONTRA CUBA E FAZ ALERTA SOBRE O FUTURO DO REGIME NA ILHA"
       ]
     },
     {
-      "id": "n-36ffdf4f023b71978fad9fde",
+      "id": "n-033a58b4c3c0bc60cf42a8f9",
       "cat": "Mundo",
       "type": "Crises e geopolítica",
-      "title": "EUA aumentam tarifa sobre automóveis canadenses, intensificando guerra comercial",
-      "source": "www.japantimes.co.jp",
+      "title": "Presidente de Taiwan diz que 'Taiwan é Taiwan, China é China' após observação de Trump",
+      "source": "www.straitstimes.com",
       "date": "01/01",
-      "url": "https://www.japantimes.co.jp/business/2027/01/01/economy/us-raises-tariff-canadian-cars/",
+      "url": "https://www.straitstimes.com/asia/east-asia/taiwan-president-says-taiwan-is-taiwan-china-is-china-after-trump-remark",
       "youtube": [
-        "EUA ELEVAM TARIFAS PARA CARROS CANADENSES E ACIRRAM GUERRA COMERCIAL INTERNACIONAL"
+        "PRESIDENTE DE TAIWAN REAFIRMA SOBERANIA APÓS DECLARAÇÕES FEITAS PELO PRESIDENTE DONALD TRUMP"
       ],
       "thumbnail": [
-        "EUA ELEVAM TARIFAS PARA CARROS CANADENSES E ACIRRAM GUERRA COMERCIAL INTERNACIONAL"
-      ]
-    },
-    {
-      "id": "n-95ef6ed5eb0c2d7dc249fd6c",
-      "cat": "Mundo",
-      "type": "Crises e geopolítica",
-      "title": "Rússia e Ucrânia realizam nova troca de prisioneiros, com trégua temporária mantida",
-      "source": "www.bbc.com",
-      "date": "01/01",
-      "url": "https://www.bbc.com/japanese/articles/c6y88elyj54lo",
-      "youtube": [],
-      "thumbnail": []
-    },
-    {
-      "id": "n-e93739136e633ff584ef8a4a",
-      "cat": "Mundo",
-      "type": "Crises e geopolítica",
-      "title": "Taiwan e China 'não devem ser confundidos', diz presidente Lai em referência a Trump",
-      "source": "www.asahi.com",
-      "date": "01/01",
-      "url": "https://www.asahi.com/articles/ASW1111DFW11UHBI009M.html",
-      "youtube": [
-        "PRESIDENTE DE TAIWAN MANDA RECADO A TRUMP SOBRE DIFERENÇAS EM RELAÇÃO À CHINA"
-      ],
-      "thumbnail": [
-        "PRESIDENTE DE TAIWAN MANDA RECADO A TRUMP SOBRE DIFERENÇAS EM RELAÇÃO À CHINA"
-      ]
-    },
-    {
-      "id": "n-d5431c18844ffe5338123647",
-      "cat": "Mundo",
-      "type": "Notícias",
-      "title": "Mensagem de Ano Novo de Milei: disse que milhões ainda esperam 'que a recuperação chegue a sua casa' e que em 2027 a Argentina dará o grande salto para o futuro",
-      "source": "www.clarin.com",
-      "date": "01/01",
-      "url": "https://www.clarin.com/politica/mensaje-ano-nuevo-milei-dijo-millones-esperan-recuperacion-llegue-casa-2027-argentina-dara-gran-salto-futuro_0_j9RcwLG5HT.html",
-      "youtube": [
-        "MILEI PROMETE SALTO ARGENTINO PARA 2027 E ADMITE DIFICULDADES NA RECUPERAÇÃO"
-      ],
-      "thumbnail": [
-        "MILEI PROMETE SALTO ARGENTINO PARA 2027 E ADMITE DIFICULDADES NA RECUPERAÇÃO"
+        "PRESIDENTE DE TAIWAN REAFIRMA SOBERANIA APÓS DECLARAÇÕES FEITAS PELO PRESIDENTE DONALD TRUMP"
       ]
     },
     {
@@ -288,70 +257,100 @@
       "date": "01/01",
       "url": "https://www.japantimes.co.jp/news/2027/01/01/world/politics/trump-iran-strikes-talks/",
       "youtube": [
-        "TRUMP AFASTA ATAQUES IMINENTES AO IRÃ ENQUANTO TEERÃ TENTA DIÁLOGO REGIONAL"
+        "TRUMP NEGA ATAQUE IMINENTE AO IRÃ ENQUANTO TEERÃ TENTA ABERTURA DE DIÁLOGOS REGIONAIS"
       ],
       "thumbnail": [
-        "TRUMP AFASTA ATAQUES IMINENTES AO IRÃ ENQUANTO TEERÃ TENTA DIÁLOGO REGIONAL"
+        "TRUMP NEGA ATAQUE IMINENTE AO IRÃ ENQUANTO TEERÃ TENTA ABERTURA DE DIÁLOGOS REGIONAIS"
       ]
     },
     {
-      "id": "n-6d4d4f64aa8488c5f12f5a06",
+      "id": "n-400c697ac2f5f03c9023653b",
+      "cat": "Mundo",
+      "type": "Crises e geopolítica",
+      "title": "Rússia e Ucrânia marcam o Ano Novo após trocarem acusações de violação da trégua",
+      "source": "www.japantimes.co.jp",
+      "date": "01/01",
+      "url": "https://www.japantimes.co.jp/news/2027/01/01/world/russia-ukraine-new-year-truce/",
+      "youtube": [
+        "RÚSSIA E UCRÂNIA INICIAM ANO NOVO COM TROCA DE ACUSAÇÕES SOBRE VIOLAÇÃO DA TRÉGUA"
+      ],
+      "thumbnail": [
+        "RÚSSIA E UCRÂNIA INICIAM ANO NOVO COM TROCA DE ACUSAÇÕES SOBRE VIOLAÇÃO DA TRÉGUA"
+      ]
+    },
+    {
+      "id": "n-44b114f4abd2ece87f5ed2c9",
+      "cat": "Mundo",
+      "type": "Crises e geopolítica",
+      "title": "Putin saúda esforço de guerra enquanto russos desejam paz",
+      "source": "www.aljazeera.com",
+      "date": "01/01",
+      "url": "https://www.aljazeera.com/video/newsfeed/2027/1/1/putin-hails-war-effort-as-russians-wish-for-peace?traffic_source=rss",
+      "youtube": [
+        "VLADIMIR PUTIN ELOGIA ESFORÇOS MILITARES NA UCRÂNIA ENQUANTO RUSSOS PEDEM POR PAZ"
+      ],
+      "thumbnail": [
+        "VLADIMIR PUTIN ELOGIA ESFORÇOS MILITARES NA UCRÂNIA ENQUANTO RUSSOS PEDEM POR PAZ"
+      ]
+    },
+    {
+      "id": "n-15372f75db46864ebf1dbe3d",
+      "cat": "Mundo",
+      "type": "Crises e geopolítica",
+      "title": "Trump aumenta tarifas dos EUA sobre veículos automotores do Canadá em escalada de guerra comercial",
+      "source": "www.bbc.co.uk",
+      "date": "31/12",
+      "url": "https://www.bbc.co.uk/news/articles/cxr556j571y1o?at_medium=RSS&at_campaign=rss",
+      "youtube": [
+        "TRUMP ELEVA TARIFAS SOBRE VEÍCULOS CANADENSES EM NOVA ESCALADA DE GUERRA COMERCIAL"
+      ],
+      "thumbnail": [
+        "TRUMP ELEVA TARIFAS SOBRE VEÍCULOS CANADENSES EM NOVA ESCALADA DE GUERRA COMERCIAL"
+      ]
+    },
+    {
+      "id": "n-2a46b2b95fb81e4d3bf6e127",
       "cat": "Mundo",
       "type": "Notícias",
-      "title": "Lei do Reino Unido proíbe a venda de cigarros e tabaco para menores de 18 anos a partir de hoje",
+      "title": "Chefe de engenharia da Anthropic pede desculpas, admite que o Claude enviava chats de usuários para uma empresa externa desde junho de 2024",
+      "source": "timesofindia.indiatimes.com",
+      "date": "01/01",
+      "url": "https://timesofindia.indiatimes.com/technology/tech-news/anthropic-head-of-engineering-apologises-admits-that-anthropic-claude-has-been-sending-users-chats-to-an-outside-company-since-june-2024-the-company-also-ran-a-secret-test-that-collected-/articleshow/137217875.cms",
+      "youtube": [
+        "ANTHROPIC ADMITE QUE CHATBOT CLAUDE ENVIAVA DADOS DE USUÁRIOS PARA EMPRESA EXTERNA"
+      ],
+      "thumbnail": [
+        "ANTHROPIC ADMITE QUE CHATBOT CLAUDE ENVIAVA DADOS DE USUÁRIOS PARA EMPRESA EXTERNA"
+      ]
+    },
+    {
+      "id": "n-cf38c42d9f596266044a9ca6",
+      "cat": "Mundo",
+      "type": "Notícias",
+      "title": "Contas de energia sobem para milhões após entrada em vigor do novo teto de preços da Ofgem",
       "source": "www.bbc.co.uk",
       "date": "01/01",
-      "url": "https://www.bbc.co.uk/news/articles/cvy0ee88rwpxo",
+      "url": "https://www.bbc.co.uk/news/articles/cmlyy8yv9z7yo?at_medium=RSS&at_campaign=rss",
       "youtube": [
-        "REINO UNIDO PROÍBE VENDAS DE CIGARROS PARA MENORES DE DEZOITO ANOS HOJE"
+        "CONTAS DE ENERGIA SOBEM PARA MILHÕES APÓS ADOÇÃO DE NOVO TETO DE PREÇOS NO REINO UNIDO"
       ],
       "thumbnail": [
-        "REINO UNIDO PROÍBE VENDAS DE CIGARROS PARA MENORES DE DEZOITO ANOS HOJE"
+        "CONTAS DE ENERGIA SOBEM PARA MILHÕES APÓS ADOÇÃO DE NOVO TETO DE PREÇOS NO REINO UNIDO"
       ]
     },
     {
-      "id": "n-d49f6187cd90c953fa368474",
+      "id": "n-551e571e74e33a3949126251",
       "cat": "Mundo",
       "type": "Notícias",
-      "title": "Ano Novo 2027: ataques com fogos de artifício contra a polícia e barricadas em chamas",
-      "source": "www.bild.de",
+      "title": "'Transformar a ansiedade do povo em esperança para o futuro', diz primeira-ministra Takaichi em mensagem de Ano Novo",
+      "source": "www.asahi.com",
       "date": "01/01",
-      "url": "https://www.bild.de/regional/berlin/silvester-2027-boeller-attacken-auf-polizei-barrikaden-brennen-6b36c5dba11b8fcd31850a82",
+      "url": "https://www.asahi.com/articles/ASVD03415VD0UTFK001M.html?ref=rss",
       "youtube": [
-        "VIOLÊNCIA NA ALEMANHA COM ATAQUES A POLICIAIS E INCÊNDIOS NA VIRADA DE ANO"
+        "PRIMEIRA-MINISTRA JAPONESA PROMETE MUDAR A ANSIEDADE POPULAR EM ESPERANÇA PARA O FUTURO"
       ],
       "thumbnail": [
-        "VIOLÊNCIA NA ALEMANHA COM ATAQUES A POLICIAIS E INCÊNDIOS NA VIRADA DE ANO"
-      ]
-    },
-    {
-      "id": "n-17b6a5bbfdf9e8f9424c5fb0",
-      "cat": "Mundo",
-      "type": "Escândalos e justiça",
-      "title": "Jewel Howard-Taylor: Tribunal liberiano ordena o retorno da ex-vice-presidente à prisão por acusações de tráfico de drogas",
-      "source": "www.bbc.com",
-      "date": "31/12",
-      "url": "https://www.bbc.com/afrique/articles/cvzee181pne9o",
-      "youtube": [
-        "EX-VICE-PRESIDENTE DA LIBÉRIA É ENVIADA DE VOLTA À PRISÃO POR TRÁFICO"
-      ],
-      "thumbnail": [
-        "EX-VICE-PRESIDENTE DA LIBÉRIA É ENVIADA DE VOLTA À PRISÃO POR TRÁFICO"
-      ]
-    },
-    {
-      "id": "n-3049a25fdb831c37ff00799e",
-      "cat": "Mundo",
-      "type": "Política e instituições",
-      "title": "Governo De la Espriella aumenta preço da gasolina em 10,8% a partir de 2027",
-      "source": "elpais.com",
-      "date": "31/12",
-      "url": "https://elpais.com/america-colombia/2026-12-31/el-gobierno-de-de-la-espriella-sube-108-el-precio-de-la-gasolina-a-partir-de-2027.html",
-      "youtube": [
-        "GOVERNO DE LA ESPRIELLA ANUNCIA AUMENTO DE 10,8% NO PREÇO DA GASOLINA"
-      ],
-      "thumbnail": [
-        "GOVERNO DE LA ESPRIELLA ANUNCIA AUMENTO DE 10,8% NO PREÇO DA GASOLINA"
+        "PRIMEIRA-MINISTRA JAPONESA PROMETE MUDAR A ANSIEDADE POPULAR EM ESPERANÇA PARA O FUTURO"
       ]
     }
   ],
@@ -359,64 +358,64 @@
     "n-a517aeae5e7126b717ef30b6": {
       "unavailable": true
     },
-    "n-c6c7fba5010a542fb3a85eb2": {
+    "n-bcbfe23e8f4f3072dacc4bee": {
       "unavailable": true
     },
-    "n-11312ab26551880af2d5e32d": {
-      "unavailable": true
-    },
-    "n-e6943ee432f25616693c8e34": {
-      "unavailable": true
-    },
-    "n-4ebc73d39d66b1bd7f135d9b": {
+    "n-8e3cfe7b43651a8b0abec6eb": {
       "unavailable": true
     },
     "n-cac927db35c3f161cde36fe2": {
       "unavailable": true
     },
+    "n-10b0c947c307ca2ca7dc4948": {
+      "unavailable": true
+    },
+    "n-4ebc73d39d66b1bd7f135d9b": {
+      "unavailable": true
+    },
     "n-b6b470cd444c63a5e554101a": {
+      "unavailable": true
+    },
+    "n-c762bf0260527b99dc5ead9f": {
+      "unavailable": true
+    },
+    "n-c6c7fba5010a542fb3a85eb2": {
       "unavailable": true
     },
     "n-e879c02660a376ef0f9f5ab8": {
       "unavailable": true
     },
-    "n-cbe23671d9ee7b99dae1aa6a": {
+    "n-bf03294f287e6c292d7b9170": {
       "unavailable": true
     },
-    "n-f7a5dbe986a946f73af2f6fd": {
-      "unavailable": true
-    },
-    "n-5dd8db925f34a2ac1667090a": {
+    "n-cc4aa89bef3e937eb78b09b3": {
       "unavailable": true
     },
     "n-0f3603c9110f4b5b6f6ced4e": {
       "unavailable": true
     },
-    "n-36ffdf4f023b71978fad9fde": {
-      "unavailable": true
-    },
-    "n-95ef6ed5eb0c2d7dc249fd6c": {
-      "unavailable": true
-    },
-    "n-e93739136e633ff584ef8a4a": {
-      "unavailable": true
-    },
-    "n-d5431c18844ffe5338123647": {
+    "n-033a58b4c3c0bc60cf42a8f9": {
       "unavailable": true
     },
     "n-b30d901da83d45f919571556": {
       "unavailable": true
     },
-    "n-6d4d4f64aa8488c5f12f5a06": {
+    "n-400c697ac2f5f03c9023653b": {
       "unavailable": true
     },
-    "n-d49f6187cd90c953fa368474": {
+    "n-44b114f4abd2ece87f5ed2c9": {
       "unavailable": true
     },
-    "n-17b6a5bbfdf9e8f9424c5fb0": {
+    "n-15372f75db46864ebf1dbe3d": {
       "unavailable": true
     },
-    "n-3049a25fdb831c37ff00799e": {
+    "n-2a46b2b95fb81e4d3bf6e127": {
+      "unavailable": true
+    },
+    "n-cf38c42d9f596266044a9ca6": {
+      "unavailable": true
+    },
+    "n-551e571e74e33a3949126251": {
       "unavailable": true
     }
   },
