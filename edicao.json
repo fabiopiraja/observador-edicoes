@@ -2,46 +2,61 @@
   "schema": 1,
   "status": "publicada",
   "date": "2027-01-01",
-  "updatedAt": "2027-01-01T07:02:53.298218-03:00",
-  "lead": "n-1cd8bab25662f85c30803ca2",
+  "updatedAt": "2027-01-01T08:02:54.607897-03:00",
+  "lead": "n-095310740473b67deb334d54",
   "cover": [
-    "n-426ce0b55e1e375a9a74daaf",
-    "n-03578ba62830c8c39ddcee06",
-    "n-bf9b2ec32904bcd4014e1678",
-    "n-45b8614e016a64f40dd618e8",
     "n-1cd8bab25662f85c30803ca2",
-    "n-221e382a149d3e0e2b8fd649",
-    "n-b0fd77e0ab738ca181725e14",
-    "n-37733d43a48d94ea6c38e3e0",
-    "n-e1f036ecd4766e88e9e68ef7"
+    "n-5c80cfd006d6c80283c4b6dc",
+    "n-1c92ba4aa67e9c51d3385fdf",
+    "n-0b8e93fc6658fc71dcbc15e6",
+    "n-095310740473b67deb334d54",
+    "n-9b213d8bd885439646e9714f",
+    "n-ba430f840f9524958d2b4bf6",
+    "n-3994f8f21945f7c4cb3aeb6e",
+    "n-d88db09c82569082a10dd46e"
   ],
   "daily": {
     "Brasil": [
+      "n-095310740473b67deb334d54",
       "n-1cd8bab25662f85c30803ca2",
-      "n-426ce0b55e1e375a9a74daaf",
-      "n-03578ba62830c8c39ddcee06",
-      "n-bf9b2ec32904bcd4014e1678",
-      "n-45b8614e016a64f40dd618e8"
+      "n-5c80cfd006d6c80283c4b6dc",
+      "n-1c92ba4aa67e9c51d3385fdf",
+      "n-0b8e93fc6658fc71dcbc15e6"
     ],
     "Mundo": [
-      "n-221e382a149d3e0e2b8fd649",
-      "n-b0fd77e0ab738ca181725e14",
-      "n-37733d43a48d94ea6c38e3e0",
-      "n-e1f036ecd4766e88e9e68ef7",
-      "n-79ae1a0dc3fb6d78fdebcfc5"
+      "n-9b213d8bd885439646e9714f",
+      "n-ba430f840f9524958d2b4bf6",
+      "n-3994f8f21945f7c4cb3aeb6e",
+      "n-d88db09c82569082a10dd46e",
+      "n-8cc8a24008ea66280db27bce"
     ]
   },
   "videoTitles": [
-    "DESAFIOS DO GOVERNO LULA NO BRASIL / CRISE NA FRONTEIRA E AVANÇO DA GUERRA NO SUDÃO",
-    "OPOSIÇÃO AO GOVERNO LULA E ESCOLHA DE MINISTRO / MUDANÇA NA GEOPOLÍTICA COM ELEIÇÕES NOS EUA"
+    "LULA INICIA MANDATO COM VAGAS EM TRIBUNAIS / CRISE NA EVERGRANDE AGITA ECONOMIA GLOBAL",
+    "GOVERNO LULA ENFRENTA DÉFICIT DE PROMESSAS / CUBA REAGE APÓS ATAQUE AMERICANO"
   ],
   "coverThumbnails": [
-    "LULA INICIA QUARTO MANDATO PRESIDENCIAL SOB O PESO DE PROMESSAS ANTIGAS NÃO CUMPRIDAS",
-    "NOMEAÇÃO DE MARCO AURÉLIO DE CARVALHO PARA A JUSTIÇA GERA DESGASTE NO GOVERNO LULA",
-    "TRUMP ADIA ATAQUE MILITAR AO IRÃ APÓS DISCURSO AGRESSIVO EM MEIO À CRISE NO MÉDIO ORIENTE",
-    "VITÓRIA DEMOCRATA NOS ESTADOS UNIDOS RECONFIGURA A AGENDA ELEITORAL E A POLÍTICA PARA CUBA"
+    "LULA COMEÇA QUARTO MANDATO COM DESAFIOS EM TRIBUNAIS E COBRANÇA POR DIVERSIDADE",
+    "CASTRO PROMETE SUPERAÇÃO DE CUBA APÓS SOFRER ATAQUE MILITAR DOS ESTADOS UNIDOS",
+    "FAMÍLIAS ENDIVIDADAS IMPEDEM QUE ESTÍMULOS ECONÔMICOS DE LULA AQUEÇAM O CONSUMO",
+    "JUSTIÇA DA CHINA DECRETA FALÊNCIA DA GIGANTE IMOBILIÁRIA EVERGRANDE APÓS CRISE"
   ],
   "news": [
+    {
+      "id": "n-095310740473b67deb334d54",
+      "cat": "Brasil",
+      "type": "Política e instituições",
+      "title": "Lula inicia 4º mandato com vagas abertas em tribunais e cobrança por igualdade de gênero",
+      "source": "www.estadao.com.br",
+      "date": "01/01",
+      "url": "https://www.estadao.com.br/politica/lula-inicia-4-mandato-com-vagas-abertas-em-tribunais-e-cobranca-por-igualdade-de-genero/",
+      "youtube": [
+        "LULA INICIA QUARTO MANDATO COM VAGAS EM TRIBUNAIS E COBRANÇA POR EQUIDADE DE GÊNERO NO GOVERNO"
+      ],
+      "thumbnail": [
+        "LULA INICIA QUARTO MANDATO COM VAGAS EM TRIBUNAIS E COBRANÇA POR EQUIDADE DE GÊNERO NO GOVERNO"
+      ]
+    },
     {
       "id": "n-1cd8bab25662f85c30803ca2",
       "cat": "Brasil",
@@ -51,100 +66,40 @@
       "date": "01/01",
       "url": "https://noticias.uol.com.br/politica/ultimas-noticias/2027/01/01/lula-4-dara-inicio-com-promessas-nao-cumpridas-de-2023.ghtm",
       "youtube": [
-        "LULA INICIA QUARTO MANDATO SOB COBRANÇA POR PROMESSAS PENDENTES DO GOVERNO ANTERIOR"
+        "LULA INICIA NOVO MANDATO COM DESAFIO DE CUMPRIR PROMESSAS PENDENTES DO GOVERNO ANTERIOR"
       ],
       "thumbnail": [
-        "LULA INICIA QUARTO MANDATO SOB COBRANÇA POR PROMESSAS PENDENTES DO GOVERNO ANTERIOR"
+        "LULA INICIA NOVO MANDATO COM DESAFIO DE CUMPRIR PROMESSAS PENDENTES DO GOVERNO ANTERIOR"
       ]
     },
     {
-      "id": "n-426ce0b55e1e375a9a74daaf",
+      "id": "n-5c80cfd006d6c80283c4b6dc",
       "cat": "Brasil",
       "type": "Política e instituições",
-      "title": "Lula nomeia Marco Aurélio de Carvalho ministro da Justiça; entenda a polêmica",
-      "source": "www.gazetadopovo.com.br",
-      "date": "31/12",
-      "url": "https://www.gazetadopovo.com.br/republica/lula-nomeia-advogado-do-proprio-filho-para-chefiar-o-ministerio-da-justica/",
-      "youtube": [
-        "POLÊMICA ENVOLVE NOMEAÇÃO DE MARCO AURÉLIO DE CARVALHO PARA COMANDAR MINISTÉRIO DA JUSTIÇA"
-      ],
-      "thumbnail": [
-        "POLÊMICA ENVOLVE NOMEAÇÃO DE MARCO AURÉLIO DE CARVALHO PARA COMANDAR MINISTÉRIO DA JUSTIÇA"
-      ]
-    },
-    {
-      "id": "n-03578ba62830c8c39ddcee06",
-      "cat": "Brasil",
-      "type": "Política e instituições",
-      "title": "Governo Lula reduz desconto na gasolina e prorroga desoneração",
-      "source": "www.gazetadopovo.com.br",
-      "date": "31/12",
-      "url": "https://www.gazetadopovo.com.br/republica/governo-lula-reduz-desconto-na-gasolina-e-mantem-desoneracao-ate-janeiro/",
-      "youtube": [
-        "GOVERNO FEDERAL AJUSTA DESCONTOS NA GASOLINA E MANTÉM POLÍTICA DE DESONERAÇÃO DE IMPOSTOS"
-      ],
-      "thumbnail": [
-        "GOVERNO FEDERAL AJUSTA DESCONTOS NA GASOLINA E MANTÉM POLÍTICA DE DESONERAÇÃO DE IMPOSTOS"
-      ]
-    },
-    {
-      "id": "n-bf9b2ec32904bcd4014e1678",
-      "cat": "Brasil",
-      "type": "Escândalos e justiça",
-      "title": "Oposição condena escolha de advogado de Lulinha para a Justiça",
-      "source": "www.gazetadopovo.com.br",
-      "date": "31/12",
-      "url": "https://www.gazetadopovo.com.br/republica/advogado-de-lulinha-na-justica-coroa-uso-da-maquina-estatal-em-causa-propria/",
-      "youtube": [
-        "OPOSIÇÃO CRITICA INDICAÇÃO DE ADVOGADO LIGADO À FAMÍLIA DO PRESIDENTE PARA PASTA JUDICIAL"
-      ],
-      "thumbnail": [
-        "OPOSIÇÃO CRITICA INDICAÇÃO DE ADVOGADO LIGADO À FAMÍLIA DO PRESIDENTE PARA PASTA JUDICIAL"
-      ]
-    },
-    {
-      "id": "n-45b8614e016a64f40dd618e8",
-      "cat": "Brasil",
-      "type": "Escândalos e justiça",
-      "title": "Ministro da Justiça distribui cargos a integrantes do Prerrogativas",
-      "source": "www.gazetadopovo.com.br",
-      "date": "31/12",
-      "url": "https://www.gazetadopovo.com.br/republica/novo-ministro-da-justica-distribui-cargos-a-integrantes-do-prerrogativas/",
-      "youtube": [
-        "MINISTÉRIO DA JUSTIÇA NOMEIA MEMBROS DO GRUPO PRERROGATIVAS PARA CARGOS ESTRATÉGICOS"
-      ],
-      "thumbnail": [
-        "MINISTÉRIO DA JUSTIÇA NOMEIA MEMBROS DO GRUPO PRERROGATIVAS PARA CARGOS ESTRATÉGICOS"
-      ]
-    },
-    {
-      "id": "n-0998fe81f97173210ea3c576",
-      "cat": "Brasil",
-      "type": "Política e instituições",
-      "title": "PF prepara operação nacional para segurança da posse de Lula",
-      "source": "www.gazetadopovo.com.br",
-      "date": "31/12",
-      "url": "https://www.gazetadopovo.com.br/republica/pf-prepara-operacao-nacional-para-reforcar-seguranca-da-posse-de-lula/",
-      "youtube": [
-        "POLÍCIA FEDERAL ORGANIZA ESQUEMA ESPECIAL DE SEGURANÇA PARA A POSSE PRESIDENCIAL"
-      ],
-      "thumbnail": [
-        "POLÍCIA FEDERAL ORGANIZA ESQUEMA ESPECIAL DE SEGURANÇA PARA A POSSE PRESIDENCIAL"
-      ]
-    },
-    {
-      "id": "n-e7c1b13ae8046543735c8700",
-      "cat": "Brasil",
-      "type": "Política e instituições",
-      "title": "Fachin, para limpar a sujeira no STF, inspire-se no 5º trabalho de Hércules",
-      "source": "noticias.uol.com.br",
+      "title": "O ‘prêmio de consolação’ que Marina Silva pode receber de Lula",
+      "source": "www.estadao.com.br",
       "date": "01/01",
-      "url": "https://noticias.uol.com.br/colunas/walter-maierovitch/2027/01/01/stf-fachin-limpeza.htm",
+      "url": "https://www.estadao.com.br/politica/coluna-do-estadao/o-premio-de-consolacao-que-marina-silva-pode-receber-de-lula/",
       "youtube": [
-        "DESAFIOS INSTITUCIONAIS NO SUPREMO TRIBUNAL FEDERAL EXIGEM POSTURA MAIS RIGOROSA"
+        "MARINA SILVA PODE GANHAR CARGO DE CONSOLAÇÃO APÓS MUDANÇAS NO QUADRO MINISTERIAL DE LULA"
       ],
       "thumbnail": [
-        "DESAFIOS INSTITUCIONAIS NO SUPREMO TRIBUNAL FEDERAL EXIGEM POSTURA MAIS RIGOROSA"
+        "MARINA SILVA PODE GANHAR CARGO DE CONSOLAÇÃO APÓS MUDANÇAS NO QUADRO MINISTERIAL DE LULA"
+      ]
+    },
+    {
+      "id": "n-1c92ba4aa67e9c51d3385fdf",
+      "cat": "Brasil",
+      "type": "Política e instituições",
+      "title": "Estímulos do governo esbarram em dívidas e não impulsionam o consumo",
+      "source": "www.estadao.com.br",
+      "date": "01/01",
+      "url": "https://www.estadao.com.br/economia/estimulos-do-governo-esbarram-em-dividas-e-nao-impulsionam-o-consumo/",
+      "youtube": [
+        "ENDIVIDAMENTO DAS FAMÍLIAS LIMITA EFICÁCIA DE ESTÍMULOS ECONÔMICOS ADOTADOS PELO GOVERNO"
+      ],
+      "thumbnail": [
+        "ENDIVIDAMENTO DAS FAMÍLIAS LIMITA EFICÁCIA DE ESTÍMULOS ECONÔMICOS ADOTADOS PELO GOVERNO"
       ]
     },
     {
@@ -156,40 +111,55 @@
       "date": "31/12",
       "url": "https://www.gazetadopovo.com.br/republica/fachin-acolhe-pedido-do-governo-lula-e-suspende-r-12-bilhao-em-precatorios/",
       "youtube": [
-        "MINISTRO FACHIN SUSPENDE PAGAMENTO DE MAIS DE UM BILHÃO EM PRECATÓRIOS APÓS PEDIDO"
+        "MINISTRO FACHIN SUSPENDE PAGAMENTO DE PRECATÓRIOS APÓS PEDIDO DO GOVERNO FEDERAL"
       ],
       "thumbnail": [
-        "MINISTRO FACHIN SUSPENDE PAGAMENTO DE MAIS DE UM BILHÃO EM PRECATÓRIOS APÓS PEDIDO"
+        "MINISTRO FACHIN SUSPENDE PAGAMENTO DE PRECATÓRIOS APÓS PEDIDO DO GOVERNO FEDERAL"
       ]
     },
     {
-      "id": "n-10b0c947c307ca2ca7dc4948",
+      "id": "n-e83125332cf4e23aca999733",
       "cat": "Brasil",
-      "type": "Crises e geopolítica",
-      "title": "Massacre do Compaj: 10 anos da guerra de facções nos presídios",
-      "source": "g1.globo.com",
+      "type": "Economia e impostos",
+      "title": "Petróleo e exportação devem ajudar PIB em 2027, mas há risco de recessão",
+      "source": "economia.uol.com.br",
       "date": "01/01",
-      "url": "https://g1.globo.com/am/amazonas/noticia/2027/01/01/massacre-do-compaj-completa-dez-anos-chacina-em-presidio-no-am-com-56-mortos-foi-a-maior-desde-carandiru.ghtml",
+      "url": "https://economia.uol.com.br/noticias/redacao/2027/01/01/petroleo-e-exportacao-devem-ajudar-o-pib-em-2027-mas-ha-risco-de-recessao.htm",
       "youtube": [
-        "DÉCADA APÓS MASSACRE DO COMPAJ, SEGURANÇA NO SISTEMA PRISIONAL AINDA É TENSÃO NACIONAL"
+        "EXPORTAÇÕES E SETOR DE PETRÓLEO SÃO APOSTAS PARA O PIB EM 2027 EM MEIO A RISCO RECESSIVO"
       ],
       "thumbnail": [
-        "DÉCADA APÓS MASSACRE DO COMPAJ, SEGURANÇA NO SISTEMA PRISIONAL AINDA É TENSÃO NACIONAL"
+        "EXPORTAÇÕES E SETOR DE PETRÓLEO SÃO APOSTAS PARA O PIB EM 2027 EM MEIO A RISCO RECESSIVO"
       ]
     },
     {
-      "id": "n-8e3cfe7b43651a8b0abec6eb",
+      "id": "n-d163b1bffe1f1d8cde7d666c",
       "cat": "Brasil",
-      "type": "Trabalho e empresas",
-      "title": "Ano novo, regras novas: o que muda para MEIs, pequenas empresas, autônomos e quem quer se aposentar",
-      "source": "g1.globo.com",
+      "type": "Notícias",
+      "title": "LCI e LCA pagam IR a partir desta sexta (1º); veja o que muda nos papéis",
+      "source": "economia.uol.com.br",
       "date": "01/01",
-      "url": "https://g1.globo.com/trabalho-e-carreira/noticia/2027/01/01/o-que-muda-para-meis-pequenas-empresas-autonomos-e-quem-quer-se-aposentar.ghtml",
+      "url": "https://economia.uol.com.br/noticias/redacao/2027/01/01/lci-e-lca-terao-imposto-de-5-em-2027-veja-quem-segue-isento.ghtm",
       "youtube": [
-        "NOVA LEGISLAÇÃO ENTRA EM VIGOR E ALTERA ROTINA DE MEIS E REGRAS DE APOSENTADORIA"
+        "INVESTIMENTOS EM LCI E LCA PASSAM A TER TRIBUTAÇÃO DE IMPOSTO DE RENDA NESTA SEXTA-FEIRA"
       ],
       "thumbnail": [
-        "NOVA LEGISLAÇÃO ENTRA EM VIGOR E ALTERA ROTINA DE MEIS E REGRAS DE APOSENTADORIA"
+        "INVESTIMENTOS EM LCI E LCA PASSAM A TER TRIBUTAÇÃO DE IMPOSTO DE RENDA NESTA SEXTA-FEIRA"
+      ]
+    },
+    {
+      "id": "n-93edc6be100736d933344767",
+      "cat": "Brasil",
+      "type": "Protestos e conflitos sociais",
+      "title": "BRB suspende transações via Pix após invasão hacker",
+      "source": "www.gazetadopovo.com.br",
+      "date": "31/12",
+      "url": "https://www.gazetadopovo.com.br/republica/brb-suspende-transacoes-via-pix-apos-invasao-hacker/",
+      "youtube": [
+        "BANCO BRB INTERROMPE OPERAÇÕES VIA PIX APÓS SOFRER ATAQUE CIBERNÉTICO EM SUA PLATAFORMA"
+      ],
+      "thumbnail": [
+        "BANCO BRB INTERROMPE OPERAÇÕES VIA PIX APÓS SOFRER ATAQUE CIBERNÉTICO EM SUA PLATAFORMA"
       ]
     },
     {
@@ -201,70 +171,130 @@
       "date": "01/01",
       "url": "https://noticias.uol.com.br/colunas/artur-rodrigues/2027/01/01/norte-concentra-58-do-dinheiro-apreendido-pela-pf-em-casos-eleitorais.htm",
       "youtube": [
-        "REGIÃO NORTE LÍDERA APREENSÕES DE DINHEIRO VINCULADO A ILÍCITOS ELEITORAIS PELA PF"
+        "REGIÃO NORTE REÚNE MAIORIA DOS RECURSOS FINANCEIROS APREENDIDOS PELA POLÍCIA EM CRIMES ELEITORAIS"
       ],
       "thumbnail": [
-        "REGIÃO NORTE LÍDERA APREENSÕES DE DINHEIRO VINCULADO A ILÍCITOS ELEITORAIS PELA PF"
+        "REGIÃO NORTE REÚNE MAIORIA DOS RECURSOS FINANCEIROS APREENDIDOS PELA POLÍCIA EM CRIMES ELEITORAIS"
       ]
     },
     {
-      "id": "n-221e382a149d3e0e2b8fd649",
-      "cat": "Mundo",
-      "type": "Crises e geopolítica",
-      "title": "Guerra com Irã: Donald Trump critica Teerã e adia ataque",
-      "source": "www.spiegel.de",
+      "id": "n-11a05af8287f191e032765af",
+      "cat": "Brasil",
+      "type": "Notícias",
+      "title": "Queimadas no Amapá: Ibama aplica R$ 10 milhões em multas",
+      "source": "g1.globo.com",
       "date": "01/01",
-      "url": "https://www.spiegel.de/ausland/iran-krieg-donald-trump-wettert-gegen-teheran-und-vertagt-angriff-a-de07650b-8fcd-48e7-a54c-82af58756770#ref=rss",
+      "url": "https://g1.globo.com/ap/amapa/noticia/2027/01/01/ibama-aplica-mais-de-r-10-milhoes-em-multas-por-queimadas-no-ap-e-alerta-para-vulnerabilidade-em-areas-indigenas.ghtml",
       "youtube": [
-        "TENSÃO NO ORIENTE MÉDIO AUMENTA APÓS TRUMP ADIAR ATAQUE MILITAR CONTRA O GOVERNO DO IRÃ"
+        "IBAMA APLICA MULTAS MILIONÁRIAS POR QUEIMADAS REGISTRADAS NO ESTADO DO AMAPÁ"
       ],
       "thumbnail": [
-        "TENSÃO NO ORIENTE MÉDIO AUMENTA APÓS TRUMP ADIAR ATAQUE MILITAR CONTRA O GOVERNO DO IRÃ"
+        "IBAMA APLICA MULTAS MILIONÁRIAS POR QUEIMADAS REGISTRADAS NO ESTADO DO AMAPÁ"
       ]
     },
     {
-      "id": "n-b0fd77e0ab738ca181725e14",
-      "cat": "Mundo",
-      "type": "Crises e geopolítica",
-      "title": "Alemanha 2027: Ucrânia, França e novas alianças",
-      "source": "www.dw.com",
+      "id": "n-f6560e8e772d48a8cba3d114",
+      "cat": "Brasil",
+      "type": "Notícias",
+      "title": "Secretaria da Mulher do estado de SP receberá menos de 0,01% do orçamento de 2027",
+      "source": "g1.globo.com",
       "date": "01/01",
-      "url": "https://www.dw.com/en/germanys-foreign-policy-bets-on-ukraine-and-new-alliances/a-80314125?maca=en-rss-en-top-1022-xml-atom",
+      "url": "https://g1.globo.com/sp/sao-paulo/noticia/2027/01/01/secretaria-da-mulher-do-estado-de-sp-recebera-menos-de-001percent-do-orcamento-de-2027.ghtml",
       "youtube": [
-        "NOVO CENÁRIO GEOPOLÍTICO NA EUROPA REORGANIZA ALIANÇAS E POSICIONAMENTO SOBRE A UCRÂNIA"
+        "ORÇAMENTO DA SECRETARIA DA MULHER EM SÃO PAULO É MÍNIMO PARA O ANO DE 2027"
       ],
       "thumbnail": [
-        "NOVO CENÁRIO GEOPOLÍTICO NA EUROPA REORGANIZA ALIANÇAS E POSICIONAMENTO SOBRE A UCRÂNIA"
+        "ORÇAMENTO DA SECRETARIA DA MULHER EM SÃO PAULO É MÍNIMO PARA O ANO DE 2027"
       ]
     },
     {
-      "id": "n-37733d43a48d94ea6c38e3e0",
+      "id": "n-9b213d8bd885439646e9714f",
       "cat": "Mundo",
       "type": "Crises e geopolítica",
-      "title": "2027: nova maioria democrata nos EUA e eleições-chave enquanto a atualidade olha para Cuba",
+      "title": "Castro diz que Cuba pode ‘superar todos os obstáculos’ em primeira mensagem desde ataque dos EUA",
+      "source": "www.straitstimes.com",
+      "date": "01/01",
+      "url": "https://www.straitstimes.com/world/raul-castro-says-cuba-can-overcome-all-obstacles-in-first-remarks-since-us-attack",
+      "youtube": [
+        "CASTRO PROMETE SUPERAÇÃO DE OBSTÁCULOS APÓS ATAQUE DOS ESTADOS UNIDOS CONTRA CUBA"
+      ],
+      "thumbnail": [
+        "CASTRO PROMETE SUPERAÇÃO DE OBSTÁCULOS APÓS ATAQUE DOS ESTADOS UNIDOS CONTRA CUBA"
+      ]
+    },
+    {
+      "id": "n-ba430f840f9524958d2b4bf6",
+      "cat": "Mundo",
+      "type": "Crises e geopolítica",
+      "title": "Rússia mata seis em violação do cessar-fogo, diz Ucrânia",
+      "source": "www.straitstimes.com",
+      "date": "01/01",
+      "url": "https://www.straitstimes.com/world/europe/russia-kills-six-in-violation-of-ceasefire-ukraine-says",
+      "youtube": [
+        "VIOLAÇÃO DE CESSAR-FOGO PELA RÚSSIA DEIXA SEIS PESSOAS MORTAS SEGUNDO GOVERNO UCRANIANO"
+      ],
+      "thumbnail": [
+        "VIOLAÇÃO DE CESSAR-FOGO PELA RÚSSIA DEIXA SEIS PESSOAS MORTAS SEGUNDO GOVERNO UCRANIANO"
+      ]
+    },
+    {
+      "id": "n-3994f8f21945f7c4cb3aeb6e",
+      "cat": "Mundo",
+      "type": "Escândalos e justiça",
+      "title": "Tribunal chinês declara falência da principal unidade imobiliária da Evergrande",
+      "source": "www.straitstimes.com",
+      "date": "01/01",
+      "url": "https://www.straitstimes.com/business/china-court-declares-evergrandes-main-property-unit-bankrupt",
+      "youtube": [
+        "JUSTIÇA CHINESA DECRETA FALÊNCIA DA PRINCIPAL SUBSIDIÁRIA IMOBILIÁRIA DA EVERGRANDE"
+      ],
+      "thumbnail": [
+        "JUSTIÇA CHINESA DECRETA FALÊNCIA DA PRINCIPAL SUBSIDIÁRIA IMOBILIÁRIA DA EVERGRANDE"
+      ]
+    },
+    {
+      "id": "n-d88db09c82569082a10dd46e",
+      "cat": "Mundo",
+      "type": "Notícias",
+      "title": "Pequim promete ‘contramedidas’ após os EUA proibirem vendas de carros chineses",
+      "source": "www.channelnewsasia.com",
+      "date": "01/01",
+      "url": "https://www.channelnewsasia.com/east-asia/us-chinese-car-sales-ban-beijing-countermeasures-6745651",
+      "youtube": [
+        "CHINA AMEAÇA RETALIAR ESTADOS UNIDOS APÓS BLOQUEIO NA VENDA DE CARROS CHINESES"
+      ],
+      "thumbnail": [
+        "CHINA AMEAÇA RETALIAR ESTADOS UNIDOS APÓS BLOQUEIO NA VENDA DE CARROS CHINESES"
+      ]
+    },
+    {
+      "id": "n-8cc8a24008ea66280db27bce",
+      "cat": "Mundo",
+      "type": "Notícias",
+      "title": "Canadá ameaça represálias por tarifa de 35% dos EUA sobre seus automóveis",
       "source": "efe.com",
       "date": "01/01",
-      "url": "https://efe.com/mundo/2027-01-01/2027-mayoria-democrata-eeuu-comicios-clave-cuba/",
+      "url": "https://efe.com/economia/2027-01-01/canada-amenaza-represalias-arancel-estados-unidos-automoviles/",
       "youtube": [
-        "MAIORIA DEMOCRATA NOS ESTADOS UNIDOS DEFINE NOVO RUMO PARA ELEIÇÕES E RELAÇÕES COM CUBA"
+        "CANADÁ PROMETE REPRESÁLIAS APÓS TAXAÇÃO AMERICANA DE TRINTA E CINCO POR CENTO EM AUTOMÓVEIS"
       ],
       "thumbnail": [
-        "MAIORIA DEMOCRATA NOS ESTADOS UNIDOS DEFINE NOVO RUMO PARA ELEIÇÕES E RELAÇÕES COM CUBA"
+        "CANADÁ PROMETE REPRESÁLIAS APÓS TAXAÇÃO AMERICANA DE TRINTA E CINCO POR CENTO EM AUTOMÓVEIS"
       ]
     },
     {
-      "id": "n-e1f036ecd4766e88e9e68ef7",
+      "id": "n-fa329fc51efb3a7e41046ddb",
       "cat": "Mundo",
       "type": "Crises e geopolítica",
-      "title": "Conforme guerra no Sudão muda para a fronteira com a Etiópia, aumentam os temores de conflito mais amplo",
-      "source": "www.aljazeera.com",
+      "title": "Irã decifra código de bunker dos EUA? Fortaleza nuclear de Teerã desafia o Pentágono",
+      "source": "timesofindia.indiatimes.com",
       "date": "01/01",
-      "url": "https://www.aljazeera.com/news/2027/1/1/as-sudan-war-shifts-to-ethiopian-border-fears-of-a-wider-conflict-mount?traffic_source=rss",
+      "url": "https://timesofindia.indiatimes.com/home/videos/iran-cracks-americas-bunker-buster-code-tehrans-nuclear-fortress-poses-new-pentagon-puzzle/videoshow/137220842.cms",
       "youtube": [
-        "EXPANSÃO DA GUERRA NO SUDÃO ATÉ A FRONTEIRA ETÍOPE GERA ALERTA DE CONFLITO REGIONAL"
+        "FORTALEZA NUCLEAR DO IRÃ DESAFIA TECNOLOGIA DE COMBATE DO PENTÁGONO AMERICANO"
       ],
       "thumbnail": [
-        "EXPANSÃO DA GUERRA NO SUDÃO ATÉ A FRONTEIRA ETÍOPE GERA ALERTA DE CONFLITO REGIONAL"
+        "FORTALEZA NUCLEAR DO IRÃ DESAFIA TECNOLOGIA DE COMBATE DO PENTÁGONO AMERICANO"
       ]
     },
     {
@@ -276,150 +306,120 @@
       "date": "01/01",
       "url": "https://efe.com/economia/2027-01-01/exportaciones-surcoreanas-2026/",
       "youtube": [
-        "BOOM NOS SEMICONDUTORES FAZ EXPORTAÇÕES DA COREIA DO SUL ATINGIREM PATAMAR HISTÓRICO"
+        "EXPORTAÇÕES DE CHIPS FAZEM COREIA DO SUL ALCANÇAR MARCA HISTÓRICA NO ANO DE 2026"
       ],
       "thumbnail": [
-        "BOOM NOS SEMICONDUTORES FAZ EXPORTAÇÕES DA COREIA DO SUL ATINGIREM PATAMAR HISTÓRICO"
-      ]
-    },
-    {
-      "id": "n-4957a1c51813b9001d4f5753",
-      "cat": "Mundo",
-      "type": "Crises e geopolítica",
-      "title": "Wall Street fecha 2026 em positivo em um ano marcado pela guerra e pela IA",
-      "source": "efe.com",
-      "date": "01/01",
-      "url": "https://efe.com/economia/2027-01-01/wall-street-cierre-positivo-2026-guerra-inteligencia-artificial/",
-      "youtube": [
-        "WALL STREET FINALIZA ANO MARCADO POR CONFLITOS GLOBAIS E AVANÇO DA INTELIGÊNCIA ARTIFICIAL"
-      ],
-      "thumbnail": [
-        "WALL STREET FINALIZA ANO MARCADO POR CONFLITOS GLOBAIS E AVANÇO DA INTELIGÊNCIA ARTIFICIAL"
-      ]
-    },
-    {
-      "id": "n-96c35a162be7d58396f57eea",
-      "cat": "Mundo",
-      "type": "Protestos e conflitos sociais",
-      "title": "Apoiadores do Hezbollah protestam contra desarmamento na véspera de Ano Novo em Beirute",
-      "source": "www.aljazeera.com",
-      "date": "01/01",
-      "url": "https://www.aljazeera.com/video/newsfeed/2027/1/1/hezbollah-supporters-protest-disarmament-on-new-years-eve-in-beirut?traffic_source=rss",
-      "youtube": [
-        "APOIADORES DO HEZBOLLAH REALIZAM PROTESTOS EM BEIRUTE CONTRA EXIGÊNCIAS DE DESARMAMENTO"
-      ],
-      "thumbnail": [
-        "APOIADORES DO HEZBOLLAH REALIZAM PROTESTOS EM BEIRUTE CONTRA EXIGÊNCIAS DE DESARMAMENTO"
-      ]
-    },
-    {
-      "id": "n-ed9865363bc0628e9a813082",
-      "cat": "Mundo",
-      "type": "Notícias",
-      "title": "Donald Trump: presidente dos EUA espera a saída da família Castro de Cuba",
-      "source": "www.spiegel.de",
-      "date": "01/01",
-      "url": "https://www.spiegel.de/ausland/donald-trump-us-praesident-erwartet-ausreise-der-castro-familie-aus-kuba-a-8d77dd9d-83ed-4a8e-a866-224da56798b3#ref=rss",
-      "youtube": [
-        "TRUMP PRESSIONA PELA SAÍDA DEFINITIVA DA FAMÍLIA CASTRO DO PODER EM CUBA"
-      ],
-      "thumbnail": [
-        "TRUMP PRESSIONA PELA SAÍDA DEFINITIVA DA FAMÍLIA CASTRO DO PODER EM CUBA"
+        "EXPORTAÇÕES DE CHIPS FAZEM COREIA DO SUL ALCANÇAR MARCA HISTÓRICA NO ANO DE 2026"
       ]
     },
     {
       "id": "n-a5ed04b39058daac72cb34d4",
       "cat": "Mundo",
       "type": "Crises e geopolítica",
-      "title": "Guerra Rússia-Ucrânia: o quanto a situação de 2026 foi inesperada e como se desenvolverá em 2027?",
+      "title": "Guerra Rússia-Ucrânia: quão surpreendente foi a situação de 2026 e como ela se desenvolverá em 2027?",
       "source": "www.bbc.com",
       "date": "31/12",
       "url": "https://www.bbc.com/zhongwen/articles/cq8eep1234jzo/simp",
       "youtube": [
-        "BALANÇO DA GUERRA UCRANIANA APONTA SURPRESAS EM 2026 E INCERTEZAS PARA O ANO DE 2027"
+        "BALANÇO DA GUERRA NA UCRÂNIA EM 2026 E AS PERSPECTIVAS PARA O CONFLITO EM 2027"
       ],
       "thumbnail": [
-        "BALANÇO DA GUERRA UCRANIANA APONTA SURPRESAS EM 2026 E INCERTEZAS PARA O ANO DE 2027"
+        "BALANÇO DA GUERRA NA UCRÂNIA EM 2026 E AS PERSPECTIVAS PARA O CONFLITO EM 2027"
       ]
     },
     {
-      "id": "n-56a5960518defeb322443c6b",
+      "id": "n-4957a1c51813b9001d4f5753",
       "cat": "Mundo",
-      "type": "Notícias",
-      "title": "Advogada teria usado sexo para espionar diplomatas dos EUA na China",
-      "source": "www1.folha.uol.com.br",
+      "type": "Crises e geopolítica",
+      "title": "Wall Street fecha 2026 em alta em um ano marcado pela guerra e pela IA",
+      "source": "efe.com",
       "date": "01/01",
-      "url": "https://www1.folha.uol.com.br/mundo/2027/01/advogada-teria-usado-sexo-para-espionar-diplomatas-dos-eua-na-china.shtml",
+      "url": "https://efe.com/economia/2027-01-01/wall-street-cierre-positivo-2026-guerra-inteligencia-artificial/",
       "youtube": [
-        "ADVOGADA É ACUSADA DE USO DE ESPIONAGEM SEXUAL CONTRA DIPLOMATAS AMERICANOS NA CHINA"
+        "MERCADO DE WALL STREET TERMINA ANO DE 2026 EM ALTA APESAR DA GUERRA E INTELIGÊNCIA ARTIFICIAL"
       ],
       "thumbnail": [
-        "ADVOGADA É ACUSADA DE USO DE ESPIONAGEM SEXUAL CONTRA DIPLOMATAS AMERICANOS NA CHINA"
+        "MERCADO DE WALL STREET TERMINA ANO DE 2026 EM ALTA APESAR DA GUERRA E INTELIGÊNCIA ARTIFICIAL"
+      ]
+    },
+    {
+      "id": "n-9cbf83180621e65303af7af3",
+      "cat": "Mundo",
+      "type": "Política e instituições",
+      "title": "2026 termina com 52 mulheres assassinadas em um ano marcado pela chegada do negacionismo ao governo",
+      "source": "elpais.com",
+      "date": "01/01",
+      "url": "https://elpais.com/sociedad/2027-01-01/2026-termina-con-52-mujeres-asesinadas-en-un-ano-marcado-por-la-llegada-del-negacionismo-al-gobierno.html",
+      "youtube": [
+        "MAIS DE CINQUENTA MULHERES FORAM ASSASSINADAS NA ESPANHA DURANTE O ANO DE 2026"
+      ],
+      "thumbnail": [
+        "MAIS DE CINQUENTA MULHERES FORAM ASSASSINADAS NA ESPANHA DURANTE O ANO DE 2026"
       ]
     }
   ],
   "photos": {
+    "n-095310740473b67deb334d54": {
+      "unavailable": true
+    },
     "n-1cd8bab25662f85c30803ca2": {
       "unavailable": true
     },
-    "n-426ce0b55e1e375a9a74daaf": {
+    "n-5c80cfd006d6c80283c4b6dc": {
       "unavailable": true
     },
-    "n-03578ba62830c8c39ddcee06": {
-      "unavailable": true
-    },
-    "n-bf9b2ec32904bcd4014e1678": {
-      "unavailable": true
-    },
-    "n-45b8614e016a64f40dd618e8": {
-      "unavailable": true
-    },
-    "n-0998fe81f97173210ea3c576": {
-      "unavailable": true
-    },
-    "n-e7c1b13ae8046543735c8700": {
+    "n-1c92ba4aa67e9c51d3385fdf": {
       "unavailable": true
     },
     "n-0b8e93fc6658fc71dcbc15e6": {
       "unavailable": true
     },
-    "n-10b0c947c307ca2ca7dc4948": {
+    "n-e83125332cf4e23aca999733": {
       "unavailable": true
     },
-    "n-8e3cfe7b43651a8b0abec6eb": {
+    "n-d163b1bffe1f1d8cde7d666c": {
+      "unavailable": true
+    },
+    "n-93edc6be100736d933344767": {
       "unavailable": true
     },
     "n-7567f64849882da6f93c73ff": {
       "unavailable": true
     },
-    "n-221e382a149d3e0e2b8fd649": {
+    "n-11a05af8287f191e032765af": {
       "unavailable": true
     },
-    "n-b0fd77e0ab738ca181725e14": {
+    "n-f6560e8e772d48a8cba3d114": {
       "unavailable": true
     },
-    "n-37733d43a48d94ea6c38e3e0": {
+    "n-9b213d8bd885439646e9714f": {
       "unavailable": true
     },
-    "n-e1f036ecd4766e88e9e68ef7": {
+    "n-ba430f840f9524958d2b4bf6": {
+      "unavailable": true
+    },
+    "n-3994f8f21945f7c4cb3aeb6e": {
+      "unavailable": true
+    },
+    "n-d88db09c82569082a10dd46e": {
+      "unavailable": true
+    },
+    "n-8cc8a24008ea66280db27bce": {
+      "unavailable": true
+    },
+    "n-fa329fc51efb3a7e41046ddb": {
       "unavailable": true
     },
     "n-79ae1a0dc3fb6d78fdebcfc5": {
       "unavailable": true
     },
-    "n-4957a1c51813b9001d4f5753": {
-      "unavailable": true
-    },
-    "n-96c35a162be7d58396f57eea": {
-      "unavailable": true
-    },
-    "n-ed9865363bc0628e9a813082": {
-      "unavailable": true
-    },
     "n-a5ed04b39058daac72cb34d4": {
       "unavailable": true
     },
-    "n-56a5960518defeb322443c6b": {
+    "n-4957a1c51813b9001d4f5753": {
+      "unavailable": true
+    },
+    "n-9cbf83180621e65303af7af3": {
       "unavailable": true
     }
   },
