@@ -2,45 +2,62 @@
   "schema": 1,
   "status": "publicada",
   "date": "2027-01-01",
-  "updatedAt": "2027-01-01T03:03:02.125877-03:00",
-  "lead": "n-c6c7fba5010a542fb3a85eb2",
+  "updatedAt": "2027-01-01T04:03:03.016489-03:00",
+  "lead": "n-a517aeae5e7126b717ef30b6",
   "cover": [
-    "n-e6943ee432f25616693c8e34",
-    "n-11312ab26551880af2d5e32d",
-    "n-cac927db35c3f161cde36fe2",
-    "n-cbe23671d9ee7b99dae1aa6a",
     "n-c6c7fba5010a542fb3a85eb2",
+    "n-11312ab26551880af2d5e32d",
+    "n-e6943ee432f25616693c8e34",
+    "n-4ebc73d39d66b1bd7f135d9b",
+    "n-a517aeae5e7126b717ef30b6",
+    "n-0f3603c9110f4b5b6f6ced4e",
     "n-36ffdf4f023b71978fad9fde",
-    "n-373609527563187a968cc130",
-    "n-d5431c18844ffe5338123647",
-    "n-45548f1df232b8813c136313"
+    "n-95ef6ed5eb0c2d7dc249fd6c",
+    "n-e93739136e633ff584ef8a4a"
   ],
   "daily": {
     "Brasil": [
+      "n-a517aeae5e7126b717ef30b6",
       "n-c6c7fba5010a542fb3a85eb2",
-      "n-e6943ee432f25616693c8e34",
       "n-11312ab26551880af2d5e32d",
-      "n-cac927db35c3f161cde36fe2",
-      "n-cbe23671d9ee7b99dae1aa6a"
+      "n-e6943ee432f25616693c8e34",
+      "n-4ebc73d39d66b1bd7f135d9b"
     ],
     "Mundo": [
+      "n-0f3603c9110f4b5b6f6ced4e",
       "n-36ffdf4f023b71978fad9fde",
-      "n-373609527563187a968cc130",
-      "n-d5431c18844ffe5338123647",
-      "n-45548f1df232b8813c136313",
-      "n-e584c10e0f7f933390f6fc98"
+      "n-95ef6ed5eb0c2d7dc249fd6c",
+      "n-e93739136e633ff584ef8a4a",
+      "n-d5431c18844ffe5338123647"
     ]
   },
   "videoTitles": [
-    "GOVERNO LULA NO BRASIL | CRISE IMOBILIÁRIA NA CHINA E IMPACTOS NO MERCADO"
+    "LULA MONTA MINISTÉRIO / TENSÃO ENTRE EUA E CUBA E RIVALIDADE TAIWAN CHINA",
+    "POSSE PRESIDENCIAL E EQUIPE DE LULA / IMPACTOS DA GUERRA COMERCIAL DOS EUA",
+    "LULA REVELA MINISTROS / TROCA DE PRISIONEIROS RÚSSIA E UCRÂNIA"
   ],
   "coverThumbnails": [
-    "GLOBO PREPARA TRANSMISSÃO AO VIVO DA POSSE DE LULA EM BRASÍLIA",
-    "EUA AUMENTAM TARIFAS PARA VEÍCULOS CANADENSES EM NOVA GUERRA COMERCIAL",
-    "JUSTIÇA CHINESA DECLARA FALÊNCIA DE UNIDADE DA EVERGRANDE",
-    "ESPLANADA DOS MINISTÉRIOS PASSA POR MUDANÇAS NO GOVERNO LULA"
+    "LULA ANUNCIA EQUIPE E DEIXA MARINA SILVA FORA DO NOVO GOVERNO",
+    "TRUMP AMEAÇA NOVOS ATAQUES CONTRA CUBA E CRITICA REGIME DO PAÍS",
+    "GLOBO PREPARA COBERTURA DA POSSE PRESIDENCIAL AO VIVO DE BRASÍLIA",
+    "GUERRA COMERCIAL: ESTADOS UNIDOS AUMENTAM TARIFAS PARA CARROS DO CANADÁ"
   ],
   "news": [
+    {
+      "id": "n-a517aeae5e7126b717ef30b6",
+      "cat": "Brasil",
+      "type": "Política e instituições",
+      "title": "Lula revela seus 41 ministros; fora a defensora ambiental Marina Silva",
+      "source": "www.ansa.it",
+      "date": "31/12",
+      "url": "https://www.ansa.it/sito/notizie/mondo/americalatina/2026/12/31/lula-svela-i-suoi-41-ministri-fuori-la-paladina-ambientale-marina-silva_84485fa3-a91c-4c0a-8bef-4c7e5b557a54.html",
+      "youtube": [
+        "LULA ANUNCIA EQUIPE COM 41 MINISTROS E DEIXA MARINA SILVA FORA DA ESPLANADA"
+      ],
+      "thumbnail": [
+        "LULA ANUNCIA EQUIPE COM 41 MINISTROS E DEIXA MARINA SILVA FORA DA ESPLANADA"
+      ]
+    },
     {
       "id": "n-c6c7fba5010a542fb3a85eb2",
       "cat": "Brasil",
@@ -50,25 +67,10 @@
       "date": "31/12",
       "url": "https://www.otempo.com.br/opiniao/thiaggo-camilo/2026/12/31/globo-prepara-cobertura-multiplataforma-da-posse-presidencial-de-lula-com-transmissao-ao-vivo-de-brasilia",
       "youtube": [
-        "GLOBO FARÁ COBERTURA COMPLETA DA POSSE PRESIDENCIAL DE LULA COM TRANSMISSÃO AO VIVO DE BRASÍLIA"
+        "COBERTURA MULTIPLATAFORMA DA GLOBO VAI TRANSMITIR POSSE PRESIDENCIAL DE LULA EM BRASÍLIA"
       ],
       "thumbnail": [
-        "GLOBO FARÁ COBERTURA COMPLETA DA POSSE PRESIDENCIAL DE LULA COM TRANSMISSÃO AO VIVO DE BRASÍLIA"
-      ]
-    },
-    {
-      "id": "n-e6943ee432f25616693c8e34",
-      "cat": "Brasil",
-      "type": "Política e instituições",
-      "title": "Meio direita, meio esquerda, Lula 4 desperta otimismo ou pessimismo",
-      "source": "www.estadao.com.br",
-      "date": "31/12",
-      "url": "https://www.estadao.com.br/politica/eliane-cantanhede/meio-direita-meio-esquerda-lula-4-desperta-otimismo-ou-pessimismo/",
-      "youtube": [
-        "LULA 4 INICIA MANDATO DIVIDINDO OPINIÕES SOBRE RUMOS DO GOVERNO E EXPECTATIVAS POLÍTICAS"
-      ],
-      "thumbnail": [
-        "LULA 4 INICIA MANDATO DIVIDINDO OPINIÕES SOBRE RUMOS DO GOVERNO E EXPECTATIVAS POLÍTICAS"
+        "COBERTURA MULTIPLATAFORMA DA GLOBO VAI TRANSMITIR POSSE PRESIDENCIAL DE LULA EM BRASÍLIA"
       ]
     },
     {
@@ -80,10 +82,40 @@
       "date": "31/12",
       "url": "https://www.dw.com/pt-br/quem-entra-e-quem-sai-da-esplanada-no-novo-governo-lula/a-80326670?maca=bra-rss-br-top-1029-rdf",
       "youtube": [
-        "GOVERNO LULA ANUNCIA MUDANÇAS NA ESPLANADA DOS MINISTÉRIOS PARA O INÍCIO DE NOVO MANDATO"
+        "CONFIRA OS NOMES QUE ENTRAM E OS QUE SAEM DOS CARGOS NA ESPLANADA DO GOVERNO LULA"
       ],
       "thumbnail": [
-        "GOVERNO LULA ANUNCIA MUDANÇAS NA ESPLANADA DOS MINISTÉRIOS PARA O INÍCIO DE NOVO MANDATO"
+        "CONFIRA OS NOMES QUE ENTRAM E OS QUE SAEM DOS CARGOS NA ESPLANADA DO GOVERNO LULA"
+      ]
+    },
+    {
+      "id": "n-e6943ee432f25616693c8e34",
+      "cat": "Brasil",
+      "type": "Política e instituições",
+      "title": "Meio direita, meio esquerda, Lula 4 desperta otimismo ou pessimismo",
+      "source": "www.estadao.com.br",
+      "date": "31/12",
+      "url": "https://www.estadao.com.br/politica/eliane-cantanhede/meio-direita-meio-esquerda-lula-4-desperta-otimismo-ou-pessimismo/",
+      "youtube": [
+        "COM PERFIL MISTO O NOVO MANDATO DE LULA DESPERTA DIVERGÊNCIAS SOBRE O FUTURO DO BRASIL"
+      ],
+      "thumbnail": [
+        "COM PERFIL MISTO O NOVO MANDATO DE LULA DESPERTA DIVERGÊNCIAS SOBRE O FUTURO DO BRASIL"
+      ]
+    },
+    {
+      "id": "n-4ebc73d39d66b1bd7f135d9b",
+      "cat": "Brasil",
+      "type": "Crises e geopolítica",
+      "title": "BRB: Acordo e nova empresa tentam salvar banco da crise em 2027",
+      "source": "g1.globo.com",
+      "date": "01/01",
+      "url": "https://g1.globo.com/df/distrito-federal/noticia/2027/01/01/brb-comeca-2027-com-luz-no-fim-do-tunel-mas-ainda-endividado-e-sem-divulgar-balancos-entenda.ghtml",
+      "youtube": [
+        "NOVA ESTRUTURA E ACORDO TENTAM REVERTER A CRISE DO BANCO BRB NESTE ANO DE 2027"
+      ],
+      "thumbnail": [
+        "NOVA ESTRUTURA E ACORDO TENTAM REVERTER A CRISE DO BANCO BRB NESTE ANO DE 2027"
       ]
     },
     {
@@ -95,25 +127,10 @@
       "date": "31/12",
       "url": "https://www.otempo.com.br/economia/2026/12/31/preco-medio-da-gasolina-pode-subir-para-r-6-49-em-bh-apos-corte-parcial-de-tributos-federais",
       "youtube": [
-        "GASOLINA PODE CHEGAR A R$ 6,49 EM BELO HORIZONTE APÓS CORTES EM TRIBUTOS FEDERAIS"
+        "GASOLINA PODE CHEGAR A R$ 6,49 EM BELO HORIZONTE APÓS CORTE DE TRIBUTOS FEDERAIS"
       ],
       "thumbnail": [
-        "GASOLINA PODE CHEGAR A R$ 6,49 EM BELO HORIZONTE APÓS CORTES EM TRIBUTOS FEDERAIS"
-      ]
-    },
-    {
-      "id": "n-cbe23671d9ee7b99dae1aa6a",
-      "cat": "Brasil",
-      "type": "Notícias",
-      "title": "27 companhias dão adeus à B3 em 2026 - e 4 já preparam saída em 2027",
-      "source": "tnonline.uol.com.br",
-      "date": "31/12",
-      "url": "https://tnonline.uol.com.br/noticias/economia/27-companhias-dao-adeus-a-b3-em-2026---e-4-ja-preparam-saida-em-2027-1186590",
-      "youtube": [
-        "BOLSA BRASILEIRA REGISTRA SAÍDA DE 27 EMPRESAS EM 2026 E PREVÊ MAIS BAIXAS NO ANO"
-      ],
-      "thumbnail": [
-        "BOLSA BRASILEIRA REGISTRA SAÍDA DE 27 EMPRESAS EM 2026 E PREVÊ MAIS BAIXAS NO ANO"
+        "GASOLINA PODE CHEGAR A R$ 6,49 EM BELO HORIZONTE APÓS CORTE DE TRIBUTOS FEDERAIS"
       ]
     },
     {
@@ -125,10 +142,10 @@
       "date": "31/12",
       "url": "https://www.estadao.com.br/sao-paulo/sp-tem-alta-de-homicidios-em-novembro-em-meio-a-investigacao-de-corpos-desovados-roubos-caem-npr/",
       "youtube": [
-        "INVESTIGAÇÕES SOBRE CORPOS DESOVADOS MARCAM ALTA DE HOMICÍDIOS EM SÃO PAULO DURANTE NOVEMBRO"
+        "SÃO PAULO REGISTRA AUMENTO DE HOMICÍDIOS ENQUANTO INVESTIGA CASOS DE CORPOS DESOVADOS"
       ],
       "thumbnail": [
-        "INVESTIGAÇÕES SOBRE CORPOS DESOVADOS MARCAM ALTA DE HOMICÍDIOS EM SÃO PAULO DURANTE NOVEMBRO"
+        "SÃO PAULO REGISTRA AUMENTO DE HOMICÍDIOS ENQUANTO INVESTIGA CASOS DE CORPOS DESOVADOS"
       ]
     },
     {
@@ -140,40 +157,25 @@
       "date": "31/12",
       "url": "https://www.otempo.com.br/brasil/2026/12/31/temporal-deixa-mais-de-300-mil-imoveis-sem-energia-no-rs-na-vespera-do-ano-novo",
       "youtube": [
-        "MAIS DE 300 MIL CASAS FICAM SEM LUZ NO RIO GRANDE DO SUL APÓS TEMPORAL DE FIM DE ANO"
+        "TEMPORAL ATINGE RIO GRANDE DO SUL E DEIXA 300 MIL IMÓVEIS SEM LUZ NA VIRADA"
       ],
       "thumbnail": [
-        "MAIS DE 300 MIL CASAS FICAM SEM LUZ NO RIO GRANDE DO SUL APÓS TEMPORAL DE FIM DE ANO"
+        "TEMPORAL ATINGE RIO GRANDE DO SUL E DEIXA 300 MIL IMÓVEIS SEM LUZ NA VIRADA"
       ]
     },
     {
-      "id": "n-c762bf0260527b99dc5ead9f",
-      "cat": "Brasil",
-      "type": "Política e instituições",
-      "title": "Após governo dar início a processo de reciprocidade, UE diz que continuará dialogando com o Brasil",
-      "source": "www.estadao.com.br",
-      "date": "31/12",
-      "url": "https://www.estadao.com.br/economia/apos-governo-dar-inicio-a-processo-de-reciprocidade-ue-diz-que-continuara-dialogando-com-o-brasil/",
-      "youtube": [
-        "UNIÃO EUROPEIA MANTÉM DIÁLOGO COM O BRASIL APÓS INÍCIO DE PROCESSO DE RECIPROCIDADE"
-      ],
-      "thumbnail": [
-        "UNIÃO EUROPEIA MANTÉM DIÁLOGO COM O BRASIL APÓS INÍCIO DE PROCESSO DE RECIPROCIDADE"
-      ]
-    },
-    {
-      "id": "n-8e28a2866e450974544b7e6c",
+      "id": "n-cbe23671d9ee7b99dae1aa6a",
       "cat": "Brasil",
       "type": "Notícias",
-      "title": "PIB fraco em 2027 é consenso, mas mercado diverge se freio é estrutural ou cíclico",
+      "title": "27 companhias dão adeus à B3 em 2026 - e 4 já preparam saída em 2027",
       "source": "tnonline.uol.com.br",
       "date": "31/12",
-      "url": "https://tnonline.uol.com.br/noticias/economia/pib-fraco-em-2027-e-consenso-mas-mercado-diverge-se-freio-e-estrutural-ou-ciclico-1186579",
+      "url": "https://tnonline.uol.com.br/noticias/economia/27-companhias-dao-adeus-a-b3-em-2026---e-4-ja-preparam-saida-em-2027-1186590",
       "youtube": [
-        "MERCADO DIVERGE SOBRE CAUSAS DO BAIXO CRESCIMENTO ECONÔMICO PREVISTO PARA O BRASIL EM 2027"
+        "BOLSA BRASILEIRA PERDE 27 EMPRESAS EM 2026 E TEM MAIS QUATRO DE SAÍDA EM 2027"
       ],
       "thumbnail": [
-        "MERCADO DIVERGE SOBRE CAUSAS DO BAIXO CRESCIMENTO ECONÔMICO PREVISTO PARA O BRASIL EM 2027"
+        "BOLSA BRASILEIRA PERDE 27 EMPRESAS EM 2026 E TEM MAIS QUATRO DE SAÍDA EM 2027"
       ]
     },
     {
@@ -185,192 +187,191 @@
       "date": "31/12",
       "url": "https://tnonline.uol.com.br/noticias/economia/ministerio-lanca-guia-tarifario-para-orientar-exportadores-em-34-mercados-internacionais-1186586",
       "youtube": [
-        "GOVERNO LANÇA GUIA PARA APOIAR EXPORTADORES BRASILEIROS EM 34 MERCADOS INTERNACIONAIS"
+        "GOVERNO LANÇA GUIA PARA APOIAR EXPORTADORES EM 34 MERCADOS INTERNACIONAIS DIFERENTES"
       ],
       "thumbnail": [
-        "GOVERNO LANÇA GUIA PARA APOIAR EXPORTADORES BRASILEIROS EM 34 MERCADOS INTERNACIONAIS"
+        "GOVERNO LANÇA GUIA PARA APOIAR EXPORTADORES EM 34 MERCADOS INTERNACIONAIS DIFERENTES"
       ]
     },
     {
-      "id": "n-42a33e287f9f1d3ca41559d8",
+      "id": "n-5dd8db925f34a2ac1667090a",
       "cat": "Brasil",
       "type": "Notícias",
-      "title": "Daniel Vorcaro tem alta e deixa hospital em Brasília após dois dias internado com dores abdominais",
-      "source": "www.estadao.com.br",
-      "date": "31/12",
-      "url": "https://www.estadao.com.br/politica/daniel-vorcaro-tem-alta-e-deixa-hospital-em-brasilia-apos-dois-dias-internado-com-dores-abdominais-npr/",
+      "title": "Posse dos políticos eleitos no DF: confira a lista e as datas",
+      "source": "g1.globo.com",
+      "date": "01/01",
+      "url": "https://g1.globo.com/df/distrito-federal/noticia/2027/01/01/veja-quais-politicos-eleitos-pelo-df-tomarao-posse-neste-ano-lista-inclui-22-reeleitos-e-14-novos-nomes.ghtml",
       "youtube": [
-        "DANIEL VORCARO RECEBE ALTA MÉDICA APÓS DOIS DIAS DE INTERNAÇÃO EM HOSPITAL DE BRASÍLIA"
+        "CONFIRA OS NOMES E AS DATAS DAS POSSES DOS POLÍTICOS ELEITOS NO DISTRITO FEDERAL"
       ],
       "thumbnail": [
-        "DANIEL VORCARO RECEBE ALTA MÉDICA APÓS DOIS DIAS DE INTERNAÇÃO EM HOSPITAL DE BRASÍLIA"
+        "CONFIRA OS NOMES E AS DATAS DAS POSSES DOS POLÍTICOS ELEITOS NO DISTRITO FEDERAL"
+      ]
+    },
+    {
+      "id": "n-0f3603c9110f4b5b6f6ced4e",
+      "cat": "Mundo",
+      "type": "Crises e geopolítica",
+      "title": "Donald Trump não descartou novos ataques contra Cuba e lançou um aviso sobre o futuro do regime",
+      "source": "www.clarin.com",
+      "date": "01/01",
+      "url": "https://www.clarin.com/mundo/donald-trump-descarto-nuevos-ataques-cuba-lanzo-advertencia-futuro-regimen_0_ktrFhVhJse.html",
+      "youtube": [
+        "TRUMP ADVERTE CUBA SOBRE POSSÍVEIS ATAQUES E CRITICA FUTURO DO REGIME ATUAL"
+      ],
+      "thumbnail": [
+        "TRUMP ADVERTE CUBA SOBRE POSSÍVEIS ATAQUES E CRITICA FUTURO DO REGIME ATUAL"
       ]
     },
     {
       "id": "n-36ffdf4f023b71978fad9fde",
       "cat": "Mundo",
       "type": "Crises e geopolítica",
-      "title": "EUA aumentam a tarifa sobre veículos de passageiros e peças canadenses de 25% para 35%",
+      "title": "EUA aumentam tarifa sobre automóveis canadenses, intensificando guerra comercial",
       "source": "www.japantimes.co.jp",
       "date": "01/01",
       "url": "https://www.japantimes.co.jp/business/2027/01/01/economy/us-raises-tariff-canadian-cars/",
       "youtube": [
-        "ESTADOS UNIDOS ELEVAM TARIFAS DE IMPORTAÇÃO PARA VEÍCULOS E PEÇAS AUTOMOTIVAS CANADENSES"
+        "EUA ELEVAM TARIFAS PARA CARROS CANADENSES E ACIRRAM GUERRA COMERCIAL INTERNACIONAL"
       ],
       "thumbnail": [
-        "ESTADOS UNIDOS ELEVAM TARIFAS DE IMPORTAÇÃO PARA VEÍCULOS E PEÇAS AUTOMOTIVAS CANADENSES"
-      ]
-    },
-    {
-      "id": "n-373609527563187a968cc130",
-      "cat": "Mundo",
-      "type": "Economia e impostos",
-      "title": "Justiça chinesa declara falência da principal unidade imobiliária da Evergrande enquanto crise da dívida se aprofunda",
-      "source": "economictimes.indiatimes.com",
-      "date": "01/01",
-      "url": "https://economictimes.indiatimes.com/markets/us-stocks/wall-street-guide/china-court-declares-evergrandes-main-property-unit-bankrupt-as-debt-crisis-deepens/articleshow/137215354.cms",
-      "youtube": [
-        "JUSTIÇA CHINESA DECRETA FALÊNCIA DA EVERGRANDE EM MEIO À CRISE NO SETOR IMOBILIÁRIO"
-      ],
-      "thumbnail": [
-        "JUSTIÇA CHINESA DECRETA FALÊNCIA DA EVERGRANDE EM MEIO À CRISE NO SETOR IMOBILIÁRIO"
-      ]
-    },
-    {
-      "id": "n-d5431c18844ffe5338123647",
-      "cat": "Mundo",
-      "type": "Notícias",
-      "title": "A mensagem de Ano Novo de Milei: disse que milhões ainda esperam “que a recuperação chegue à sua casa” e que em 2027 a Argentina dará o grande salto para o futuro",
-      "source": "www.clarin.com",
-      "date": "01/01",
-      "url": "https://www.clarin.com/politica/mensaje-ano-nuevo-milei-dijo-millones-esperan-recuperacion-llegue-casa-2027-argentina-dara-gran-salto-futuro_0_j9RcwLG5HT.html",
-      "youtube": [
-        "MILEI PROMETE AVANÇO ECONÔMICO NA ARGENTINA APÓS MENSAGEM DE FIM DE ANO AOS CIDADÃOS"
-      ],
-      "thumbnail": [
-        "MILEI PROMETE AVANÇO ECONÔMICO NA ARGENTINA APÓS MENSAGEM DE FIM DE ANO AOS CIDADÃOS"
-      ]
-    },
-    {
-      "id": "n-45548f1df232b8813c136313",
-      "cat": "Mundo",
-      "type": "Crises e geopolítica",
-      "title": "Trump diz que não há ataques iminentes, mas que o Irã está 'se comportando mal'",
-      "source": "economictimes.indiatimes.com",
-      "date": "01/01",
-      "url": "https://economictimes.indiatimes.com/news/international/world-news/trump-says-iran-strikes-are-not-imminent-but-warns-tehran-is-misbehaving/articleshow/137214885.cms",
-      "youtube": [
-        "TRUMP ANALISA TENSÃO COM IRÃ E AFIRMA QUE NÃO HÁ ATAQUES IMINENTES NO MOMENTO"
-      ],
-      "thumbnail": [
-        "TRUMP ANALISA TENSÃO COM IRÃ E AFIRMA QUE NÃO HÁ ATAQUES IMINENTES NO MOMENTO"
-      ]
-    },
-    {
-      "id": "n-e584c10e0f7f933390f6fc98",
-      "cat": "Mundo",
-      "type": "Notícias",
-      "title": "Lei do Reino Unido proíbe a venda de cigarros e tabaco para menores de 18 anos a partir de hoje",
-      "source": "www.bbc.co.uk",
-      "date": "01/01",
-      "url": "https://www.bbc.co.uk/news/articles/cvy0ee88rwpxo?at_medium=RSS&at_campaign=rss",
-      "youtube": [
-        "REINO UNIDO PROÍBE VENDA DE CIGARROS E PRODUTOS DE TABACO PARA MENORES DE 18 ANOS"
-      ],
-      "thumbnail": [
-        "REINO UNIDO PROÍBE VENDA DE CIGARROS E PRODUTOS DE TABACO PARA MENORES DE 18 ANOS"
-      ]
-    },
-    {
-      "id": "n-e93739136e633ff584ef8a4a",
-      "cat": "Mundo",
-      "type": "Crises e geopolítica",
-      "title": "Taiwan e China “não devem ser confundidos”, diz presidente Lai, mencionando Trump",
-      "source": "www.asahi.com",
-      "date": "01/01",
-      "url": "https://www.asahi.com/articles/ASW1111DFW11UHBI009M.html",
-      "youtube": [
-        "PRESIDENTE DE TAIWAN REFORÇA DISTINÇÃO EM RELAÇÃO À CHINA EM MENSAGEM A TRUMP"
-      ],
-      "thumbnail": [
-        "PRESIDENTE DE TAIWAN REFORÇA DISTINÇÃO EM RELAÇÃO À CHINA EM MENSAGEM A TRUMP"
+        "EUA ELEVAM TARIFAS PARA CARROS CANADENSES E ACIRRAM GUERRA COMERCIAL INTERNACIONAL"
       ]
     },
     {
       "id": "n-95ef6ed5eb0c2d7dc249fd6c",
       "cat": "Mundo",
       "type": "Crises e geopolítica",
-      "title": "Rússia e Ucrânia realizam nova troca de prisioneiros enquanto cessar-fogo é mantido",
+      "title": "Rússia e Ucrânia realizam nova troca de prisioneiros, com trégua temporária mantida",
       "source": "www.bbc.com",
       "date": "01/01",
       "url": "https://www.bbc.com/japanese/articles/c6y88elyj54lo",
+      "youtube": [],
+      "thumbnail": []
+    },
+    {
+      "id": "n-e93739136e633ff584ef8a4a",
+      "cat": "Mundo",
+      "type": "Crises e geopolítica",
+      "title": "Taiwan e China 'não devem ser confundidos', diz presidente Lai em referência a Trump",
+      "source": "www.asahi.com",
+      "date": "01/01",
+      "url": "https://www.asahi.com/articles/ASW1111DFW11UHBI009M.html",
       "youtube": [
-        "RÚSSIA E UCRÂNIA REALIZAM NOVA TROCA DE PRISIONEIROS MANTENDO CESSAR-FOGO PARCIAL"
+        "PRESIDENTE DE TAIWAN MANDA RECADO A TRUMP SOBRE DIFERENÇAS EM RELAÇÃO À CHINA"
       ],
       "thumbnail": [
-        "RÚSSIA E UCRÂNIA REALIZAM NOVA TROCA DE PRISIONEIROS MANTENDO CESSAR-FOGO PARCIAL"
+        "PRESIDENTE DE TAIWAN MANDA RECADO A TRUMP SOBRE DIFERENÇAS EM RELAÇÃO À CHINA"
+      ]
+    },
+    {
+      "id": "n-d5431c18844ffe5338123647",
+      "cat": "Mundo",
+      "type": "Notícias",
+      "title": "Mensagem de Ano Novo de Milei: disse que milhões ainda esperam 'que a recuperação chegue a sua casa' e que em 2027 a Argentina dará o grande salto para o futuro",
+      "source": "www.clarin.com",
+      "date": "01/01",
+      "url": "https://www.clarin.com/politica/mensaje-ano-nuevo-milei-dijo-millones-esperan-recuperacion-llegue-casa-2027-argentina-dara-gran-salto-futuro_0_j9RcwLG5HT.html",
+      "youtube": [
+        "MILEI PROMETE SALTO ARGENTINO PARA 2027 E ADMITE DIFICULDADES NA RECUPERAÇÃO"
+      ],
+      "thumbnail": [
+        "MILEI PROMETE SALTO ARGENTINO PARA 2027 E ADMITE DIFICULDADES NA RECUPERAÇÃO"
+      ]
+    },
+    {
+      "id": "n-b30d901da83d45f919571556",
+      "cat": "Mundo",
+      "type": "Crises e geopolítica",
+      "title": "Trump diz que 'nada é iminente' sobre ataques ao Irã enquanto Teerã busca conversas regionais",
+      "source": "www.japantimes.co.jp",
+      "date": "01/01",
+      "url": "https://www.japantimes.co.jp/news/2027/01/01/world/politics/trump-iran-strikes-talks/",
+      "youtube": [
+        "TRUMP AFASTA ATAQUES IMINENTES AO IRÃ ENQUANTO TEERÃ TENTA DIÁLOGO REGIONAL"
+      ],
+      "thumbnail": [
+        "TRUMP AFASTA ATAQUES IMINENTES AO IRÃ ENQUANTO TEERÃ TENTA DIÁLOGO REGIONAL"
+      ]
+    },
+    {
+      "id": "n-6d4d4f64aa8488c5f12f5a06",
+      "cat": "Mundo",
+      "type": "Notícias",
+      "title": "Lei do Reino Unido proíbe a venda de cigarros e tabaco para menores de 18 anos a partir de hoje",
+      "source": "www.bbc.co.uk",
+      "date": "01/01",
+      "url": "https://www.bbc.co.uk/news/articles/cvy0ee88rwpxo",
+      "youtube": [
+        "REINO UNIDO PROÍBE VENDAS DE CIGARROS PARA MENORES DE DEZOITO ANOS HOJE"
+      ],
+      "thumbnail": [
+        "REINO UNIDO PROÍBE VENDAS DE CIGARROS PARA MENORES DE DEZOITO ANOS HOJE"
       ]
     },
     {
       "id": "n-d49f6187cd90c953fa368474",
       "cat": "Mundo",
       "type": "Notícias",
-      "title": "Réveillon 2027: Ataques com fogos de artifício contra a polícia e barricadas em chamas",
+      "title": "Ano Novo 2027: ataques com fogos de artifício contra a polícia e barricadas em chamas",
       "source": "www.bild.de",
       "date": "01/01",
       "url": "https://www.bild.de/regional/berlin/silvester-2027-boeller-attacken-auf-polizei-barrikaden-brennen-6b36c5dba11b8fcd31850a82",
       "youtube": [
-        "INCIDENTES E ATAQUES A POLICIAIS MARCAM AS COMEMORAÇÕES DE ANO NOVO EM CIDADES"
+        "VIOLÊNCIA NA ALEMANHA COM ATAQUES A POLICIAIS E INCÊNDIOS NA VIRADA DE ANO"
       ],
       "thumbnail": [
-        "INCIDENTES E ATAQUES A POLICIAIS MARCAM AS COMEMORAÇÕES DE ANO NOVO EM CIDADES"
-      ]
-    },
-    {
-      "id": "n-b19d56cbc55823b4a04b1df5",
-      "cat": "Mundo",
-      "type": "Crises e geopolítica",
-      "title": "Kim Jong Un pede a Cuba que “proteja sua soberania” após ataques dos EUA",
-      "source": "www.aljazeera.com",
-      "date": "01/01",
-      "url": "https://www.aljazeera.com/news/2027/1/1/kim-jong-un-urges-cuba-to-safeguard-its-sovereignty-following-us-strikes?traffic_source=rss",
-      "youtube": [
-        "KIM JONG UN APOIA CUBA E PEDE DEFESA DA SOBERANIA NACIONAL APÓS ATAQUES DOS EUA"
-      ],
-      "thumbnail": [
-        "KIM JONG UN APOIA CUBA E PEDE DEFESA DA SOBERANIA NACIONAL APÓS ATAQUES DOS EUA"
+        "VIOLÊNCIA NA ALEMANHA COM ATAQUES A POLICIAIS E INCÊNDIOS NA VIRADA DE ANO"
       ]
     },
     {
       "id": "n-17b6a5bbfdf9e8f9424c5fb0",
       "cat": "Mundo",
       "type": "Escândalos e justiça",
-      "title": "Jewel Howard-Taylor: Tribunal liberiano ordena retorno à prisão da ex-vice-presidente por acusações de tráfico de drogas",
+      "title": "Jewel Howard-Taylor: Tribunal liberiano ordena o retorno da ex-vice-presidente à prisão por acusações de tráfico de drogas",
       "source": "www.bbc.com",
       "date": "31/12",
       "url": "https://www.bbc.com/afrique/articles/cvzee181pne9o",
       "youtube": [
-        "EX-VICE-PRESIDENTE DA LIBÉRIA É ENVIADA DE VOLTA À PRISÃO POR TRÁFICO DE DROGAS"
+        "EX-VICE-PRESIDENTE DA LIBÉRIA É ENVIADA DE VOLTA À PRISÃO POR TRÁFICO"
       ],
       "thumbnail": [
-        "EX-VICE-PRESIDENTE DA LIBÉRIA É ENVIADA DE VOLTA À PRISÃO POR TRÁFICO DE DROGAS"
+        "EX-VICE-PRESIDENTE DA LIBÉRIA É ENVIADA DE VOLTA À PRISÃO POR TRÁFICO"
+      ]
+    },
+    {
+      "id": "n-3049a25fdb831c37ff00799e",
+      "cat": "Mundo",
+      "type": "Política e instituições",
+      "title": "Governo De la Espriella aumenta preço da gasolina em 10,8% a partir de 2027",
+      "source": "elpais.com",
+      "date": "31/12",
+      "url": "https://elpais.com/america-colombia/2026-12-31/el-gobierno-de-de-la-espriella-sube-108-el-precio-de-la-gasolina-a-partir-de-2027.html",
+      "youtube": [
+        "GOVERNO DE LA ESPRIELLA ANUNCIA AUMENTO DE 10,8% NO PREÇO DA GASOLINA"
+      ],
+      "thumbnail": [
+        "GOVERNO DE LA ESPRIELLA ANUNCIA AUMENTO DE 10,8% NO PREÇO DA GASOLINA"
       ]
     }
   ],
   "photos": {
-    "n-c6c7fba5010a542fb3a85eb2": {
+    "n-a517aeae5e7126b717ef30b6": {
       "unavailable": true
     },
-    "n-e6943ee432f25616693c8e34": {
+    "n-c6c7fba5010a542fb3a85eb2": {
       "unavailable": true
     },
     "n-11312ab26551880af2d5e32d": {
       "unavailable": true
     },
-    "n-cac927db35c3f161cde36fe2": {
+    "n-e6943ee432f25616693c8e34": {
       "unavailable": true
     },
-    "n-cbe23671d9ee7b99dae1aa6a": {
+    "n-4ebc73d39d66b1bd7f135d9b": {
+      "unavailable": true
+    },
+    "n-cac927db35c3f161cde36fe2": {
       "unavailable": true
     },
     "n-b6b470cd444c63a5e554101a": {
@@ -379,46 +380,43 @@
     "n-e879c02660a376ef0f9f5ab8": {
       "unavailable": true
     },
-    "n-c762bf0260527b99dc5ead9f": {
-      "unavailable": true
-    },
-    "n-8e28a2866e450974544b7e6c": {
+    "n-cbe23671d9ee7b99dae1aa6a": {
       "unavailable": true
     },
     "n-f7a5dbe986a946f73af2f6fd": {
       "unavailable": true
     },
-    "n-42a33e287f9f1d3ca41559d8": {
+    "n-5dd8db925f34a2ac1667090a": {
+      "unavailable": true
+    },
+    "n-0f3603c9110f4b5b6f6ced4e": {
       "unavailable": true
     },
     "n-36ffdf4f023b71978fad9fde": {
       "unavailable": true
     },
-    "n-373609527563187a968cc130": {
-      "unavailable": true
-    },
-    "n-d5431c18844ffe5338123647": {
-      "unavailable": true
-    },
-    "n-45548f1df232b8813c136313": {
-      "unavailable": true
-    },
-    "n-e584c10e0f7f933390f6fc98": {
+    "n-95ef6ed5eb0c2d7dc249fd6c": {
       "unavailable": true
     },
     "n-e93739136e633ff584ef8a4a": {
       "unavailable": true
     },
-    "n-95ef6ed5eb0c2d7dc249fd6c": {
+    "n-d5431c18844ffe5338123647": {
+      "unavailable": true
+    },
+    "n-b30d901da83d45f919571556": {
+      "unavailable": true
+    },
+    "n-6d4d4f64aa8488c5f12f5a06": {
       "unavailable": true
     },
     "n-d49f6187cd90c953fa368474": {
       "unavailable": true
     },
-    "n-b19d56cbc55823b4a04b1df5": {
+    "n-17b6a5bbfdf9e8f9424c5fb0": {
       "unavailable": true
     },
-    "n-17b6a5bbfdf9e8f9424c5fb0": {
+    "n-3049a25fdb831c37ff00799e": {
       "unavailable": true
     }
   },
