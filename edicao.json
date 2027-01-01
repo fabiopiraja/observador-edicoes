@@ -2,135 +2,195 @@
   "schema": 1,
   "status": "publicada",
   "date": "2027-01-01",
-  "updatedAt": "2027-01-01T18:03:18.671769-03:00",
-  "lead": "n-2da978d042a526e67d4445a0",
+  "updatedAt": "2027-01-01T19:03:20.096819-03:00",
+  "lead": "n-60bd3ccb228ab446fca992f8",
   "cover": [
-    "n-bb909448abff4c5b949f2d12",
-    "n-c3eddb9b2f52c6a2ad4702c8",
-    "n-b09d492575222e1701359e60",
-    "n-3ac6dea2a6c17eb6edb0fe2e",
-    "n-2da978d042a526e67d4445a0",
-    "n-75b3b1769ccdb5cb7c7566da",
-    "n-d5c3cab65ca862aac37d644d",
-    "n-a2f9c763bce552509c6c42d9",
-    "n-2f4fb4ea676de45eca281f09"
+    "n-428f790adfe1bd3eaa22b290",
+    "n-87c0b404cdb537d3f69e40cc",
+    "n-72eb1f83280c9d41b5086877",
+    "n-d1279f67ebe2848df819f2c1",
+    "n-60bd3ccb228ab446fca992f8",
+    "n-1b2860efef890bbcf7c387e3",
+    "n-2653df0c8fa19ec39e53c8c3",
+    "n-6b6bfd165d7f36d42d5224e7",
+    "n-e5d801efed8798a3d5c85983"
   ],
   "daily": {
     "Brasil": [
-      "n-2da978d042a526e67d4445a0",
-      "n-bb909448abff4c5b949f2d12",
-      "n-c3eddb9b2f52c6a2ad4702c8",
-      "n-b09d492575222e1701359e60",
-      "n-3ac6dea2a6c17eb6edb0fe2e"
+      "n-60bd3ccb228ab446fca992f8",
+      "n-428f790adfe1bd3eaa22b290",
+      "n-87c0b404cdb537d3f69e40cc",
+      "n-72eb1f83280c9d41b5086877",
+      "n-d1279f67ebe2848df819f2c1"
     ],
     "Mundo": [
-      "n-75b3b1769ccdb5cb7c7566da",
-      "n-d5c3cab65ca862aac37d644d",
-      "n-a2f9c763bce552509c6c42d9",
-      "n-2f4fb4ea676de45eca281f09",
-      "n-9fbb7ff961610d03d880d4b5"
+      "n-1b2860efef890bbcf7c387e3",
+      "n-2653df0c8fa19ec39e53c8c3",
+      "n-6b6bfd165d7f36d42d5224e7",
+      "n-e5d801efed8798a3d5c85983",
+      "n-50fb6f4284ebdd3cae7bf9d5"
     ]
   },
   "videoTitles": [
-    "LULA VETA EMENDAS E FOCA NO POVO / TRUMP ATACA CUBA E CANADÁ",
-    "REGRAS DE CRÉDITO NO BRASIL E GUERRA / RÚSSIA MANTÉM ATAQUES EM ANO NOVO",
-    "LULA PROMETE PROTAGONISMO SOCIAL / ISRAEL ATACA GAZA E RÚSSIA AVANÇA"
+    "LULA VETA ORÇAMENTO, DEMOCRATAS ASSUMEM EUA E UCRÂNIA DENUNCIA ATAQUES RUSSO",
+    "NOVA LDO E VETO DE LULA | REINO UNIDO PROÍBE CIGARRO PARA JOVENS E TARIFAS DE TRUMP",
+    "DEMOCRATAS NOS EUA | MUDANÇAS NA LDO DE LULA E AUMENTO DE TARIFAS DE TRUMP"
   ],
   "coverThumbnails": [
-    "LULA SANCIONA LDO COM VETO A PODERES DE EX-PARLAMENTARES EM EMENDAS",
-    "TRUMP INVOCA LEI DA GUERRA FRIA PARA SANCIONAR GRUPOS LIGADOS A CUBA",
-    "EM PRIMEIRA FALA DO ANO LULA DEFENDE PROTAGONISMO DO POVO NO MANDATO",
-    "CESSAR-FOGO NÃO IMPEDE ATAQUES RUSSOS NA UCRÂNIA COM SEIS MORTES"
+    "LULA VETA MUDANÇA NA LDO PARA IMPEDIR CORTE DE GASTOS EM PODERES",
+    "DEMOCRATAS CONQUISTAM MAIORIA NO CONGRESSO AMERICANO EM MUDANÇA POLÍTICA",
+    "PRESIDENTE LULA VETA CONTROLE DE EX-PARLAMENTARES SOBRE REPASSE DE EMENDAS",
+    "RÚSSIA É ACUSADA DE ATACAR ALVOS NA UCRÂNIA DURANTE TRÉGUA DE ANO NOVO"
   ],
   "news": [
     {
-      "id": "n-2da978d042a526e67d4445a0",
+      "id": "n-60bd3ccb228ab446fca992f8",
       "cat": "Brasil",
       "type": "Política e instituições",
-      "title": "Lula veta poder de ex-deputados e ex-senadores sobre emendas ao sancionar LDO de 2027",
-      "source": "www.otempo.com.br",
+      "title": "Lula veta regra do Orçamento que pouparia Congresso e Judiciário de cortes para cumprir meta fiscal",
+      "source": "valor.globo.com",
       "date": "01/01",
-      "url": "https://www.otempo.com.br/politica/governo/2027/1/1/lula-veta-poder-de-ex-deputados-e-ex-senadores-sobre-emendas-ao-sancionar-ldo-de-2027",
+      "url": "https://valor.globo.com/politica/noticia/2027/01/01/lula-veta-regra-do-oramento-que-pouparia-congresso-e-judicirio-de-cortes-para-cumprir-meta-fiscal.ghtml",
       "youtube": [
-        "LULA VETA PODER DE EX-PARLAMENTARES SOBRE EMENDAS NA NOVA LDO DE 2027"
+        "LULA VETA REGRA ORÇAMENTÁRIA PARA GARANTIR META FISCAL E CORTES EM OUTROS PODERES"
       ],
       "thumbnail": [
-        "LULA VETA PODER DE EX-PARLAMENTARES SOBRE EMENDAS NA NOVA LDO DE 2027"
+        "LULA VETA REGRA ORÇAMENTÁRIA PARA GARANTIR META FISCAL E CORTES EM OUTROS PODERES"
       ]
     },
     {
-      "id": "n-bb909448abff4c5b949f2d12",
+      "id": "n-428f790adfe1bd3eaa22b290",
       "cat": "Brasil",
       "type": "Política e instituições",
-      "title": "Em primeira mensagem de 2027, Lula promete mandato com ‘povo como protagonista’",
-      "source": "operamundi.uol.com.br",
+      "title": "Lula veta trecho na LDO que permitia a ex-parlamentares manter controle sobre emendas",
+      "source": "jovempan.com.br",
       "date": "01/01",
-      "url": "https://operamundi.uol.com.br/brasil/em-primeira-mensagem-de-2027-lula-diz-que-quarto-mandato-tera-povo-como-protagonista/",
+      "url": "https://jovempan.com.br/politica/lula-veta-trecho-na-ldo-que-permitia-a-ex-parlamentares-manter-controle-sobre-emendas/",
       "youtube": [
-        "LULA INICIA MANDATO COM PROMESSA DE PRIORIZAR A PARTICIPAÇÃO DO POVO BRASILEIRO"
+        "GOVERNO VETA TRECHO DA LDO QUE MANTINHA CONTROLE DE EX-PARLAMENTARES SOBRE EMENDAS"
       ],
       "thumbnail": [
-        "LULA INICIA MANDATO COM PROMESSA DE PRIORIZAR A PARTICIPAÇÃO DO POVO BRASILEIRO"
+        "GOVERNO VETA TRECHO DA LDO QUE MANTINHA CONTROLE DE EX-PARLAMENTARES SOBRE EMENDAS"
       ]
     },
     {
-      "id": "n-c3eddb9b2f52c6a2ad4702c8",
+      "id": "n-87c0b404cdb537d3f69e40cc",
+      "cat": "Brasil",
+      "type": "Política e instituições",
+      "title": "Trabalhador sofre acidente em obra de estrutura onde Lula discursará na posse",
+      "source": "valor.globo.com",
+      "date": "01/01",
+      "url": "https://valor.globo.com/brasil/noticia/2027/01/01/trabalhador-sofre-acidente-em-obra-de-estrutura-onde-lula-discursar-na-posse.ghtml",
+      "youtube": [
+        "TRABALHADOR FICA FERIDO APÓS ACIDENTE EM ESTRUTURA PARA POSSE PRESIDENCIAL EM BRASÍLIA"
+      ],
+      "thumbnail": [
+        "TRABALHADOR FICA FERIDO APÓS ACIDENTE EM ESTRUTURA PARA POSSE PRESIDENCIAL EM BRASÍLIA"
+      ]
+    },
+    {
+      "id": "n-72eb1f83280c9d41b5086877",
+      "cat": "Brasil",
+      "type": "Política e instituições",
+      "title": "Fux propõe extinguir turmas do STF e limitar decisões individuais",
+      "source": "jovempan.com.br",
+      "date": "01/01",
+      "url": "https://jovempan.com.br/politica/fux-propoe-extinguir-turmas-do-stf-e-limitar-decisoes-individuais/",
+      "youtube": [
+        "MINISTRO LUIZ FUX PROPÕE FIM DAS TURMAS DO SUPREMO E LIMITAÇÃO DE DECISÕES MONOCRÁTICAS"
+      ],
+      "thumbnail": [
+        "MINISTRO LUIZ FUX PROPÕE FIM DAS TURMAS DO SUPREMO E LIMITAÇÃO DE DECISÕES MONOCRÁTICAS"
+      ]
+    },
+    {
+      "id": "n-d1279f67ebe2848df819f2c1",
       "cat": "Brasil",
       "type": "Notícias",
-      "title": "Regras para cartão de crédito mudam, e bancos terão que cruzar dados a partir desta sexta",
-      "source": "www.otempo.com.br",
+      "title": "Delegado aposentado da PF será número 2 de Alckmin no Ministério da Segurança Pública",
+      "source": "valor.globo.com",
       "date": "01/01",
-      "url": "https://www.otempo.com.br/economia/2027/1/1/regras-do-cartao-de-credito-mudam-e-bancos-terao-que-cruzar-dados-de-clientes-a-partir-desta-sexta",
+      "url": "https://valor.globo.com/politica/noticia/2027/01/01/delegado-aposentado-da-pf-ser-nmero-2-de-alckmin-no-ministrio-da-segurana-pblica.ghtml",
       "youtube": [
-        "NOVAS REGRAS PARA CARTÃO DE CRÉDITO OBRIGAM BANCOS A CRUZAREM DADOS FINANCEIROS"
+        "DELEGADO APOSENTADO DA PF ASSUME CARGO DE ADJUNTO NO MINISTÉRIO DA SEGURANÇA PÚBLICA"
       ],
       "thumbnail": [
-        "NOVAS REGRAS PARA CARTÃO DE CRÉDITO OBRIGAM BANCOS A CRUZAREM DADOS FINANCEIROS"
+        "DELEGADO APOSENTADO DA PF ASSUME CARGO DE ADJUNTO NO MINISTÉRIO DA SEGURANÇA PÚBLICA"
       ]
     },
     {
-      "id": "n-b09d492575222e1701359e60",
-      "cat": "Brasil",
-      "type": "Política e instituições",
-      "title": "China foi país que mais deu presentes a Lula neste mandato, e Rússia foi a única a dar vodcas",
-      "source": "www1.folha.uol.com.br",
-      "date": "01/01",
-      "url": "https://www1.folha.uol.com.br/poder/2027/01/china-foi-pais-que-mais-deu-presentes-a-lula-neste-mandato-e-russia-foi-a-unica-a-dar-vodkas.shtml",
-      "youtube": [
-        "CHINA LIDERA RANKING DE PRESENTES A LULA NO MANDATO; RÚSSIA ENVIOU VODCAS"
-      ],
-      "thumbnail": [
-        "CHINA LIDERA RANKING DE PRESENTES A LULA NO MANDATO; RÚSSIA ENVIOU VODCAS"
-      ]
-    },
-    {
-      "id": "n-3ac6dea2a6c17eb6edb0fe2e",
+      "id": "n-71140bec969ee76954bec547",
       "cat": "Brasil",
       "type": "Notícias",
-      "title": "Lindemberg Alves, assassino de Eloá, é recapturado no litoral de SP",
-      "source": "g1.globo.com",
+      "title": "Bancos passam a analisar dívidas antes de conceder crédito rotativo",
+      "source": "agenciabrasil.ebc.com.br",
       "date": "01/01",
-      "url": "https://g1.globo.com/sp/vale-do-paraiba-regiao/noticia/2027/01/01/condenado-pelo-assassinato-de-eloa-pimentel-lindemberg-alves-e-recapturado-no-litoral-de-sp-apos-decisao-da-justica.ghtml",
+      "url": "https://agenciabrasil.ebc.com.br/radioagencia-nacional/economia/audio/2027-01/bancos-passam-analisar-dividas-antes-de-conceder-credito-rotativo",
       "youtube": [
-        "CONDENADO PELA MORTE DE ELOÁ, LINDEMBERG ALVES É RECAPTURADO NO LITORAL DE SP"
+        "BANCOS MUDAM CRITÉRIOS E PASSAM A ANALISAR DÍVIDAS PARA CONCESSÃO DE CRÉDITO ROTATIVO"
       ],
       "thumbnail": [
-        "CONDENADO PELA MORTE DE ELOÁ, LINDEMBERG ALVES É RECAPTURADO NO LITORAL DE SP"
+        "BANCOS MUDAM CRITÉRIOS E PASSAM A ANALISAR DÍVIDAS PARA CONCESSÃO DE CRÉDITO ROTATIVO"
       ]
     },
     {
-      "id": "n-3901b4da227ab5f991b407ad",
+      "id": "n-4aa217d04a9a4cb24fdda612",
       "cat": "Brasil",
-      "type": "Política e instituições",
-      "title": "Quase um ano após tragédia, Juiz de Fora terá 150 casas reformadas pelo governo de Minas",
-      "source": "www.otempo.com.br",
+      "type": "Notícias",
+      "title": "Após apagões no RS, Aneel fará fiscalização na RGE e CEEE Equatorial",
+      "source": "www.terra.com.br",
       "date": "01/01",
-      "url": "https://www.otempo.com.br/cidades/2027/1/1/quase-um-ano-apos-tragedia-juiz-de-fora-tera-150-casas-reformadas-pelo-governo-de-minas",
+      "url": "https://www.terra.com.br/noticias/brasil/apos-apagoes-no-rs-aneel-fara-fiscalizacao-na-rge-e-ceee-equatorial,929b4096f0cc3e13920e658175215da4t6pkzvyt.html",
       "youtube": [
-        "GOVERNO DE MINAS REFORMARÁ 150 CASAS EM JUIZ DE FORA APÓS TRAGÉDIA ANTERIOR"
+        "ANEEL ANUNCIA FISCALIZAÇÃO EM CONCESSIONÁRIAS APÓS APAGÕES NO RIO GRANDE DO SUL"
       ],
       "thumbnail": [
-        "GOVERNO DE MINAS REFORMARÁ 150 CASAS EM JUIZ DE FORA APÓS TRAGÉDIA ANTERIOR"
+        "ANEEL ANUNCIA FISCALIZAÇÃO EM CONCESSIONÁRIAS APÓS APAGÕES NO RIO GRANDE DO SUL"
+      ]
+    },
+    {
+      "id": "n-6df43380d30551c14377d4b4",
+      "cat": "Brasil",
+      "type": "Notícias",
+      "title": "Após virada sem luz, moradores protestam diferentes cidades do RS",
+      "source": "noticias.uol.com.br",
+      "date": "01/01",
+      "url": "https://noticias.uol.com.br/cotidiano/ultimas-noticias/2027/01/01/apos-virada-sem-luz-moradores-protestam-em-oito-pontos-do-rs.ghtm",
+      "youtube": [
+        "MORADORES PROTESTAM APÓS FALTA DE LUZ DURANTE AS FESTAS DE FIM DE ANO NO RS"
+      ],
+      "thumbnail": [
+        "MORADORES PROTESTAM APÓS FALTA DE LUZ DURANTE AS FESTAS DE FIM DE ANO NO RS"
+      ]
+    },
+    {
+      "id": "n-84b8fd65b7ff17f24a30ce95",
+      "cat": "Brasil",
+      "type": "Notícias",
+      "title": "Condenado por matar Eloá é recapturado em imóvel alugado no litoral de SP",
+      "source": "noticias.uol.com.br",
+      "date": "01/01",
+      "url": "https://noticias.uol.com.br/cotidiano/ultimas-noticias/2027/01/01/condenado-por-matar-eloa-e-recapturado-em-imovel-alugado-no-litoral-de-sp.ghtm",
+      "youtube": [
+        "CONDENADO PELO CASO ELOÁ É PRESO NOVAMENTE EM CASA NO LITORAL PAULISTA"
+      ],
+      "thumbnail": [
+        "CONDENADO PELO CASO ELOÁ É PRESO NOVAMENTE EM CASA NO LITORAL PAULISTA"
+      ]
+    },
+    {
+      "id": "n-ad64e4d080fe56468014137d",
+      "cat": "Brasil",
+      "type": "Escândalos e justiça",
+      "title": "Justiça mantém preso piloto de lancha da tragédia que matou Diógenes",
+      "source": "www.terra.com.br",
+      "date": "01/01",
+      "url": "https://www.terra.com.br/esportes/santos/justica-mantem-preso-piloto-de-lancha-da-tragedia-que-matou-diogenes,820d94a36c0b4283e045d0a1c611f782xjp2n2n8.html",
+      "youtube": [
+        "JUSTIÇA MANTÉM PRISÃO DE PILOTO DE LANCHA ENVOLVIDA EM MORTE DE GOLEIRO"
+      ],
+      "thumbnail": [
+        "JUSTIÇA MANTÉM PRISÃO DE PILOTO DE LANCHA ENVOLVIDA EM MORTE DE GOLEIRO"
       ]
     },
     {
@@ -142,285 +202,221 @@
       "date": "01/01",
       "url": "https://www.otempo.com.br/politica/2027/1/1/uniao-recusa-acoes-de-cemig-mgi-e-codemge-para-abater-divida-de-minas-no-propag",
       "youtube": [
-        "UNIÃO REJEITA USO DE AÇÕES DA CEMIG E ESTATAIS PARA ABATER DÍVIDA DE MINAS"
+        "UNIÃO REJEITA USO DE AÇÕES DE ESTATAIS MINEIRAS PARA QUITAÇÃO DE DÍVIDAS NO PROPAG"
       ],
       "thumbnail": [
-        "UNIÃO REJEITA USO DE AÇÕES DA CEMIG E ESTATAIS PARA ABATER DÍVIDA DE MINAS"
+        "UNIÃO REJEITA USO DE AÇÕES DE ESTATAIS MINEIRAS PARA QUITAÇÃO DE DÍVIDAS NO PROPAG"
       ]
     },
     {
-      "id": "n-944ef666819f29220fb017a3",
-      "cat": "Brasil",
-      "type": "Escândalos e justiça",
-      "title": "Justiça mantém preso piloto de lancha envolvida em acidente que matou Diógenes, mãe, filho e babá no RJ",
-      "source": "www.terra.com.br",
-      "date": "01/01",
-      "url": "https://www.terra.com.br/esportes/santos/justica-mantem-preso-piloto-de-lancha-envolvida-em-acidente-que-matou-diogenes-mae-filho-e-baba-no-rj,d34d86937b5a0e1588f81dc5160b77967kbj5uqq.html",
-      "youtube": [
-        "JUSTIÇA MANTÉM PRISÃO DE PILOTO DE LANCHA RESPONSÁVEL POR TRAGÉDIA NO RIO"
-      ],
-      "thumbnail": [
-        "JUSTIÇA MANTÉM PRISÃO DE PILOTO DE LANCHA RESPONSÁVEL POR TRAGÉDIA NO RIO"
-      ]
-    },
-    {
-      "id": "n-b832993972ce129b80e25c6f",
-      "cat": "Brasil",
+      "id": "n-1b2860efef890bbcf7c387e3",
+      "cat": "Mundo",
       "type": "Notícias",
-      "title": "Operação Sereia Segura reforça proteção às mulheres no Litoral Norte do RS durante o verão",
-      "source": "www.terra.com.br",
+      "title": "Democratas assumem maioria no Congresso dos EUA e Europa respira aliviada",
+      "source": "www.clarin.com",
       "date": "01/01",
-      "url": "https://www.terra.com.br/noticias/brasil/cidades/operacao-sereia-segura-reforca-protecao-as-mulheres-no-litoral-norte-do-rs-durante-o-verao,b1bf276c09ee71d627c01e21c21d8748i8sfrpkb.html",
+      "url": "https://www.clarin.com/mundo/democratas-asumen-mayoria-congreso-eeuu-europa-respira-aliviada_0_XJXKkBywod.html",
       "youtube": [
-        "OPERAÇÃO SEREIA SEGURA AMPLIA PROTEÇÃO A MULHERES NO LITORAL GAÚCHO NO VERÃO"
+        "DEMOCRATAS ASSUMEM MAIORIA NO CONGRESSO AMERICANO E GERA ALÍVIO NA EUROPA"
       ],
       "thumbnail": [
-        "OPERAÇÃO SEREIA SEGURA AMPLIA PROTEÇÃO A MULHERES NO LITORAL GAÚCHO NO VERÃO"
+        "DEMOCRATAS ASSUMEM MAIORIA NO CONGRESSO AMERICANO E GERA ALÍVIO NA EUROPA"
       ]
     },
     {
-      "id": "n-484c229d6716438506fd9b8c",
-      "cat": "Brasil",
-      "type": "Notícias",
-      "title": "Polícia mantém preso suspeito de agredir a esposa e sequestrar a filha em BH",
-      "source": "www.otempo.com.br",
-      "date": "01/01",
-      "url": "https://www.otempo.com.br/cidades/2027/1/1/policia-mantem-preso-suspeito-de-agredir-a-esposa-e-sequestrar-a-filha-em-bh",
-      "youtube": [
-        "POLÍCIA MANTÉM CÁRCERE DE SUSPEITO POR AGRESSÃO CONTRA ESPOSA E FILHA EM BH"
-      ],
-      "thumbnail": [
-        "POLÍCIA MANTÉM CÁRCERE DE SUSPEITO POR AGRESSÃO CONTRA ESPOSA E FILHA EM BH"
-      ]
-    },
-    {
-      "id": "n-21a79abacab6101635c62fd1",
-      "cat": "Brasil",
-      "type": "Notícias",
-      "title": "Moradores protestam após passar virada do ano e dias sem luz no RS",
-      "source": "g1.globo.com",
-      "date": "01/01",
-      "url": "https://g1.globo.com/rs/rio-grande-do-sul/noticia/2027/01/01/moradores-protestam-virada-do-ano-dias-sem-luz-rs.ghtml",
-      "youtube": [
-        "MORADORES DO RIO GRANDE DO SUL PROTESTAM APÓS DIAS SEM FORNECIMENTO DE LUZ"
-      ],
-      "thumbnail": [
-        "MORADORES DO RIO GRANDE DO SUL PROTESTAM APÓS DIAS SEM FORNECIMENTO DE LUZ"
-      ]
-    },
-    {
-      "id": "n-75b3b1769ccdb5cb7c7566da",
+      "id": "n-2653df0c8fa19ec39e53c8c3",
       "cat": "Mundo",
       "type": "Crises e geopolítica",
-      "title": "Trump aciona lei da Guerra Fria contra figuras e grupos ligados a Cuba",
-      "source": "operamundi.uol.com.br",
-      "date": "01/01",
-      "url": "https://operamundi.uol.com.br/estados-unidos/trump-aciona-lei-da-guerra-fria-contra-figuras-e-grupos-ligados-a-cuba/",
-      "youtube": [
-        "TRUMP ATIVA LEI DA GUERRA FRIA PARA ATINGIR GRUPOS E FIGURAS LIGADAS A CUBA"
-      ],
-      "thumbnail": [
-        "TRUMP ATIVA LEI DA GUERRA FRIA PARA ATINGIR GRUPOS E FIGURAS LIGADAS A CUBA"
-      ]
-    },
-    {
-      "id": "n-d5c3cab65ca862aac37d644d",
-      "cat": "Mundo",
-      "type": "Crises e geopolítica",
-      "title": "Ataques russos matam seis na Ucrânia durante cessar-fogo de Ano Novo, diz Kiev",
+      "title": "Ataques russos mataram seis na Ucrânia durante cessar-fogo de ano novo, diz Kiev",
       "source": "www.bbc.co.uk",
       "date": "01/01",
-      "url": "https://www.bbc.co.uk/news/articles/ckq6692g1yg4o",
+      "url": "https://www.bbc.co.uk/news/articles/ckq6692g1yg4o?at_medium=RSS&at_campaign=rss",
       "youtube": [
-        "RÚSSIA ATACA UCRÂNIA DURANTE CESSAR-FOGO E DEIXA SEIS MORTOS NO ANO NOVO"
+        "UCRÂNIA ACUSA RÚSSIA DE VIOLAR CESSAR-FOGO E MATAR SEIS EM ATAQUES"
       ],
       "thumbnail": [
-        "RÚSSIA ATACA UCRÂNIA DURANTE CESSAR-FOGO E DEIXA SEIS MORTOS NO ANO NOVO"
+        "UCRÂNIA ACUSA RÚSSIA DE VIOLAR CESSAR-FOGO E MATAR SEIS EM ATAQUES"
       ]
     },
     {
-      "id": "n-a2f9c763bce552509c6c42d9",
+      "id": "n-6b6bfd165d7f36d42d5224e7",
       "cat": "Mundo",
-      "type": "Crises e geopolítica",
-      "title": "Trump aumenta tarifas sobre carros do Canadá: Por que é uma grande escalada da guerra comercial",
-      "source": "www.aljazeera.com",
+      "type": "Economia e impostos",
+      "title": "Trump anuncia aumento de tarifas sobre carros canadenses, podendo intensificar guerra comercial",
+      "source": "www.bbc.com",
       "date": "01/01",
-      "url": "https://www.aljazeera.com/news/2027/1/1/trump-raises-canada-car-tariffs-why-its-a-major-escalation-of-trade-war?traffic_source=rss",
+      "url": "https://www.bbc.com/japanese/articles/c9m22x2edx1do?at_medium=RSS&at_campaign=rss",
       "youtube": [
-        "TRUMP ELEVA TARIFAS SOBRE CARROS DO CANADÁ E AGRAVA GUERRA COMERCIAL GLOBAL"
+        "TRUMP ANUNCIA TARIFAS SOBRE CARROS CANADENSES EM MEIO A RISCO DE GUERRA COMERCIAL"
       ],
       "thumbnail": [
-        "TRUMP ELEVA TARIFAS SOBRE CARROS DO CANADÁ E AGRAVA GUERRA COMERCIAL GLOBAL"
+        "TRUMP ANUNCIA TARIFAS SOBRE CARROS CANADENSES EM MEIO A RISCO DE GUERRA COMERCIAL"
       ]
     },
     {
-      "id": "n-2f4fb4ea676de45eca281f09",
+      "id": "n-e5d801efed8798a3d5c85983",
       "cat": "Mundo",
-      "type": "Crises e geopolítica",
-      "title": "Ataques israelenses matam 14 em Gaza, incluindo uma criança de 4 anos",
-      "source": "www.dw.com",
+      "type": "Notícias",
+      "title": "Reino Unido proíbe venda de cigarro para nascidos a partir de 1º de janeiro de 2009, visando 'geração livre de fumo'",
+      "source": "www.bbc.com",
       "date": "01/01",
-      "url": "https://www.dw.com/en/family-killed-as-israeli-strikes-on-gaza-continue/a-80331052?maca=en-rss-en-all-1573-xml-atom",
+      "url": "https://www.bbc.com/japanese/articles/crgqqvxx0w82o?at_medium=RSS&at_campaign=rss",
       "youtube": [
-        "ATAQUES ISRAELENSES EM GAZA DEIXAM 14 MORTOS, INCLUINDO UMA CRIANÇA PEQUENA"
+        "REINO UNIDO PROÍBE VENDA DE CIGARROS PARA JOVENS E MIRA GERAÇÃO SEM FUMO"
       ],
       "thumbnail": [
-        "ATAQUES ISRAELENSES EM GAZA DEIXAM 14 MORTOS, INCLUINDO UMA CRIANÇA PEQUENA"
-      ]
-    },
-    {
-      "id": "n-9fbb7ff961610d03d880d4b5",
-      "cat": "Mundo",
-      "type": "Crises e geopolítica",
-      "title": "Finlândia sofre grandes perdas econômicas por cortar laços com a Rússia, diz embaixada",
-      "source": "tass.com",
-      "date": "01/01",
-      "url": "https://tass.com/politics/2244099",
-      "youtube": [
-        "FINLÂNDIA ACUMULA PREJUÍZOS ECONÔMICOS APÓS ROMPIMENTO COM A RÚSSIA"
-      ],
-      "thumbnail": [
-        "FINLÂNDIA ACUMULA PREJUÍZOS ECONÔMICOS APÓS ROMPIMENTO COM A RÚSSIA"
-      ]
-    },
-    {
-      "id": "n-23d53488c9864434b527096b",
-      "cat": "Mundo",
-      "type": "Política e instituições",
-      "title": "Congresso provavelmente não impedirá Trump de tomar novas medidas contra Cuba, diz ativista",
-      "source": "tass.com",
-      "date": "01/01",
-      "url": "https://tass.com/world/2244093",
-      "youtube": [
-        "CONGRESSO AMERICANO DEVE APONTAR DIFICULDADE EM BARRAR TRUMP CONTRA CUBA"
-      ],
-      "thumbnail": [
-        "CONGRESSO AMERICANO DEVE APONTAR DIFICULDADE EM BARRAR TRUMP CONTRA CUBA"
+        "REINO UNIDO PROÍBE VENDA DE CIGARROS PARA JOVENS E MIRA GERAÇÃO SEM FUMO"
       ]
     },
     {
       "id": "n-50fb6f4284ebdd3cae7bf9d5",
       "cat": "Mundo",
       "type": "Notícias",
-      "title": "Proibição da UE às importações de GNL russo entra em vigor",
+      "title": "Entra em vigor proibição da UE sobre importações de GNL russo",
       "source": "www.straitstimes.com",
       "date": "01/01",
       "url": "https://www.straitstimes.com/world/europe/eu-ban-on-russian-lng-imports-comes-into-effect",
       "youtube": [
-        "UNIÃO EUROPEIA INICIA BLOQUEIO TOTAL ÀS IMPORTAÇÕES DE GÁS RUSSO"
+        "UNIÃO EUROPEIA VETA IMPORTAÇÃO DE GÁS NATURAL LIQUEFEITO DA RÚSSIA"
       ],
       "thumbnail": [
-        "UNIÃO EUROPEIA INICIA BLOQUEIO TOTAL ÀS IMPORTAÇÕES DE GÁS RUSSO"
+        "UNIÃO EUROPEIA VETA IMPORTAÇÃO DE GÁS NATURAL LIQUEFEITO DA RÚSSIA"
       ]
     },
     {
-      "id": "n-cd2e8374127ef3b123c13fb9",
+      "id": "n-df1fb773083e7d138f608b4d",
       "cat": "Mundo",
       "type": "Crises e geopolítica",
-      "title": "Funcionários foram retirados temporariamente da embaixada do Reino Unido no Irã, diz Foreign Office",
+      "title": "Autoridades de Gaza: ataques israelenses matam 15 palestinos",
       "source": "www.bbc.co.uk",
       "date": "01/01",
-      "url": "https://www.bbc.co.uk/news/articles/cv4gg681zw37o",
+      "url": "https://www.bbc.co.uk/programmes/p0pwysxp",
       "youtube": [
-        "REINO UNIDO EVACUA EMBAIXADA NO IRÃ EM MEIO A TENSÕES DIPLOMÁTICAS"
+        "ATAQUES DE ISRAEL EM GAZA DEIXAM 15 PALESTINOS MORTOS SEGUNDO AUTORIDADES"
       ],
       "thumbnail": [
-        "REINO UNIDO EVACUA EMBAIXADA NO IRÃ EM MEIO A TENSÕES DIPLOMÁTICAS"
+        "ATAQUES DE ISRAEL EM GAZA DEIXAM 15 PALESTINOS MORTOS SEGUNDO AUTORIDADES"
       ]
     },
     {
-      "id": "n-42900fc89db2ba8e389e04c2",
+      "id": "n-157a93b234be8f32d60ef508",
       "cat": "Mundo",
-      "type": "Notícias",
-      "title": "Empresa de serviços públicos italiana A2A diz que dados de clientes foram roubados em ataque cibernético assistido por IA",
-      "source": "www.straitstimes.com",
+      "type": "Crises e geopolítica",
+      "title": "Pessoal da embaixada do Reino Unido no Irã foi retirado temporariamente, diz Foreign Office",
+      "source": "www.bbc.co.uk",
       "date": "01/01",
-      "url": "https://www.straitstimes.com/world/europe/italian-utility-company-a2a-says-customer-data-stolen-in-ai-assisted-cyberattack",
+      "url": "https://www.bbc.co.uk/news/articles/cv4gg681zw37o?at_medium=RSS&at_campaign=rss",
       "youtube": [
-        "HACKERS USAM INTELIGÊNCIA ARTIFICIAL PARA ROUBAR DADOS DE EMPRESA ITALIANA"
+        "REINO UNIDO RETIRA TEMPORARIAMENTE FUNCIONÁRIOS DE EMBAIXADA NO IRÃ"
       ],
       "thumbnail": [
-        "HACKERS USAM INTELIGÊNCIA ARTIFICIAL PARA ROUBAR DADOS DE EMPRESA ITALIANA"
+        "REINO UNIDO RETIRA TEMPORARIAMENTE FUNCIONÁRIOS DE EMBAIXADA NO IRÃ"
       ]
     },
     {
-      "id": "n-6cf948963ab399bb57bdb239",
+      "id": "n-1e64777a64c6673f0afbb048",
       "cat": "Mundo",
-      "type": "Notícias",
-      "title": "Houthis relatam 11 mortes em ataque aéreo saudita no Iêmen",
-      "source": "tass.com",
+      "type": "Política e instituições",
+      "title": "Líder da oposição venezuelana, Machado, convoca protestos exigindo eleições",
+      "source": "www.aljazeera.com",
       "date": "01/01",
-      "url": "https://tass.com/world/2244115",
+      "url": "https://www.aljazeera.com/news/2027/1/1/venezuelan-opposition-leader-machado-calls-for-protests-demanding-elections?traffic_source=rss",
       "youtube": [
-        "ATAQUE AÉREO SAUDITA NO IÊMEN DEIXA 11 MORTOS SEGUNDO GRUPO HOUTHI"
+        "OPOSIÇÃO NA VENEZUELA CONVOCA PROTESTOS PELA REALIZAÇÃO DE ELEIÇÕES"
       ],
       "thumbnail": [
-        "ATAQUE AÉREO SAUDITA NO IÊMEN DEIXA 11 MORTOS SEGUNDO GRUPO HOUTHI"
+        "OPOSIÇÃO NA VENEZUELA CONVOCA PROTESTOS PELA REALIZAÇÃO DE ELEIÇÕES"
       ]
+    },
+    {
+      "id": "n-568f394e4cc0d68eb53ad263",
+      "cat": "Mundo",
+      "type": "Notícias",
+      "title": "Avalanche em grande escala na Caxemira indiana deixa pelo menos 60 mortos",
+      "source": "www.bbc.com",
+      "date": "01/01",
+      "url": "https://www.bbc.com/japanese/articles/cmr44ng522qqo?at_medium=RSS&at_campaign=rss",
+      "youtube": [
+        "AVALANCHE NA REGIÃO DA CAXEMIRA NA ÍNDIA CAUSA PELO MENOS 60 MORTES"
+      ],
+      "thumbnail": [
+        "AVALANCHE NA REGIÃO DA CAXEMIRA NA ÍNDIA CAUSA PELO MENOS 60 MORTES"
+      ]
+    },
+    {
+      "id": "n-f45b738490b38cb3bb8ed279",
+      "cat": "Mundo",
+      "type": "Notícias",
+      "title": "Novo naufrágio no Mediterrâneo deixa pelo menos 25 migrantes desaparecidos",
+      "source": "elpais.com",
+      "date": "01/01",
+      "url": "https://elpais.com/internacional/2027-01-01/un-nuevo-naufragio-en-el-mediterraneo-deja-decenas-de-migrantes-desaparecidos.html",
+      "youtube": [],
+      "thumbnail": []
     }
   ],
   "photos": {
-    "n-2da978d042a526e67d4445a0": {
+    "n-60bd3ccb228ab446fca992f8": {
       "unavailable": true
     },
-    "n-bb909448abff4c5b949f2d12": {
+    "n-428f790adfe1bd3eaa22b290": {
       "unavailable": true
     },
-    "n-c3eddb9b2f52c6a2ad4702c8": {
+    "n-87c0b404cdb537d3f69e40cc": {
       "unavailable": true
     },
-    "n-b09d492575222e1701359e60": {
+    "n-72eb1f83280c9d41b5086877": {
       "unavailable": true
     },
-    "n-3ac6dea2a6c17eb6edb0fe2e": {
+    "n-d1279f67ebe2848df819f2c1": {
       "unavailable": true
     },
-    "n-3901b4da227ab5f991b407ad": {
+    "n-71140bec969ee76954bec547": {
+      "unavailable": true
+    },
+    "n-4aa217d04a9a4cb24fdda612": {
+      "unavailable": true
+    },
+    "n-6df43380d30551c14377d4b4": {
+      "unavailable": true
+    },
+    "n-84b8fd65b7ff17f24a30ce95": {
+      "unavailable": true
+    },
+    "n-ad64e4d080fe56468014137d": {
       "unavailable": true
     },
     "n-5b77d8f0b2906a36c6399729": {
       "unavailable": true
     },
-    "n-944ef666819f29220fb017a3": {
+    "n-1b2860efef890bbcf7c387e3": {
       "unavailable": true
     },
-    "n-b832993972ce129b80e25c6f": {
+    "n-2653df0c8fa19ec39e53c8c3": {
       "unavailable": true
     },
-    "n-484c229d6716438506fd9b8c": {
+    "n-6b6bfd165d7f36d42d5224e7": {
       "unavailable": true
     },
-    "n-21a79abacab6101635c62fd1": {
-      "unavailable": true
-    },
-    "n-75b3b1769ccdb5cb7c7566da": {
-      "unavailable": true
-    },
-    "n-d5c3cab65ca862aac37d644d": {
-      "unavailable": true
-    },
-    "n-a2f9c763bce552509c6c42d9": {
-      "unavailable": true
-    },
-    "n-2f4fb4ea676de45eca281f09": {
-      "unavailable": true
-    },
-    "n-9fbb7ff961610d03d880d4b5": {
-      "unavailable": true
-    },
-    "n-23d53488c9864434b527096b": {
+    "n-e5d801efed8798a3d5c85983": {
       "unavailable": true
     },
     "n-50fb6f4284ebdd3cae7bf9d5": {
       "unavailable": true
     },
-    "n-cd2e8374127ef3b123c13fb9": {
+    "n-df1fb773083e7d138f608b4d": {
       "unavailable": true
     },
-    "n-42900fc89db2ba8e389e04c2": {
+    "n-157a93b234be8f32d60ef508": {
       "unavailable": true
     },
-    "n-6cf948963ab399bb57bdb239": {
+    "n-1e64777a64c6673f0afbb048": {
+      "unavailable": true
+    },
+    "n-568f394e4cc0d68eb53ad263": {
+      "unavailable": true
+    },
+    "n-f45b738490b38cb3bb8ed279": {
       "unavailable": true
     }
   },
