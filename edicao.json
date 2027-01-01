@@ -2,180 +2,165 @@
   "schema": 1,
   "status": "publicada",
   "date": "2027-01-01",
-  "updatedAt": "2027-01-01T14:02:51.276638-03:00",
-  "lead": "n-e64d6541af42ffd8e9981af5",
+  "updatedAt": "2027-01-01T15:02:51.161964-03:00",
+  "lead": "n-167882a5b1f385f3054c5289",
   "cover": [
-    "n-ba67570b8485523abc2bf9a2",
-    "n-5ea29b902b47512a8405a88b",
-    "n-5c018905a6e0d3701265faf8",
-    "n-29b4094bf9c826c968b201bc",
-    "n-e64d6541af42ffd8e9981af5",
-    "n-93642f5a43caf71b266a6496",
-    "n-f518fd0d797064e7a7d5a5fb",
-    "n-5145d1dc2679b27a03885e89",
-    "n-30601ab10b5fb1681d0242db"
+    "n-db79f09db346c9e25b6f4763",
+    "n-5c43d87fe8d21e04225dbf59",
+    "n-a06aae0042b618d3f2cded5f",
+    "n-e67389b10b4284bc4f83f79d",
+    "n-167882a5b1f385f3054c5289",
+    "n-e19a54ce9b4d4167d49aeff0",
+    "n-ad1319a4d1ac7096046d9214",
+    "n-e9b1995964ca95cf85e4996a",
+    "n-af0650f74b5339c9c98f9f36"
   ],
   "daily": {
     "Brasil": [
-      "n-e64d6541af42ffd8e9981af5",
-      "n-ba67570b8485523abc2bf9a2",
-      "n-5ea29b902b47512a8405a88b",
-      "n-5c018905a6e0d3701265faf8",
-      "n-29b4094bf9c826c968b201bc"
+      "n-167882a5b1f385f3054c5289",
+      "n-db79f09db346c9e25b6f4763",
+      "n-5c43d87fe8d21e04225dbf59",
+      "n-a06aae0042b618d3f2cded5f",
+      "n-e67389b10b4284bc4f83f79d"
     ],
     "Mundo": [
-      "n-93642f5a43caf71b266a6496",
-      "n-f518fd0d797064e7a7d5a5fb",
-      "n-5145d1dc2679b27a03885e89",
-      "n-30601ab10b5fb1681d0242db",
-      "n-9d41a15301d4fd64e2a80bcd"
+      "n-e19a54ce9b4d4167d49aeff0",
+      "n-ad1319a4d1ac7096046d9214",
+      "n-e9b1995964ca95cf85e4996a",
+      "n-af0650f74b5339c9c98f9f36",
+      "n-79ae1a0dc3fb6d78fdebcfc5"
     ]
   },
   "videoTitles": [
-    "FUX PROPÕE REFORMA NO STF / LULA COBRA IGUALDADE EM NOVO MANDATO",
-    "IMPACTOS FISCAIS NO BRASIL / TARIFA DE TRUMP SOBRE CARROS DO CANADÁ",
-    "VIOLÊNCIA EM GAZA / PROIBIÇÃO DO TABACO NO REINO UNIDO"
+    "LULA VETA AJUSTE FISCAL NO JUDICIÁRIO / TENSÃO DIPLOMÁTICA ENTRE EUA E CUBA",
+    "FUX PROPÕE MUDANÇAS NO STF / PROTESTOS EM MASSA EM ISTAMBUL PELA PAZ EM GAZA",
+    "INDÚSTRIA PROJETA CRESCIMENTO EM 2027 / UNIÃO EUROPEIA VETA GÁS RUSSO"
   ],
   "coverThumbnails": [
-    "STF EM DEBATE: MINISTRO FUX BUSCA FIM DAS TURMAS E MAIOR PODER AO PLENÁRIO",
-    "TRAGÉDIA EM GAZA: ATAQUES ISRAELENSES DEIXAM 18 MORTOS SOB COMANDO DE EISENKOT",
-    "ECONOMIA EM PAUTA: MUDANÇAS DO PACOTE FISCAL COMEÇAM A VALER NESTA SEXTA",
-    "SAÚDE PÚBLICA: REINO UNIDO VETA VENDA DE CIGARROS PARA JOVENS EM LEI GERACIONAL"
+    "LULA VETA REGRA QUE OBRIGAVA CORTES DE GASTOS NO JUDICIÁRIO E CONGRESSO PARA META FISCAL",
+    "GOVERNO DE CUBA ALEGA FINALIDADE DEFENSIVA PARA DRONES APÓS BOMBARDEIO DOS EUA",
+    "MINISTRO LUIZ FUX PROPÕE FIM DE TURMAS NO STF E LIMITAÇÃO DE DECISÕES INDIVIDUAIS",
+    "MULTIDÃO EM ISTAMBUL REALIZA PROTESTO GIGANTE EM SOLIDARIEDADE AOS CIVIS DE GAZA"
   ],
   "news": [
     {
-      "id": "n-e64d6541af42ffd8e9981af5",
+      "id": "n-167882a5b1f385f3054c5289",
       "cat": "Brasil",
       "type": "Política e instituições",
-      "title": "Fux propõe acabar com Turmas no STF e submeter todas decisões ao plenário",
-      "source": "valor.globo.com",
+      "title": "Lula veta regra que pouparia Congresso e Judiciário de cortar gastos para atingir meta fiscal",
+      "source": "g1.globo.com",
       "date": "01/01",
-      "url": "https://valor.globo.com/politica/noticia/2027/01/01/fux-prope-acabar-com-turmas-no-stf-e-submeter-todas-decises-ao-plenrio.ghtml",
+      "url": "https://g1.globo.com/politica/noticia/2027/01/01/lula-veta-regra-que-pouparia-congresso-e-judiciario-de-cortar-gastos-para-atingir-meta-fiscal.ghtml",
       "youtube": [
-        "FUX DEFENDE FIM DAS TURMAS NO STF E QUER PLENÁRIO EM TODAS AS DECISÕES JUDICIAIS"
+        "LULA VETA REGRA QUE OBRIGA JUDICIÁRIO E CONGRESSO A CORTAR GASTOS PARA META FISCAL"
       ],
       "thumbnail": [
-        "FUX DEFENDE FIM DAS TURMAS NO STF E QUER PLENÁRIO EM TODAS AS DECISÕES JUDICIAIS"
+        "LULA VETA REGRA QUE OBRIGA JUDICIÁRIO E CONGRESSO A CORTAR GASTOS PARA META FISCAL"
       ]
     },
     {
-      "id": "n-ba67570b8485523abc2bf9a2",
+      "id": "n-db79f09db346c9e25b6f4763",
       "cat": "Brasil",
       "type": "Política e instituições",
-      "title": "A proposta de Fux para acabar com as turmas do STF",
-      "source": "veja.abril.com.br",
-      "date": "01/01",
-      "url": "https://veja.abril.com.br/politica/a-proposta-de-fux-para-acabar-com-as-turmas-do-stf/",
-      "youtube": [
-        "PROPOSTA DE LUIZ FUX PODE ALTERAR O FUNCIONAMENTO DAS TURMAS DO SUPREMO TRIBUNAL FEDERAL"
-      ],
-      "thumbnail": [
-        "PROPOSTA DE LUIZ FUX PODE ALTERAR O FUNCIONAMENTO DAS TURMAS DO SUPREMO TRIBUNAL FEDERAL"
-      ]
-    },
-    {
-      "id": "n-5ea29b902b47512a8405a88b",
-      "cat": "Brasil",
-      "type": "Economia e impostos",
-      "title": "Pacote fiscal: veja mudanças que começam a valer nesta sexta-feira",
-      "source": "agenciabrasil.ebc.com.br",
-      "date": "01/01",
-      "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/pacote-fiscal-veja-mudancas-que-comecam-valer-nesta-sexta-feira",
-      "youtube": [
-        "MUDANÇAS DO NOVO PACOTE FISCAL ENTRAM EM VIGOR NESTA SEXTA-FEIRA EM TODO O BRASIL"
-      ],
-      "thumbnail": [
-        "MUDANÇAS DO NOVO PACOTE FISCAL ENTRAM EM VIGOR NESTA SEXTA-FEIRA EM TODO O BRASIL"
-      ]
-    },
-    {
-      "id": "n-5c018905a6e0d3701265faf8",
-      "cat": "Brasil",
-      "type": "Notícias",
-      "title": "Salário mínimo de R$ 1.743 passa a valer nesta sexta",
-      "source": "agenciabrasil.ebc.com.br",
-      "date": "01/01",
-      "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2027-01/salario-minimo-de-r-1743-passa-valer-nesta-sexta",
-      "youtube": [
-        "NOVO SALÁRIO MÍNIMO DE R$ 1.743 ENTRA EM VIGOR NESTE PRIMEIRO DIA DE JANEIRO"
-      ],
-      "thumbnail": [
-        "NOVO SALÁRIO MÍNIMO DE R$ 1.743 ENTRA EM VIGOR NESTE PRIMEIRO DIA DE JANEIRO"
-      ]
-    },
-    {
-      "id": "n-29b4094bf9c826c968b201bc",
-      "cat": "Brasil",
-      "type": "Política e instituições",
-      "title": "Lula inicia 4º mandato com vagas abertas em tribunais e cobrança por igualdade de gênero",
-      "source": "www.terra.com.br",
-      "date": "01/01",
-      "url": "https://www.terra.com.br/noticias/brasil/politica/lula-inicia-4-mandato-com-vagas-abertas-em-tribunais-e-cobranca-por-igualdade-de-genero,9e61cd7f1b5c0cdd83a6cfc9e5a16f2ecn2u259s.html",
-      "youtube": [
-        "LULA INICIA QUARTO MANDATO SOB PRESSÃO POR EQUIDADE E VAGAS ABERTAS NO JUDICIÁRIO"
-      ],
-      "thumbnail": [
-        "LULA INICIA QUARTO MANDATO SOB PRESSÃO POR EQUIDADE E VAGAS ABERTAS NO JUDICIÁRIO"
-      ]
-    },
-    {
-      "id": "n-bd3a848d9f747db0ca9d95e1",
-      "cat": "Brasil",
-      "type": "Notícias",
-      "title": "Cartões de crédito terão novas regras a partir de janeiro",
-      "source": "jovempan.com.br",
-      "date": "01/01",
-      "url": "https://jovempan.com.br/economia/cartoes-de-credito-terao-novas-regras-a-partir-de-janeiro/",
-      "youtube": [
-        "NOVAS REGRAS PARA O USO DO CARTÃO DE CRÉDITO COMEÇAM A VALER NESTE MÊS"
-      ],
-      "thumbnail": [
-        "NOVAS REGRAS PARA O USO DO CARTÃO DE CRÉDITO COMEÇAM A VALER NESTE MÊS"
-      ]
-    },
-    {
-      "id": "n-1970a0a907e12fa338ee0054",
-      "cat": "Brasil",
-      "type": "Notícias",
-      "title": "Salário mínimo de R$ 1.743 passa a valer a partir desta sexta-feira",
-      "source": "valor.globo.com",
-      "date": "01/01",
-      "url": "https://valor.globo.com/brasil/noticia/2027/01/01/salario-minimo-de-r-1743-passa-a-valer-a-partir-desta-sexta-feira.ghtml",
-      "youtube": [
-        "GOVERNO FEDERAL IMPLEMENTA NOVO SALÁRIO MÍNIMO DE R$ 1.743 PARA TODO O PAÍS"
-      ],
-      "thumbnail": [
-        "GOVERNO FEDERAL IMPLEMENTA NOVO SALÁRIO MÍNIMO DE R$ 1.743 PARA TODO O PAÍS"
-      ]
-    },
-    {
-      "id": "n-aea7c07b538669cac7438e47",
-      "cat": "Brasil",
-      "type": "Notícias",
-      "title": "Com Defesa em paz, Múcio diz que, aos 78, vai 'para casa ser irresponsável'",
+      "title": "Lula sanciona LDO e veta poupar Judiciário e Congresso de ajuste extra",
       "source": "noticias.uol.com.br",
       "date": "01/01",
-      "url": "https://noticias.uol.com.br/colunas/daniela-lima/2027/01/01/com-defesa-em-paz-mucio-diz-que-aos-78-vai-para-casa-ser-irresponsavel.htm",
+      "url": "https://noticias.uol.com.br/politica/ultimas-noticias/2027/01/01/lula-sanciona-ldo-e-veta-poupar-judiciario-e-congresso-de-ajuste-extra.ghtm",
       "youtube": [
-        "JOSÉ MÚCIO DEIXA O MINISTÉRIO DA DEFESA E ANUNCIA APOSENTADORIA AOS 78 ANOS"
+        "GOVERNO SANCIONA LDO E VETA MEDIDA QUE PROTEGIA ORÇAMENTO DO CONGRESSO E JUDICIÁRIO"
       ],
       "thumbnail": [
-        "JOSÉ MÚCIO DEIXA O MINISTÉRIO DA DEFESA E ANUNCIA APOSENTADORIA AOS 78 ANOS"
+        "GOVERNO SANCIONA LDO E VETA MEDIDA QUE PROTEGIA ORÇAMENTO DO CONGRESSO E JUDICIÁRIO"
       ]
     },
     {
-      "id": "n-6330a5f293683d345cf8658d",
+      "id": "n-5c43d87fe8d21e04225dbf59",
       "cat": "Brasil",
-      "type": "Notícias",
-      "title": "2027 será um ano melhor na opinião de 58% e pior para 21%, diz Datafolha",
-      "source": "valor.globo.com",
+      "type": "Política e instituições",
+      "title": "Fux propõe acabar com turmas do STF e limitar decisões individuais",
+      "source": "noticias.uol.com.br",
       "date": "01/01",
-      "url": "https://valor.globo.com/politica/noticia/2027/01/01/2027-sera-um-ano-melhor-na-opiniao-de-58percent-e-pior-para-21percent-diz-datafolha.ghtml",
+      "url": "https://noticias.uol.com.br/ultimas-noticias/agencia-estado/2027/01/01/fux-propoe-acabar-com-turmas-do-stf-e-limitar-decisoes-individuais.htm",
       "youtube": [
-        "PESQUISA DATAFOLHA APONTA QUE MAIORIA DOS BRASILEIROS ESTÁ OTIMISTA COM O ANO DE 2027"
+        "MINISTRO LUIZ FUX DEFENDE FIM DAS TURMAS NO SUPREMO E LIMITAÇÃO DE DECISÕES MONOCRÁTICAS"
       ],
       "thumbnail": [
-        "PESQUISA DATAFOLHA APONTA QUE MAIORIA DOS BRASILEIROS ESTÁ OTIMISTA COM O ANO DE 2027"
+        "MINISTRO LUIZ FUX DEFENDE FIM DAS TURMAS NO SUPREMO E LIMITAÇÃO DE DECISÕES MONOCRÁTICAS"
+      ]
+    },
+    {
+      "id": "n-a06aae0042b618d3f2cded5f",
+      "cat": "Brasil",
+      "type": "Economia e impostos",
+      "title": "Indústria de eletrodomésticos projeta alta de até 10% em 2027, apesar dos juros",
+      "source": "valor.globo.com",
+      "date": "01/01",
+      "url": "https://valor.globo.com/empresas/noticia/2027/01/01/indstria-de-eletrodomsticos-projeta-alta-de-at-10-pontos-percentuais-em-2027-apesar-dos-juros.ghtml",
+      "youtube": [
+        "SETORES DA INDÚSTRIA PREVEEM CRESCIMENTO MESMO COM MANUTENÇÃO DOS JUROS ELEVADOS NO ANO"
+      ],
+      "thumbnail": [
+        "SETORES DA INDÚSTRIA PREVEEM CRESCIMENTO MESMO COM MANUTENÇÃO DOS JUROS ELEVADOS NO ANO"
+      ]
+    },
+    {
+      "id": "n-e67389b10b4284bc4f83f79d",
+      "cat": "Brasil",
+      "type": "Notícias",
+      "title": "Novas marcas, fábricas e tecnologias: como 2026 transformou o mercado de caminhões",
+      "source": "www.estadao.com.br",
+      "date": "01/01",
+      "url": "https://www.estadao.com.br/jornal-do-carro/estradao/novas-marcas-fabricas-e-tecnologias-como-2026-transformou-o-mercado-de-caminhoes/",
+      "youtube": [
+        "MERCADO DE CAMINHÕES REGISTRA TRANSFORMAÇÃO TECNOLÓGICA E CHEGADA DE NOVAS FÁBRICAS EM 2026"
+      ],
+      "thumbnail": [
+        "MERCADO DE CAMINHÕES REGISTRA TRANSFORMAÇÃO TECNOLÓGICA E CHEGADA DE NOVAS FÁBRICAS EM 2026"
+      ]
+    },
+    {
+      "id": "n-1ca4ae3baf870d6165d17af5",
+      "cat": "Brasil",
+      "type": "Crises e geopolítica",
+      "title": "Mãe e filho adolescente são mortos em ataque a tiros em Vila Velha",
+      "source": "g1.globo.com",
+      "date": "01/01",
+      "url": "https://g1.globo.com/es/espirito-santo/noticia/2027/01/01/mae-tenta-proteger-filho-de-15-anos-de-ataque-a-tiros-e-os-dois-sao-mortos-em-vila-velha.ghtml",
+      "youtube": [
+        "ATAQUE A TIROS EM VILA VELHA DEIXA MÃE E FILHO ADOLESCENTE MORTOS NA REGIÃO"
+      ],
+      "thumbnail": [
+        "ATAQUE A TIROS EM VILA VELHA DEIXA MÃE E FILHO ADOLESCENTE MORTOS NA REGIÃO"
+      ]
+    },
+    {
+      "id": "n-44b461d5e754ed178c593971",
+      "cat": "Brasil",
+      "type": "Notícias",
+      "title": "Suspeita de feminicídio: grávida de 7 meses é achada morta após briga com marido",
+      "source": "www.campograndenews.com.br",
+      "date": "01/01",
+      "url": "https://www.campograndenews.com.br/cidades/capital/suspeita-de-feminicidio-gravida-de-7-meses-e-achada-morta-apos-briga-com-marido",
+      "youtube": [
+        "MULHER GRÁVIDA É ENCONTRADA MORTA APÓS DISCUSSÃO COM O COMPANHEIRO EM CASO DE FEMINICÍDIO"
+      ],
+      "thumbnail": [
+        "MULHER GRÁVIDA É ENCONTRADA MORTA APÓS DISCUSSÃO COM O COMPANHEIRO EM CASO DE FEMINICÍDIO"
+      ]
+    },
+    {
+      "id": "n-cdd0494cc0e677bc3dcdee27",
+      "cat": "Brasil",
+      "type": "Notícias",
+      "title": "O que se sabe sobre o desabamento no Blue Praia Bar que abalou a virada em Salvador",
+      "source": "www.terra.com.br",
+      "date": "01/01",
+      "url": "https://www.terra.com.br/noticias/brasil/cidades/o-que-se-sabe-sobre-o-desabamento-no-blue-praia-bar-que-abalou-a-virada-em-salvador,b1fe0485b95c2d3a784854ad1a5e375f7hi0mzvw.html",
+      "youtube": [
+        "DESABAMENTO EM BAR NO RIO VERMELHO EM SALVADOR GERA ALERTA DURANTE FESTAS DE ANO NOVO"
+      ],
+      "thumbnail": [
+        "DESABAMENTO EM BAR NO RIO VERMELHO EM SALVADOR GERA ALERTA DURANTE FESTAS DE ANO NOVO"
       ]
     },
     {
@@ -187,100 +172,55 @@
       "date": "01/01",
       "url": "https://www.infomoney.com.br/esportes/rodrigo-caetano-e-anunciado-como-novo-ceo-do-botafogo/",
       "youtube": [
-        "BOTAFOGO CONFIRMA RODRIGO CAETANO COMO NOVO CEO PARA A TEMPORADA DE 2027"
+        "BOTAFOGO OFICIALIZA A CONTRATAÇÃO DE RODRIGO CAETANO PARA O CARGO DE NOVO CEO"
       ],
       "thumbnail": [
-        "BOTAFOGO CONFIRMA RODRIGO CAETANO COMO NOVO CEO PARA A TEMPORADA DE 2027"
+        "BOTAFOGO OFICIALIZA A CONTRATAÇÃO DE RODRIGO CAETANO PARA O CARGO DE NOVO CEO"
       ]
     },
     {
-      "id": "n-cd550b339ecb759e0bb95672",
+      "id": "n-876c4613455c4f0b8be4c9a9",
       "cat": "Brasil",
-      "type": "Política e instituições",
-      "title": "Banda A Cor do Som inicia a festa dos 50 anos como atração do Festival do Brasil na posse do presidente Lula",
-      "source": "g1.globo.com",
+      "type": "Notícias",
+      "title": "Rio-Santos terá 37 km de duplicação no litoral de SP; veja quando começam as obras",
+      "source": "www.estadao.com.br",
       "date": "01/01",
-      "url": "https://g1.globo.com/pop-arte/musica/blog/mauro-ferreira/post/2027/01/01/banda-a-cor-do-som-inicia-a-festa-dos-50-anos-como-atracao-do-festival-do-brasil-na-posse-do-presidente-lula.ghtml",
+      "url": "https://www.estadao.com.br/jornal-do-carro/servicos-automotivos/rio-santos-tera-37-km-de-duplicacao-no-litoral-de-sp-veja-quando-comecam-as-obras/",
       "youtube": [
-        "BANDA A COR DO SOM CELEBRA 50 ANOS EM FESTIVAL DURANTE POSSE DO PRESIDENTE LULA"
+        "PROJETO DE DUPLICAÇÃO DA RODOVIA RIO-SANTOS AVANÇA NO LITORAL DE SÃO PAULO COM 37KM"
       ],
       "thumbnail": [
-        "BANDA A COR DO SOM CELEBRA 50 ANOS EM FESTIVAL DURANTE POSSE DO PRESIDENTE LULA"
+        "PROJETO DE DUPLICAÇÃO DA RODOVIA RIO-SANTOS AVANÇA NO LITORAL DE SÃO PAULO COM 37KM"
       ]
     },
     {
-      "id": "n-93642f5a43caf71b266a6496",
+      "id": "n-838ec4f7b2b792d13999f05e",
+      "cat": "Brasil",
+      "type": "Notícias",
+      "title": "Despesas tradicionais dos primeiros meses do ano exigem planejamento",
+      "source": "agenciabrasil.ebc.com.br",
+      "date": "01/01",
+      "url": "https://agenciabrasil.ebc.com.br/radioagencia-nacional/economia/audio/2027-01/despesas-tradicionais-dos-primeiros-meses-do-ano-exigem-planejamento",
+      "youtube": [
+        "PLANEJAMENTO FINANCEIRO É ESSENCIAL PARA CUSTEAR DESPESAS DO INÍCIO DO NOVO ANO CALENDÁRIO"
+      ],
+      "thumbnail": [
+        "PLANEJAMENTO FINANCEIRO É ESSENCIAL PARA CUSTEAR DESPESAS DO INÍCIO DO NOVO ANO CALENDÁRIO"
+      ]
+    },
+    {
+      "id": "n-e19a54ce9b4d4167d49aeff0",
       "cat": "Mundo",
       "type": "Crises e geopolítica",
-      "title": "Ataques israelenses matam pelo menos 18 em Gaza, maior número de vítimas em um dia sob Eisenkot",
+      "title": "Cuba diz que drones fabricados em instalação militar bombardeada se destinavam exclusivamente à defesa",
       "source": "www.terra.com.br",
       "date": "01/01",
-      "url": "https://www.terra.com.br/noticias/mundo/ataques-israelenses-matam-pelo-menos-18-em-gaza-maior-numero-de-vitimas-em-um-dia-sob-eisenkot,a87f1ef89bcb4a7f38dce3e0091ff63cyq6dnmdr.html",
+      "url": "https://www.terra.com.br/noticias/mundo/cuba-diz-que-drones-fabricados-em-instalacao-militar-bombardeada-se-destinavam-exclusivamente-a-defesa,129349406fedf794c960d8ed0275c220wzf7apm1.html",
       "youtube": [
-        "ATAQUES ISRAELENSES EM GAZA DEIXAM 18 MORTOS SOB O COMANDO DE EISENKOT"
+        "CUBA AFIRMA QUE DRONES EM INSTALAÇÃO MILITAR ATACADA PELOS EUA TINHAM FUNÇÃO DEFENSIVA"
       ],
       "thumbnail": [
-        "ATAQUES ISRAELENSES EM GAZA DEIXAM 18 MORTOS SOB O COMANDO DE EISENKOT"
-      ]
-    },
-    {
-      "id": "n-f518fd0d797064e7a7d5a5fb",
-      "cat": "Mundo",
-      "type": "Notícias",
-      "title": "Reino Unido se torna primeiro país da Europa a aplicar proibição geracional da venda de tabaco",
-      "source": "noticias.uol.com.br",
-      "date": "01/01",
-      "url": "https://noticias.uol.com.br/ultimas-noticias/reuters/2027/01/01/reino-unido-se-torna-primeiro-pais-da-europa-a-aplicarproibicao-geracional-da-venda-de-tabaco.htm",
-      "youtube": [
-        "REINO UNIDO VETA VENDA DE TABACO PARA JOVENS E INICIA PROIBIÇÃO GERACIONAL"
-      ],
-      "thumbnail": [
-        "REINO UNIDO VETA VENDA DE TABACO PARA JOVENS E INICIA PROIBIÇÃO GERACIONAL"
-      ]
-    },
-    {
-      "id": "n-5145d1dc2679b27a03885e89",
-      "cat": "Mundo",
-      "type": "Notícias",
-      "title": "Trump anuncia tarifas de 35% sobre automóveis do Canadá",
-      "source": "valor.globo.com",
-      "date": "01/01",
-      "url": "https://valor.globo.com/mundo/noticia/2027/01/01/trump-anuncia-tarifas-de-35-pontos-percentuais-sobre-automveis-do-canad.ghtml",
-      "youtube": [
-        "DONALD TRUMP IMPÕE TARIFA DE 35 POR CENTO SOBRE CARROS IMPORTADOS DO CANADÁ"
-      ],
-      "thumbnail": [
-        "DONALD TRUMP IMPÕE TARIFA DE 35 POR CENTO SOBRE CARROS IMPORTADOS DO CANADÁ"
-      ]
-    },
-    {
-      "id": "n-30601ab10b5fb1681d0242db",
-      "cat": "Mundo",
-      "type": "Notícias",
-      "title": "Trump anuncia tarifa adicional de 10% sobre carros do Canadá",
-      "source": "operamundi.uol.com.br",
-      "date": "01/01",
-      "url": "https://operamundi.uol.com.br/estados-unidos/trump-anuncia-tarifa-adicional-de-10-sobre-carros-do-canada/",
-      "youtube": [
-        "NOVA TARIFA ADICIONAL SOBRE VEÍCULOS CANADENSES É ANUNCIADA POR DONALD TRUMP"
-      ],
-      "thumbnail": [
-        "NOVA TARIFA ADICIONAL SOBRE VEÍCULOS CANADENSES É ANUNCIADA POR DONALD TRUMP"
-      ]
-    },
-    {
-      "id": "n-9d41a15301d4fd64e2a80bcd",
-      "cat": "Mundo",
-      "type": "Crises e geopolítica",
-      "title": "A primeira manifestação de Raúl Castro após o ataque dos EUA a Cuba",
-      "source": "veja.abril.com.br",
-      "date": "01/01",
-      "url": "https://veja.abril.com.br/mundo/a-primeira-manifestacao-de-raul-castro-apos-o-ataque-dos-eua-a-cuba/",
-      "youtube": [
-        "RAÚL CASTRO FAZ PRIMEIRO PRONUNCIAMENTO APÓS ATAQUE MILITAR DOS EUA A CUBA"
-      ],
-      "thumbnail": [
-        "RAÚL CASTRO FAZ PRIMEIRO PRONUNCIAMENTO APÓS ATAQUE MILITAR DOS EUA A CUBA"
+        "CUBA AFIRMA QUE DRONES EM INSTALAÇÃO MILITAR ATACADA PELOS EUA TINHAM FUNÇÃO DEFENSIVA"
       ]
     },
     {
@@ -292,25 +232,10 @@
       "date": "01/01",
       "url": "https://www.aljazeera.com/video/newsfeed/2027/1/1/hundreds-of-thousands-march-in-istanbul-in-solidarity-with-gaza-2",
       "youtube": [
-        "MULTIDÕES OCUPAM ISTAMBUL EM PROTESTO DE SOLIDARIEDADE AO POVO DE GAZA"
+        "TURQUIA REGISTRA PROTESTOS EM MASSA EM ISTAMBUL EM SOLIDARIEDADE AO POVO DE GAZA"
       ],
       "thumbnail": [
-        "MULTIDÕES OCUPAM ISTAMBUL EM PROTESTO DE SOLIDARIEDADE AO POVO DE GAZA"
-      ]
-    },
-    {
-      "id": "n-b135ef0fbb688cf7928cd12a",
-      "cat": "Mundo",
-      "type": "Crises e geopolítica",
-      "title": "Irã sediará reunião com cinco países regionais: por que isso importa",
-      "source": "www.aljazeera.com",
-      "date": "01/01",
-      "url": "https://www.aljazeera.com/news/2027/1/1/iran-to-host-meeting-with-five-regional-countries-why-it-matters",
-      "youtube": [
-        "IRÃ CONVOCA CÚPULA REGIONAL COM CINCO PAÍSES EM MEIO A TENSÕES DIPLOMÁTICAS"
-      ],
-      "thumbnail": [
-        "IRÃ CONVOCA CÚPULA REGIONAL COM CINCO PAÍSES EM MEIO A TENSÕES DIPLOMÁTICAS"
+        "TURQUIA REGISTRA PROTESTOS EM MASSA EM ISTAMBUL EM SOLIDARIEDADE AO POVO DE GAZA"
       ]
     },
     {
@@ -322,25 +247,70 @@
       "date": "01/01",
       "url": "https://www.aljazeera.com/news/2027/1/1/ukraine-reports-six-civilians-killed-during-new-year-truce-with-russia",
       "youtube": [
-        "TRÉGUA DE ANO NOVO É ROMPIDA COM A MORTE DE SEIS CIVIS NA UCRÂNIA"
+        "CONFLITO NA UCRÂNIA: SEIS CIVIS SÃO MORTOS MESMO DURANTE TRÉGUA NO ANO NOVO"
       ],
       "thumbnail": [
-        "TRÉGUA DE ANO NOVO É ROMPIDA COM A MORTE DE SEIS CIVIS NA UCRÂNIA"
+        "CONFLITO NA UCRÂNIA: SEIS CIVIS SÃO MORTOS MESMO DURANTE TRÉGUA NO ANO NOVO"
       ]
     },
     {
-      "id": "n-9ae4e745b7315cd7637389e4",
+      "id": "n-af0650f74b5339c9c98f9f36",
       "cat": "Mundo",
-      "type": "Política e instituições",
-      "title": "Ano de eleições decisivas pode ter profundo impacto na UE",
-      "source": "www.dw.com",
+      "type": "Notícias",
+      "title": "União Europeia proíbe importação de gás natural liquefeito da Rússia",
+      "source": "www.terra.com.br",
       "date": "01/01",
-      "url": "https://www.dw.com/pt-br/ano-de-elei%C3%A7%C3%B5es-decisivas-pode-ter-profundo-impacto-na-ue/a-80270547?maca=bra-rss-br-top-1029-rdf",
+      "url": "https://www.terra.com.br/economia/uniao-europeia-proibe-importacao-de-gas-natural-liquefeito-da-russia,cb3c8d6efd9622f3744460bb94c4e292puqq8wdf.html",
       "youtube": [
-        "ELEIÇÕES DECISIVAS NA UNIÃO EUROPEIA PODEM ALTERAR RUMOS POLÍTICOS DO BLOCO"
+        "UNIÃO EUROPEIA VETA COMPRA DE GÁS NATURAL LIQUEFEITO VINDO DIRETAMENTE DA RÚSSIA"
       ],
       "thumbnail": [
-        "ELEIÇÕES DECISIVAS NA UNIÃO EUROPEIA PODEM ALTERAR RUMOS POLÍTICOS DO BLOCO"
+        "UNIÃO EUROPEIA VETA COMPRA DE GÁS NATURAL LIQUEFEITO VINDO DIRETAMENTE DA RÚSSIA"
+      ]
+    },
+    {
+      "id": "n-79ae1a0dc3fb6d78fdebcfc5",
+      "cat": "Mundo",
+      "type": "Crises e geopolítica",
+      "title": "As exportações sul-coreanas aumentam 68% em 2026 e alcançam máximo histórico por causa dos chips",
+      "source": "efe.com",
+      "date": "01/01",
+      "url": "https://efe.com/economia/2027-01-01/exportaciones-surcoreanas-2026/",
+      "youtube": [
+        "COREIA DO SUL TEM EXPORTAÇÕES RECORDE EM 2026 IMPULSIONADAS PELA DEMANDA DE CHIPS"
+      ],
+      "thumbnail": [
+        "COREIA DO SUL TEM EXPORTAÇÕES RECORDE EM 2026 IMPULSIONADAS PELA DEMANDA DE CHIPS"
+      ]
+    },
+    {
+      "id": "n-4957a1c51813b9001d4f5753",
+      "cat": "Mundo",
+      "type": "Crises e geopolítica",
+      "title": "Wall Street cierra 2026 en positivo en un año marcado por la guerra y la IA",
+      "source": "efe.com",
+      "date": "01/01",
+      "url": "https://efe.com/economia/2027-01-01/wall-street-cierre-positivo-2026-guerra-inteligencia-artificial/",
+      "youtube": [
+        "WALL STREET ENCERRA O ANO DE 2026 COM RESULTADO POSITIVO APESAR DE INCERTEZAS"
+      ],
+      "thumbnail": [
+        "WALL STREET ENCERRA O ANO DE 2026 COM RESULTADO POSITIVO APESAR DE INCERTEZAS"
+      ]
+    },
+    {
+      "id": "n-8cc8a24008ea66280db27bce",
+      "cat": "Mundo",
+      "type": "Notícias",
+      "title": "Canadá ameaça com represálias por causa da tarifa de 35% dos Estados Unidos aos seus automóveis",
+      "source": "efe.com",
+      "date": "01/01",
+      "url": "https://efe.com/economia/2027-01-01/canada-amenaza-represalias-arancel-estados-unidos-automoviles/",
+      "youtube": [
+        "CANADÁ PROMETE REPRESÁLIAS APÓS EUA IMPOR TARIFA DE 35% EM IMPORTAÇÃO DE AUTOMÓVEIS"
+      ],
+      "thumbnail": [
+        "CANADÁ PROMETE REPRESÁLIAS APÓS EUA IMPOR TARIFA DE 35% EM IMPORTAÇÃO DE AUTOMÓVEIS"
       ]
     },
     {
@@ -352,75 +322,105 @@
       "date": "01/01",
       "url": "https://www.dw.com/en/can-japan-break-chinas-grip-on-rare-earths/a-80330758?maca=en-rss-en-top-1022-xml-atom",
       "youtube": [
-        "JAPÃO INVESTE EM MINERAÇÃO MARINHA PARA REDUZIR DEPENDÊNCIA DE TERRAS RARAS CHINESAS"
+        "JAPÃO INVESTE EM MINERAÇÃO NO FUNDO DO MAR PARA EVITAR DEPENDENCIA DE TERRAS RARAS"
       ],
       "thumbnail": [
-        "JAPÃO INVESTE EM MINERAÇÃO MARINHA PARA REDUZIR DEPENDÊNCIA DE TERRAS RARAS CHINESAS"
+        "JAPÃO INVESTE EM MINERAÇÃO NO FUNDO DO MAR PARA EVITAR DEPENDENCIA DE TERRAS RARAS"
+      ]
+    },
+    {
+      "id": "n-a9a0f12b5f5b95759105dcf7",
+      "cat": "Mundo",
+      "type": "Notícias",
+      "title": "Italian utility A2A says customer data stolen in AI-assisted cyberattack",
+      "source": "www.channelnewsasia.com",
+      "date": "01/01",
+      "url": "https://www.channelnewsasia.com/business/italian-utility-a2a-says-customer-data-stolen-in-ai-assisted-cyberattack-6745936",
+      "youtube": [
+        "A2A ITALIANA SOFRE ATAQUE CIBERNÉTICO COM USO DE IA E DADOS DE CLIENTES SÃO ROUBADOS"
+      ],
+      "thumbnail": [
+        "A2A ITALIANA SOFRE ATAQUE CIBERNÉTICO COM USO DE IA E DADOS DE CLIENTES SÃO ROUBADOS"
+      ]
+    },
+    {
+      "id": "n-6e84f7786e1f029e6962b1ae",
+      "cat": "Mundo",
+      "type": "Notícias",
+      "title": "O aço já tem um rival para construir turbinas eólicas gigantes: Europa quer testar torres feitas de madeira",
+      "source": "www.terra.com.br",
+      "date": "01/01",
+      "url": "https://www.terra.com.br/noticias/o-aco-ja-tem-um-rival-para-construir-turbinas-eolicas-gigantes-europa-quer-testar-torres-feitas-de-madeira,0fd43e8539244e059e0c34c83f190d8av5xrewhu.html",
+      "youtube": [
+        "EUROPA TESTA USO DE TORRES DE MADEIRA EM TURBINAS EÓLICAS PARA SUBSTITUIR ESTRUTURAS DE AÇO"
+      ],
+      "thumbnail": [
+        "EUROPA TESTA USO DE TORRES DE MADEIRA EM TURBINAS EÓLICAS PARA SUBSTITUIR ESTRUTURAS DE AÇO"
       ]
     }
   ],
   "photos": {
-    "n-e64d6541af42ffd8e9981af5": {
+    "n-167882a5b1f385f3054c5289": {
       "unavailable": true
     },
-    "n-ba67570b8485523abc2bf9a2": {
+    "n-db79f09db346c9e25b6f4763": {
       "unavailable": true
     },
-    "n-5ea29b902b47512a8405a88b": {
+    "n-5c43d87fe8d21e04225dbf59": {
       "unavailable": true
     },
-    "n-5c018905a6e0d3701265faf8": {
+    "n-a06aae0042b618d3f2cded5f": {
       "unavailable": true
     },
-    "n-29b4094bf9c826c968b201bc": {
+    "n-e67389b10b4284bc4f83f79d": {
       "unavailable": true
     },
-    "n-bd3a848d9f747db0ca9d95e1": {
+    "n-1ca4ae3baf870d6165d17af5": {
       "unavailable": true
     },
-    "n-1970a0a907e12fa338ee0054": {
+    "n-44b461d5e754ed178c593971": {
       "unavailable": true
     },
-    "n-aea7c07b538669cac7438e47": {
-      "unavailable": true
-    },
-    "n-6330a5f293683d345cf8658d": {
+    "n-cdd0494cc0e677bc3dcdee27": {
       "unavailable": true
     },
     "n-1bdf47f7a6a87ff2f17b57da": {
       "unavailable": true
     },
-    "n-cd550b339ecb759e0bb95672": {
+    "n-876c4613455c4f0b8be4c9a9": {
       "unavailable": true
     },
-    "n-93642f5a43caf71b266a6496": {
+    "n-838ec4f7b2b792d13999f05e": {
       "unavailable": true
     },
-    "n-f518fd0d797064e7a7d5a5fb": {
-      "unavailable": true
-    },
-    "n-5145d1dc2679b27a03885e89": {
-      "unavailable": true
-    },
-    "n-30601ab10b5fb1681d0242db": {
-      "unavailable": true
-    },
-    "n-9d41a15301d4fd64e2a80bcd": {
+    "n-e19a54ce9b4d4167d49aeff0": {
       "unavailable": true
     },
     "n-ad1319a4d1ac7096046d9214": {
       "unavailable": true
     },
-    "n-b135ef0fbb688cf7928cd12a": {
-      "unavailable": true
-    },
     "n-e9b1995964ca95cf85e4996a": {
       "unavailable": true
     },
-    "n-9ae4e745b7315cd7637389e4": {
+    "n-af0650f74b5339c9c98f9f36": {
+      "unavailable": true
+    },
+    "n-79ae1a0dc3fb6d78fdebcfc5": {
+      "unavailable": true
+    },
+    "n-4957a1c51813b9001d4f5753": {
+      "unavailable": true
+    },
+    "n-8cc8a24008ea66280db27bce": {
       "unavailable": true
     },
     "n-41d5a29218aa1adf97529d3c": {
+      "unavailable": true
+    },
+    "n-a9a0f12b5f5b95759105dcf7": {
+      "unavailable": true
+    },
+    "n-6e84f7786e1f029e6962b1ae": {
       "unavailable": true
     }
   },
