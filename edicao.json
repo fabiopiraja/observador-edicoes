@@ -2,329 +2,288 @@
   "schema": 1,
   "status": "publicada",
   "date": "2027-01-01",
-  "updatedAt": "2027-01-01T11:02:58.096870-03:00",
-  "lead": "n-bc0d0c4cdc64d3d661cdcecc",
+  "updatedAt": "2027-01-01T12:02:55.705568-03:00",
+  "lead": "n-75cb9d3e8437e0fb68f36fd7",
   "cover": [
-    "n-ba1953475dbf66dcf5768f20",
-    "n-b7f5b1efdd860b68b2824b71",
-    "n-6815b7ac292584a91abd323d",
-    "n-f7caea68603c4cd88d7de0d4",
-    "n-bc0d0c4cdc64d3d661cdcecc",
-    "n-96efecb7fe0dc29674c5e457",
-    "n-3994f8f21945f7c4cb3aeb6e",
-    "n-89fb431e07eeaa48c1efc33c",
+    "n-3b22094f9a6ddb58d407c878",
+    "n-1d9f1149ccbd25ffc6df36af",
+    "n-0d8ffc80e865ac8aac017741",
+    "n-f011e800048499af20e46a04",
+    "n-75cb9d3e8437e0fb68f36fd7",
+    "n-9b213d8bd885439646e9714f",
+    "n-b6a4b5edfe3e3817447aa3f8",
+    "n-a841fe578428b6961204e53d",
     "n-79ae1a0dc3fb6d78fdebcfc5"
   ],
   "daily": {
     "Brasil": [
-      "n-bc0d0c4cdc64d3d661cdcecc",
-      "n-ba1953475dbf66dcf5768f20",
-      "n-b7f5b1efdd860b68b2824b71",
-      "n-6815b7ac292584a91abd323d",
-      "n-f7caea68603c4cd88d7de0d4"
+      "n-75cb9d3e8437e0fb68f36fd7",
+      "n-3b22094f9a6ddb58d407c878",
+      "n-1d9f1149ccbd25ffc6df36af",
+      "n-0d8ffc80e865ac8aac017741",
+      "n-f011e800048499af20e46a04"
     ],
     "Mundo": [
-      "n-96efecb7fe0dc29674c5e457",
-      "n-3994f8f21945f7c4cb3aeb6e",
-      "n-89fb431e07eeaa48c1efc33c",
+      "n-9b213d8bd885439646e9714f",
+      "n-b6a4b5edfe3e3817447aa3f8",
+      "n-a841fe578428b6961204e53d",
       "n-79ae1a0dc3fb6d78fdebcfc5",
-      "n-7fc1065cd28b71a389db4ea3"
+      "n-3994f8f21945f7c4cb3aeb6e"
     ]
   },
   "videoTitles": [
-    "FALÊNCIA NA CHINA E TARIFAS DOS EUA SOBRE O CANADÁ",
-    "RECORDE DE CHIPS E CRISE NO RIO GRANDE DO SUL"
+    "CELINA LEÃO EXONERA COMISSIONADOS NO DF / REPERCUSSÃO ECONÔMICA E PESSIMISMO NO BRASIL",
+    "RAÚL CASTRO FALA SOBRE ATAQUE DOS EUA / TRUMP ELEVA TARIFAS SOBRE CANADÁ",
+    "GOVERNO DO DF CORTA CARGOS / PESSIMISMO ECONÔMICO E AÇÕES DA MEGA DA VIRADA"
   ],
   "coverThumbnails": [
-    "LULA ENFRENTA DESAFIOS FISCAIS E OPOSIÇÃO NO CONGRESSO EM 2027",
-    "GUERRA COMERCIAL: EUA ELEVAM TARIFAS DE AUTOMÓVEIS CANADENSES",
-    "EVERGRANDE ENTRA EM FALÊNCIA APÓS DECISÃO DA JUSTIÇA CHINESA",
-    "CHUVA DEVASTADORA NO RIO GRANDE DO SUL DEIXA RASTRO DE MORTE"
+    "CELINA LEÃO DETERMINA EXONERAÇÃO TOTAL DOS COMISSIONADOS DO DISTRITO FEDERAL",
+    "RAÚL CASTRO SE PRONUNCIA EM CUBA APÓS OFENSIVA MILITAR DOS ESTADOS UNIDOS",
+    "TRUMP AUMENTA PRESSÃO E SOBRETAXA EM 10% A IMPORTAÇÃO DE CARROS CANADENSES",
+    "DATAFOLHA REVELA CRESCIMENTO RECORDE DE PESSIMISMO DOS BRASILEIROS PARA 2027"
   ],
   "news": [
     {
-      "id": "n-bc0d0c4cdc64d3d661cdcecc",
+      "id": "n-75cb9d3e8437e0fb68f36fd7",
+      "cat": "Brasil",
+      "type": "Notícias",
+      "title": "Celina Leão anuncia exoneração de todos os comissionados do GDF",
+      "source": "g1.globo.com",
+      "date": "01/01",
+      "url": "https://g1.globo.com/df/distrito-federal/noticia/2027/01/01/celina-leao-anuncia-exoneracao-de-todos-os-comissionados-do-gdf.ghtml",
+      "youtube": [],
+      "thumbnail": []
+    },
+    {
+      "id": "n-3b22094f9a6ddb58d407c878",
+      "cat": "Brasil",
+      "type": "Notícias",
+      "title": "Celina Leão exonera comissionados do GDF e bloqueia 20% das vagas por decreto",
+      "source": "www.correiobraziliense.com.br",
+      "date": "01/01",
+      "url": "https://www.correiobraziliense.com.br/cidades-df/2027/01/7562001-celina-leao-exonera-comissionados-do-gdf-e-bloqueia-20-das-vagas.html",
+      "youtube": [],
+      "thumbnail": []
+    },
+    {
+      "id": "n-1d9f1149ccbd25ffc6df36af",
       "cat": "Brasil",
       "type": "Política e instituições",
-      "title": "Contas no limite e Congresso à direita: os desafios do quarto mandato de Lula",
-      "source": "jovempan.com.br",
+      "title": "Governo estende desoneração da gasolina até 31 de janeiro com corte no desconto",
+      "source": "www.terra.com.br",
       "date": "01/01",
-      "url": "https://jovempan.com.br/politica/contas-no-limite-e-congresso-a-direita-os-desafios-do-quarto-mandato-de-lula/",
-      "youtube": [
-        "LULA ENFRENTA DESAFIOS FISCAIS E OPOSIÇÃO NO CONGRESSO EM SEU QUARTO MANDATO"
-      ],
-      "thumbnail": [
-        "LULA ENFRENTA DESAFIOS FISCAIS E OPOSIÇÃO NO CONGRESSO EM SEU QUARTO MANDATO"
-      ]
+      "url": "https://www.terra.com.br/mobilidade/carros/governo-estende-desoneracao-da-gasolina-ate-31-de-janeiro-com-corte-no-desconto,ec7126b649a3df4d860f7fbc826b410dv3kdi8lh.html",
+      "youtube": [],
+      "thumbnail": []
     },
     {
-      "id": "n-ba1953475dbf66dcf5768f20",
+      "id": "n-0d8ffc80e865ac8aac017741",
       "cat": "Brasil",
       "type": "Notícias",
-      "title": "Novo salário mínimo de R$ 1.743 começa a valer nesta sexta-feira",
-      "source": "jovempan.com.br",
-      "date": "01/01",
-      "url": "https://jovempan.com.br/economia/novo-salario-minimo-de-r-1-743-comeca-a-valer-nesta-sexta-feira/",
-      "youtube": [
-        "NOVO SALÁRIO MÍNIMO DE 1.743 REAIS PASSA A VIGORAR NESTA SEXTA-FEIRA"
-      ],
-      "thumbnail": [
-        "NOVO SALÁRIO MÍNIMO DE 1.743 REAIS PASSA A VIGORAR NESTA SEXTA-FEIRA"
-      ]
-    },
-    {
-      "id": "n-b7f5b1efdd860b68b2824b71",
-      "cat": "Brasil",
-      "type": "Notícias",
-      "title": "Novo limite de faturamento do MEI entra em vigor nesta sexta-feira (1º); veja o que muda",
-      "source": "jovempan.com.br",
-      "date": "01/01",
-      "url": "https://jovempan.com.br/economia/novo-limite-de-faturamento-do-mei-entra-em-vigor-nesta-sexta-feira-1o-veja-o-que-muda/",
-      "youtube": [
-        "NOVO TETO DE FATURAMENTO PARA MEI ENTRA EM VIGOR NESTE PRIMEIRO DE JANEIRO"
-      ],
-      "thumbnail": [
-        "NOVO TETO DE FATURAMENTO PARA MEI ENTRA EM VIGOR NESTE PRIMEIRO DE JANEIRO"
-      ]
-    },
-    {
-      "id": "n-6815b7ac292584a91abd323d",
-      "cat": "Brasil",
-      "type": "Notícias",
-      "title": "Chuva no Rio Grande do Sul deixa 2 mortos, afeta quase 900 mil e Porto Alegre cancela réveillon",
-      "source": "tnonline.uol.com.br",
-      "date": "01/01",
-      "url": "https://tnonline.uol.com.br/noticias/cotidiano/chuva-no-rio-grande-do-sul-deixa-2-mortos-afeta-quase-900-mil-e-porto-alegre-cancela-reveillon-1186605",
-      "youtube": [
-        "TEMPORAIS NO RIO GRANDE DO SUL DEIXAM DOIS MORTOS E AFETAM 900 MIL"
-      ],
-      "thumbnail": [
-        "TEMPORAIS NO RIO GRANDE DO SUL DEIXAM DOIS MORTOS E AFETAM 900 MIL"
-      ]
-    },
-    {
-      "id": "n-f7caea68603c4cd88d7de0d4",
-      "cat": "Brasil",
-      "type": "Política e instituições",
-      "title": "De Milei à França, 6 eleições de 2027 que podem afetar o Brasil e os mercados",
+      "title": "AGU e Caixa negam redução do prêmio da Mega da Virada; entenda o caso",
       "source": "www.infomoney.com.br",
       "date": "01/01",
-      "url": "https://www.infomoney.com.br/mundo/de-milei-a-franca-6-eleicoes-de-2027-que-podem-afetar-o-brasil-e-os-mercados/",
+      "url": "https://www.infomoney.com.br/consumo/nova-mp-nao-vale-para-mega-da-virada-e-premio-continua-em-r-1-bilhao/",
       "youtube": [
-        "ELEIÇÕES INTERNACIONAIS EM 2027 PODEM IMPACTAR ECONOMIA E MERCADOS BRASILEIROS"
+        "CAIXA E AGU DESMENTEM BOATO SOBRE CORTE NO PRÊMIO DA MEGA DA VIRADA E GARANTEM VALOR INTEGRAL"
       ],
       "thumbnail": [
-        "ELEIÇÕES INTERNACIONAIS EM 2027 PODEM IMPACTAR ECONOMIA E MERCADOS BRASILEIROS"
+        "CAIXA E AGU DESMENTEM BOATO SOBRE CORTE NO PRÊMIO DA MEGA DA VIRADA E GARANTEM VALOR INTEGRAL"
       ]
     },
     {
-      "id": "n-3f0bf3a27e40a465879e8777",
+      "id": "n-f011e800048499af20e46a04",
       "cat": "Brasil",
       "type": "Notícias",
-      "title": "Violência doméstica: mulheres esperam mais de 800 dias por julgamento",
-      "source": "g1.globo.com",
+      "title": "Datafolha: pessimismo com 2027 quase dobra e é o maior desde 2020",
+      "source": "www.infomoney.com.br",
       "date": "01/01",
-      "url": "https://g1.globo.com/sp/mogi-das-cruzes-suzano/noticia/2027/01/01/mulheres-esperam-mais-de-800-dias-pelo-primeiro-julgamento-de-casos-de-violencia-domestica-no-alto-tiete.ghtml",
+      "url": "https://www.infomoney.com.br/economia/datafolha-pessimismo-com-2027-quase-dobra-e-e-o-maior-desde-2020/",
       "youtube": [
-        "MULHERES AGUARDAM MAIS DE 800 DIAS POR JULGAMENTOS DE VIOLÊNCIA DOMÉSTICA"
+        "PESQUISA DATAFOLHA APONTA AUMENTO RECORDE NO PESSIMISMO DOS BRASILEIROS PARA O ANO DE 2027"
       ],
       "thumbnail": [
-        "MULHERES AGUARDAM MAIS DE 800 DIAS POR JULGAMENTOS DE VIOLÊNCIA DOMÉSTICA"
+        "PESQUISA DATAFOLHA APONTA AUMENTO RECORDE NO PESSIMISMO DOS BRASILEIROS PARA O ANO DE 2027"
       ]
     },
     {
-      "id": "n-a851c4e3308fbca8c7a9dff1",
-      "cat": "Brasil",
-      "type": "Trabalho e empresas",
-      "title": "Maioria das empresas não planeja sucessão da alta liderança, diz pesquisa",
-      "source": "valor.globo.com",
-      "date": "01/01",
-      "url": "https://valor.globo.com/carreira/noticia/2027/01/01/maioria-das-empresas-nao-planeja-sucessao-da-alta-lideranca-diz-pesquisa.ghtml",
-      "youtube": [
-        "PESQUISA REVELA QUE MAIORIA DAS EMPRESAS FALHA NO PLANEJAMENTO DE SUCESSÃO"
-      ],
-      "thumbnail": [
-        "PESQUISA REVELA QUE MAIORIA DAS EMPRESAS FALHA NO PLANEJAMENTO DE SUCESSÃO"
-      ]
-    },
-    {
-      "id": "n-ca587d335bb48c990ba85459",
+      "id": "n-53a0b01dbaad4780c06065ad",
       "cat": "Brasil",
       "type": "Notícias",
-      "title": "MS prepara homenagens e resgate da história para virar “cinquentão” em 2027",
+      "title": "Licença-paternidade passa de cinco para dez dias em 2027",
+      "source": "agenciabrasil.ebc.com.br",
+      "date": "01/01",
+      "url": "https://agenciabrasil.ebc.com.br/radioagencia-nacional/economia/audio/2026-12/licenca-paternidade-passa-de-cinco-para-dez-dias-em-2027",
+      "youtube": [
+        "NOVA LEGISLAÇÃO AMPLIA LICENÇA-PATERNIDADE PARA DEZ DIAS NESTE ANO DE 2027 EM TODO O PAÍS"
+      ],
+      "thumbnail": [
+        "NOVA LEGISLAÇÃO AMPLIA LICENÇA-PATERNIDADE PARA DEZ DIAS NESTE ANO DE 2027 EM TODO O PAÍS"
+      ]
+    },
+    {
+      "id": "n-fc7c2e99fb21920dfc8a4a00",
+      "cat": "Brasil",
+      "type": "Notícias",
+      "title": "Dnit assume Malha Oeste neste mês até nova concessão da ferrovia",
       "source": "www.campograndenews.com.br",
       "date": "01/01",
-      "url": "https://www.campograndenews.com.br/brasil/cidades/ms-prepara-homenagens-e-resgate-da-historia-para-virar-cinquentao-em-2027",
+      "url": "https://www.campograndenews.com.br/economia/dnit-assume-malha-oeste-neste-mes-ate-nova-concessao-da-ferrovia",
       "youtube": [
-        "MATO GROSSO DO SUL PREPARA CELEBRAÇÕES PELO SEU CINQUENTENÁRIO EM 2027"
+        "DNIT ASSUME GESTÃO PROVISÓRIA DA MALHA OESTE ANTES DO PROCESSO DE NOVA CONCESSÃO FERROVIÁRIA"
       ],
       "thumbnail": [
-        "MATO GROSSO DO SUL PREPARA CELEBRAÇÕES PELO SEU CINQUENTENÁRIO EM 2027"
+        "DNIT ASSUME GESTÃO PROVISÓRIA DA MALHA OESTE ANTES DO PROCESSO DE NOVA CONCESSÃO FERROVIÁRIA"
       ]
     },
     {
-      "id": "n-bbb6904fc381039b528043a6",
+      "id": "n-68de0e490aeef176ba2a23fe",
       "cat": "Brasil",
       "type": "Notícias",
-      "title": "Alunas do ensino médio criam olimpíada de biologia para meninas",
-      "source": "www1.folha.uol.com.br",
+      "title": "Vorcaro deixa hospital em Brasília após dois dias internado com dores abdominais",
+      "source": "www.infomoney.com.br",
       "date": "01/01",
-      "url": "https://www1.folha.uol.com.br/educacao/2027/01/alunas-do-ensino-medio-criam-olimpiada-de-biologia-para-meninas.shtml",
+      "url": "https://www.infomoney.com.br/brasil/vorcaro-deixa-hospital-em-brasilia-apos-dois-dias-internado-com-dores-abdominais/",
       "youtube": [
-        "ESTUDANTES CRIAM OLIMPÍADA DE BIOLOGIA EXCLUSIVA PARA ALUNAS DO ENSINO MÉDIO"
+        "EMPRESÁRIO VORCARO RECEBE ALTA HOSPITALAR EM BRASÍLIA APÓS TRATAMENTO DE DORES ABDOMINAIS"
       ],
       "thumbnail": [
-        "ESTUDANTES CRIAM OLIMPÍADA DE BIOLOGIA EXCLUSIVA PARA ALUNAS DO ENSINO MÉDIO"
+        "EMPRESÁRIO VORCARO RECEBE ALTA HOSPITALAR EM BRASÍLIA APÓS TRATAMENTO DE DORES ABDOMINAIS"
       ]
     },
     {
-      "id": "n-c205c5e2595183a964f48f84",
+      "id": "n-a0eef40eb525ed5a68c1c41d",
       "cat": "Brasil",
       "type": "Notícias",
-      "title": "Por R$ 400, Réveillon do PCO brinda com espumante, Internacional e Bee Gees",
-      "source": "noticias.uol.com.br",
+      "title": "Celina Leão participa de queima de fogos na Esplanada dos Ministérios",
+      "source": "www.correiobraziliense.com.br",
       "date": "01/01",
-      "url": "https://noticias.uol.com.br/politica/ultimas-noticias/2027/01/01/por-r-400-reveillon-do-pco-brinda-com-espumante-internacional-e-bee-gees.htm",
+      "url": "https://www.correiobraziliense.com.br/cidades-df/2027/01/7561994-celina-leao-participa-de-queima-de-fogos-na-esplanada.html",
       "youtube": [
-        "FESTA DE RÉVEILLON DO PCO CUSTA 400 REAIS E INCLUI MÚSICA VARIADA"
+        "GOVERNADORA CELINA LEÃO ACOMPANHA FESTIVIDADES DE ANO NOVO NA ESPLANADA DOS MINISTÉRIOS"
       ],
       "thumbnail": [
-        "FESTA DE RÉVEILLON DO PCO CUSTA 400 REAIS E INCLUI MÚSICA VARIADA"
+        "GOVERNADORA CELINA LEÃO ACOMPANHA FESTIVIDADES DE ANO NOVO NA ESPLANADA DOS MINISTÉRIOS"
       ]
     },
     {
-      "id": "n-c39db9d37abf713fe58fb4c4",
+      "id": "n-4d6c728d72b78f62ad13734e",
       "cat": "Brasil",
       "type": "Notícias",
-      "title": "Multidão celebra chegada de 2027 com shows e queima de fogos em São Luís",
-      "source": "g1.globo.com",
+      "title": "Bioparque Pantanal encerra 2026 com mais de 1,7 milhão de visitantes",
+      "source": "www.campograndenews.com.br",
       "date": "01/01",
-      "url": "https://g1.globo.com/ma/maranhao/noticia/2027/01/01/multidao-celebra-chegada-de-2027-com-shows-e-queima-de-fogos-em-sao-luis.ghtml",
+      "url": "https://www.campograndenews.com.br/cidades/capital/bioparque-pantanal-encerra-2026-com-mais-de-1-7-milhao-de-visitantes",
       "youtube": [
-        "MULTIDÃO CELEBRA A CHEGADA DE 2027 COM SHOWS EM SÃO LUÍS"
+        "BIOPARQUE PANTANAL REGISTRA MARCA EXPRESSIVA DE VISITANTES NO FECHAMENTO DO ANO DE 2026"
       ],
       "thumbnail": [
-        "MULTIDÃO CELEBRA A CHEGADA DE 2027 COM SHOWS EM SÃO LUÍS"
+        "BIOPARQUE PANTANAL REGISTRA MARCA EXPRESSIVA DE VISITANTES NO FECHAMENTO DO ANO DE 2026"
       ]
     },
     {
-      "id": "n-96efecb7fe0dc29674c5e457",
-      "cat": "Mundo",
-      "type": "Crises e geopolítica",
-      "title": "EUA aumentam tarifa sobre automóveis canadenses de 25% para 35%, intensificando guerra comercial",
-      "source": "www.straitstimes.com",
+      "id": "n-8e9821669e2a7099a6c568ea",
+      "cat": "Brasil",
+      "type": "Notícias",
+      "title": "Enquete aponta que 45% dos leitores terminaram 2026 com as finanças melhores",
+      "source": "www.campograndenews.com.br",
       "date": "01/01",
-      "url": "https://www.straitstimes.com/world/united-states/us-raises-tariff-on-canadian-passenger-vehicles-to-35-from-25",
+      "url": "https://www.campograndenews.com.br/enquetes/enquete-aponta-que-45-dos-leitores-terminaram-2026-com-as-financas-melhores",
       "youtube": [
-        "EUA ELEVAM TARIFAS SOBRE CARROS CANADENSES PARA 35 POR CENTO E AGRAVAM CRISE"
+        "MAIORIA DOS LEITORES RELATA MELHORA NAS FINANÇAS PESSOAIS AO FINAL DO ANO DE 2026"
       ],
       "thumbnail": [
-        "EUA ELEVAM TARIFAS SOBRE CARROS CANADENSES PARA 35 POR CENTO E AGRAVAM CRISE"
-      ]
-    },
-    {
-      "id": "n-3994f8f21945f7c4cb3aeb6e",
-      "cat": "Mundo",
-      "type": "Escândalos e justiça",
-      "title": "Tribunal chinês declara falência da principal unidade imobiliária da Evergrande",
-      "source": "www.straitstimes.com",
-      "date": "01/01",
-      "url": "https://www.straitstimes.com/business/china-court-declares-evergrandes-main-property-unit-bankrupt",
-      "youtube": [
-        "JUSTIÇA CHINESA DECRETA FALÊNCIA DA PRINCIPAL UNIDADE IMOBILIÁRIA DA EVERGRANDE"
-      ],
-      "thumbnail": [
-        "JUSTIÇA CHINESA DECRETA FALÊNCIA DA PRINCIPAL UNIDADE IMOBILIÁRIA DA EVERGRANDE"
-      ]
-    },
-    {
-      "id": "n-89fb431e07eeaa48c1efc33c",
-      "cat": "Mundo",
-      "type": "Crises e geopolítica",
-      "title": "Alemanha 2027: Ucrânia, França e novas alianças",
-      "source": "www.dw.com",
-      "date": "01/01",
-      "url": "https://www.dw.com/en/germanys-foreign-policy-bets-on-ukraine-and-new-alliances/a-80314125?maca=en-rss-en-top-1022-rdf",
-      "youtube": [
-        "ALEMANHA ANALISA CENÁRIOS E NOVAS ALIANÇAS COM UCRÂNIA E FRANÇA EM 2027"
-      ],
-      "thumbnail": [
-        "ALEMANHA ANALISA CENÁRIOS E NOVAS ALIANÇAS COM UCRÂNIA E FRANÇA EM 2027"
-      ]
-    },
-    {
-      "id": "n-79ae1a0dc3fb6d78fdebcfc5",
-      "cat": "Mundo",
-      "type": "Crises e geopolítica",
-      "title": "Exportações sul-coreanas aumentam 68% em 2026 e atingem recorde histórico devido aos chips",
-      "source": "efe.com",
-      "date": "01/01",
-      "url": "https://efe.com/economia/2027-01-01/exportaciones-surcoreanas-2026/",
-      "youtube": [
-        "EXPORTAÇÕES DE CHIPS LEVAM COREIA DO SUL A RECORDE HISTÓRICO EM 2026"
-      ],
-      "thumbnail": [
-        "EXPORTAÇÕES DE CHIPS LEVAM COREIA DO SUL A RECORDE HISTÓRICO EM 2026"
-      ]
-    },
-    {
-      "id": "n-7fc1065cd28b71a389db4ea3",
-      "cat": "Mundo",
-      "type": "Emergências e tragédias",
-      "title": "Cinco estados americanos declaram emergência após aumento de ataques cibernéticos via IA",
-      "source": "timesofindia.indiatimes.com",
-      "date": "01/01",
-      "url": "https://timesofindia.indiatimes.com/technology/tech-news/five-states-across-america-have-declared-emergency-after-increase-in-ai-driven-cyber-attacks-what-these-disaster-declarations-mean-services-disrupted-and-emergency-powers-mean/articleshow/137224601.cms",
-      "youtube": [
-        "ATAQUES CIBERNÉTICOS VIA IA LEVAM CINCO ESTADOS DOS EUA A EMERGÊNCIA"
-      ],
-      "thumbnail": [
-        "ATAQUES CIBERNÉTICOS VIA IA LEVAM CINCO ESTADOS DOS EUA A EMERGÊNCIA"
+        "MAIORIA DOS LEITORES RELATA MELHORA NAS FINANÇAS PESSOAIS AO FINAL DO ANO DE 2026"
       ]
     },
     {
       "id": "n-9b213d8bd885439646e9714f",
       "cat": "Mundo",
       "type": "Crises e geopolítica",
-      "title": "Castro diz que Cuba pode 'superar todos os obstáculos' em primeira mensagem após ataque dos EUA",
+      "title": "Castro diz que Cuba pode superar todos os obstáculos em primeira mensagem desde ataque dos EUA",
       "source": "www.straitstimes.com",
       "date": "01/01",
       "url": "https://www.straitstimes.com/world/raul-castro-says-cuba-can-overcome-all-obstacles-in-first-remarks-since-us-attack",
       "youtube": [
-        "CASTRO PROMETE RESISTÊNCIA DE CUBA APÓS ATAQUE DOS ESTADOS UNIDOS"
+        "RAÚL CASTRO PEDE UNIÃO EM CUBA APÓS ATAQUE DOS EUA E DIZ QUE PAÍS VENCERÁ OBSTÁCULOS"
       ],
       "thumbnail": [
-        "CASTRO PROMETE RESISTÊNCIA DE CUBA APÓS ATAQUE DOS ESTADOS UNIDOS"
+        "RAÚL CASTRO PEDE UNIÃO EM CUBA APÓS ATAQUE DOS EUA E DIZ QUE PAÍS VENCERÁ OBSTÁCULOS"
       ]
     },
     {
-      "id": "n-0c676ae6615c38bec5b5d162",
-      "cat": "Mundo",
-      "type": "Crises e geopolítica",
-      "title": "Donald Trump sobre a guerra do Irã: \"O Irã está se comportando mal\"",
-      "source": "www.bild.de",
-      "date": "01/01",
-      "url": "https://www.bild.de/news/donald-trump-zum-iran-krieg-der-iran-benimmt-sich-daneben-6b377fe5276c1fdc4cfafac1",
-      "youtube": [
-        "TRUMP ACUSA IRÃ DE COMPORTAMENTO INADEQUADO EM MEIO AO CONFLITO"
-      ],
-      "thumbnail": [
-        "TRUMP ACUSA IRÃ DE COMPORTAMENTO INADEQUADO EM MEIO AO CONFLITO"
-      ]
-    },
-    {
-      "id": "n-46ae4521ebb688a233906f77",
+      "id": "n-b6a4b5edfe3e3817447aa3f8",
       "cat": "Mundo",
       "type": "Notícias",
-      "title": "Reino Unido aprova lei histórica para criar uma geração livre do tabagismo",
-      "source": "noticias.uol.com.br",
+      "title": "Trump anuncia tarifa adicional de 10% sobre carros do Canadá",
+      "source": "www.terra.com.br",
       "date": "01/01",
-      "url": "https://noticias.uol.com.br/ultimas-noticias/agencia-estado/2027/01/01/reino-unido-aprova-lei-historica-para-criar-uma-geracao-livre-do-tabagismo.htm",
+      "url": "https://www.terra.com.br/economia/trump-anuncia-tarifa-adicional-de-10-sobre-carros-do-canada,c5d928a7bc132e293d4c7631a12d5fd62q6z3tpo.html",
       "youtube": [
-        "REINO UNIDO APROVA LEGISLAÇÃO PARA FORMAR GERAÇÃO LIVRE DO CIGARRO"
+        "TRUMP ELEVA GUERRA COMERCIAL E ANUNCIA SOBRETAXA EM VEÍCULOS IMPORTADOS DO CANADÁ"
       ],
       "thumbnail": [
-        "REINO UNIDO APROVA LEGISLAÇÃO PARA FORMAR GERAÇÃO LIVRE DO CIGARRO"
+        "TRUMP ELEVA GUERRA COMERCIAL E ANUNCIA SOBRETAXA EM VEÍCULOS IMPORTADOS DO CANADÁ"
+      ]
+    },
+    {
+      "id": "n-a841fe578428b6961204e53d",
+      "cat": "Mundo",
+      "type": "Crises e geopolítica",
+      "title": "Ucrânia relata seis civis mortos durante trégua de Ano Novo com a Rússia",
+      "source": "www.aljazeera.com",
+      "date": "01/01",
+      "url": "https://www.aljazeera.com/news/2027/1/1/ukraine-reports-six-civilians-killed-during-new-year-truce-with-russia?traffic_source=rss",
+      "youtube": [
+        "TRÉGUA DE ANO NOVO É VIOLADA E CULMINA NA MORTE DE SEIS CIVIS NA UCRÂNIA"
+      ],
+      "thumbnail": [
+        "TRÉGUA DE ANO NOVO É VIOLADA E CULMINA NA MORTE DE SEIS CIVIS NA UCRÂNIA"
+      ]
+    },
+    {
+      "id": "n-79ae1a0dc3fb6d78fdebcfc5",
+      "cat": "Mundo",
+      "type": "Crises e geopolítica",
+      "title": "Exportações sul-coreanas aumentam 68% em 2026 e atingem máxima histórica por causa dos chips",
+      "source": "efe.com",
+      "date": "01/01",
+      "url": "https://efe.com/economia/2027-01-01/exportaciones-surcoreanas-2026/",
+      "youtube": [
+        "BOOM DOS SEMICONDUTORES FAZ EXPORTAÇÕES DA COREIA DO SUL ATINGIREM PATAMAR HISTÓRICO"
+      ],
+      "thumbnail": [
+        "BOOM DOS SEMICONDUTORES FAZ EXPORTAÇÕES DA COREIA DO SUL ATINGIREM PATAMAR HISTÓRICO"
+      ]
+    },
+    {
+      "id": "n-3994f8f21945f7c4cb3aeb6e",
+      "cat": "Mundo",
+      "type": "Escândalos e justiça",
+      "title": "Tribunal da China declara falência da principal unidade imobiliária da Evergrande",
+      "source": "www.straitstimes.com",
+      "date": "01/01",
+      "url": "https://www.straitstimes.com/business/china-court-declares-evergrandes-main-property-unit-bankrupt",
+      "youtube": [
+        "JUSTIÇA DA CHINA DECRETA FALÊNCIA DE UNIDADE IMOBILIÁRIA DA GIGANTE EVERGRANDE"
+      ],
+      "thumbnail": [
+        "JUSTIÇA DA CHINA DECRETA FALÊNCIA DE UNIDADE IMOBILIÁRIA DA GIGANTE EVERGRANDE"
+      ]
+    },
+    {
+      "id": "n-9ae4e745b7315cd7637389e4",
+      "cat": "Mundo",
+      "type": "Política e instituições",
+      "title": "Ano de eleições decisivas pode ter profundo impacto na UE",
+      "source": "www.dw.com",
+      "date": "01/01",
+      "url": "https://www.dw.com/pt-br/ano-de-elei%C3%A7%C3%B5es-decisivas-pode-ter-profundo-impacto-na-ue/a-80270547?maca=bra-rss-br-top-1029-rdf",
+      "youtube": [
+        "UNIÃO EUROPEIA ENFRENTA ANO DECISIVO COM ELEIÇÕES QUE PODEM MUDAR RUMOS DO BLOCO"
+      ],
+      "thumbnail": [
+        "UNIÃO EUROPEIA ENFRENTA ANO DECISIVO COM ELEIÇÕES QUE PODEM MUDAR RUMOS DO BLOCO"
       ]
     },
     {
@@ -336,90 +295,120 @@
       "date": "01/01",
       "url": "https://www.dw.com/pt-002/bispos-cat%C3%B3licos-exigem-fim-da-guerra-no-norte-de-mo%C3%A7ambique/a-80331145?maca=por-rss-br-africa-6151-rdf",
       "youtube": [
-        "BISPOS DE MOÇAMBIQUE REIVINDICAM O FIM DO CONFLITO ARMADO NO NORTE"
+        "BISPOS CATÓLICOS EM MOÇAMBIQUE CLAMAM PELO FIM IMEDIATO DA GUERRA NO NORTE DO PAÍS"
       ],
       "thumbnail": [
-        "BISPOS DE MOÇAMBIQUE REIVINDICAM O FIM DO CONFLITO ARMADO NO NORTE"
+        "BISPOS CATÓLICOS EM MOÇAMBIQUE CLAMAM PELO FIM IMEDIATO DA GUERRA NO NORTE DO PAÍS"
       ]
     },
     {
-      "id": "n-71edd9b1d57117545bf66d35",
+      "id": "n-7abf2ec801b25a363f78f0a7",
       "cat": "Mundo",
-      "type": "Notícias",
-      "title": "Vinte e cinco anos com o euro, cimento da integração europeia e farol para a UE",
-      "source": "www.ansa.it",
+      "type": "Política e instituições",
+      "title": "Por dentro do plano de Netanyahu para derrubar o governo israelense que o tirou do poder",
+      "source": "www.cnn.com",
       "date": "01/01",
-      "url": "https://www.ansa.it/sito/notizie/economia/2027/01/01/venticinque-anni-con-leuro-cemento-dellintegrazione-europea-e-faro-per-lue_cf70fcdb-82f0-4344-b48a-2f93f31904ec.html",
+      "url": "https://www.cnn.com/2027/01/01/middleeast/netanyahu-protests-eisenkot-israel-government",
       "youtube": [
-        "EURO COMPLETA 25 ANOS COMO PILAR DA INTEGRAÇÃO NA UNIÃO EUROPEIA"
+        "NETANYAHU ARTICULA ESTRATÉGIA PARA DERRUBAR GOVERNO QUE O REMOVEU DO PODER EM ISRAEL"
       ],
       "thumbnail": [
-        "EURO COMPLETA 25 ANOS COMO PILAR DA INTEGRAÇÃO NA UNIÃO EUROPEIA"
+        "NETANYAHU ARTICULA ESTRATÉGIA PARA DERRUBAR GOVERNO QUE O REMOVEU DO PODER EM ISRAEL"
+      ]
+    },
+    {
+      "id": "n-bdb01f3008f842089c67347f",
+      "cat": "Mundo",
+      "type": "Notícias",
+      "title": "Reino Unido aprova lei histórica para criar uma geração livre do tabagismo",
+      "source": "tnonline.uol.com.br",
+      "date": "01/01",
+      "url": "https://tnonline.uol.com.br/noticias/cotidiano/reino-unido-aprova-lei-historica-para-criar-uma-geracao-livre-do-tabagismo-1186613",
+      "youtube": [
+        "LEGISLAÇÃO HISTÓRICA NO REINO UNIDO BUSCA CRIAR A PRIMEIRA GERAÇÃO LIVRE DO TABAGISMO"
+      ],
+      "thumbnail": [
+        "LEGISLAÇÃO HISTÓRICA NO REINO UNIDO BUSCA CRIAR A PRIMEIRA GERAÇÃO LIVRE DO TABAGISMO"
+      ]
+    },
+    {
+      "id": "n-4957a1c51813b9001d4f5753",
+      "cat": "Mundo",
+      "type": "Crises e geopolítica",
+      "title": "Wall Street fecha 2026 em alta em um ano marcado pela guerra e pela IA",
+      "source": "efe.com",
+      "date": "01/01",
+      "url": "https://efe.com/economia/2027-01-01/wall-street-cierre-positivo-2026-guerra-inteligencia-artificial/",
+      "youtube": [
+        "WALL STREET ENCERRA 2026 COM RESULTADO POSITIVO APESAR DOS CONFLITOS E IMPACTO DA IA"
+      ],
+      "thumbnail": [
+        "WALL STREET ENCERRA 2026 COM RESULTADO POSITIVO APESAR DOS CONFLITOS E IMPACTO DA IA"
       ]
     }
   ],
   "photos": {
-    "n-bc0d0c4cdc64d3d661cdcecc": {
+    "n-75cb9d3e8437e0fb68f36fd7": {
       "unavailable": true
     },
-    "n-ba1953475dbf66dcf5768f20": {
+    "n-3b22094f9a6ddb58d407c878": {
       "unavailable": true
     },
-    "n-b7f5b1efdd860b68b2824b71": {
+    "n-1d9f1149ccbd25ffc6df36af": {
       "unavailable": true
     },
-    "n-6815b7ac292584a91abd323d": {
+    "n-0d8ffc80e865ac8aac017741": {
       "unavailable": true
     },
-    "n-f7caea68603c4cd88d7de0d4": {
+    "n-f011e800048499af20e46a04": {
       "unavailable": true
     },
-    "n-3f0bf3a27e40a465879e8777": {
+    "n-53a0b01dbaad4780c06065ad": {
       "unavailable": true
     },
-    "n-a851c4e3308fbca8c7a9dff1": {
+    "n-fc7c2e99fb21920dfc8a4a00": {
       "unavailable": true
     },
-    "n-ca587d335bb48c990ba85459": {
+    "n-68de0e490aeef176ba2a23fe": {
       "unavailable": true
     },
-    "n-bbb6904fc381039b528043a6": {
+    "n-a0eef40eb525ed5a68c1c41d": {
       "unavailable": true
     },
-    "n-c205c5e2595183a964f48f84": {
+    "n-4d6c728d72b78f62ad13734e": {
       "unavailable": true
     },
-    "n-c39db9d37abf713fe58fb4c4": {
-      "unavailable": true
-    },
-    "n-96efecb7fe0dc29674c5e457": {
-      "unavailable": true
-    },
-    "n-3994f8f21945f7c4cb3aeb6e": {
-      "unavailable": true
-    },
-    "n-89fb431e07eeaa48c1efc33c": {
-      "unavailable": true
-    },
-    "n-79ae1a0dc3fb6d78fdebcfc5": {
-      "unavailable": true
-    },
-    "n-7fc1065cd28b71a389db4ea3": {
+    "n-8e9821669e2a7099a6c568ea": {
       "unavailable": true
     },
     "n-9b213d8bd885439646e9714f": {
       "unavailable": true
     },
-    "n-0c676ae6615c38bec5b5d162": {
+    "n-b6a4b5edfe3e3817447aa3f8": {
       "unavailable": true
     },
-    "n-46ae4521ebb688a233906f77": {
+    "n-a841fe578428b6961204e53d": {
+      "unavailable": true
+    },
+    "n-79ae1a0dc3fb6d78fdebcfc5": {
+      "unavailable": true
+    },
+    "n-3994f8f21945f7c4cb3aeb6e": {
+      "unavailable": true
+    },
+    "n-9ae4e745b7315cd7637389e4": {
       "unavailable": true
     },
     "n-3dc5c82852444a7fc6aed976": {
       "unavailable": true
     },
-    "n-71edd9b1d57117545bf66d35": {
+    "n-7abf2ec801b25a363f78f0a7": {
+      "unavailable": true
+    },
+    "n-bdb01f3008f842089c67347f": {
+      "unavailable": true
+    },
+    "n-4957a1c51813b9001d4f5753": {
       "unavailable": true
     }
   },
