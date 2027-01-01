@@ -2,162 +2,74 @@
   "schema": 1,
   "status": "publicada",
   "date": "2027-01-01",
-  "updatedAt": "2027-01-01T16:02:55.177696-03:00",
-  "lead": "n-6047aa12aba64dad890a9d04",
+  "updatedAt": "2027-01-01T17:03:05.388892-03:00",
+  "lead": "n-962ceb14e55fcae9825fc45a",
   "cover": [
-    "n-d3bc7429e331e5b97ec00447",
-    "n-9a4277ab9b2176b7b5ac77de",
-    "n-2042e71f7dd07b86f2d78635",
-    "n-40ec04e73c9fdd5b0d755cde",
+    "n-a89cb1193bb41507229e20be",
+    "n-7271d52ed80cf9124eefc0f8",
+    "n-ecd02ee8c04ce215b610a088",
+    "n-cc5f076788d2967cf6c429bb",
+    "n-962ceb14e55fcae9825fc45a",
+    "n-74d7084438db69c99525c631",
     "n-6047aa12aba64dad890a9d04",
     "n-23d53488c9864434b527096b",
-    "n-107b9f16097f52e405d58ea7",
-    "n-b135ef0fbb688cf7928cd12a",
-    "n-8a185208ff94e28f51da0592"
+    "n-772fbe6a57fd8ccaf8225d85"
   ],
   "daily": {
     "Brasil": [
-      "n-6047aa12aba64dad890a9d04",
-      "n-d3bc7429e331e5b97ec00447",
-      "n-9a4277ab9b2176b7b5ac77de",
-      "n-2042e71f7dd07b86f2d78635",
-      "n-40ec04e73c9fdd5b0d755cde"
+      "n-962ceb14e55fcae9825fc45a",
+      "n-a89cb1193bb41507229e20be",
+      "n-7271d52ed80cf9124eefc0f8",
+      "n-ecd02ee8c04ce215b610a088",
+      "n-cc5f076788d2967cf6c429bb"
     ],
     "Mundo": [
+      "n-74d7084438db69c99525c631",
+      "n-6047aa12aba64dad890a9d04",
       "n-23d53488c9864434b527096b",
-      "n-107b9f16097f52e405d58ea7",
-      "n-b135ef0fbb688cf7928cd12a",
-      "n-8a185208ff94e28f51da0592",
-      "n-a2f9c763bce552509c6c42d9"
+      "n-772fbe6a57fd8ccaf8225d85",
+      "n-67cc829af22528ddf2a63dd9"
     ]
   },
   "videoTitles": [
-    "TENSÃO GEOPOLÍTICA NO ORIENTE MÉDIO / MUDANÇAS NO JUDICIÁRIO BRASILEIRO E POSSE PRESIDENCIAL"
+    "TENSÃO EM CUBA APÓS ATAQUE DOS EUA E REFLEXOS POLÍTICOS | VETO ORÇAMENTÁRIO DE LULA",
+    "LULA CORTA GASTOS NO JUDICIÁRIO E LEGISLATIVO | SITUAÇÃO POLÍTICA EM CUBA E IMPACTO"
   ],
   "coverThumbnails": [
-    "REGIME CUBANO REFORÇA SEGURANÇA MILITAR APÓS ATAQUE DOS ESTADOS UNIDOS NO INÍCIO DE 2027",
-    "TRABALHADOR FICA FERIDO DURANTE A MONTAGEM DE PALCO PARA A CERIMÔNIA DE POSSE DE LULA",
-    "BOMBARDEIOS DE ISRAEL NA FAIXA DE GAZA CAUSAM 14 MORTES INCLUINDO UMA CRIANÇA PEQUENA"
+    "LULA VETA VERBAS PARA UNIVERSIDADES E DESAFIA O ORÇAMENTO DAS INSTITUIÇÕES FEDERAIS DO BRASIL",
+    "DISPUTA ENTRE RUBIO E VANCE SOBRE CUBA AGITA SUCESSÃO DE DONALD TRUMP NA CASA BRANCA",
+    "GOVERNO LULA BLOQUEIA PROTEÇÃO DE GASTOS NO CONGRESSO E JUDICIÁRIO EM DECISÃO IMPACTANTE",
+    "TENSÃO SOBE EM CUBA APÓS ATAQUE AMERICANO E REGIME REFORÇA CONTROLE MILITAR NAS RUAS"
   ],
   "news": [
     {
-      "id": "n-6047aa12aba64dad890a9d04",
-      "cat": "Brasil",
-      "type": "Crises e geopolítica",
-      "title": "Cubanos começam 2027 com apreensão após ataque dos EUA; regime reforça presença militar",
-      "source": "www1.folha.uol.com.br",
-      "date": "01/01",
-      "url": "https://www1.folha.uol.com.br/mundo/2027/01/cubanos-comecam-2027-com-apreensao-apos-ataque-dos-eua-regime-reforca-presenca-militar.shtml",
-      "youtube": [
-        "CLIMA DE TENSÃO EM CUBA APÓS ATAQUE AMERICANO E REFORÇO MILITAR DO REGIME NA ILHA"
-      ],
-      "thumbnail": [
-        "CLIMA DE TENSÃO EM CUBA APÓS ATAQUE AMERICANO E REFORÇO MILITAR DO REGIME NA ILHA"
-      ]
-    },
-    {
-      "id": "n-d3bc7429e331e5b97ec00447",
+      "id": "n-962ceb14e55fcae9825fc45a",
       "cat": "Brasil",
       "type": "Política e instituições",
-      "title": "Trabalhador sofre acidente durante montagem de estrutura para posse de Lula",
-      "source": "veja.abril.com.br",
-      "date": "01/01",
-      "url": "https://veja.abril.com.br/brasil/trabalhador-sofre-acidente-durante-montagem-de-estrutura-para-posse-de-lula/",
-      "youtube": [
-        "ACIDENTE DURANTE MONTAGEM DA ESTRUTURA PARA A POSSE DE LULA DEIXA TRABALHADOR FERIDO"
-      ],
-      "thumbnail": [
-        "ACIDENTE DURANTE MONTAGEM DA ESTRUTURA PARA A POSSE DE LULA DEIXA TRABALHADOR FERIDO"
-      ]
-    },
-    {
-      "id": "n-9a4277ab9b2176b7b5ac77de",
-      "cat": "Brasil",
-      "type": "Política e instituições",
-      "title": "Fux propõe extinguir turmas do STF e deixar execução de penas na 1ª instância",
-      "source": "www1.folha.uol.com.br",
-      "date": "01/01",
-      "url": "https://www1.folha.uol.com.br/poder/2027/01/fux-propoe-extinguir-turmas-do-stf-e-deixar-execucao-de-penas-na-1a-instancia.shtml",
-      "youtube": [
-        "MINISTRO LUIZ FUX DEFENDE FIM DE TURMAS NO STF E EXECUÇÃO PENAL EM PRIMEIRA INSTÂNCIA"
-      ],
-      "thumbnail": [
-        "MINISTRO LUIZ FUX DEFENDE FIM DE TURMAS NO STF E EXECUÇÃO PENAL EM PRIMEIRA INSTÂNCIA"
-      ]
-    },
-    {
-      "id": "n-2042e71f7dd07b86f2d78635",
-      "cat": "Brasil",
-      "type": "Política e instituições",
-      "title": "Líder da oposição venezuelana convoca manifestações por eleições em 2027",
-      "source": "noticias.uol.com.br",
-      "date": "01/01",
-      "url": "https://noticias.uol.com.br/ultimas-noticias/afp/2027/01/01/lider-da-oposicao-venezuelana-convoca-manifestacoes-por-eleicoes-em-2027.htm",
-      "youtube": [
-        "OPOSIÇÃO NA VENEZUELA CONVOCA PROTESTOS PELO DIREITO A ELEIÇÕES NESTE ANO DE 2027"
-      ],
-      "thumbnail": [
-        "OPOSIÇÃO NA VENEZUELA CONVOCA PROTESTOS PELO DIREITO A ELEIÇÕES NESTE ANO DE 2027"
-      ]
-    },
-    {
-      "id": "n-40ec04e73c9fdd5b0d755cde",
-      "cat": "Brasil",
-      "type": "Notícias",
-      "title": "Vice da BYD rebate CEO da Ford e diz que montadoras dos EUA não são competitivas",
+      "title": "Lula veta proteção contra bloqueio de verbas em universidades e institutos federais",
       "source": "www.terra.com.br",
       "date": "01/01",
-      "url": "https://www.terra.com.br/noticias/vice-da-byd-rebate-ceo-da-ford-e-diz-que-montadoras-dos-eua-nao-sao-competitivas,47f6750346c386d82ce757124900baa9bj3zizly.html",
+      "url": "https://www.terra.com.br/noticias/educacao/lula-veta-protecao-contra-bloqueio-de-verbas-em-universidades-e-institutos-federais,8ac81982e12b751801f9f5daeb859b41u0ugf4ky.html",
       "youtube": [
-        "EXECUTIVO DA BYD RESPONDE FORD E CRITICA COMPETITIVIDADE DAS MONTADORAS AMERICANAS"
+        "LULA VETA PROTEÇÃO ORÇAMENTÁRIA PARA UNIVERSIDADES FEDERAIS E INSTITUTOS DE ENSINO DO PAÍS"
       ],
       "thumbnail": [
-        "EXECUTIVO DA BYD RESPONDE FORD E CRITICA COMPETITIVIDADE DAS MONTADORAS AMERICANAS"
+        "LULA VETA PROTEÇÃO ORÇAMENTÁRIA PARA UNIVERSIDADES FEDERAIS E INSTITUTOS DE ENSINO DO PAÍS"
       ]
     },
     {
-      "id": "n-0c6831eaf5a5f78085ceb328",
+      "id": "n-a89cb1193bb41507229e20be",
       "cat": "Brasil",
-      "type": "Notícias",
-      "title": "Linha 7-Rubi volta a operar normalmente após quatro dias de restrições provocadas por deslizamento na Grande SP",
-      "source": "g1.globo.com",
+      "type": "Política e instituições",
+      "title": "Lula veta proteção a corte de gastos no Legislativo e Judiciário",
+      "source": "www1.folha.uol.com.br",
       "date": "01/01",
-      "url": "https://g1.globo.com/sp/sao-paulo/noticia/2027/01/01/linha-7-rubi-volta-a-operar-normalmente-apos-quatro-dias-de-restricoes-provocadas-por-deslizamento-na-grande-sp.ghtml",
+      "url": "https://www1.folha.uol.com.br/mercado/2027/01/lula-veta-protecao-a-corte-de-gastos-no-legislativo-e-judiciario.shtml",
       "youtube": [
-        "LINHA 7-RUBI RETOMA OPERAÇÃO APÓS QUATRO DIAS DE INTERDIÇÃO POR DESLIZAMENTO EM SÃO PAULO"
+        "GOVERNO FEDERAL VETA DISPOSITIVO QUE LIMITAVA CORTES DE GASTOS NO JUDICIÁRIO E LEGISLATIVO"
       ],
       "thumbnail": [
-        "LINHA 7-RUBI RETOMA OPERAÇÃO APÓS QUATRO DIAS DE INTERDIÇÃO POR DESLIZAMENTO EM SÃO PAULO"
-      ]
-    },
-    {
-      "id": "n-c1bfeb2f1df560eb0157cae6",
-      "cat": "Brasil",
-      "type": "Notícias",
-      "title": "Massacre do Compaj: ONU alertou sobre risco de chacina 2 anos antes",
-      "source": "g1.globo.com",
-      "date": "01/01",
-      "url": "https://g1.globo.com/am/amazonas/noticia/2027/01/01/dez-anos-do-massacre-do-compaj-onu-alertou-para-risco-de-chacina-em-presidio-no-am-dois-anos-antes-de-56-mortes.ghtml",
-      "youtube": [
-        "ONU HAVIA ALERTADO SOBRE RISCO DE MASSACRE NO COMPLEXO PRISIONAL COMPAJ DOIS ANOS ANTES"
-      ],
-      "thumbnail": [
-        "ONU HAVIA ALERTADO SOBRE RISCO DE MASSACRE NO COMPLEXO PRISIONAL COMPAJ DOIS ANOS ANTES"
-      ]
-    },
-    {
-      "id": "n-adec4241e6f324507f6bcb4b",
-      "cat": "Brasil",
-      "type": "Notícias",
-      "title": "Desabamento mata uma pessoa e deixa dez feridos em bar em Salvador",
-      "source": "veja.abril.com.br",
-      "date": "01/01",
-      "url": "https://veja.abril.com.br/brasil/desabamento-mata-uma-pessoa-e-deixa-dez-feridos-em-bar-em-salvador/",
-      "youtube": [
-        "DESABAMENTO EM BAR DE SALVADOR DURANTE FESTA DE RÉVEILLON DEIXA UM MORTO E DEZ FERIDOS"
-      ],
-      "thumbnail": [
-        "DESABAMENTO EM BAR DE SALVADOR DURANTE FESTA DE RÉVEILLON DEIXA UM MORTO E DEZ FERIDOS"
+        "GOVERNO FEDERAL VETA DISPOSITIVO QUE LIMITAVA CORTES DE GASTOS NO JUDICIÁRIO E LEGISLATIVO"
       ]
     },
     {
@@ -168,256 +80,342 @@
       "source": "veja.abril.com.br",
       "date": "01/01",
       "url": "https://veja.abril.com.br/politica/veto-de-lula-abre-caminho-para-contingenciamento-de-gastos-do-judiciario-e-do-congresso/",
-      "youtube": [
-        "VETO DO PRESIDENTE LULA POSSIBILITA CONTINGENCIAMENTO DE ORÇAMENTO DO JUDICIÁRIO E LEGISLATIVO"
-      ],
-      "thumbnail": [
-        "VETO DO PRESIDENTE LULA POSSIBILITA CONTINGENCIAMENTO DE ORÇAMENTO DO JUDICIÁRIO E LEGISLATIVO"
-      ]
+      "youtube": [],
+      "thumbnail": []
     },
     {
-      "id": "n-92fd0eb71fac91b2ed219d6b",
+      "id": "n-ecd02ee8c04ce215b610a088",
       "cat": "Brasil",
       "type": "Política e instituições",
-      "title": "Presidente do STJ concede salvo-conduto para grávida interromper gestação de feto inviável",
-      "source": "www1.folha.uol.com.br",
+      "title": "Lula veta trecho na LDO que permitia a ex-parlamentares manter controle sobre emendas",
+      "source": "www.infomoney.com.br",
       "date": "01/01",
-      "url": "https://www1.folha.uol.com.br/colunas/monicabergamo/2027/01/presidente-do-stj-concede-salvo-conduto-para-gravida-interromper-gestacao-de-feto-inviavel.shtml",
+      "url": "https://www.infomoney.com.br/politica/lula-veta-trecho-na-ldo-que-permitia-a-ex-parlamentares-manter-controle-sobre-emendas/",
       "youtube": [
-        "PRESIDENTE DO STJ LIBERA INTERRUPÇÃO DE GRAVIDEZ COM FETO INVIÁVEL VIA SALVO-CONDUTO"
+        "LULA VETA TRECHO DA LDO QUE MANTINHA CONTROLE DE EMENDAS POR PARTE DE EX-PARLAMENTARES"
       ],
       "thumbnail": [
-        "PRESIDENTE DO STJ LIBERA INTERRUPÇÃO DE GRAVIDEZ COM FETO INVIÁVEL VIA SALVO-CONDUTO"
+        "LULA VETA TRECHO DA LDO QUE MANTINHA CONTROLE DE EMENDAS POR PARTE DE EX-PARLAMENTARES"
       ]
     },
     {
-      "id": "n-44b461d5e754ed178c593971",
+      "id": "n-cc5f076788d2967cf6c429bb",
       "cat": "Brasil",
-      "type": "Notícias",
-      "title": "Suspeita de feminicídio: grávida de 7 meses é achada morta após briga com marido",
-      "source": "www.campograndenews.com.br",
+      "type": "Política e instituições",
+      "title": "Fux propõe acabar com turmas do STF e limitar decisões individuais",
+      "source": "www.infomoney.com.br",
       "date": "01/01",
-      "url": "https://www.campograndenews.com.br/cidades/capital/suspeita-de-feminicidio-gravida-de-7-meses-e-achada-morta-apos-briga-com-marido",
+      "url": "https://www.infomoney.com.br/politica/fux-propoe-acabar-com-turmas-do-stf-e-limitar-decisoes-individuais/",
       "youtube": [
-        "GRÁVIDA DE SETE MESES É ENCONTRADA MORTA APÓS DISCUSSÃO COM O MARIDO EM CAMPO GRANDE"
+        "MINISTRO LUIZ FUX DEFENDE FIM DAS TURMAS NO SUPREMO E LIMITAÇÃO DE DECISÕES MONOCRÁTICAS"
       ],
       "thumbnail": [
-        "GRÁVIDA DE SETE MESES É ENCONTRADA MORTA APÓS DISCUSSÃO COM O MARIDO EM CAMPO GRANDE"
+        "MINISTRO LUIZ FUX DEFENDE FIM DAS TURMAS NO SUPREMO E LIMITAÇÃO DE DECISÕES MONOCRÁTICAS"
+      ]
+    },
+    {
+      "id": "n-db10a74f2937885b7939a5a2",
+      "cat": "Brasil",
+      "type": "Política e instituições",
+      "title": "Gaúchos pedalam 2 mil km do RS ao DF para acompanhar a posse de Lula",
+      "source": "agenciabrasil.ebc.com.br",
+      "date": "01/01",
+      "url": "https://agenciabrasil.ebc.com.br/politica/noticia/2027-01/gauchos-pedalam-2-mil-km-do-rs-ao-df-para-acompanhar-posse-de-lula",
+      "youtube": [
+        "CICLISTAS DO RIO GRANDE DO SUL PEDALAM DOIS MIL QUILÔMETROS RUMO À POSSE DO PRESIDENTE"
+      ],
+      "thumbnail": [
+        "CICLISTAS DO RIO GRANDE DO SUL PEDALAM DOIS MIL QUILÔMETROS RUMO À POSSE DO PRESIDENTE"
+      ]
+    },
+    {
+      "id": "n-90b2eea522fb8bef87479e2b",
+      "cat": "Brasil",
+      "type": "Política e instituições",
+      "title": "Trabalhador cai durante montagem de estrutura para posse de Lula",
+      "source": "noticias.uol.com.br",
+      "date": "01/01",
+      "url": "https://noticias.uol.com.br/ultimas-noticias/agencia-estado/2027/01/01/trabalhador-cai-durante-montagem-de-estrutura-para-posse-de-lula.htm",
+      "youtube": [
+        "ACIDENTE DURANTE MONTAGEM DE ESTRUTURA PARA POSSE DO PRESIDENTE DEIXA TRABALHADOR FERIDO"
+      ],
+      "thumbnail": [
+        "ACIDENTE DURANTE MONTAGEM DE ESTRUTURA PARA POSSE DO PRESIDENTE DEIXA TRABALHADOR FERIDO"
+      ]
+    },
+    {
+      "id": "n-ffb1d805dfbaf120a10ebc30",
+      "cat": "Brasil",
+      "type": "Escândalos e justiça",
+      "title": "Sabesp em Caçapava: Justiça manda normalizar água em até 24 horas",
+      "source": "g1.globo.com",
+      "date": "01/01",
+      "url": "https://g1.globo.com/sp/vale-do-paraiba-regiao/noticia/2027/01/01/abastecimento-de-agua-justica-determina-que-sabesp-normalize-servico-em-cacapava-em-ate-24-horas.ghtml",
+      "youtube": [
+        "JUSTIÇA DETERMINA QUE SABESP REESTABELEÇA FORNECIMENTO DE ÁGUA EM CAÇAPAVA EM UM DIA"
+      ],
+      "thumbnail": [
+        "JUSTIÇA DETERMINA QUE SABESP REESTABELEÇA FORNECIMENTO DE ÁGUA EM CAÇAPAVA EM UM DIA"
+      ]
+    },
+    {
+      "id": "n-f0f6d34e23a5ade362bc02c3",
+      "cat": "Brasil",
+      "type": "Escândalos e justiça",
+      "title": "Morte de goleiro e família: Justiça mantém preso piloto de lancha",
+      "source": "g1.globo.com",
+      "date": "01/01",
+      "url": "https://g1.globo.com/rj/rio-de-janeiro/noticia/2027/01/01/justica-mantem-prisao-de-piloto-de-lancha-envolvida-em-acidente-que-matou-goleiro-do-santos-e-outras-3-pessoas-em-buzios.ghtml",
+      "youtube": [
+        "PILOTO DE LANCHA ENVOLVIDA EM MORTE DE GOLEIRO E FAMÍLIA SEGUE SOB CUSTÓDIA JUDICIAL"
+      ],
+      "thumbnail": [
+        "PILOTO DE LANCHA ENVOLVIDA EM MORTE DE GOLEIRO E FAMÍLIA SEGUE SOB CUSTÓDIA JUDICIAL"
+      ]
+    },
+    {
+      "id": "n-89c405642f2d6f288ebd28cd",
+      "cat": "Brasil",
+      "type": "Notícias",
+      "title": "PM é preso após ameaçar queimar namorada com maçarico; veja vídeo",
+      "source": "g1.globo.com",
+      "date": "01/01",
+      "url": "https://g1.globo.com/ms/mato-grosso-do-sul/noticia/2027/01/01/pm-da-reserva-e-preso-apos-agredir-e-ameacar-queimar-namorada-com-macarico-em-ms-video-mostra-vitima-sendo-salva-por-vizinhos.ghtml",
+      "youtube": [
+        "POLICIAL MILITAR É PRESO APÓS TENTAR QUEIMAR NAMORADA COM MAÇARICO EM CASO GRAVE"
+      ],
+      "thumbnail": [
+        "POLICIAL MILITAR É PRESO APÓS TENTAR QUEIMAR NAMORADA COM MAÇARICO EM CASO GRAVE"
+      ]
+    },
+    {
+      "id": "n-2784b5314568afa8a46f8d8c",
+      "cat": "Brasil",
+      "type": "Notícias",
+      "title": "Querosene de aviação fica 20,9% mais barato com reajuste da Petrobras",
+      "source": "aeromagazine.uol.com.br",
+      "date": "01/01",
+      "url": "https://aeromagazine.uol.com.br/artigo/petrobras-reduz-preco-qav-janeiro-2027.html?utm_source=Feed%20UOL&utm_medium=site&xid=1503",
+      "youtube": [
+        "PETROBRAS ANUNCIA REDUÇÃO DE QUASE VINTE E UM POR CENTO NO PREÇO DO QUEROSENE DE AVIAÇÃO"
+      ],
+      "thumbnail": [
+        "PETROBRAS ANUNCIA REDUÇÃO DE QUASE VINTE E UM POR CENTO NO PREÇO DO QUEROSENE DE AVIAÇÃO"
+      ]
+    },
+    {
+      "id": "n-74d7084438db69c99525c631",
+      "cat": "Mundo",
+      "type": "Crises e geopolítica",
+      "title": "Rubio x Vance: o que o ataque a Cuba projeta para a sucessão de Trump",
+      "source": "g1.globo.com",
+      "date": "01/01",
+      "url": "https://g1.globo.com/mundo/noticia/2027/01/01/rubio-x-vance-o-que-o-ataque-a-cuba-projeta-para-a-sucessao-de-trump.ghtml",
+      "youtube": [
+        "DISPUTA ENTRE RUBIO E VANCE APÓS ATAQUE A CUBA MARCA SUCESSÃO DO PRESIDENTE TRUMP"
+      ],
+      "thumbnail": [
+        "DISPUTA ENTRE RUBIO E VANCE APÓS ATAQUE A CUBA MARCA SUCESSÃO DO PRESIDENTE TRUMP"
+      ]
+    },
+    {
+      "id": "n-6047aa12aba64dad890a9d04",
+      "cat": "Mundo",
+      "type": "Crises e geopolítica",
+      "title": "Cubanos começam 2027 com apreensão após ataque dos EUA; regime reforça presença militar",
+      "source": "www1.folha.uol.com.br",
+      "date": "01/01",
+      "url": "https://www1.folha.uol.com.br/mundo/2027/01/cubanos-comecam-2027-com-apreensao-apos-ataque-dos-eua-regime-reforca-presenca-militar.shtml",
+      "youtube": [
+        "REGIME CUBANO REFORÇA MILITARIZAÇÃO APÓS ATAQUE AMERICANO E GERA CLIMA DE TENSÃO NO PAÍS"
+      ],
+      "thumbnail": [
+        "REGIME CUBANO REFORÇA MILITARIZAÇÃO APÓS ATAQUE AMERICANO E GERA CLIMA DE TENSÃO NO PAÍS"
       ]
     },
     {
       "id": "n-23d53488c9864434b527096b",
       "cat": "Mundo",
       "type": "Política e instituições",
-      "title": "Congresso pouco provável de impedir Trump de tomar novas medidas contra Cuba — ativista",
+      "title": "Congresso pouco provável de impedir Trump de tomar novas medidas contra Cuba, diz ativista",
       "source": "tass.com",
       "date": "01/01",
       "url": "https://tass.com/world/2244093",
       "youtube": [
-        "ESPECIALISTAS AVALIAM QUE O CONGRESSO DOS EUA NÃO DEVE BARRA AÇÕES DE TRUMP CONTRA CUBA"
+        "ATIVISTA AVALIA QUE CONGRESSO AMERICANO TERÁ DIFICULDADE EM BARRAR NOVAS SANÇÕES DE TRUMP"
       ],
       "thumbnail": [
-        "ESPECIALISTAS AVALIAM QUE O CONGRESSO DOS EUA NÃO DEVE BARRA AÇÕES DE TRUMP CONTRA CUBA"
+        "ATIVISTA AVALIA QUE CONGRESSO AMERICANO TERÁ DIFICULDADE EM BARRAR NOVAS SANÇÕES DE TRUMP"
       ]
     },
     {
-      "id": "n-107b9f16097f52e405d58ea7",
+      "id": "n-772fbe6a57fd8ccaf8225d85",
       "cat": "Mundo",
       "type": "Crises e geopolítica",
-      "title": "Ataques israelenses matam 14 em Gaza, incluindo uma criança de 4 anos",
-      "source": "www.dw.com",
+      "title": "Trump descarta ataque iminente ao Irã, mas diz que país está ‘se comportando mal’",
+      "source": "jovempan.com.br",
       "date": "01/01",
-      "url": "https://www.dw.com/en/family-killed-as-israeli-strikes-on-gaza-continue/a-80331052?maca=en-rss-en-top-1022-rdf",
+      "url": "https://jovempan.com.br/mundo/trump-descarta-ataque-iminente-ao-ira-mas-diz-que-pais-esta-se-comportando-mal/",
       "youtube": [
-        "NOVA ONDA DE ATAQUES DE ISRAEL EM GAZA DEIXA 14 VÍTIMAS FATAIS, INCLUINDO CRIANÇA"
+        "TRUMP AFASTA RISCO DE ATAQUE IMEDIATO AO IRÃ MAS CRITICA POSTURA DO GOVERNO TEERÃ"
       ],
       "thumbnail": [
-        "NOVA ONDA DE ATAQUES DE ISRAEL EM GAZA DEIXA 14 VÍTIMAS FATAIS, INCLUINDO CRIANÇA"
+        "TRUMP AFASTA RISCO DE ATAQUE IMEDIATO AO IRÃ MAS CRITICA POSTURA DO GOVERNO TEERÃ"
       ]
     },
     {
-      "id": "n-b135ef0fbb688cf7928cd12a",
+      "id": "n-67cc829af22528ddf2a63dd9",
       "cat": "Mundo",
-      "type": "Crises e geopolítica",
-      "title": "Irã sediará reunião com cinco países regionais: por que isso importa",
-      "source": "www.aljazeera.com",
+      "type": "Notícias",
+      "title": "Europa começa 2027 sob onda de ciberataques contra governos, bancos e serviços essenciais",
+      "source": "www.terra.com.br",
       "date": "01/01",
-      "url": "https://www.aljazeera.com/news/2027/1/1/iran-to-host-meeting-with-five-regional-countries-why-it-matters",
+      "url": "https://www.terra.com.br/noticias/mundo/europa/europa-comeca-2027-sob-onda-de-ciberataques-contra-governos-bancos-e-servicos-essenciais,6e06d8d8f663c851ff6f4763eb0ded2a8rz8pg5f.html",
       "youtube": [
-        "IRÃ CONVOCA CÚPULA COM PAÍSES DA REGIÃO EM MEIO A RISCOS NO ESTREITO DE HORMUZ"
+        "GOVERNOS E BANCOS EUROPEUS ENFRENTAM ONDA DE CIBERATAQUES NO INÍCIO DE DOIS MIL E VINTE E SETE"
       ],
       "thumbnail": [
-        "IRÃ CONVOCA CÚPULA COM PAÍSES DA REGIÃO EM MEIO A RISCOS NO ESTREITO DE HORMUZ"
+        "GOVERNOS E BANCOS EUROPEUS ENFRENTAM ONDA DE CIBERATAQUES NO INÍCIO DE DOIS MIL E VINTE E SETE"
       ]
     },
     {
-      "id": "n-8a185208ff94e28f51da0592",
+      "id": "n-cc28c7874e7da88ce3a8c150",
       "cat": "Mundo",
       "type": "Crises e geopolítica",
-      "title": "Rússia alerta Holanda sobre risco de se tornar parte no conflito da Ucrânia — diplomata",
+      "title": "Israel mata 13 habitantes de Gaza nas primeiras horas de 2027, segundo Defesa Civil local",
+      "source": "efe.com",
+      "date": "01/01",
+      "url": "https://efe.com/mundo/2027-01-01/israel-gaza-ataques-muertos-2/",
+      "youtube": [
+        "ISRAEL REGISTRA TREZE MORTES EM GAZA LOGO NO INÍCIO DO NOVO ANO, APONTA DEFESA CIVIL"
+      ],
+      "thumbnail": [
+        "ISRAEL REGISTRA TREZE MORTES EM GAZA LOGO NO INÍCIO DO NOVO ANO, APONTA DEFESA CIVIL"
+      ]
+    },
+    {
+      "id": "n-ee36949b902ce5e188e12bb0",
+      "cat": "Mundo",
+      "type": "Crises e geopolítica",
+      "title": "Seis ucranianos mortos durante uma trégua na qual Ucrânia e Rússia denunciam violações",
+      "source": "efe.com",
+      "date": "01/01",
+      "url": "https://efe.com/mundo/2027-01-01/rusia-ucrania-tregua-ataques/",
+      "youtube": [
+        "MESMO COM TRÉGUA, SEIS UCRANIANOS MORREM EM MEIO A TROCA DE ACUSAÇÕES SOBRE VIOLAÇÕES"
+      ],
+      "thumbnail": [
+        "MESMO COM TRÉGUA, SEIS UCRANIANOS MORREM EM MEIO A TROCA DE ACUSAÇÕES SOBRE VIOLAÇÕES"
+      ]
+    },
+    {
+      "id": "n-6cf948963ab399bb57bdb239",
+      "cat": "Mundo",
+      "type": "Notícias",
+      "title": "Houthis relatam 11 mortes em ataque aéreo saudita no Iêmen",
       "source": "tass.com",
       "date": "01/01",
-      "url": "https://tass.com/politics/2244097",
+      "url": "https://tass.com/world/2244115",
       "youtube": [
-        "RÚSSIA ADVERTE A HOLANDA SOBRE RISCO DE ENVOLVIMENTO DIRETO NO CONFLITO UCRANIANO"
+        "GRUPO HOUTHI CONFIRMA ONZE MORTES APÓS ATAQUE AÉREO SAUDITA EM TERRITÓRIO IARANITA"
       ],
       "thumbnail": [
-        "RÚSSIA ADVERTE A HOLANDA SOBRE RISCO DE ENVOLVIMENTO DIRETO NO CONFLITO UCRANIANO"
-      ]
-    },
-    {
-      "id": "n-a2f9c763bce552509c6c42d9",
-      "cat": "Mundo",
-      "type": "Crises e geopolítica",
-      "title": "Trump eleva tarifas sobre carros canadenses: por que é uma grande escalada na guerra comercial",
-      "source": "www.aljazeera.com",
-      "date": "01/01",
-      "url": "https://www.aljazeera.com/news/2027/1/1/trump-raises-canada-car-tariffs-why-its-a-major-escalation-of-trade-war?traffic_source=rss",
-      "youtube": [
-        "TRUMP AUMENTA IMPOSTOS SOBRE CARROS DO CANADÁ E AGRAVA GUERRA COMERCIAL ENTRE PAÍSES"
-      ],
-      "thumbnail": [
-        "TRUMP AUMENTA IMPOSTOS SOBRE CARROS DO CANADÁ E AGRAVA GUERRA COMERCIAL ENTRE PAÍSES"
+        "GRUPO HOUTHI CONFIRMA ONZE MORTES APÓS ATAQUE AÉREO SAUDITA EM TERRITÓRIO IARANITA"
       ]
     },
     {
       "id": "n-9fbb7ff961610d03d880d4b5",
       "cat": "Mundo",
       "type": "Crises e geopolítica",
-      "title": "Finlândia sofre grandes perdas econômicas após cortar laços com a Rússia — embaixada",
+      "title": "Finlândia sofre grandes perdas econômicas por cortar laços com a Rússia, diz embaixada",
       "source": "tass.com",
       "date": "01/01",
       "url": "https://tass.com/politics/2244099",
       "youtube": [
-        "FINLÂNDIA APONTA PREJUÍZOS ECONÔMICOS APÓS RUPTURA DIPLOMÁTICA E COMERCIAL COM A RÚSSIA"
+        "EMBAIXADA CONFIRMA IMPACTO ECONÔMICO NEGATIVO NA FINLÂNDIA APÓS RUPTURA COM A RÚSSIA"
       ],
       "thumbnail": [
-        "FINLÂNDIA APONTA PREJUÍZOS ECONÔMICOS APÓS RUPTURA DIPLOMÁTICA E COMERCIAL COM A RÚSSIA"
+        "EMBAIXADA CONFIRMA IMPACTO ECONÔMICO NEGATIVO NA FINLÂNDIA APÓS RUPTURA COM A RÚSSIA"
       ]
     },
     {
-      "id": "n-79ae1a0dc3fb6d78fdebcfc5",
-      "cat": "Mundo",
-      "type": "Crises e geopolítica",
-      "title": "Exportações sul-coreanas aumentam 68% em 2026 e atingem recorde devido aos chips",
-      "source": "efe.com",
-      "date": "01/01",
-      "url": "https://efe.com/economia/2027-01-01/exportaciones-surcoreanas-2026/",
-      "youtube": [
-        "EXPORTAÇÕES DE CHIPS PELA COREIA DO SUL BATEM RECORDE HISTÓRICO APÓS CRESCIMENTO DE 68%"
-      ],
-      "thumbnail": [
-        "EXPORTAÇÕES DE CHIPS PELA COREIA DO SUL BATEM RECORDE HISTÓRICO APÓS CRESCIMENTO DE 68%"
-      ]
-    },
-    {
-      "id": "n-af0650f74b5339c9c98f9f36",
+      "id": "n-d7e84c9b085e6a533db6c04b",
       "cat": "Mundo",
       "type": "Notícias",
-      "title": "União Europeia proíbe importação de gás natural liquefeito da Rússia",
-      "source": "www.terra.com.br",
+      "title": "Japão financia mineração de terras raras no fundo do mar para reduzir dependência da China",
+      "source": "www.dw.com",
       "date": "01/01",
-      "url": "https://www.terra.com.br/economia/uniao-europeia-proibe-importacao-de-gas-natural-liquefeito-da-russia,cb3c8d6efd9622f3744460bb94c4e292puqq8wdf.html",
+      "url": "https://www.dw.com/en/can-japan-break-chinas-grip-on-rare-earths/a-80330758?maca=en-rss-en-top-1022-rdf",
       "youtube": [
-        "UNIÃO EUROPEIA VETA COMPRA DE GÁS NATURAL LIQUEFEITO ORIUNDO DA RÚSSIA NA REGIÃO"
+        "JAPÃO INVESTE EM MINERAÇÃO NO LEITO MARINHO PARA DIMINUIR DEPENDÊNCIA ESTRATÉGICA DA CHINA"
       ],
       "thumbnail": [
-        "UNIÃO EUROPEIA VETA COMPRA DE GÁS NATURAL LIQUEFEITO ORIUNDO DA RÚSSIA NA REGIÃO"
-      ]
-    },
-    {
-      "id": "n-1bcd59d1547c055ebde9f523",
-      "cat": "Mundo",
-      "type": "Notícias",
-      "title": "Vale do México e Guadalajara inauguram 2027 com sua primeira contingência ambiental",
-      "source": "elpais.com",
-      "date": "01/01",
-      "url": "https://elpais.com/mexico/2027-01-01/el-valle-de-mexico-y-guadalajara-inauguran-2027-con-su-primera-contingencia-ambiental.html",
-      "youtube": [
-        "MÉXICO INICIA 2027 SOB ALERTA DE POLUIÇÃO COM CONTINGÊNCIA AMBIENTAL EM GRANDES CIDADES"
-      ],
-      "thumbnail": [
-        "MÉXICO INICIA 2027 SOB ALERTA DE POLUIÇÃO COM CONTINGÊNCIA AMBIENTAL EM GRANDES CIDADES"
-      ]
-    },
-    {
-      "id": "n-8cc8a24008ea66280db27bce",
-      "cat": "Mundo",
-      "type": "Notícias",
-      "title": "Canadá ameaça com represálias pelo imposto de 35% dos Estados Unidos sobre seus automóveis",
-      "source": "efe.com",
-      "date": "01/01",
-      "url": "https://efe.com/economia/2027-01-01/canada-amenaza-represalias-arancel-estados-unidos-automoviles/",
-      "youtube": [
-        "CANADÁ PROMETE REPRESÁLIAS APÓS EUA IMPOR TARIFA DE 35% SOBRE AUTOMÓVEIS ESTRANGEIROS"
-      ],
-      "thumbnail": [
-        "CANADÁ PROMETE REPRESÁLIAS APÓS EUA IMPOR TARIFA DE 35% SOBRE AUTOMÓVEIS ESTRANGEIROS"
+        "JAPÃO INVESTE EM MINERAÇÃO NO LEITO MARINHO PARA DIMINUIR DEPENDÊNCIA ESTRATÉGICA DA CHINA"
       ]
     }
   ],
   "photos": {
-    "n-6047aa12aba64dad890a9d04": {
+    "n-962ceb14e55fcae9825fc45a": {
       "unavailable": true
     },
-    "n-d3bc7429e331e5b97ec00447": {
-      "unavailable": true
-    },
-    "n-9a4277ab9b2176b7b5ac77de": {
-      "unavailable": true
-    },
-    "n-2042e71f7dd07b86f2d78635": {
-      "unavailable": true
-    },
-    "n-40ec04e73c9fdd5b0d755cde": {
-      "unavailable": true
-    },
-    "n-0c6831eaf5a5f78085ceb328": {
-      "unavailable": true
-    },
-    "n-c1bfeb2f1df560eb0157cae6": {
-      "unavailable": true
-    },
-    "n-adec4241e6f324507f6bcb4b": {
+    "n-a89cb1193bb41507229e20be": {
       "unavailable": true
     },
     "n-7271d52ed80cf9124eefc0f8": {
       "unavailable": true
     },
-    "n-92fd0eb71fac91b2ed219d6b": {
+    "n-ecd02ee8c04ce215b610a088": {
       "unavailable": true
     },
-    "n-44b461d5e754ed178c593971": {
+    "n-cc5f076788d2967cf6c429bb": {
+      "unavailable": true
+    },
+    "n-db10a74f2937885b7939a5a2": {
+      "unavailable": true
+    },
+    "n-90b2eea522fb8bef87479e2b": {
+      "unavailable": true
+    },
+    "n-ffb1d805dfbaf120a10ebc30": {
+      "unavailable": true
+    },
+    "n-f0f6d34e23a5ade362bc02c3": {
+      "unavailable": true
+    },
+    "n-89c405642f2d6f288ebd28cd": {
+      "unavailable": true
+    },
+    "n-2784b5314568afa8a46f8d8c": {
+      "unavailable": true
+    },
+    "n-74d7084438db69c99525c631": {
+      "unavailable": true
+    },
+    "n-6047aa12aba64dad890a9d04": {
       "unavailable": true
     },
     "n-23d53488c9864434b527096b": {
       "unavailable": true
     },
-    "n-107b9f16097f52e405d58ea7": {
+    "n-772fbe6a57fd8ccaf8225d85": {
       "unavailable": true
     },
-    "n-b135ef0fbb688cf7928cd12a": {
+    "n-67cc829af22528ddf2a63dd9": {
       "unavailable": true
     },
-    "n-8a185208ff94e28f51da0592": {
+    "n-cc28c7874e7da88ce3a8c150": {
       "unavailable": true
     },
-    "n-a2f9c763bce552509c6c42d9": {
+    "n-ee36949b902ce5e188e12bb0": {
+      "unavailable": true
+    },
+    "n-6cf948963ab399bb57bdb239": {
       "unavailable": true
     },
     "n-9fbb7ff961610d03d880d4b5": {
       "unavailable": true
     },
-    "n-79ae1a0dc3fb6d78fdebcfc5": {
-      "unavailable": true
-    },
-    "n-af0650f74b5339c9c98f9f36": {
-      "unavailable": true
-    },
-    "n-1bcd59d1547c055ebde9f523": {
-      "unavailable": true
-    },
-    "n-8cc8a24008ea66280db27bce": {
+    "n-d7e84c9b085e6a533db6c04b": {
       "unavailable": true
     }
   },
