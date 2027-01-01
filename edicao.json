@@ -2,46 +2,108 @@
   "schema": 1,
   "status": "publicada",
   "date": "2027-01-01",
-  "updatedAt": "2027-01-01T08:02:54.607897-03:00",
-  "lead": "n-095310740473b67deb334d54",
+  "updatedAt": "2027-01-01T09:02:55.022898-03:00",
+  "lead": "n-a9a9d18228733c4866bc14d3",
   "cover": [
-    "n-1cd8bab25662f85c30803ca2",
-    "n-5c80cfd006d6c80283c4b6dc",
-    "n-1c92ba4aa67e9c51d3385fdf",
-    "n-0b8e93fc6658fc71dcbc15e6",
+    "n-f7caea68603c4cd88d7de0d4",
+    "n-656b49c6f8a5eae26dc65a59",
+    "n-7d8bbb221de107a51ba6f6dd",
     "n-095310740473b67deb334d54",
-    "n-9b213d8bd885439646e9714f",
-    "n-ba430f840f9524958d2b4bf6",
+    "n-a9a9d18228733c4866bc14d3",
+    "n-96efecb7fe0dc29674c5e457",
+    "n-a841fe578428b6961204e53d",
     "n-3994f8f21945f7c4cb3aeb6e",
-    "n-d88db09c82569082a10dd46e"
+    "n-8be2c2a02470aa3d7c3ef287"
   ],
   "daily": {
     "Brasil": [
-      "n-095310740473b67deb334d54",
-      "n-1cd8bab25662f85c30803ca2",
-      "n-5c80cfd006d6c80283c4b6dc",
-      "n-1c92ba4aa67e9c51d3385fdf",
-      "n-0b8e93fc6658fc71dcbc15e6"
+      "n-a9a9d18228733c4866bc14d3",
+      "n-f7caea68603c4cd88d7de0d4",
+      "n-656b49c6f8a5eae26dc65a59",
+      "n-7d8bbb221de107a51ba6f6dd",
+      "n-095310740473b67deb334d54"
     ],
     "Mundo": [
-      "n-9b213d8bd885439646e9714f",
-      "n-ba430f840f9524958d2b4bf6",
+      "n-96efecb7fe0dc29674c5e457",
+      "n-a841fe578428b6961204e53d",
       "n-3994f8f21945f7c4cb3aeb6e",
-      "n-d88db09c82569082a10dd46e",
-      "n-8cc8a24008ea66280db27bce"
+      "n-8be2c2a02470aa3d7c3ef287",
+      "n-d88db09c82569082a10dd46e"
     ]
   },
   "videoTitles": [
-    "LULA INICIA MANDATO COM VAGAS EM TRIBUNAIS / CRISE NA EVERGRANDE AGITA ECONOMIA GLOBAL",
-    "GOVERNO LULA ENFRENTA DÉFICIT DE PROMESSAS / CUBA REAGE APÓS ATAQUE AMERICANO"
+    "LULA RECONFIGURA MINISTÉRIOS E EUA ELEVAM TARIFAS CONTRA O CANADÁ",
+    "GUERRA NA UCRÂNIA E A FALÊNCIA DA EVERGRANDE NA CHINA",
+    "ELEIÇÕES GLOBAIS DE 2027 E O NOVO CENÁRIO DA SEGURANÇA NO IRÃ",
+    "IMPACTO DAS TARIFAS AMERICANAS E O FUTURO DA SEGURANÇA NO BRASIL"
   ],
   "coverThumbnails": [
-    "LULA COMEÇA QUARTO MANDATO COM DESAFIOS EM TRIBUNAIS E COBRANÇA POR DIVERSIDADE",
-    "CASTRO PROMETE SUPERAÇÃO DE CUBA APÓS SOFRER ATAQUE MILITAR DOS ESTADOS UNIDOS",
-    "FAMÍLIAS ENDIVIDADAS IMPEDEM QUE ESTÍMULOS ECONÔMICOS DE LULA AQUEÇAM O CONSUMO",
-    "JUSTIÇA DA CHINA DECRETA FALÊNCIA DA GIGANTE IMOBILIÁRIA EVERGRANDE APÓS CRISE"
+    "LULA ANUNCIA MUDANÇAS ESTRATÉGICAS NA ESPLANADA PARA SEU QUARTO MANDATO",
+    "GUERRA COMERCIAL: ESTADOS UNIDOS AUMENTAM TARIFAS SOBRE CARROS DO CANADÁ",
+    "MUNDO EM VOTAÇÃO: AS SEIS ELEIÇÕES QUE PODEM MUDAR A ECONOMIA DO BRASIL",
+    "TRÉGUA DESCUMPRIDA: RÚSSIA E UCRÂNIA REGISTRAM NOVAS MORTES DE CIVIS"
   ],
   "news": [
+    {
+      "id": "n-a9a9d18228733c4866bc14d3",
+      "cat": "Brasil",
+      "type": "Política e instituições",
+      "title": "Lula redesenha ministérios para o quarto mandato; veja quem ganha e quem perde espaço",
+      "source": "www.terra.com.br",
+      "date": "01/01",
+      "url": "https://www.terra.com.br/noticias/brasil/politica/lula-redesenha-ministerios-para-o-quarto-mandato-veja-quem-ganha-e-quem-perde-espaco,3265cfaba368b6df5941760dab206c00v3g0cw9y.html",
+      "youtube": [
+        "LULA REORGANIZA MINISTÉRIOS NO QUARTO MANDATO DEFININDO NOVOS NOMES E PERDAS DE ESPAÇO POLÍTICO"
+      ],
+      "thumbnail": [
+        "LULA REORGANIZA MINISTÉRIOS NO QUARTO MANDATO DEFININDO NOVOS NOMES E PERDAS DE ESPAÇO POLÍTICO"
+      ]
+    },
+    {
+      "id": "n-f7caea68603c4cd88d7de0d4",
+      "cat": "Brasil",
+      "type": "Política e instituições",
+      "title": "De Milei à França, 6 eleições de 2027 que podem afetar o Brasil e os mercados",
+      "source": "www.infomoney.com.br",
+      "date": "01/01",
+      "url": "https://www.infomoney.com.br/mundo/de-milei-a-franca-6-eleicoes-de-2027-que-podem-afetar-o-brasil-e-os-mercados/",
+      "youtube": [
+        "SEIS ELEIÇÕES INTERNACIONAIS DE 2027 QUE DEVEM IMPACTAR A ECONOMIA E O BRASIL ESTE ANO"
+      ],
+      "thumbnail": [
+        "SEIS ELEIÇÕES INTERNACIONAIS DE 2027 QUE DEVEM IMPACTAR A ECONOMIA E O BRASIL ESTE ANO"
+      ]
+    },
+    {
+      "id": "n-656b49c6f8a5eae26dc65a59",
+      "cat": "Brasil",
+      "type": "Política e instituições",
+      "title": "Segurança pública em 2027: o que o governo pode mudar no combate às facções?",
+      "source": "www.infomoney.com.br",
+      "date": "01/01",
+      "url": "https://www.infomoney.com.br/politica/seguranca-publica-em-2027-o-que-o-governo-pode-mudar-no-combate-as-faccoes/",
+      "youtube": [
+        "GOVERNO AVALIA NOVAS ESTRATÉGIAS PARA COMBATER FACÇÕES CRIMINOSAS NO PAÍS AO LONGO DE 2027"
+      ],
+      "thumbnail": [
+        "GOVERNO AVALIA NOVAS ESTRATÉGIAS PARA COMBATER FACÇÕES CRIMINOSAS NO PAÍS AO LONGO DE 2027"
+      ]
+    },
+    {
+      "id": "n-7d8bbb221de107a51ba6f6dd",
+      "cat": "Brasil",
+      "type": "Notícias",
+      "title": "LCIs e LCAs passam a pagar IR de 5% a partir desta sexta-feira (1º); entenda o que muda",
+      "source": "www1.folha.uol.com.br",
+      "date": "01/01",
+      "url": "https://www1.folha.uol.com.br/mercado/2027/01/lcis-e-lcas-passam-a-pagar-ir-de-5-a-partir-desta-sexta-feira-1o-entenda-o-que-muda.shtml",
+      "youtube": [
+        "INVESTIMENTOS EM LCIS E LCAS AGORA POSSUEM IMPOSTO DE RENDA DE CINCO POR CENTO NO BRASIL"
+      ],
+      "thumbnail": [
+        "INVESTIMENTOS EM LCIS E LCAS AGORA POSSUEM IMPOSTO DE RENDA DE CINCO POR CENTO NO BRASIL"
+      ]
+    },
     {
       "id": "n-095310740473b67deb334d54",
       "cat": "Brasil",
@@ -51,25 +113,10 @@
       "date": "01/01",
       "url": "https://www.estadao.com.br/politica/lula-inicia-4-mandato-com-vagas-abertas-em-tribunais-e-cobranca-por-igualdade-de-genero/",
       "youtube": [
-        "LULA INICIA QUARTO MANDATO COM VAGAS EM TRIBUNAIS E COBRANÇA POR EQUIDADE DE GÊNERO NO GOVERNO"
+        "PRESIDENTE LULA COMEÇA NOVO MANDATO COM DESAFIOS EM TRIBUNAIS E PRESSÃO POR MAIS MULHERES"
       ],
       "thumbnail": [
-        "LULA INICIA QUARTO MANDATO COM VAGAS EM TRIBUNAIS E COBRANÇA POR EQUIDADE DE GÊNERO NO GOVERNO"
-      ]
-    },
-    {
-      "id": "n-1cd8bab25662f85c30803ca2",
-      "cat": "Brasil",
-      "type": "Política e instituições",
-      "title": "Lula 4 vai começar com promessas ainda não cumpridas de terceiro mandato",
-      "source": "noticias.uol.com.br",
-      "date": "01/01",
-      "url": "https://noticias.uol.com.br/politica/ultimas-noticias/2027/01/01/lula-4-dara-inicio-com-promessas-nao-cumpridas-de-2023.ghtm",
-      "youtube": [
-        "LULA INICIA NOVO MANDATO COM DESAFIO DE CUMPRIR PROMESSAS PENDENTES DO GOVERNO ANTERIOR"
-      ],
-      "thumbnail": [
-        "LULA INICIA NOVO MANDATO COM DESAFIO DE CUMPRIR PROMESSAS PENDENTES DO GOVERNO ANTERIOR"
+        "PRESIDENTE LULA COMEÇA NOVO MANDATO COM DESAFIOS EM TRIBUNAIS E PRESSÃO POR MAIS MULHERES"
       ]
     },
     {
@@ -81,10 +128,10 @@
       "date": "01/01",
       "url": "https://www.estadao.com.br/politica/coluna-do-estadao/o-premio-de-consolacao-que-marina-silva-pode-receber-de-lula/",
       "youtube": [
-        "MARINA SILVA PODE GANHAR CARGO DE CONSOLAÇÃO APÓS MUDANÇAS NO QUADRO MINISTERIAL DE LULA"
+        "POSSÍVEL NOVO CARGO PARA MARINA SILVA APÓS SAÍDA DO MINISTÉRIO DO MEIO AMBIENTE NO GOVERNO"
       ],
       "thumbnail": [
-        "MARINA SILVA PODE GANHAR CARGO DE CONSOLAÇÃO APÓS MUDANÇAS NO QUADRO MINISTERIAL DE LULA"
+        "POSSÍVEL NOVO CARGO PARA MARINA SILVA APÓS SAÍDA DO MINISTÉRIO DO MEIO AMBIENTE NO GOVERNO"
       ]
     },
     {
@@ -96,25 +143,10 @@
       "date": "01/01",
       "url": "https://www.estadao.com.br/economia/estimulos-do-governo-esbarram-em-dividas-e-nao-impulsionam-o-consumo/",
       "youtube": [
-        "ENDIVIDAMENTO DAS FAMÍLIAS LIMITA EFICÁCIA DE ESTÍMULOS ECONÔMICOS ADOTADOS PELO GOVERNO"
+        "MEDIDAS DE ESTÍMULO DO GOVERNO FALHAM AO TENTAR IMPULSIONAR CONSUMO EM MEIO AO ENDIVIDAMENTO"
       ],
       "thumbnail": [
-        "ENDIVIDAMENTO DAS FAMÍLIAS LIMITA EFICÁCIA DE ESTÍMULOS ECONÔMICOS ADOTADOS PELO GOVERNO"
-      ]
-    },
-    {
-      "id": "n-0b8e93fc6658fc71dcbc15e6",
-      "cat": "Brasil",
-      "type": "Política e instituições",
-      "title": "Fachin atende governo e suspende R$ 1,2 bilhão em precatórios",
-      "source": "www.gazetadopovo.com.br",
-      "date": "31/12",
-      "url": "https://www.gazetadopovo.com.br/republica/fachin-acolhe-pedido-do-governo-lula-e-suspende-r-12-bilhao-em-precatorios/",
-      "youtube": [
-        "MINISTRO FACHIN SUSPENDE PAGAMENTO DE PRECATÓRIOS APÓS PEDIDO DO GOVERNO FEDERAL"
-      ],
-      "thumbnail": [
-        "MINISTRO FACHIN SUSPENDE PAGAMENTO DE PRECATÓRIOS APÓS PEDIDO DO GOVERNO FEDERAL"
+        "MEDIDAS DE ESTÍMULO DO GOVERNO FALHAM AO TENTAR IMPULSIONAR CONSUMO EM MEIO AO ENDIVIDAMENTO"
       ]
     },
     {
@@ -126,115 +158,85 @@
       "date": "01/01",
       "url": "https://economia.uol.com.br/noticias/redacao/2027/01/01/petroleo-e-exportacao-devem-ajudar-o-pib-em-2027-mas-ha-risco-de-recessao.htm",
       "youtube": [
-        "EXPORTAÇÕES E SETOR DE PETRÓLEO SÃO APOSTAS PARA O PIB EM 2027 EM MEIO A RISCO RECESSIVO"
+        "PROJEÇÕES PARA O PIB BRASILEIRO EM 2027 INDICAM FORÇA DAS EXPORTAÇÕES MAS ALERTA DE QUEDA"
       ],
       "thumbnail": [
-        "EXPORTAÇÕES E SETOR DE PETRÓLEO SÃO APOSTAS PARA O PIB EM 2027 EM MEIO A RISCO RECESSIVO"
+        "PROJEÇÕES PARA O PIB BRASILEIRO EM 2027 INDICAM FORÇA DAS EXPORTAÇÕES MAS ALERTA DE QUEDA"
       ]
     },
     {
-      "id": "n-d163b1bffe1f1d8cde7d666c",
+      "id": "n-4e634d79d3194142a4f8330c",
       "cat": "Brasil",
       "type": "Notícias",
-      "title": "LCI e LCA pagam IR a partir desta sexta (1º); veja o que muda nos papéis",
-      "source": "economia.uol.com.br",
+      "title": "Do presidente ao goleiro: América muda quase tudo para tentar se reerguer em 2027",
+      "source": "www.otempo.com.br",
       "date": "01/01",
-      "url": "https://economia.uol.com.br/noticias/redacao/2027/01/01/lci-e-lca-terao-imposto-de-5-em-2027-veja-quem-segue-isento.ghtm",
+      "url": "https://www.otempo.com.br/sports/america/2027/1/1/do-presidente-ao-goleiro-america-muda-quase-tudo-para-tentar-se-reerguer-em-2027",
       "youtube": [
-        "INVESTIMENTOS EM LCI E LCA PASSAM A TER TRIBUTAÇÃO DE IMPOSTO DE RENDA NESTA SEXTA-FEIRA"
+        "AMÉRICA MINEIRA PASSA POR REFORMULAÇÃO TOTAL NA GESTÃO E ELENCO BUSCANDO REAÇÃO EM 2027"
       ],
       "thumbnail": [
-        "INVESTIMENTOS EM LCI E LCA PASSAM A TER TRIBUTAÇÃO DE IMPOSTO DE RENDA NESTA SEXTA-FEIRA"
+        "AMÉRICA MINEIRA PASSA POR REFORMULAÇÃO TOTAL NA GESTÃO E ELENCO BUSCANDO REAÇÃO EM 2027"
       ]
     },
     {
-      "id": "n-93edc6be100736d933344767",
-      "cat": "Brasil",
-      "type": "Protestos e conflitos sociais",
-      "title": "BRB suspende transações via Pix após invasão hacker",
-      "source": "www.gazetadopovo.com.br",
-      "date": "31/12",
-      "url": "https://www.gazetadopovo.com.br/republica/brb-suspende-transacoes-via-pix-apos-invasao-hacker/",
-      "youtube": [
-        "BANCO BRB INTERROMPE OPERAÇÕES VIA PIX APÓS SOFRER ATAQUE CIBERNÉTICO EM SUA PLATAFORMA"
-      ],
-      "thumbnail": [
-        "BANCO BRB INTERROMPE OPERAÇÕES VIA PIX APÓS SOFRER ATAQUE CIBERNÉTICO EM SUA PLATAFORMA"
-      ]
-    },
-    {
-      "id": "n-7567f64849882da6f93c73ff",
+      "id": "n-c590f4f9846e5596cc9791f7",
       "cat": "Brasil",
       "type": "Notícias",
-      "title": "Norte concentra 58% do dinheiro apreendido pela PF em casos eleitorais",
-      "source": "noticias.uol.com.br",
+      "title": "Calendário da inovação 2027: veja quais são os principais eventos de tecnologia e negócios deste ano",
+      "source": "valor.globo.com",
       "date": "01/01",
-      "url": "https://noticias.uol.com.br/colunas/artur-rodrigues/2027/01/01/norte-concentra-58-do-dinheiro-apreendido-pela-pf-em-casos-eleitorais.htm",
+      "url": "https://valor.globo.com/inovacao/noticia/2027/01/01/calendario-da-inovacao-2027-veja-quais-sao-os-principais-eventos-de-tecnologia-e-negocios-deste-ano.ghtml",
       "youtube": [
-        "REGIÃO NORTE REÚNE MAIORIA DOS RECURSOS FINANCEIROS APREENDIDOS PELA POLÍCIA EM CRIMES ELEITORAIS"
+        "PRINCIPAIS EVENTOS DE TECNOLOGIA E INOVAÇÃO AGENDADOS PARA O SETOR EMPRESARIAL EM 2027"
       ],
       "thumbnail": [
-        "REGIÃO NORTE REÚNE MAIORIA DOS RECURSOS FINANCEIROS APREENDIDOS PELA POLÍCIA EM CRIMES ELEITORAIS"
+        "PRINCIPAIS EVENTOS DE TECNOLOGIA E INOVAÇÃO AGENDADOS PARA O SETOR EMPRESARIAL EM 2027"
       ]
     },
     {
-      "id": "n-11a05af8287f191e032765af",
+      "id": "n-37562df3e54472f07d429fad",
       "cat": "Brasil",
       "type": "Notícias",
-      "title": "Queimadas no Amapá: Ibama aplica R$ 10 milhões em multas",
-      "source": "g1.globo.com",
+      "title": "Dez acontecimentos que marcaram o setor automotivo no Brasil e no mundo",
+      "source": "www.terra.com.br",
       "date": "01/01",
-      "url": "https://g1.globo.com/ap/amapa/noticia/2027/01/01/ibama-aplica-mais-de-r-10-milhoes-em-multas-por-queimadas-no-ap-e-alerta-para-vulnerabilidade-em-areas-indigenas.ghtml",
+      "url": "https://www.terra.com.br/noticias/dez-acontecimentos-que-marcaram-o-setor-automotivo-no-brasil-e-no-mundo,c791c1541b97c9420cb70a439b16f27es39i4e55.html",
       "youtube": [
-        "IBAMA APLICA MULTAS MILIONÁRIAS POR QUEIMADAS REGISTRADAS NO ESTADO DO AMAPÁ"
+        "BALANÇO DOS DEZ PRINCIPAIS FATOS QUE MOLDARAM A INDÚSTRIA AUTOMOTIVA NO ANO QUE PASSOU"
       ],
       "thumbnail": [
-        "IBAMA APLICA MULTAS MILIONÁRIAS POR QUEIMADAS REGISTRADAS NO ESTADO DO AMAPÁ"
+        "BALANÇO DOS DEZ PRINCIPAIS FATOS QUE MOLDARAM A INDÚSTRIA AUTOMOTIVA NO ANO QUE PASSOU"
       ]
     },
     {
-      "id": "n-f6560e8e772d48a8cba3d114",
-      "cat": "Brasil",
-      "type": "Notícias",
-      "title": "Secretaria da Mulher do estado de SP receberá menos de 0,01% do orçamento de 2027",
-      "source": "g1.globo.com",
-      "date": "01/01",
-      "url": "https://g1.globo.com/sp/sao-paulo/noticia/2027/01/01/secretaria-da-mulher-do-estado-de-sp-recebera-menos-de-001percent-do-orcamento-de-2027.ghtml",
-      "youtube": [
-        "ORÇAMENTO DA SECRETARIA DA MULHER EM SÃO PAULO É MÍNIMO PARA O ANO DE 2027"
-      ],
-      "thumbnail": [
-        "ORÇAMENTO DA SECRETARIA DA MULHER EM SÃO PAULO É MÍNIMO PARA O ANO DE 2027"
-      ]
-    },
-    {
-      "id": "n-9b213d8bd885439646e9714f",
+      "id": "n-96efecb7fe0dc29674c5e457",
       "cat": "Mundo",
       "type": "Crises e geopolítica",
-      "title": "Castro diz que Cuba pode ‘superar todos os obstáculos’ em primeira mensagem desde ataque dos EUA",
+      "title": "EUA aumentam tarifa sobre automóveis canadenses para 35%, intensificando guerra comercial",
       "source": "www.straitstimes.com",
       "date": "01/01",
-      "url": "https://www.straitstimes.com/world/raul-castro-says-cuba-can-overcome-all-obstacles-in-first-remarks-since-us-attack",
+      "url": "https://www.straitstimes.com/world/united-states/us-raises-tariff-on-canadian-passenger-vehicles-to-35-from-25",
       "youtube": [
-        "CASTRO PROMETE SUPERAÇÃO DE OBSTÁCULOS APÓS ATAQUE DOS ESTADOS UNIDOS CONTRA CUBA"
+        "EUA ELEVAM TARIFAS PARA CARROS CANADENSES E ACIRRAM TENSÃO COMERCIAL ENTRE OS DOIS PAÍSES"
       ],
       "thumbnail": [
-        "CASTRO PROMETE SUPERAÇÃO DE OBSTÁCULOS APÓS ATAQUE DOS ESTADOS UNIDOS CONTRA CUBA"
+        "EUA ELEVAM TARIFAS PARA CARROS CANADENSES E ACIRRAM TENSÃO COMERCIAL ENTRE OS DOIS PAÍSES"
       ]
     },
     {
-      "id": "n-ba430f840f9524958d2b4bf6",
+      "id": "n-a841fe578428b6961204e53d",
       "cat": "Mundo",
       "type": "Crises e geopolítica",
-      "title": "Rússia mata seis em violação do cessar-fogo, diz Ucrânia",
-      "source": "www.straitstimes.com",
+      "title": "Ucrânia relata seis civis mortos durante trégua de Ano Novo com a Rússia",
+      "source": "www.aljazeera.com",
       "date": "01/01",
-      "url": "https://www.straitstimes.com/world/europe/russia-kills-six-in-violation-of-ceasefire-ukraine-says",
+      "url": "https://www.aljazeera.com/news/2027/1/1/ukraine-reports-six-civilians-killed-during-new-year-truce-with-russia?traffic_source=rss",
       "youtube": [
-        "VIOLAÇÃO DE CESSAR-FOGO PELA RÚSSIA DEIXA SEIS PESSOAS MORTAS SEGUNDO GOVERNO UCRANIANO"
+        "TRÉGUA DE ANO NOVO É VIOLADA COM MORTE DE SEIS CIVIS EM CONFLITO NA UCRÂNIA"
       ],
       "thumbnail": [
-        "VIOLAÇÃO DE CESSAR-FOGO PELA RÚSSIA DEIXA SEIS PESSOAS MORTAS SEGUNDO GOVERNO UCRANIANO"
+        "TRÉGUA DE ANO NOVO É VIOLADA COM MORTE DE SEIS CIVIS EM CONFLITO NA UCRÂNIA"
       ]
     },
     {
@@ -246,123 +248,132 @@
       "date": "01/01",
       "url": "https://www.straitstimes.com/business/china-court-declares-evergrandes-main-property-unit-bankrupt",
       "youtube": [
-        "JUSTIÇA CHINESA DECRETA FALÊNCIA DA PRINCIPAL SUBSIDIÁRIA IMOBILIÁRIA DA EVERGRANDE"
+        "JUSTIÇA CHINESA DECRETA FALÊNCIA DA PRINCIPAL UNIDADE IMOBILIÁRIA DA GIGANTE EVERGRANDE"
       ],
       "thumbnail": [
-        "JUSTIÇA CHINESA DECRETA FALÊNCIA DA PRINCIPAL SUBSIDIÁRIA IMOBILIÁRIA DA EVERGRANDE"
+        "JUSTIÇA CHINESA DECRETA FALÊNCIA DA PRINCIPAL UNIDADE IMOBILIÁRIA DA GIGANTE EVERGRANDE"
+      ]
+    },
+    {
+      "id": "n-8be2c2a02470aa3d7c3ef287",
+      "cat": "Mundo",
+      "type": "Crises e geopolítica",
+      "title": "Irã sediará chanceleres de cinco nações para conversas sobre segurança regional",
+      "source": "www.aljazeera.com",
+      "date": "01/01",
+      "url": "https://www.aljazeera.com/news/2027/1/1/iran-to-host-foreign-ministers-of-five-nations-for-regional-security-talks?traffic_source=rss",
+      "youtube": [
+        "IRÃ RECEBE MINISTROS DE CINCO NAÇÕES PARA DEBATER SEGURANÇA NA REGIÃO DO ORIENTE MÉDIO"
+      ],
+      "thumbnail": [
+        "IRÃ RECEBE MINISTROS DE CINCO NAÇÕES PARA DEBATER SEGURANÇA NA REGIÃO DO ORIENTE MÉDIO"
       ]
     },
     {
       "id": "n-d88db09c82569082a10dd46e",
       "cat": "Mundo",
       "type": "Notícias",
-      "title": "Pequim promete ‘contramedidas’ após os EUA proibirem vendas de carros chineses",
+      "title": "Pequim promete 'contramedidas' após os EUA proibirem vendas de carros chineses",
       "source": "www.channelnewsasia.com",
       "date": "01/01",
       "url": "https://www.channelnewsasia.com/east-asia/us-chinese-car-sales-ban-beijing-countermeasures-6745651",
       "youtube": [
-        "CHINA AMEAÇA RETALIAR ESTADOS UNIDOS APÓS BLOQUEIO NA VENDA DE CARROS CHINESES"
+        "CHINA PROMETE RETALIAÇÃO CONTRA EUA APÓS VETO A VENDAS DE VEÍCULOS DE FABRICAÇÃO CHINESA"
       ],
       "thumbnail": [
-        "CHINA AMEAÇA RETALIAR ESTADOS UNIDOS APÓS BLOQUEIO NA VENDA DE CARROS CHINESES"
+        "CHINA PROMETE RETALIAÇÃO CONTRA EUA APÓS VETO A VENDAS DE VEÍCULOS DE FABRICAÇÃO CHINESA"
       ]
     },
     {
-      "id": "n-8cc8a24008ea66280db27bce",
-      "cat": "Mundo",
-      "type": "Notícias",
-      "title": "Canadá ameaça represálias por tarifa de 35% dos EUA sobre seus automóveis",
-      "source": "efe.com",
-      "date": "01/01",
-      "url": "https://efe.com/economia/2027-01-01/canada-amenaza-represalias-arancel-estados-unidos-automoviles/",
-      "youtube": [
-        "CANADÁ PROMETE REPRESÁLIAS APÓS TAXAÇÃO AMERICANA DE TRINTA E CINCO POR CENTO EM AUTOMÓVEIS"
-      ],
-      "thumbnail": [
-        "CANADÁ PROMETE REPRESÁLIAS APÓS TAXAÇÃO AMERICANA DE TRINTA E CINCO POR CENTO EM AUTOMÓVEIS"
-      ]
-    },
-    {
-      "id": "n-fa329fc51efb3a7e41046ddb",
+      "id": "n-9b213d8bd885439646e9714f",
       "cat": "Mundo",
       "type": "Crises e geopolítica",
-      "title": "Irã decifra código de bunker dos EUA? Fortaleza nuclear de Teerã desafia o Pentágono",
-      "source": "timesofindia.indiatimes.com",
+      "title": "Castro diz que Cuba pode 'superar todos os obstáculos' em primeira mensagem desde ataque dos EUA",
+      "source": "www.straitstimes.com",
       "date": "01/01",
-      "url": "https://timesofindia.indiatimes.com/home/videos/iran-cracks-americas-bunker-buster-code-tehrans-nuclear-fortress-poses-new-pentagon-puzzle/videoshow/137220842.cms",
+      "url": "https://www.straitstimes.com/world/raul-castro-says-cuba-can-overcome-all-obstacles-in-first-remarks-since-us-attack",
       "youtube": [
-        "FORTALEZA NUCLEAR DO IRÃ DESAFIA TECNOLOGIA DE COMBATE DO PENTÁGONO AMERICANO"
+        "CASTRO PROMETE SUPERAÇÃO DE OBSTÁCULOS APÓS ATAQUE DOS EUA EM MENSAGEM AOS CUBANOS"
       ],
       "thumbnail": [
-        "FORTALEZA NUCLEAR DO IRÃ DESAFIA TECNOLOGIA DE COMBATE DO PENTÁGONO AMERICANO"
+        "CASTRO PROMETE SUPERAÇÃO DE OBSTÁCULOS APÓS ATAQUE DOS EUA EM MENSAGEM AOS CUBANOS"
       ]
     },
     {
       "id": "n-79ae1a0dc3fb6d78fdebcfc5",
       "cat": "Mundo",
       "type": "Crises e geopolítica",
-      "title": "Exportações sul-coreanas aumentam 68% em 2026 e atingem seu máximo histórico devido aos chips",
+      "title": "Exportações sul-coreanas aumentam 68% em 2026 e atingem máximo histórico devido aos chips",
       "source": "efe.com",
       "date": "01/01",
       "url": "https://efe.com/economia/2027-01-01/exportaciones-surcoreanas-2026/",
       "youtube": [
-        "EXPORTAÇÕES DE CHIPS FAZEM COREIA DO SUL ALCANÇAR MARCA HISTÓRICA NO ANO DE 2026"
+        "EXPORTAÇÕES DE CHIPS PELA COREIA DO SUL BATEM RECORDE E CRESCEM SESSENTA E OITO POR CENTO"
       ],
       "thumbnail": [
-        "EXPORTAÇÕES DE CHIPS FAZEM COREIA DO SUL ALCANÇAR MARCA HISTÓRICA NO ANO DE 2026"
+        "EXPORTAÇÕES DE CHIPS PELA COREIA DO SUL BATEM RECORDE E CRESCEM SESSENTA E OITO POR CENTO"
       ]
     },
     {
-      "id": "n-a5ed04b39058daac72cb34d4",
+      "id": "n-223508c3e256c097a49f47a2",
       "cat": "Mundo",
-      "type": "Crises e geopolítica",
-      "title": "Guerra Rússia-Ucrânia: quão surpreendente foi a situação de 2026 e como ela se desenvolverá em 2027?",
-      "source": "www.bbc.com",
-      "date": "31/12",
-      "url": "https://www.bbc.com/zhongwen/articles/cq8eep1234jzo/simp",
-      "youtube": [
-        "BALANÇO DA GUERRA NA UCRÂNIA EM 2026 E AS PERSPECTIVAS PARA O CONFLITO EM 2027"
-      ],
-      "thumbnail": [
-        "BALANÇO DA GUERRA NA UCRÂNIA EM 2026 E AS PERSPECTIVAS PARA O CONFLITO EM 2027"
-      ]
-    },
-    {
-      "id": "n-4957a1c51813b9001d4f5753",
-      "cat": "Mundo",
-      "type": "Crises e geopolítica",
-      "title": "Wall Street fecha 2026 em alta em um ano marcado pela guerra e pela IA",
-      "source": "efe.com",
+      "type": "Notícias",
+      "title": "2027: O superano eleitoral da Europa",
+      "source": "www.dw.com",
       "date": "01/01",
-      "url": "https://efe.com/economia/2027-01-01/wall-street-cierre-positivo-2026-guerra-inteligencia-artificial/",
+      "url": "https://www.dw.com/de/2027-europas-superwahljahr/a-80262973?maca=de-rss-de-top-1016-rdf",
       "youtube": [
-        "MERCADO DE WALL STREET TERMINA ANO DE 2026 EM ALTA APESAR DA GUERRA E INTELIGÊNCIA ARTIFICIAL"
+        "ANO DE 2027 É DEFINIDO COMO SUPERANO ELEITORAL COM ELEIÇÕES DECISIVAS POR TODA A EUROPA"
       ],
       "thumbnail": [
-        "MERCADO DE WALL STREET TERMINA ANO DE 2026 EM ALTA APESAR DA GUERRA E INTELIGÊNCIA ARTIFICIAL"
+        "ANO DE 2027 É DEFINIDO COMO SUPERANO ELEITORAL COM ELEIÇÕES DECISIVAS POR TODA A EUROPA"
       ]
     },
     {
-      "id": "n-9cbf83180621e65303af7af3",
+      "id": "n-df58922500af0e1970de6855",
       "cat": "Mundo",
-      "type": "Política e instituições",
-      "title": "2026 termina com 52 mulheres assassinadas em um ano marcado pela chegada do negacionismo ao governo",
-      "source": "elpais.com",
+      "type": "Notícias",
+      "title": "Reino Unido é o primeiro país da Europa a proibir venda de cigarros para as novas gerações",
+      "source": "g1.globo.com",
       "date": "01/01",
-      "url": "https://elpais.com/sociedad/2027-01-01/2026-termina-con-52-mujeres-asesinadas-en-un-ano-marcado-por-la-llegada-del-negacionismo-al-gobierno.html",
+      "url": "https://g1.globo.com/mundo/noticia/2027/01/01/reino-unido-proibe-venda-de-cigarros.ghtml",
       "youtube": [
-        "MAIS DE CINQUENTA MULHERES FORAM ASSASSINADAS NA ESPANHA DURANTE O ANO DE 2026"
+        "REINO UNIDO VETA VENDA DE CIGARROS PARA NOVAS GERAÇÕES EM MEDIDA PIONEIRA NA EUROPA"
       ],
       "thumbnail": [
-        "MAIS DE CINQUENTA MULHERES FORAM ASSASSINADAS NA ESPANHA DURANTE O ANO DE 2026"
+        "REINO UNIDO VETA VENDA DE CIGARROS PARA NOVAS GERAÇÕES EM MEDIDA PIONEIRA NA EUROPA"
+      ]
+    },
+    {
+      "id": "n-980e0e3f1bb6eb68d56f1a05",
+      "cat": "Mundo",
+      "type": "Notícias",
+      "title": "Mattarella: 'Conflitos de dramaticidade inusitada e ameaças nucleares'",
+      "source": "www.ansa.it",
+      "date": "01/01",
+      "url": "https://www.ansa.it/sito/notizie/politica/2027/01/01/mattarella-conflitti-di-inusitata-drammaticita-e-minacce-nucleari_f1a5ef3a-8fca-4823-9d61-75e37a9dc1b9.html",
+      "youtube": [
+        "MATTARELLA ALERTA PARA A DRAMÁTICA SITUAÇÃO DOS CONFLITOS MUNDIAIS E AMEAÇAS NUCLEARES"
+      ],
+      "thumbnail": [
+        "MATTARELLA ALERTA PARA A DRAMÁTICA SITUAÇÃO DOS CONFLITOS MUNDIAIS E AMEAÇAS NUCLEARES"
       ]
     }
   ],
   "photos": {
-    "n-095310740473b67deb334d54": {
+    "n-a9a9d18228733c4866bc14d3": {
       "unavailable": true
     },
-    "n-1cd8bab25662f85c30803ca2": {
+    "n-f7caea68603c4cd88d7de0d4": {
+      "unavailable": true
+    },
+    "n-656b49c6f8a5eae26dc65a59": {
+      "unavailable": true
+    },
+    "n-7d8bbb221de107a51ba6f6dd": {
+      "unavailable": true
+    },
+    "n-095310740473b67deb334d54": {
       "unavailable": true
     },
     "n-5c80cfd006d6c80283c4b6dc": {
@@ -371,55 +382,46 @@
     "n-1c92ba4aa67e9c51d3385fdf": {
       "unavailable": true
     },
-    "n-0b8e93fc6658fc71dcbc15e6": {
-      "unavailable": true
-    },
     "n-e83125332cf4e23aca999733": {
       "unavailable": true
     },
-    "n-d163b1bffe1f1d8cde7d666c": {
+    "n-4e634d79d3194142a4f8330c": {
       "unavailable": true
     },
-    "n-93edc6be100736d933344767": {
+    "n-c590f4f9846e5596cc9791f7": {
       "unavailable": true
     },
-    "n-7567f64849882da6f93c73ff": {
+    "n-37562df3e54472f07d429fad": {
       "unavailable": true
     },
-    "n-11a05af8287f191e032765af": {
+    "n-96efecb7fe0dc29674c5e457": {
       "unavailable": true
     },
-    "n-f6560e8e772d48a8cba3d114": {
-      "unavailable": true
-    },
-    "n-9b213d8bd885439646e9714f": {
-      "unavailable": true
-    },
-    "n-ba430f840f9524958d2b4bf6": {
+    "n-a841fe578428b6961204e53d": {
       "unavailable": true
     },
     "n-3994f8f21945f7c4cb3aeb6e": {
       "unavailable": true
     },
+    "n-8be2c2a02470aa3d7c3ef287": {
+      "unavailable": true
+    },
     "n-d88db09c82569082a10dd46e": {
       "unavailable": true
     },
-    "n-8cc8a24008ea66280db27bce": {
-      "unavailable": true
-    },
-    "n-fa329fc51efb3a7e41046ddb": {
+    "n-9b213d8bd885439646e9714f": {
       "unavailable": true
     },
     "n-79ae1a0dc3fb6d78fdebcfc5": {
       "unavailable": true
     },
-    "n-a5ed04b39058daac72cb34d4": {
+    "n-223508c3e256c097a49f47a2": {
       "unavailable": true
     },
-    "n-4957a1c51813b9001d4f5753": {
+    "n-df58922500af0e1970de6855": {
       "unavailable": true
     },
-    "n-9cbf83180621e65303af7af3": {
+    "n-980e0e3f1bb6eb68d56f1a05": {
       "unavailable": true
     }
   },
