@@ -2,51 +2,50 @@
   "schema": 1,
   "status": "publicada",
   "date": "2027-01-01",
-  "updatedAt": "2027-01-01T05:02:51.872608-03:00",
+  "updatedAt": "2027-01-01T06:02:58.279616-03:00",
   "lead": "n-a517aeae5e7126b717ef30b6",
   "cover": [
     "n-bcbfe23e8f4f3072dacc4bee",
+    "n-192770d883fce5b7e8ffa089",
+    "n-0fa16408c05f4079761821bc",
     "n-8e3cfe7b43651a8b0abec6eb",
-    "n-cac927db35c3f161cde36fe2",
-    "n-10b0c947c307ca2ca7dc4948",
     "n-a517aeae5e7126b717ef30b6",
-    "n-cc4aa89bef3e937eb78b09b3",
-    "n-0f3603c9110f4b5b6f6ced4e",
-    "n-033a58b4c3c0bc60cf42a8f9",
-    "n-b30d901da83d45f919571556"
+    "n-37733d43a48d94ea6c38e3e0",
+    "n-221e382a149d3e0e2b8fd649",
+    "n-4835704706821835aea1eda4",
+    "n-e1f036ecd4766e88e9e68ef7"
   ],
   "daily": {
     "Brasil": [
       "n-a517aeae5e7126b717ef30b6",
       "n-bcbfe23e8f4f3072dacc4bee",
-      "n-8e3cfe7b43651a8b0abec6eb",
-      "n-cac927db35c3f161cde36fe2",
-      "n-10b0c947c307ca2ca7dc4948"
+      "n-192770d883fce5b7e8ffa089",
+      "n-0fa16408c05f4079761821bc",
+      "n-8e3cfe7b43651a8b0abec6eb"
     ],
     "Mundo": [
-      "n-cc4aa89bef3e937eb78b09b3",
-      "n-0f3603c9110f4b5b6f6ced4e",
-      "n-033a58b4c3c0bc60cf42a8f9",
-      "n-b30d901da83d45f919571556",
-      "n-400c697ac2f5f03c9023653b"
+      "n-37733d43a48d94ea6c38e3e0",
+      "n-221e382a149d3e0e2b8fd649",
+      "n-4835704706821835aea1eda4",
+      "n-e1f036ecd4766e88e9e68ef7",
+      "n-79ae1a0dc3fb6d78fdebcfc5"
     ]
   },
   "videoTitles": [
-    "LULA ANUNCIA NOVOS MINISTROS E TRUMP PROÍBE CARROS CHINESES NOS ESTADOS UNIDOS",
-    "AUMENTO DO PREÇO DA GASOLINA E AMEAÇAS DE TRUMP CONTRA O REGIME DE CUBA"
+    "MINISTÉRIO DE LULA E AÇÕES DA ECONOMIA NO BRASIL / NOVO GOVERNO E IMPACTO NOS SALÁRIOS",
+    "BRASIL SOB NOVO COMANDO POLÍTICO E REFORMA NO SALÁRIO MÍNIMO / LULA E O DESAFIO FISCAL"
   ],
   "coverThumbnails": [
-    "LULA REVELA EQUIPE DE 41 MINISTROS E MARINA SILVA FICA FORA DO NOVO GOVERNO",
-    "TRUMP ASSINA LEI QUE VETA CARROS CHINESES NOS EUA PELOS PRÓXIMOS QUINZE ANOS",
-    "ANO NOVO COMEÇA COM MUDANÇAS NAS REGRAS PARA MEIS E PARA APOSENTADORIA NO BRASIL",
-    "DONALD TRUMP AMEAÇA NOVOS ATAQUES CONTRA CUBA EM DISCURSO SOBRE O FUTURO DO REGIME"
+    "LULA ANUNCIA NOVA EQUIPE MINISTERIAL COM EXCLUSÃO DE MARINA SILVA DO PRIMEIRO ESCALÃO",
+    "SALÁRIO MÍNIMO DE R$ 1.743 ENTRA EM VIGOR E ALTERA PAGAMENTOS DE APOSENTADOS DO INSS",
+    "ELEIÇÕES E NOVA MAIORIA NO CONGRESSO AMERICANO DOMINAM O CENÁRIO POLÍTICO EM 2027"
   ],
   "news": [
     {
       "id": "n-a517aeae5e7126b717ef30b6",
       "cat": "Brasil",
       "type": "Política e instituições",
-      "title": "Lula revela seus 41 ministros, fora a defensora ambiental Marina Silva",
+      "title": "Lula revela seus 41 ministros, fora a paladina ambiental Marina Silva",
       "source": "www.ansa.it",
       "date": "31/12",
       "url": "https://www.ansa.it/sito/notizie/mondo/americalatina/2026/12/31/lula-svela-i-suoi-41-ministri-fuori-la-paladina-ambientale-marina-silva_84485fa3-a91c-4c0a-8bef-4c7e5b557a54.html",
@@ -66,10 +65,40 @@
       "date": "31/12",
       "url": "https://www1.folha.uol.com.br/opiniao/2026/12/expectativas-modestas-para-lula-4.shtml",
       "youtube": [
-        "EXPECTATIVAS MODESTAS MARCAM O INÍCIO DO QUARTO MANDATO DO PRESIDENTE LUIZ INÁCIO LULA DA SILVA"
+        "ANALISTAS APONTAM EXPECTATIVAS MODESTAS PARA O INÍCIO DO QUARTO MANDATO DO PRESIDENTE LULA"
       ],
       "thumbnail": [
-        "EXPECTATIVAS MODESTAS MARCAM O INÍCIO DO QUARTO MANDATO DO PRESIDENTE LUIZ INÁCIO LULA DA SILVA"
+        "ANALISTAS APONTAM EXPECTATIVAS MODESTAS PARA O INÍCIO DO QUARTO MANDATO DO PRESIDENTE LULA"
+      ]
+    },
+    {
+      "id": "n-192770d883fce5b7e8ffa089",
+      "cat": "Brasil",
+      "type": "Notícias",
+      "title": "Salário mínimo sobe para R$ 1.743 nesta sexta (1º) e muda aposentadorias do INSS",
+      "source": "www1.folha.uol.com.br",
+      "date": "01/01",
+      "url": "https://www1.folha.uol.com.br/mercado/2027/01/salario-minimo-sobe-para-r-1743-nesta-sexta-1o-e-muda-aposentadorias-do-inss.shtml",
+      "youtube": [
+        "SALÁRIO MÍNIMO SOBE PARA R$ 1.743 E ALTERA VALORES DE APOSENTADORIAS DO INSS EM JANEIRO"
+      ],
+      "thumbnail": [
+        "SALÁRIO MÍNIMO SOBE PARA R$ 1.743 E ALTERA VALORES DE APOSENTADORIAS DO INSS EM JANEIRO"
+      ]
+    },
+    {
+      "id": "n-0fa16408c05f4079761821bc",
+      "cat": "Brasil",
+      "type": "Notícias",
+      "title": "IPVA 2027: calendário já está disponível em 21 estados; veja datas e quais têm desconto",
+      "source": "g1.globo.com",
+      "date": "01/01",
+      "url": "https://g1.globo.com/carros/noticia/2027/01/01/ipva-2027-calendario.ghtml",
+      "youtube": [
+        "CALENDÁRIO DO IPVA 2027 É DIVULGADO EM 21 ESTADOS COM OPÇÕES DE DESCONTO PARA PAGAMENTO"
+      ],
+      "thumbnail": [
+        "CALENDÁRIO DO IPVA 2027 É DIVULGADO EM 21 ESTADOS COM OPÇÕES DE DESCONTO PARA PAGAMENTO"
       ]
     },
     {
@@ -81,40 +110,10 @@
       "date": "01/01",
       "url": "https://g1.globo.com/trabalho-e-carreira/noticia/2027/01/01/o-que-muda-para-meis-pequenas-empresas-autonomos-e-quem-quer-se-aposentar.ghtml",
       "youtube": [
-        "ANO NOVO TRAZ MUDANÇAS NAS REGRAS PARA MEIS AUTÔNOMOS E APOSENTADORIA NESTE INÍCIO DE 2027"
+        "MUDANÇAS NAS REGRAS PARA MEIS E EMPRESAS ENTRAM EM VIGOR NESTE PRIMEIRO DIA DO ANO"
       ],
       "thumbnail": [
-        "ANO NOVO TRAZ MUDANÇAS NAS REGRAS PARA MEIS AUTÔNOMOS E APOSENTADORIA NESTE INÍCIO DE 2027"
-      ]
-    },
-    {
-      "id": "n-cac927db35c3f161cde36fe2",
-      "cat": "Brasil",
-      "type": "Economia e impostos",
-      "title": "Preço médio da gasolina pode subir para R$ 6,49 em BH após corte parcial de tributos federais",
-      "source": "www.otempo.com.br",
-      "date": "31/12",
-      "url": "https://www.otempo.com.br/economia/2026/12/31/preco-medio-da-gasolina-pode-subir-para-r-6-49-em-bh-apos-corte-parcial-de-tributos-federais",
-      "youtube": [
-        "COM CORTE DE TRIBUTOS FEDERAIS GASOLINA PODE CHEGAR A SEIS REAIS E QUARENTA E NOVE CENTAVOS"
-      ],
-      "thumbnail": [
-        "COM CORTE DE TRIBUTOS FEDERAIS GASOLINA PODE CHEGAR A SEIS REAIS E QUARENTA E NOVE CENTAVOS"
-      ]
-    },
-    {
-      "id": "n-10b0c947c307ca2ca7dc4948",
-      "cat": "Brasil",
-      "type": "Crises e geopolítica",
-      "title": "Massacre do Compaj: 10 anos da guerra de facções nos presídios",
-      "source": "g1.globo.com",
-      "date": "01/01",
-      "url": "https://g1.globo.com/am/amazonas/noticia/2027/01/01/massacre-do-compaj-completa-dez-anos-chacina-em-presidio-no-am-com-56-mortos-foi-a-maior-desde-carandiru.ghtml",
-      "youtube": [
-        "DEZ ANOS APÓS O MASSACRE DO COMPAJ RELEMBRAMOS A VIOLENTA GUERRA DE FACÇÕES NOS PRESÍDIOS"
-      ],
-      "thumbnail": [
-        "DEZ ANOS APÓS O MASSACRE DO COMPAJ RELEMBRAMOS A VIOLENTA GUERRA DE FACÇÕES NOS PRESÍDIOS"
+        "MUDANÇAS NAS REGRAS PARA MEIS E EMPRESAS ENTRAM EM VIGOR NESTE PRIMEIRO DIA DO ANO"
       ]
     },
     {
@@ -126,52 +125,56 @@
       "date": "01/01",
       "url": "https://g1.globo.com/df/distrito-federal/noticia/2027/01/01/brb-comeca-2027-com-luz-no-fim-do-tunel-mas-ainda-endividado-e-sem-divulgar-balancos-entenda.ghtml",
       "youtube": [
-        "BRB BUSCA SALVAÇÃO COM NOVO ACORDO E CRIAÇÃO DE EMPRESA PARA SUPERAR A CRISE NO BANCO"
+        "BANCO BRB TENTA REESTRUTURAÇÃO COM ACORDO E CRIAÇÃO DE NOVA EMPRESA PARA SUPERAR CRISE"
       ],
       "thumbnail": [
-        "BRB BUSCA SALVAÇÃO COM NOVO ACORDO E CRIAÇÃO DE EMPRESA PARA SUPERAR A CRISE NO BANCO"
+        "BANCO BRB TENTA REESTRUTURAÇÃO COM ACORDO E CRIAÇÃO DE NOVA EMPRESA PARA SUPERAR CRISE"
       ]
     },
     {
-      "id": "n-b6b470cd444c63a5e554101a",
+      "id": "n-9636800acb990832c746c861",
       "cat": "Brasil",
-      "type": "Escândalos e justiça",
-      "title": "SP tem alta de homicídios em novembro em meio a investigação sobre corpos desovados; roubos caem",
-      "source": "www.estadao.com.br",
-      "date": "31/12",
-      "url": "https://www.estadao.com.br/sao-paulo/sp-tem-alta-de-homicidios-em-novembro-em-meio-a-investigacao-de-corpos-desovados-roubos-caem-npr/",
+      "type": "Crises e geopolítica",
+      "title": "Agrishow 2027: Presidente projeta retomada após crise no agro",
+      "source": "g1.globo.com",
+      "date": "01/01",
+      "url": "https://g1.globo.com/sp/ribeirao-preto-franca/noticia/2027/01/01/presidente-da-agrishow-ve-retomada-em-2027-apos-um-dos-piores-ciclos-do-agro-nada-que-possa-atrapalhar.ghtml",
       "youtube": [
-        "SÃO PAULO REGISTRA AUMENTO DE HOMICÍDIOS E INVESTIGA DESOVA DE CORPOS DURANTE O MÊS DE NOVEMBRO"
+        "PRESIDENTE DO BRASIL PROJETA RETOMADA DO SETOR DO AGRONEGÓCIO DURANTE A AGRISHOW 2027"
       ],
       "thumbnail": [
-        "SÃO PAULO REGISTRA AUMENTO DE HOMICÍDIOS E INVESTIGA DESOVA DE CORPOS DURANTE O MÊS DE NOVEMBRO"
+        "PRESIDENTE DO BRASIL PROJETA RETOMADA DO SETOR DO AGRONEGÓCIO DURANTE A AGRISHOW 2027"
       ]
     },
     {
-      "id": "n-c762bf0260527b99dc5ead9f",
+      "id": "n-10b0c947c307ca2ca7dc4948",
       "cat": "Brasil",
-      "type": "Política e instituições",
-      "title": "Após governo dar início a processo de reciprocidade, UE diz que continuará dialogando com o Brasil",
-      "source": "www.estadao.com.br",
-      "date": "31/12",
-      "url": "https://www.estadao.com.br/economia/apos-governo-dar-inicio-a-processo-de-reciprocidade-ue-diz-que-continuara-dialogando-com-o-brasil/",
+      "type": "Crises e geopolítica",
+      "title": "Massacre do Compaj: 10 anos da guerra de facções nos presídios",
+      "source": "g1.globo.com",
+      "date": "01/01",
+      "url": "https://g1.globo.com/am/amazonas/noticia/2027/01/01/massacre-do-compaj-completa-dez-anos-chacina-em-presidio-no-am-com-56-mortos-foi-a-maior-desde-carandiru.ghtml",
       "youtube": [
-        "UNIÃO EUROPEIA MANTÉM DIÁLOGO COM BRASIL APÓS INÍCIO DE MEDIDAS DE RECIPROCIDADE PELO GOVERNO"
+        "DEZ ANOS APÓS MASSACRE NO COMPAJ, BRASIL AINDA ENFRENTA CRISE DE VIOLÊNCIA EM PRESÍDIOS"
       ],
       "thumbnail": [
-        "UNIÃO EUROPEIA MANTÉM DIÁLOGO COM BRASIL APÓS INÍCIO DE MEDIDAS DE RECIPROCIDADE PELO GOVERNO"
+        "DEZ ANOS APÓS MASSACRE NO COMPAJ, BRASIL AINDA ENFRENTA CRISE DE VIOLÊNCIA EM PRESÍDIOS"
       ]
     },
     {
-      "id": "n-c6c7fba5010a542fb3a85eb2",
+      "id": "n-cac927db35c3f161cde36fe2",
       "cat": "Brasil",
-      "type": "Política e instituições",
-      "title": "Globo prepara cobertura multiplataforma da posse presidencial de Lula, com transmissão ao vivo de Brasília",
+      "type": "Economia e impostos",
+      "title": "Preço médio da gasolina pode subir para R$ 6,49 em BH após corte parcial de tributos federais",
       "source": "www.otempo.com.br",
       "date": "31/12",
-      "url": "https://www.otempo.com.br/opiniao/thiaggo-camilo/2026/12/31/globo-prepara-cobertura-multiplataforma-da-posse-presidencial-de-lula-com-transmissao-ao-vivo-de-brasilia",
-      "youtube": [],
-      "thumbnail": []
+      "url": "https://www.otempo.com.br/economia/2026/12/31/preco-medio-da-gasolina-pode-subir-para-r-6-49-em-bh-apos-corte-parcial-de-tributos-federais",
+      "youtube": [
+        "GASOLINA PODE ATINGIR R$ 6,49 EM BELO HORIZONTE APÓS ALTERAÇÕES EM TRIBUTOS FEDERAIS"
+      ],
+      "thumbnail": [
+        "GASOLINA PODE ATINGIR R$ 6,49 EM BELO HORIZONTE APÓS ALTERAÇÕES EM TRIBUTOS FEDERAIS"
+      ]
     },
     {
       "id": "n-e879c02660a376ef0f9f5ab8",
@@ -182,175 +185,175 @@
       "date": "31/12",
       "url": "https://www.otempo.com.br/brasil/2026/12/31/temporal-deixa-mais-de-300-mil-imoveis-sem-energia-no-rs-na-vespera-do-ano-novo",
       "youtube": [
-        "TEMPORAL NO RIO GRANDE DO SUL DEIXA CENTENAS DE MILHARES SEM ENERGIA NA VÉSPERA DE ANO NOVO"
+        "TEMPORAL ATINGE O RIO GRANDE DO SUL E DEIXA 300 MIL IMÓVEIS SEM ENERGIA ELÉTRICA"
       ],
       "thumbnail": [
-        "TEMPORAL NO RIO GRANDE DO SUL DEIXA CENTENAS DE MILHARES SEM ENERGIA NA VÉSPERA DE ANO NOVO"
+        "TEMPORAL ATINGE O RIO GRANDE DO SUL E DEIXA 300 MIL IMÓVEIS SEM ENERGIA ELÉTRICA"
       ]
     },
     {
-      "id": "n-bf03294f287e6c292d7b9170",
+      "id": "n-42a33e287f9f1d3ca41559d8",
       "cat": "Brasil",
       "type": "Notícias",
-      "title": "Flamengo e Fluminense terão novo acordo milionário no Maracanã",
-      "source": "www.terra.com.br",
-      "date": "01/01",
-      "url": "https://www.terra.com.br/esportes/futebol/flamengo-e-fluminense-terao-novo-acordo-milionario-no-maracana,8bb7ce12556f371cc981cd9277582022rkp6xqsu.html",
-      "youtube": [
-        "FLAMENGO E FLUMINENSE FECHAM NOVO ACORDO MILIONÁRIO PARA A GESTÃO DO ESTÁDIO DO MARACANÃ"
-      ],
-      "thumbnail": [
-        "FLAMENGO E FLUMINENSE FECHAM NOVO ACORDO MILIONÁRIO PARA A GESTÃO DO ESTÁDIO DO MARACANÃ"
-      ]
-    },
-    {
-      "id": "n-cc4aa89bef3e937eb78b09b3",
-      "cat": "Mundo",
-      "type": "Notícias",
-      "title": "Trump sanciona lei que proíbe carros chineses nos EUA por no mínimo 15 anos",
+      "title": "Daniel Vorcaro tem alta e deixa hospital em Brasília após dois dias internado com dores abdominais",
       "source": "www.estadao.com.br",
       "date": "31/12",
-      "url": "https://www.estadao.com.br/internacional/trump-sanciona-lei-que-proibe-carros-chineses-nos-eua-por-no-minimo-15-anos/",
+      "url": "https://www.estadao.com.br/politica/daniel-vorcaro-tem-alta-e-deixa-hospital-em-brasilia-apos-dois-dias-internado-com-dores-abdominais-npr/",
       "youtube": [
-        "DONALD TRUMP PROÍBE IMPORTAÇÃO DE CARROS CHINESES NOS ESTADOS UNIDOS POR PELO MENOS QUINZE ANOS"
+        "DANIEL VORCARO RECEBE ALTA MÉDICA APÓS DOIS DIAS DE INTERNAÇÃO EM HOSPITAL DE BRASÍLIA"
       ],
       "thumbnail": [
-        "DONALD TRUMP PROÍBE IMPORTAÇÃO DE CARROS CHINESES NOS ESTADOS UNIDOS POR PELO MENOS QUINZE ANOS"
+        "DANIEL VORCARO RECEBE ALTA MÉDICA APÓS DOIS DIAS DE INTERNAÇÃO EM HOSPITAL DE BRASÍLIA"
       ]
     },
     {
-      "id": "n-0f3603c9110f4b5b6f6ced4e",
+      "id": "n-37733d43a48d94ea6c38e3e0",
       "cat": "Mundo",
       "type": "Crises e geopolítica",
-      "title": "Donald Trump não descartou novos ataques contra Cuba e lançou um aviso sobre o futuro do regime",
-      "source": "www.clarin.com",
+      "title": "2027: nova maioria democrata nos EUA e eleições fundamentais enquanto o noticiário olha para Cuba",
+      "source": "efe.com",
       "date": "01/01",
-      "url": "https://www.clarin.com/mundo/donald-trump-descarto-nuevos-ataques-cuba-lanzo-advertencia-futuro-regimen_0_ktrFhVhJse.html",
+      "url": "https://efe.com/mundo/2027-01-01/2027-mayoria-democrata-eeuu-comicios-clave-cuba/",
       "youtube": [
-        "TRUMP AMEAÇA NOVOS ATAQUES CONTRA CUBA E FAZ ALERTA SOBRE O FUTURO DO REGIME NA ILHA"
+        "NOVA MAIORIA DEMOCRATA NO CONGRESSO DOS EUA E ATENÇÃO POLÍTICA VOLTADA PARA CUBA EM 2027"
       ],
       "thumbnail": [
-        "TRUMP AMEAÇA NOVOS ATAQUES CONTRA CUBA E FAZ ALERTA SOBRE O FUTURO DO REGIME NA ILHA"
+        "NOVA MAIORIA DEMOCRATA NO CONGRESSO DOS EUA E ATENÇÃO POLÍTICA VOLTADA PARA CUBA EM 2027"
       ]
     },
     {
-      "id": "n-033a58b4c3c0bc60cf42a8f9",
+      "id": "n-221e382a149d3e0e2b8fd649",
       "cat": "Mundo",
       "type": "Crises e geopolítica",
-      "title": "Presidente de Taiwan diz que 'Taiwan é Taiwan, China é China' após observação de Trump",
-      "source": "www.straitstimes.com",
+      "title": "Guerra do Irã: Donald Trump critica Teerã e adia ataque",
+      "source": "www.spiegel.de",
       "date": "01/01",
-      "url": "https://www.straitstimes.com/asia/east-asia/taiwan-president-says-taiwan-is-taiwan-china-is-china-after-trump-remark",
+      "url": "https://www.spiegel.de/ausland/iran-krieg-donald-trump-wettert-gegen-teheran-und-vertagt-angriff-a-de07650b-8fcd-48e7-a54c-82af58756770#ref=rss",
       "youtube": [
-        "PRESIDENTE DE TAIWAN REAFIRMA SOBERANIA APÓS DECLARAÇÕES FEITAS PELO PRESIDENTE DONALD TRUMP"
+        "TRUMP CRITICA O GOVERNO DO IRÃ E DECIDE ADIAR ATAQUE MILITAR NA REGIÃO"
       ],
       "thumbnail": [
-        "PRESIDENTE DE TAIWAN REAFIRMA SOBERANIA APÓS DECLARAÇÕES FEITAS PELO PRESIDENTE DONALD TRUMP"
+        "TRUMP CRITICA O GOVERNO DO IRÃ E DECIDE ADIAR ATAQUE MILITAR NA REGIÃO"
       ]
     },
     {
-      "id": "n-b30d901da83d45f919571556",
+      "id": "n-4835704706821835aea1eda4",
       "cat": "Mundo",
       "type": "Crises e geopolítica",
-      "title": "Trump diz que 'nada é iminente' sobre ataques ao Irã enquanto Teerã busca conversas regionais",
-      "source": "www.japantimes.co.jp",
+      "title": "Ucrânia: Volodymyr Zelensky promete sucessos, adesão à UE e primeiros caças Gripen",
+      "source": "www.spiegel.de",
       "date": "01/01",
-      "url": "https://www.japantimes.co.jp/news/2027/01/01/world/politics/trump-iran-strikes-talks/",
+      "url": "https://www.spiegel.de/ausland/ukraine-wolodymyr-selenskyj-verspricht-erfolge-und-eu-mitgliedschaft-a-1ce05ddc-ce68-4ec7-b1ab-74874ab75ee3#ref=rss",
       "youtube": [
-        "TRUMP NEGA ATAQUE IMINENTE AO IRÃ ENQUANTO TEERÃ TENTA ABERTURA DE DIÁLOGOS REGIONAIS"
+        "ZELENSKY PROMETE ADESÃO À UNIÃO EUROPEIA E RECEBIMENTO DE CAÇAS GRIPEN PELA UCRÂNIA"
       ],
       "thumbnail": [
-        "TRUMP NEGA ATAQUE IMINENTE AO IRÃ ENQUANTO TEERÃ TENTA ABERTURA DE DIÁLOGOS REGIONAIS"
+        "ZELENSKY PROMETE ADESÃO À UNIÃO EUROPEIA E RECEBIMENTO DE CAÇAS GRIPEN PELA UCRÂNIA"
       ]
     },
     {
-      "id": "n-400c697ac2f5f03c9023653b",
+      "id": "n-e1f036ecd4766e88e9e68ef7",
       "cat": "Mundo",
       "type": "Crises e geopolítica",
-      "title": "Rússia e Ucrânia marcam o Ano Novo após trocarem acusações de violação da trégua",
-      "source": "www.japantimes.co.jp",
-      "date": "01/01",
-      "url": "https://www.japantimes.co.jp/news/2027/01/01/world/russia-ukraine-new-year-truce/",
-      "youtube": [
-        "RÚSSIA E UCRÂNIA INICIAM ANO NOVO COM TROCA DE ACUSAÇÕES SOBRE VIOLAÇÃO DA TRÉGUA"
-      ],
-      "thumbnail": [
-        "RÚSSIA E UCRÂNIA INICIAM ANO NOVO COM TROCA DE ACUSAÇÕES SOBRE VIOLAÇÃO DA TRÉGUA"
-      ]
-    },
-    {
-      "id": "n-44b114f4abd2ece87f5ed2c9",
-      "cat": "Mundo",
-      "type": "Crises e geopolítica",
-      "title": "Putin saúda esforço de guerra enquanto russos desejam paz",
+      "title": "À medida que a guerra no Sudão se desloca para a fronteira com a Etiópia, aumentam os temores de um conflito mais amplo",
       "source": "www.aljazeera.com",
       "date": "01/01",
-      "url": "https://www.aljazeera.com/video/newsfeed/2027/1/1/putin-hails-war-effort-as-russians-wish-for-peace?traffic_source=rss",
+      "url": "https://www.aljazeera.com/news/2027/1/1/as-sudan-war-shifts-to-ethiopian-border-fears-of-a-wider-conflict-mount?traffic_source=rss",
       "youtube": [
-        "VLADIMIR PUTIN ELOGIA ESFORÇOS MILITARES NA UCRÂNIA ENQUANTO RUSSOS PEDEM POR PAZ"
+        "CONFLITO NO SUDÃO CHEGA À FRONTEIRA DA ETIÓPIA E GERA ALERTA DE GUERRA REGIONAL"
       ],
       "thumbnail": [
-        "VLADIMIR PUTIN ELOGIA ESFORÇOS MILITARES NA UCRÂNIA ENQUANTO RUSSOS PEDEM POR PAZ"
+        "CONFLITO NO SUDÃO CHEGA À FRONTEIRA DA ETIÓPIA E GERA ALERTA DE GUERRA REGIONAL"
       ]
     },
     {
-      "id": "n-15372f75db46864ebf1dbe3d",
+      "id": "n-79ae1a0dc3fb6d78fdebcfc5",
       "cat": "Mundo",
       "type": "Crises e geopolítica",
-      "title": "Trump aumenta tarifas dos EUA sobre veículos automotores do Canadá em escalada de guerra comercial",
-      "source": "www.bbc.co.uk",
-      "date": "31/12",
-      "url": "https://www.bbc.co.uk/news/articles/cxr556j571y1o?at_medium=RSS&at_campaign=rss",
+      "title": "As exportações sul-coreanas aumentam 68% em 2026 e atingem seu máximo histórico devido aos chips",
+      "source": "efe.com",
+      "date": "01/01",
+      "url": "https://efe.com/economia/2027-01-01/exportaciones-surcoreanas-2026/",
       "youtube": [
-        "TRUMP ELEVA TARIFAS SOBRE VEÍCULOS CANADENSES EM NOVA ESCALADA DE GUERRA COMERCIAL"
+        "EXPORTAÇÕES DE CHIPS PELA COREIA DO SUL BATEM RECORDE HISTÓRICO APÓS ALTA DE 68 POR CENTO"
       ],
       "thumbnail": [
-        "TRUMP ELEVA TARIFAS SOBRE VEÍCULOS CANADENSES EM NOVA ESCALADA DE GUERRA COMERCIAL"
+        "EXPORTAÇÕES DE CHIPS PELA COREIA DO SUL BATEM RECORDE HISTÓRICO APÓS ALTA DE 68 POR CENTO"
       ]
     },
     {
-      "id": "n-2a46b2b95fb81e4d3bf6e127",
+      "id": "n-96c35a162be7d58396f57eea",
       "cat": "Mundo",
-      "type": "Notícias",
-      "title": "Chefe de engenharia da Anthropic pede desculpas, admite que o Claude enviava chats de usuários para uma empresa externa desde junho de 2024",
+      "type": "Protestos e conflitos sociais",
+      "title": "Apoiadores do Hezbollah protestam contra o desarmamento na véspera de Ano Novo em Beirute",
+      "source": "www.aljazeera.com",
+      "date": "01/01",
+      "url": "https://www.aljazeera.com/video/newsfeed/2027/1/1/hezbollah-supporters-protest-disarmament-on-new-years-eve-in-beirut?traffic_source=rss",
+      "youtube": [
+        "APOIADORES DO HEZBOLLAH PROTESTAM EM BEIRUTE CONTRA O DESARMAMENTO DO GRUPO PARAMILITAR"
+      ],
+      "thumbnail": [
+        "APOIADORES DO HEZBOLLAH PROTESTAM EM BEIRUTE CONTRA O DESARMAMENTO DO GRUPO PARAMILITAR"
+      ]
+    },
+    {
+      "id": "n-a7dab443030c33184f9327cc",
+      "cat": "Mundo",
+      "type": "Emergências e tragédias",
+      "title": "Virgínia torna-se o quarto estado dos EUA a declarar emergência após ataques cibernéticos; veja o que levou a governadora Abigail Spanberger a levantar bandeira vermelha",
       "source": "timesofindia.indiatimes.com",
       "date": "01/01",
-      "url": "https://timesofindia.indiatimes.com/technology/tech-news/anthropic-head-of-engineering-apologises-admits-that-anthropic-claude-has-been-sending-users-chats-to-an-outside-company-since-june-2024-the-company-also-ran-a-secret-test-that-collected-/articleshow/137217875.cms",
+      "url": "https://timesofindia.indiatimes.com/technology/tech-news/virginia-becomes-the-fourth-us-state-to-declare-emergency-after-cyberattacks-heres-what-made-the-governor-abigail-spanberger-raise-red-flag-and-announce-stopping-of-all-activities/articleshow/137218371.cms",
       "youtube": [
-        "ANTHROPIC ADMITE QUE CHATBOT CLAUDE ENVIAVA DADOS DE USUÁRIOS PARA EMPRESA EXTERNA"
+        "VIRGÍNIA DECLARA ESTADO DE EMERGÊNCIA APÓS OCORRÊNCIA DE GRAVES ATAQUES CIBERNÉTICOS"
       ],
       "thumbnail": [
-        "ANTHROPIC ADMITE QUE CHATBOT CLAUDE ENVIAVA DADOS DE USUÁRIOS PARA EMPRESA EXTERNA"
+        "VIRGÍNIA DECLARA ESTADO DE EMERGÊNCIA APÓS OCORRÊNCIA DE GRAVES ATAQUES CIBERNÉTICOS"
       ]
     },
     {
-      "id": "n-cf38c42d9f596266044a9ca6",
+      "id": "n-56a5960518defeb322443c6b",
       "cat": "Mundo",
       "type": "Notícias",
-      "title": "Contas de energia sobem para milhões após entrada em vigor do novo teto de preços da Ofgem",
-      "source": "www.bbc.co.uk",
+      "title": "Advogada teria usado sexo para espionar diplomatas dos EUA na China",
+      "source": "www1.folha.uol.com.br",
       "date": "01/01",
-      "url": "https://www.bbc.co.uk/news/articles/cmlyy8yv9z7yo?at_medium=RSS&at_campaign=rss",
+      "url": "https://www1.folha.uol.com.br/mundo/2027/01/advogada-teria-usado-sexo-para-espionar-diplomatas-dos-eua-na-china.shtml",
       "youtube": [
-        "CONTAS DE ENERGIA SOBEM PARA MILHÕES APÓS ADOÇÃO DE NOVO TETO DE PREÇOS NO REINO UNIDO"
+        "ADVOGADA É ACUSADA DE ESPIONAGEM CONTRA DIPLOMATAS AMERICANOS NA CHINA USANDO SEDUÇÃO"
       ],
       "thumbnail": [
-        "CONTAS DE ENERGIA SOBEM PARA MILHÕES APÓS ADOÇÃO DE NOVO TETO DE PREÇOS NO REINO UNIDO"
+        "ADVOGADA É ACUSADA DE ESPIONAGEM CONTRA DIPLOMATAS AMERICANOS NA CHINA USANDO SEDUÇÃO"
+      ]
+    },
+    {
+      "id": "n-6716b4dc5601b7a09e8272f3",
+      "cat": "Mundo",
+      "type": "Notícias",
+      "title": "Número de mortos em avalanche na Caxemira indiana chega a 30, pelo menos 26 ainda estão desaparecidos",
+      "source": "www.straitstimes.com",
+      "date": "01/01",
+      "url": "https://www.straitstimes.com/asia/south-asia/indian-kashmir-avalanche-toll-at-30-at-least-26-still-missing",
+      "youtube": [
+        "AVALANCHE NA REGIÃO DA CAXEMIRA DEIXA TRINTA MORTOS E DEZENAS DE DESAPARECIDOS"
+      ],
+      "thumbnail": [
+        "AVALANCHE NA REGIÃO DA CAXEMIRA DEIXA TRINTA MORTOS E DEZENAS DE DESAPARECIDOS"
       ]
     },
     {
       "id": "n-551e571e74e33a3949126251",
       "cat": "Mundo",
       "type": "Notícias",
-      "title": "'Transformar a ansiedade do povo em esperança para o futuro', diz primeira-ministra Takaichi em mensagem de Ano Novo",
+      "title": "Transformar a ansiedade do povo em esperança para o futuro, diz a primeira-ministra Takaichi em mensagem de Ano Novo",
       "source": "www.asahi.com",
       "date": "01/01",
       "url": "https://www.asahi.com/articles/ASVD03415VD0UTFK001M.html?ref=rss",
       "youtube": [
-        "PRIMEIRA-MINISTRA JAPONESA PROMETE MUDAR A ANSIEDADE POPULAR EM ESPERANÇA PARA O FUTURO"
+        "PRIMEIRA-MINISTRA TAKAICHI FOCA EM ESPERANÇA PARA O FUTURO EM MENSAGEM DE ANO NOVO"
       ],
       "thumbnail": [
-        "PRIMEIRA-MINISTRA JAPONESA PROMETE MUDAR A ANSIEDADE POPULAR EM ESPERANÇA PARA O FUTURO"
+        "PRIMEIRA-MINISTRA TAKAICHI FOCA EM ESPERANÇA PARA O FUTURO EM MENSAGEM DE ANO NOVO"
       ]
     }
   ],
@@ -361,58 +364,58 @@
     "n-bcbfe23e8f4f3072dacc4bee": {
       "unavailable": true
     },
+    "n-192770d883fce5b7e8ffa089": {
+      "unavailable": true
+    },
+    "n-0fa16408c05f4079761821bc": {
+      "unavailable": true
+    },
     "n-8e3cfe7b43651a8b0abec6eb": {
-      "unavailable": true
-    },
-    "n-cac927db35c3f161cde36fe2": {
-      "unavailable": true
-    },
-    "n-10b0c947c307ca2ca7dc4948": {
       "unavailable": true
     },
     "n-4ebc73d39d66b1bd7f135d9b": {
       "unavailable": true
     },
-    "n-b6b470cd444c63a5e554101a": {
+    "n-9636800acb990832c746c861": {
       "unavailable": true
     },
-    "n-c762bf0260527b99dc5ead9f": {
+    "n-10b0c947c307ca2ca7dc4948": {
       "unavailable": true
     },
-    "n-c6c7fba5010a542fb3a85eb2": {
+    "n-cac927db35c3f161cde36fe2": {
       "unavailable": true
     },
     "n-e879c02660a376ef0f9f5ab8": {
       "unavailable": true
     },
-    "n-bf03294f287e6c292d7b9170": {
+    "n-42a33e287f9f1d3ca41559d8": {
       "unavailable": true
     },
-    "n-cc4aa89bef3e937eb78b09b3": {
+    "n-37733d43a48d94ea6c38e3e0": {
       "unavailable": true
     },
-    "n-0f3603c9110f4b5b6f6ced4e": {
+    "n-221e382a149d3e0e2b8fd649": {
       "unavailable": true
     },
-    "n-033a58b4c3c0bc60cf42a8f9": {
+    "n-4835704706821835aea1eda4": {
       "unavailable": true
     },
-    "n-b30d901da83d45f919571556": {
+    "n-e1f036ecd4766e88e9e68ef7": {
       "unavailable": true
     },
-    "n-400c697ac2f5f03c9023653b": {
+    "n-79ae1a0dc3fb6d78fdebcfc5": {
       "unavailable": true
     },
-    "n-44b114f4abd2ece87f5ed2c9": {
+    "n-96c35a162be7d58396f57eea": {
       "unavailable": true
     },
-    "n-15372f75db46864ebf1dbe3d": {
+    "n-a7dab443030c33184f9327cc": {
       "unavailable": true
     },
-    "n-2a46b2b95fb81e4d3bf6e127": {
+    "n-56a5960518defeb322443c6b": {
       "unavailable": true
     },
-    "n-cf38c42d9f596266044a9ca6": {
+    "n-6716b4dc5601b7a09e8272f3": {
       "unavailable": true
     },
     "n-551e571e74e33a3949126251": {
