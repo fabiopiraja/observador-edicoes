@@ -2,57 +2,107 @@
   "schema": 1,
   "status": "publicada",
   "date": "2027-01-01",
-  "updatedAt": "2027-01-01T12:02:55.705568-03:00",
-  "lead": "n-75cb9d3e8437e0fb68f36fd7",
+  "updatedAt": "2027-01-01T13:02:56.761162-03:00",
+  "lead": "n-93642f5a43caf71b266a6496",
   "cover": [
+    "n-cd550b339ecb759e0bb95672",
+    "n-29b4094bf9c826c968b201bc",
+    "n-ba67570b8485523abc2bf9a2",
     "n-3b22094f9a6ddb58d407c878",
-    "n-1d9f1149ccbd25ffc6df36af",
-    "n-0d8ffc80e865ac8aac017741",
-    "n-f011e800048499af20e46a04",
-    "n-75cb9d3e8437e0fb68f36fd7",
-    "n-9b213d8bd885439646e9714f",
-    "n-b6a4b5edfe3e3817447aa3f8",
-    "n-a841fe578428b6961204e53d",
-    "n-79ae1a0dc3fb6d78fdebcfc5"
+    "n-93642f5a43caf71b266a6496",
+    "n-5b0fb563b2dc5789b5a57730",
+    "n-0dedd65c1b7f06836d73ad50",
+    "n-bf578c90be41d74d7a5598e6",
+    "n-257ed69d1078c415a262862e"
   ],
   "daily": {
     "Brasil": [
-      "n-75cb9d3e8437e0fb68f36fd7",
-      "n-3b22094f9a6ddb58d407c878",
-      "n-1d9f1149ccbd25ffc6df36af",
-      "n-0d8ffc80e865ac8aac017741",
-      "n-f011e800048499af20e46a04"
+      "n-93642f5a43caf71b266a6496",
+      "n-cd550b339ecb759e0bb95672",
+      "n-29b4094bf9c826c968b201bc",
+      "n-ba67570b8485523abc2bf9a2",
+      "n-3b22094f9a6ddb58d407c878"
     ],
     "Mundo": [
-      "n-9b213d8bd885439646e9714f",
-      "n-b6a4b5edfe3e3817447aa3f8",
-      "n-a841fe578428b6961204e53d",
-      "n-79ae1a0dc3fb6d78fdebcfc5",
-      "n-3994f8f21945f7c4cb3aeb6e"
+      "n-5b0fb563b2dc5789b5a57730",
+      "n-0dedd65c1b7f06836d73ad50",
+      "n-bf578c90be41d74d7a5598e6",
+      "n-257ed69d1078c415a262862e",
+      "n-9d41a15301d4fd64e2a80bcd"
     ]
   },
   "videoTitles": [
-    "CELINA LEÃO EXONERA COMISSIONADOS NO DF / REPERCUSSÃO ECONÔMICA E PESSIMISMO NO BRASIL",
-    "RAÚL CASTRO FALA SOBRE ATAQUE DOS EUA / TRUMP ELEVA TARIFAS SOBRE CANADÁ",
-    "GOVERNO DO DF CORTA CARGOS / PESSIMISMO ECONÔMICO E AÇÕES DA MEGA DA VIRADA"
+    "ATAQUES EM GAZA E POSSE PRESIDENCIAL NO BRASIL | LULA E EISENKOT NO PODER",
+    "CRISE NO STF E GUERRA EM GAZA | MUDANÇAS NO GOVERNO E TENSÃO ISRAELENSE",
+    "LULA INICIA QUARTO MANDATO | ALTERAÇÕES NO SUPREMO E NO GOVERNO FEDERAL",
+    "DESAFIOS DE LULA E A SITUAÇÃO EM GAZA | REORGANIZAÇÃO DO DISTRITO FEDERAL"
   ],
   "coverThumbnails": [
-    "CELINA LEÃO DETERMINA EXONERAÇÃO TOTAL DOS COMISSIONADOS DO DISTRITO FEDERAL",
-    "RAÚL CASTRO SE PRONUNCIA EM CUBA APÓS OFENSIVA MILITAR DOS ESTADOS UNIDOS",
-    "TRUMP AUMENTA PRESSÃO E SOBRETAXA EM 10% A IMPORTAÇÃO DE CARROS CANADENSES",
-    "DATAFOLHA REVELA CRESCIMENTO RECORDE DE PESSIMISMO DOS BRASILEIROS PARA 2027"
+    "ESCALADA DE VIOLÊNCIA EM GAZA DEIXA 18 MORTOS SOB O GOVERNO DE EISENKOT",
+    "FESTIVAL DO BRASIL MARCA A POSSE DO PRESIDENTE LULA E OS 50 ANOS DA BANDA A COR DO SOM",
+    "ISRAEL REGISTRA 15 PALESTINOS MORTOS EM GAZA NO PRIMEIRO DIA DO ANO NOVO",
+    "MINISTRO LUIZ FUX DEFENDE O FIM DAS TURMAS DE JULGAMENTO NO SUPREMO TRIBUNAL FEDERAL"
   ],
   "news": [
     {
-      "id": "n-75cb9d3e8437e0fb68f36fd7",
+      "id": "n-93642f5a43caf71b266a6496",
       "cat": "Brasil",
-      "type": "Notícias",
-      "title": "Celina Leão anuncia exoneração de todos os comissionados do GDF",
+      "type": "Crises e geopolítica",
+      "title": "Ataques israelenses matam pelo menos 18 em Gaza, maior número de vítimas em um dia sob Eisenkot",
+      "source": "www.terra.com.br",
+      "date": "01/01",
+      "url": "https://www.terra.com.br/noticias/mundo/ataques-israelenses-matam-pelo-menos-18-em-gaza-maior-numero-de-vitimas-em-um-dia-sob-eisenkot,a87f1ef89bcb4a7f38dce3e0091ff63cyq6dnmdr.html",
+      "youtube": [
+        "ATAQUES ISRAELENSES EM GAZA DEIXAM 18 MORTOS SOB O GOVERNO DE EISENKOT"
+      ],
+      "thumbnail": [
+        "ATAQUES ISRAELENSES EM GAZA DEIXAM 18 MORTOS SOB O GOVERNO DE EISENKOT"
+      ]
+    },
+    {
+      "id": "n-cd550b339ecb759e0bb95672",
+      "cat": "Brasil",
+      "type": "Política e instituições",
+      "title": "Banda A Cor do Som inicia a festa dos 50 anos como atração do Festival do Brasil na posse do presidente Lula",
       "source": "g1.globo.com",
       "date": "01/01",
-      "url": "https://g1.globo.com/df/distrito-federal/noticia/2027/01/01/celina-leao-anuncia-exoneracao-de-todos-os-comissionados-do-gdf.ghtml",
-      "youtube": [],
-      "thumbnail": []
+      "url": "https://g1.globo.com/pop-arte/musica/blog/mauro-ferreira/post/2027/01/01/banda-a-cor-do-som-inicia-a-festa-dos-50-anos-como-atracao-do-festival-do-brasil-na-posse-do-presidente-lula.ghtml",
+      "youtube": [
+        "BANDA A COR DO SOM ABRE FESTIVAL NA POSSE DO PRESIDENTE LULA"
+      ],
+      "thumbnail": [
+        "BANDA A COR DO SOM ABRE FESTIVAL NA POSSE DO PRESIDENTE LULA"
+      ]
+    },
+    {
+      "id": "n-29b4094bf9c826c968b201bc",
+      "cat": "Brasil",
+      "type": "Política e instituições",
+      "title": "Lula inicia 4º mandato com vagas abertas em tribunais e cobrança por igualdade de gênero",
+      "source": "www.terra.com.br",
+      "date": "01/01",
+      "url": "https://www.terra.com.br/noticias/brasil/politica/lula-inicia-4-mandato-com-vagas-abertas-em-tribunais-e-cobranca-por-igualdade-de-genero,9e61cd7f1b5c0cdd83a6cfc9e5a16f2ecn2u259s.html",
+      "youtube": [
+        "LULA COMEÇA QUARTO MANDATO COM VAGAS EM TRIBUNAIS E METAS DE GÊNERO"
+      ],
+      "thumbnail": [
+        "LULA COMEÇA QUARTO MANDATO COM VAGAS EM TRIBUNAIS E METAS DE GÊNERO"
+      ]
+    },
+    {
+      "id": "n-ba67570b8485523abc2bf9a2",
+      "cat": "Brasil",
+      "type": "Política e instituições",
+      "title": "A proposta de Fux para acabar com as turmas do STF",
+      "source": "veja.abril.com.br",
+      "date": "01/01",
+      "url": "https://veja.abril.com.br/politica/a-proposta-de-fux-para-acabar-com-as-turmas-do-stf/",
+      "youtube": [
+        "MINISTRO LUIZ FUX PROPÕE FIM DAS TURMAS NO SUPREMO TRIBUNAL FEDERAL"
+      ],
+      "thumbnail": [
+        "MINISTRO LUIZ FUX PROPÕE FIM DAS TURMAS NO SUPREMO TRIBUNAL FEDERAL"
+      ]
     },
     {
       "id": "n-3b22094f9a6ddb58d407c878",
@@ -62,63 +112,41 @@
       "source": "www.correiobraziliense.com.br",
       "date": "01/01",
       "url": "https://www.correiobraziliense.com.br/cidades-df/2027/01/7562001-celina-leao-exonera-comissionados-do-gdf-e-bloqueia-20-das-vagas.html",
-      "youtube": [],
-      "thumbnail": []
+      "youtube": [
+        "GOVERNO DO DISTRITO FEDERAL EXONERA COMISSIONADOS E BLOQUEIA VAGAS"
+      ],
+      "thumbnail": [
+        "GOVERNO DO DISTRITO FEDERAL EXONERA COMISSIONADOS E BLOQUEIA VAGAS"
+      ]
     },
     {
-      "id": "n-1d9f1149ccbd25ffc6df36af",
+      "id": "n-5af51e17f648d5bed0eb6fcd",
+      "cat": "Brasil",
+      "type": "Escândalos e justiça",
+      "title": "Caso MMX: Como a Justiça incluiu marcas do restaurante Mr. Lam na falência",
+      "source": "veja.abril.com.br",
+      "date": "01/01",
+      "url": "https://veja.abril.com.br/economia/caso-mmx-como-a-justica-incluiu-marcas-do-restaurante-mr-lam-na-falencia/",
+      "youtube": [
+        "JUSTIÇA INCLUI MARCAS DO RESTAURANTE MR. LAM EM PROCESSO DE FALÊNCIA"
+      ],
+      "thumbnail": [
+        "JUSTIÇA INCLUI MARCAS DO RESTAURANTE MR. LAM EM PROCESSO DE FALÊNCIA"
+      ]
+    },
+    {
+      "id": "n-1189b7ae6680cb7c44a542e9",
       "cat": "Brasil",
       "type": "Política e instituições",
-      "title": "Governo estende desoneração da gasolina até 31 de janeiro com corte no desconto",
-      "source": "www.terra.com.br",
+      "title": "Governo de MG autoriza criação de Colégio Tiradentes em Montes Claros e outras cidades da região",
+      "source": "g1.globo.com",
       "date": "01/01",
-      "url": "https://www.terra.com.br/mobilidade/carros/governo-estende-desoneracao-da-gasolina-ate-31-de-janeiro-com-corte-no-desconto,ec7126b649a3df4d860f7fbc826b410dv3kdi8lh.html",
-      "youtube": [],
-      "thumbnail": []
-    },
-    {
-      "id": "n-0d8ffc80e865ac8aac017741",
-      "cat": "Brasil",
-      "type": "Notícias",
-      "title": "AGU e Caixa negam redução do prêmio da Mega da Virada; entenda o caso",
-      "source": "www.infomoney.com.br",
-      "date": "01/01",
-      "url": "https://www.infomoney.com.br/consumo/nova-mp-nao-vale-para-mega-da-virada-e-premio-continua-em-r-1-bilhao/",
+      "url": "https://g1.globo.com/mg/grande-minas/noticia/2027/01/01/governo-de-mg-autoriza-criacao-de-colegio-tiradentes-em-montes-claros-e-outras-cidades-da-regiao.ghtml",
       "youtube": [
-        "CAIXA E AGU DESMENTEM BOATO SOBRE CORTE NO PRÊMIO DA MEGA DA VIRADA E GARANTEM VALOR INTEGRAL"
+        "MINAS GERAIS CRIA NOVAS UNIDADES DO COLÉGIO TIRADENTES NO INTERIOR"
       ],
       "thumbnail": [
-        "CAIXA E AGU DESMENTEM BOATO SOBRE CORTE NO PRÊMIO DA MEGA DA VIRADA E GARANTEM VALOR INTEGRAL"
-      ]
-    },
-    {
-      "id": "n-f011e800048499af20e46a04",
-      "cat": "Brasil",
-      "type": "Notícias",
-      "title": "Datafolha: pessimismo com 2027 quase dobra e é o maior desde 2020",
-      "source": "www.infomoney.com.br",
-      "date": "01/01",
-      "url": "https://www.infomoney.com.br/economia/datafolha-pessimismo-com-2027-quase-dobra-e-e-o-maior-desde-2020/",
-      "youtube": [
-        "PESQUISA DATAFOLHA APONTA AUMENTO RECORDE NO PESSIMISMO DOS BRASILEIROS PARA O ANO DE 2027"
-      ],
-      "thumbnail": [
-        "PESQUISA DATAFOLHA APONTA AUMENTO RECORDE NO PESSIMISMO DOS BRASILEIROS PARA O ANO DE 2027"
-      ]
-    },
-    {
-      "id": "n-53a0b01dbaad4780c06065ad",
-      "cat": "Brasil",
-      "type": "Notícias",
-      "title": "Licença-paternidade passa de cinco para dez dias em 2027",
-      "source": "agenciabrasil.ebc.com.br",
-      "date": "01/01",
-      "url": "https://agenciabrasil.ebc.com.br/radioagencia-nacional/economia/audio/2026-12/licenca-paternidade-passa-de-cinco-para-dez-dias-em-2027",
-      "youtube": [
-        "NOVA LEGISLAÇÃO AMPLIA LICENÇA-PATERNIDADE PARA DEZ DIAS NESTE ANO DE 2027 EM TODO O PAÍS"
-      ],
-      "thumbnail": [
-        "NOVA LEGISLAÇÃO AMPLIA LICENÇA-PATERNIDADE PARA DEZ DIAS NESTE ANO DE 2027 EM TODO O PAÍS"
+        "MINAS GERAIS CRIA NOVAS UNIDADES DO COLÉGIO TIRADENTES NO INTERIOR"
       ]
     },
     {
@@ -130,145 +158,175 @@
       "date": "01/01",
       "url": "https://www.campograndenews.com.br/economia/dnit-assume-malha-oeste-neste-mes-ate-nova-concessao-da-ferrovia",
       "youtube": [
-        "DNIT ASSUME GESTÃO PROVISÓRIA DA MALHA OESTE ANTES DO PROCESSO DE NOVA CONCESSÃO FERROVIÁRIA"
+        "DNIT ASSUME GESTÃO DA FERROVIA MALHA OESTE ATÉ A NOVA CONCESSÃO"
       ],
       "thumbnail": [
-        "DNIT ASSUME GESTÃO PROVISÓRIA DA MALHA OESTE ANTES DO PROCESSO DE NOVA CONCESSÃO FERROVIÁRIA"
+        "DNIT ASSUME GESTÃO DA FERROVIA MALHA OESTE ATÉ A NOVA CONCESSÃO"
       ]
     },
     {
-      "id": "n-68de0e490aeef176ba2a23fe",
+      "id": "n-c4a94f5db8553e604d139a0e",
       "cat": "Brasil",
       "type": "Notícias",
-      "title": "Vorcaro deixa hospital em Brasília após dois dias internado com dores abdominais",
-      "source": "www.infomoney.com.br",
+      "title": "Mega da Virada arrecada R$ 2,5 bi; veja para onde vai o dinheiro",
+      "source": "g1.globo.com",
       "date": "01/01",
-      "url": "https://www.infomoney.com.br/brasil/vorcaro-deixa-hospital-em-brasilia-apos-dois-dias-internado-com-dores-abdominais/",
+      "url": "https://g1.globo.com/loterias/noticia/2027/01/01/mega-da-virada-arrecadacao-destino-dinheiro-apostas.ghtml",
       "youtube": [
-        "EMPRESÁRIO VORCARO RECEBE ALTA HOSPITALAR EM BRASÍLIA APÓS TRATAMENTO DE DORES ABDOMINAIS"
+        "MEGA DA VIRADA ARRECADA BILHÕES E DESTINA VERBAS PARA ÁREAS SOCIAIS"
       ],
       "thumbnail": [
-        "EMPRESÁRIO VORCARO RECEBE ALTA HOSPITALAR EM BRASÍLIA APÓS TRATAMENTO DE DORES ABDOMINAIS"
+        "MEGA DA VIRADA ARRECADA BILHÕES E DESTINA VERBAS PARA ÁREAS SOCIAIS"
       ]
     },
     {
-      "id": "n-a0eef40eb525ed5a68c1c41d",
+      "id": "n-fe858c28ec57e0f2f7185e9e",
       "cat": "Brasil",
       "type": "Notícias",
-      "title": "Celina Leão participa de queima de fogos na Esplanada dos Ministérios",
-      "source": "www.correiobraziliense.com.br",
+      "title": "Petrobras reduz preço do querosene de aviação em 20,9% a partir desta sexta",
+      "source": "jovempan.com.br",
       "date": "01/01",
-      "url": "https://www.correiobraziliense.com.br/cidades-df/2027/01/7561994-celina-leao-participa-de-queima-de-fogos-na-esplanada.html",
+      "url": "https://jovempan.com.br/economia/petrobras-reduz-preco-do-querosene-de-aviacao-em-209-a-partir-desta-sexta/",
       "youtube": [
-        "GOVERNADORA CELINA LEÃO ACOMPANHA FESTIVIDADES DE ANO NOVO NA ESPLANADA DOS MINISTÉRIOS"
+        "PETROBRAS APLICA REDUÇÃO NO PREÇO DO QUEROSENE DE AVIAÇÃO"
       ],
       "thumbnail": [
-        "GOVERNADORA CELINA LEÃO ACOMPANHA FESTIVIDADES DE ANO NOVO NA ESPLANADA DOS MINISTÉRIOS"
+        "PETROBRAS APLICA REDUÇÃO NO PREÇO DO QUEROSENE DE AVIAÇÃO"
       ]
     },
     {
-      "id": "n-4d6c728d72b78f62ad13734e",
+      "id": "n-0ad73c600607b489b8f85d6d",
       "cat": "Brasil",
-      "type": "Notícias",
-      "title": "Bioparque Pantanal encerra 2026 com mais de 1,7 milhão de visitantes",
-      "source": "www.campograndenews.com.br",
+      "type": "Escândalos e justiça",
+      "title": "MP denuncia motorista de UTV por morte de empresário de Boa Vista",
+      "source": "g1.globo.com",
       "date": "01/01",
-      "url": "https://www.campograndenews.com.br/cidades/capital/bioparque-pantanal-encerra-2026-com-mais-de-1-7-milhao-de-visitantes",
+      "url": "https://g1.globo.com/rr/roraima/noticia/2027/01/01/motorista-de-utv-que-matou-empresario-em-boa-vista-e-denunciado-por-homicidio-qualificado.ghtml",
       "youtube": [
-        "BIOPARQUE PANTANAL REGISTRA MARCA EXPRESSIVA DE VISITANTES NO FECHAMENTO DO ANO DE 2026"
+        "MINISTÉRIO PÚBLICO DENUNCIA MOTORISTA DE UTV APÓS MORTE EM BOA VISTA"
       ],
       "thumbnail": [
-        "BIOPARQUE PANTANAL REGISTRA MARCA EXPRESSIVA DE VISITANTES NO FECHAMENTO DO ANO DE 2026"
+        "MINISTÉRIO PÚBLICO DENUNCIA MOTORISTA DE UTV APÓS MORTE EM BOA VISTA"
       ]
     },
     {
-      "id": "n-8e9821669e2a7099a6c568ea",
-      "cat": "Brasil",
-      "type": "Notícias",
-      "title": "Enquete aponta que 45% dos leitores terminaram 2026 com as finanças melhores",
-      "source": "www.campograndenews.com.br",
-      "date": "01/01",
-      "url": "https://www.campograndenews.com.br/enquetes/enquete-aponta-que-45-dos-leitores-terminaram-2026-com-as-financas-melhores",
-      "youtube": [
-        "MAIORIA DOS LEITORES RELATA MELHORA NAS FINANÇAS PESSOAIS AO FINAL DO ANO DE 2026"
-      ],
-      "thumbnail": [
-        "MAIORIA DOS LEITORES RELATA MELHORA NAS FINANÇAS PESSOAIS AO FINAL DO ANO DE 2026"
-      ]
-    },
-    {
-      "id": "n-9b213d8bd885439646e9714f",
+      "id": "n-5b0fb563b2dc5789b5a57730",
       "cat": "Mundo",
       "type": "Crises e geopolítica",
-      "title": "Castro diz que Cuba pode superar todos os obstáculos em primeira mensagem desde ataque dos EUA",
-      "source": "www.straitstimes.com",
+      "title": "Israel mata ao menos 15 palestinos em Gaza, incluindo duas crianças, no primeiro dia do ano",
+      "source": "operamundi.uol.com.br",
       "date": "01/01",
-      "url": "https://www.straitstimes.com/world/raul-castro-says-cuba-can-overcome-all-obstacles-in-first-remarks-since-us-attack",
+      "url": "https://operamundi.uol.com.br/guerra-israel-x-palestina/israel-mata-ao-menos-15-palestinos-em-gaza-incluindo-duas-criancas-no-primeiro-dia-do-ano/",
       "youtube": [
-        "RAÚL CASTRO PEDE UNIÃO EM CUBA APÓS ATAQUE DOS EUA E DIZ QUE PAÍS VENCERÁ OBSTÁCULOS"
+        "ISRAEL MATA 15 PALESTINOS EM GAZA NO PRIMEIRO DIA DO ANO"
       ],
       "thumbnail": [
-        "RAÚL CASTRO PEDE UNIÃO EM CUBA APÓS ATAQUE DOS EUA E DIZ QUE PAÍS VENCERÁ OBSTÁCULOS"
+        "ISRAEL MATA 15 PALESTINOS EM GAZA NO PRIMEIRO DIA DO ANO"
       ]
     },
     {
-      "id": "n-b6a4b5edfe3e3817447aa3f8",
+      "id": "n-0dedd65c1b7f06836d73ad50",
+      "cat": "Mundo",
+      "type": "Crises e geopolítica",
+      "title": "Zelenski: Ucrânia terá Gripen em fevereiro e negocia F-16",
+      "source": "www.gazetadopovo.com.br",
+      "date": "01/01",
+      "url": "https://www.gazetadopovo.com.br/mundo/cacas-suecos-em-fevereiro-e-100-f-16-em-negociacao-o-plano-de-kiev-em-meio-a-apagoes-e-tregua-violada/",
+      "youtube": [
+        "UCRÂNIA RECEBERÁ CAÇAS GRIPEN EM FEVEREIRO E NEGOCIA MODELOS F-16"
+      ],
+      "thumbnail": [
+        "UCRÂNIA RECEBERÁ CAÇAS GRIPEN EM FEVEREIRO E NEGOCIA MODELOS F-16"
+      ]
+    },
+    {
+      "id": "n-bf578c90be41d74d7a5598e6",
+      "cat": "Mundo",
+      "type": "Crises e geopolítica",
+      "title": "Restrições dos EUA à exportação de chips para China devem se tornar lei, o que pode provocar novas tensões comerciais",
+      "source": "www.terra.com.br",
+      "date": "01/01",
+      "url": "https://www.terra.com.br/economia/restricoes-dos-eua-a-exportacao-de-chips-para-china-devem-se-tornar-lei-o-que-pode-provocar-novas-tensoes-comerciais,4adedf20a79f620671a1a7fe46a36006v4yiay3w.html",
+      "youtube": [
+        "EUA PODEM TORNAR LEI RESTRIÇÕES À EXPORTAÇÃO DE CHIPS PARA A CHINA"
+      ],
+      "thumbnail": [
+        "EUA PODEM TORNAR LEI RESTRIÇÕES À EXPORTAÇÃO DE CHIPS PARA A CHINA"
+      ]
+    },
+    {
+      "id": "n-257ed69d1078c415a262862e",
+      "cat": "Mundo",
+      "type": "Crises e geopolítica",
+      "title": "Irã sediará cúpula regional enquanto EUA avaliam novos ataques",
+      "source": "www.straitstimes.com",
+      "date": "01/01",
+      "url": "https://www.straitstimes.com/world/middle-east/iran-to-host-regional-summit-as-us-weighs-new-attacks",
+      "youtube": [
+        "IRÃ SEDIA CÚPULA REGIONAL EM MEIO A AMEAÇAS DE NOVOS ATAQUES AMERICANOS"
+      ],
+      "thumbnail": [
+        "IRÃ SEDIA CÚPULA REGIONAL EM MEIO A AMEAÇAS DE NOVOS ATAQUES AMERICANOS"
+      ]
+    },
+    {
+      "id": "n-9d41a15301d4fd64e2a80bcd",
+      "cat": "Mundo",
+      "type": "Crises e geopolítica",
+      "title": "A primeira manifestação de Raúl Castro após o ataque dos EUA a Cuba",
+      "source": "veja.abril.com.br",
+      "date": "01/01",
+      "url": "https://veja.abril.com.br/mundo/a-primeira-manifestacao-de-raul-castro-apos-o-ataque-dos-eua-a-cuba/",
+      "youtube": [
+        "RAÚL CASTRO FAZ PRIMEIRO PRONUNCIAMENTO APÓS ATAQUE DOS EUA A CUBA"
+      ],
+      "thumbnail": [
+        "RAÚL CASTRO FAZ PRIMEIRO PRONUNCIAMENTO APÓS ATAQUE DOS EUA A CUBA"
+      ]
+    },
+    {
+      "id": "n-a90513ff2f149df68a6aa8f7",
+      "cat": "Mundo",
+      "type": "Notícias",
+      "title": "Jihadistas decapitam 34 cristãos em Moçambique e 16 seguem desaparecidos",
+      "source": "www.gazetadopovo.com.br",
+      "date": "01/01",
+      "url": "https://www.gazetadopovo.com.br/mundo/jihadistas-decapitam-34-cristaos-em-mocambique-e-16-seguem-desaparecidos/",
+      "youtube": [
+        "JIHADISTAS DECAPITAM 34 CRISTÃOS EM MOÇAMBIQUE DURANTE ATAQUE VIOLENTO"
+      ],
+      "thumbnail": [
+        "JIHADISTAS DECAPITAM 34 CRISTÃOS EM MOÇAMBIQUE DURANTE ATAQUE VIOLENTO"
+      ]
+    },
+    {
+      "id": "n-30601ab10b5fb1681d0242db",
       "cat": "Mundo",
       "type": "Notícias",
       "title": "Trump anuncia tarifa adicional de 10% sobre carros do Canadá",
-      "source": "www.terra.com.br",
+      "source": "operamundi.uol.com.br",
       "date": "01/01",
-      "url": "https://www.terra.com.br/economia/trump-anuncia-tarifa-adicional-de-10-sobre-carros-do-canada,c5d928a7bc132e293d4c7631a12d5fd62q6z3tpo.html",
+      "url": "https://operamundi.uol.com.br/estados-unidos/trump-anuncia-tarifa-adicional-de-10-sobre-carros-do-canada/",
       "youtube": [
-        "TRUMP ELEVA GUERRA COMERCIAL E ANUNCIA SOBRETAXA EM VEÍCULOS IMPORTADOS DO CANADÁ"
+        "DONALD TRUMP ANUNCIA TAXAÇÃO ADICIONAL EM CARROS IMPORTADOS DO CANADÁ"
       ],
       "thumbnail": [
-        "TRUMP ELEVA GUERRA COMERCIAL E ANUNCIA SOBRETAXA EM VEÍCULOS IMPORTADOS DO CANADÁ"
+        "DONALD TRUMP ANUNCIA TAXAÇÃO ADICIONAL EM CARROS IMPORTADOS DO CANADÁ"
       ]
     },
     {
-      "id": "n-a841fe578428b6961204e53d",
+      "id": "n-4881f8a3708c746573e87bd8",
       "cat": "Mundo",
-      "type": "Crises e geopolítica",
-      "title": "Ucrânia relata seis civis mortos durante trégua de Ano Novo com a Rússia",
-      "source": "www.aljazeera.com",
+      "type": "Notícias",
+      "title": "Reino Unido implementa proibição definitiva de venda de cigarros para maiores de 18 anos",
+      "source": "www.bbc.com",
       "date": "01/01",
-      "url": "https://www.aljazeera.com/news/2027/1/1/ukraine-reports-six-civilians-killed-during-new-year-truce-with-russia?traffic_source=rss",
+      "url": "https://www.bbc.com/portuguese/articles/cqy775d25yy6o?at_medium=RSS&at_campaign=rss",
       "youtube": [
-        "TRÉGUA DE ANO NOVO É VIOLADA E CULMINA NA MORTE DE SEIS CIVIS NA UCRÂNIA"
+        "REINO UNIDO PROÍBE A VENDA DE CIGARROS PARA JOVENS ADULTOS"
       ],
       "thumbnail": [
-        "TRÉGUA DE ANO NOVO É VIOLADA E CULMINA NA MORTE DE SEIS CIVIS NA UCRÂNIA"
-      ]
-    },
-    {
-      "id": "n-79ae1a0dc3fb6d78fdebcfc5",
-      "cat": "Mundo",
-      "type": "Crises e geopolítica",
-      "title": "Exportações sul-coreanas aumentam 68% em 2026 e atingem máxima histórica por causa dos chips",
-      "source": "efe.com",
-      "date": "01/01",
-      "url": "https://efe.com/economia/2027-01-01/exportaciones-surcoreanas-2026/",
-      "youtube": [
-        "BOOM DOS SEMICONDUTORES FAZ EXPORTAÇÕES DA COREIA DO SUL ATINGIREM PATAMAR HISTÓRICO"
-      ],
-      "thumbnail": [
-        "BOOM DOS SEMICONDUTORES FAZ EXPORTAÇÕES DA COREIA DO SUL ATINGIREM PATAMAR HISTÓRICO"
-      ]
-    },
-    {
-      "id": "n-3994f8f21945f7c4cb3aeb6e",
-      "cat": "Mundo",
-      "type": "Escândalos e justiça",
-      "title": "Tribunal da China declara falência da principal unidade imobiliária da Evergrande",
-      "source": "www.straitstimes.com",
-      "date": "01/01",
-      "url": "https://www.straitstimes.com/business/china-court-declares-evergrandes-main-property-unit-bankrupt",
-      "youtube": [
-        "JUSTIÇA DA CHINA DECRETA FALÊNCIA DE UNIDADE IMOBILIÁRIA DA GIGANTE EVERGRANDE"
-      ],
-      "thumbnail": [
-        "JUSTIÇA DA CHINA DECRETA FALÊNCIA DE UNIDADE IMOBILIÁRIA DA GIGANTE EVERGRANDE"
+        "REINO UNIDO PROÍBE A VENDA DE CIGARROS PARA JOVENS ADULTOS"
       ]
     },
     {
@@ -280,135 +338,90 @@
       "date": "01/01",
       "url": "https://www.dw.com/pt-br/ano-de-elei%C3%A7%C3%B5es-decisivas-pode-ter-profundo-impacto-na-ue/a-80270547?maca=bra-rss-br-top-1029-rdf",
       "youtube": [
-        "UNIÃO EUROPEIA ENFRENTA ANO DECISIVO COM ELEIÇÕES QUE PODEM MUDAR RUMOS DO BLOCO"
+        "ELEIÇÕES DECISIVAS PODEM MUDAR O RUMO DA UNIÃO EUROPEIA EM 2027"
       ],
       "thumbnail": [
-        "UNIÃO EUROPEIA ENFRENTA ANO DECISIVO COM ELEIÇÕES QUE PODEM MUDAR RUMOS DO BLOCO"
+        "ELEIÇÕES DECISIVAS PODEM MUDAR O RUMO DA UNIÃO EUROPEIA EM 2027"
       ]
     },
     {
-      "id": "n-3dc5c82852444a7fc6aed976",
-      "cat": "Mundo",
-      "type": "Crises e geopolítica",
-      "title": "Moçambique: bispos católicos exigem fim da guerra no norte",
-      "source": "www.dw.com",
-      "date": "01/01",
-      "url": "https://www.dw.com/pt-002/bispos-cat%C3%B3licos-exigem-fim-da-guerra-no-norte-de-mo%C3%A7ambique/a-80331145?maca=por-rss-br-africa-6151-rdf",
-      "youtube": [
-        "BISPOS CATÓLICOS EM MOÇAMBIQUE CLAMAM PELO FIM IMEDIATO DA GUERRA NO NORTE DO PAÍS"
-      ],
-      "thumbnail": [
-        "BISPOS CATÓLICOS EM MOÇAMBIQUE CLAMAM PELO FIM IMEDIATO DA GUERRA NO NORTE DO PAÍS"
-      ]
-    },
-    {
-      "id": "n-7abf2ec801b25a363f78f0a7",
+      "id": "n-c8200f0235714690c1323171",
       "cat": "Mundo",
       "type": "Política e instituições",
-      "title": "Por dentro do plano de Netanyahu para derrubar o governo israelense que o tirou do poder",
-      "source": "www.cnn.com",
+      "title": "Milei falou em uma transmissão após o brinde de Ano Novo e garantiu: \"Vamos ganhar as eleições sem precisar fazer um Plano Platita\"",
+      "source": "www.clarin.com",
       "date": "01/01",
-      "url": "https://www.cnn.com/2027/01/01/middleeast/netanyahu-protests-eisenkot-israel-government",
+      "url": "https://www.clarin.com/politica/milei-hablo-streaming-brindis-ano-nuevo-aseguro-vamos-ganar-elecciones-tener-hacer-plan-platita_0_Uyrq0gE6E3.html",
       "youtube": [
-        "NETANYAHU ARTICULA ESTRATÉGIA PARA DERRUBAR GOVERNO QUE O REMOVEU DO PODER EM ISRAEL"
+        "MILEI PROMETE VITÓRIA NAS ELEIÇÕES ARGENTINAS SEM PLANOS DE SUBSÍDIOS"
       ],
       "thumbnail": [
-        "NETANYAHU ARTICULA ESTRATÉGIA PARA DERRUBAR GOVERNO QUE O REMOVEU DO PODER EM ISRAEL"
-      ]
-    },
-    {
-      "id": "n-bdb01f3008f842089c67347f",
-      "cat": "Mundo",
-      "type": "Notícias",
-      "title": "Reino Unido aprova lei histórica para criar uma geração livre do tabagismo",
-      "source": "tnonline.uol.com.br",
-      "date": "01/01",
-      "url": "https://tnonline.uol.com.br/noticias/cotidiano/reino-unido-aprova-lei-historica-para-criar-uma-geracao-livre-do-tabagismo-1186613",
-      "youtube": [
-        "LEGISLAÇÃO HISTÓRICA NO REINO UNIDO BUSCA CRIAR A PRIMEIRA GERAÇÃO LIVRE DO TABAGISMO"
-      ],
-      "thumbnail": [
-        "LEGISLAÇÃO HISTÓRICA NO REINO UNIDO BUSCA CRIAR A PRIMEIRA GERAÇÃO LIVRE DO TABAGISMO"
-      ]
-    },
-    {
-      "id": "n-4957a1c51813b9001d4f5753",
-      "cat": "Mundo",
-      "type": "Crises e geopolítica",
-      "title": "Wall Street fecha 2026 em alta em um ano marcado pela guerra e pela IA",
-      "source": "efe.com",
-      "date": "01/01",
-      "url": "https://efe.com/economia/2027-01-01/wall-street-cierre-positivo-2026-guerra-inteligencia-artificial/",
-      "youtube": [
-        "WALL STREET ENCERRA 2026 COM RESULTADO POSITIVO APESAR DOS CONFLITOS E IMPACTO DA IA"
-      ],
-      "thumbnail": [
-        "WALL STREET ENCERRA 2026 COM RESULTADO POSITIVO APESAR DOS CONFLITOS E IMPACTO DA IA"
+        "MILEI PROMETE VITÓRIA NAS ELEIÇÕES ARGENTINAS SEM PLANOS DE SUBSÍDIOS"
       ]
     }
   ],
   "photos": {
-    "n-75cb9d3e8437e0fb68f36fd7": {
+    "n-93642f5a43caf71b266a6496": {
+      "unavailable": true
+    },
+    "n-cd550b339ecb759e0bb95672": {
+      "unavailable": true
+    },
+    "n-29b4094bf9c826c968b201bc": {
+      "unavailable": true
+    },
+    "n-ba67570b8485523abc2bf9a2": {
       "unavailable": true
     },
     "n-3b22094f9a6ddb58d407c878": {
       "unavailable": true
     },
-    "n-1d9f1149ccbd25ffc6df36af": {
+    "n-5af51e17f648d5bed0eb6fcd": {
       "unavailable": true
     },
-    "n-0d8ffc80e865ac8aac017741": {
-      "unavailable": true
-    },
-    "n-f011e800048499af20e46a04": {
-      "unavailable": true
-    },
-    "n-53a0b01dbaad4780c06065ad": {
+    "n-1189b7ae6680cb7c44a542e9": {
       "unavailable": true
     },
     "n-fc7c2e99fb21920dfc8a4a00": {
       "unavailable": true
     },
-    "n-68de0e490aeef176ba2a23fe": {
+    "n-c4a94f5db8553e604d139a0e": {
       "unavailable": true
     },
-    "n-a0eef40eb525ed5a68c1c41d": {
+    "n-fe858c28ec57e0f2f7185e9e": {
       "unavailable": true
     },
-    "n-4d6c728d72b78f62ad13734e": {
+    "n-0ad73c600607b489b8f85d6d": {
       "unavailable": true
     },
-    "n-8e9821669e2a7099a6c568ea": {
+    "n-5b0fb563b2dc5789b5a57730": {
       "unavailable": true
     },
-    "n-9b213d8bd885439646e9714f": {
+    "n-0dedd65c1b7f06836d73ad50": {
       "unavailable": true
     },
-    "n-b6a4b5edfe3e3817447aa3f8": {
+    "n-bf578c90be41d74d7a5598e6": {
       "unavailable": true
     },
-    "n-a841fe578428b6961204e53d": {
+    "n-257ed69d1078c415a262862e": {
       "unavailable": true
     },
-    "n-79ae1a0dc3fb6d78fdebcfc5": {
+    "n-9d41a15301d4fd64e2a80bcd": {
       "unavailable": true
     },
-    "n-3994f8f21945f7c4cb3aeb6e": {
+    "n-a90513ff2f149df68a6aa8f7": {
+      "unavailable": true
+    },
+    "n-30601ab10b5fb1681d0242db": {
+      "unavailable": true
+    },
+    "n-4881f8a3708c746573e87bd8": {
       "unavailable": true
     },
     "n-9ae4e745b7315cd7637389e4": {
       "unavailable": true
     },
-    "n-3dc5c82852444a7fc6aed976": {
-      "unavailable": true
-    },
-    "n-7abf2ec801b25a363f78f0a7": {
-      "unavailable": true
-    },
-    "n-bdb01f3008f842089c67347f": {
-      "unavailable": true
-    },
-    "n-4957a1c51813b9001d4f5753": {
+    "n-c8200f0235714690c1323171": {
       "unavailable": true
     }
   },
