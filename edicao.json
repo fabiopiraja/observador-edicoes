@@ -2,14 +2,14 @@
   "schema": 1,
   "status": "publicada",
   "date": "2027-01-02",
-  "updatedAt": "2027-01-02T08:03:35.771953-03:00",
-  "lead": "n-72eb1f83280c9d41b5086877",
+  "updatedAt": "2027-01-02T09:14:59.457953-03:00",
+  "lead": "n-7dc7f873c6bde51cbb8be783",
   "cover": [
     "n-77a0f69452c5e23468db22ce",
     "n-21e31dda3e46a217f4afce5e",
     "n-35ad77520b215c8ae38fa922",
     "n-d62e3fecb867207cd6994b89",
-    "n-72eb1f83280c9d41b5086877",
+    "n-7dc7f873c6bde51cbb8be783",
     "n-cd20083b1df96d4865700565",
     "n-63404c79e166675bf83fd3c2",
     "n-f950ad4703f685506bcbc935",
@@ -17,7 +17,7 @@
   ],
   "daily": {
     "Brasil": [
-      "n-72eb1f83280c9d41b5086877",
+      "n-26030e596d93a7fc2471314a",
       "n-77a0f69452c5e23468db22ce",
       "n-21e31dda3e46a217f4afce5e",
       "n-35ad77520b215c8ae38fa922",
@@ -44,18 +44,18 @@
   ],
   "news": [
     {
-      "id": "n-72eb1f83280c9d41b5086877",
-      "cat": "Brasil",
-      "type": "Política e instituições",
-      "title": "Fux propõe extinguir turmas do STF e limitar decisões individuais",
-      "source": "jovempan.com.br",
-      "date": "01/01",
-      "url": "https://jovempan.com.br/politica/fux-propoe-extinguir-turmas-do-stf-e-limitar-decisoes-individuais/",
+      "id": "n-7dc7f873c6bde51cbb8be783",
+      "cat": "Mundo",
+      "type": "Crises e geopolítica",
+      "title": "Tempestade de mísseis do Irã atinge Israel em nova onda de ataques",
+      "source": "timesofindia.indiatimes.com",
+      "date": "02/01",
+      "url": "https://timesofindia.indiatimes.com/home/videos/iranian-missile-storm-returns-to-israel-tel-aviv-rocked-as-irgc-launches-fresh-wave-of-strikes/videoshow/137243699.cms",
       "youtube": [
-        "FUX PROPÕE FIM DAS TURMAS DO STF E LIMITAÇÃO DE DECISÕES MONOCRÁTICAS NO TRIBUNAL"
+        "IRÃ LANÇA NOVA ONDA DE MÍSSEIS CONTRA ISRAEL APÓS TENSÃO NA REGIÃO"
       ],
       "thumbnail": [
-        "FUX PROPÕE FIM DAS TURMAS DO STF E LIMITAÇÃO DE DECISÕES MONOCRÁTICAS NO TRIBUNAL"
+        "IRÃ LANÇA NOVA ONDA DE MÍSSEIS CONTRA ISRAEL APÓS TENSÃO NA REGIÃO"
       ]
     },
     {
@@ -360,9 +360,6 @@
     }
   ],
   "photos": {
-    "n-72eb1f83280c9d41b5086877": {
-      "unavailable": true
-    },
     "n-77a0f69452c5e23468db22ce": {
       "unavailable": true
     },
@@ -421,6 +418,9 @@
       "unavailable": true
     },
     "n-e1a422218356dcd64f348053": {
+      "unavailable": true
+    },
+    "n-7dc7f873c6bde51cbb8be783": {
       "unavailable": true
     }
   },

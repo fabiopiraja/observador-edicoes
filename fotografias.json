@@ -1,23 +1,10 @@
 {
   "schema": 1,
   "date": "2027-01-02",
-  "updatedAt": "2027-01-02T08:03:35.771953-03:00",
-  "generatedAt": "2027-01-02T08:03:56.184548-03:00",
-  "editionSha": "07c3da3b4ecd703c4dedcc3b900cff0bb239dd99",
+  "updatedAt": "2027-01-02T09:14:59.457953-03:00",
+  "generatedAt": "2027-01-02T09:15:17.086612-03:00",
+  "editionSha": "ae7de62fbe89f4cf341282812b6ad43110c49c09",
   "photos": {
-    "n-72eb1f83280c9d41b5086877": {
-      "src": "https://jovempan.com.br/wp-content/uploads/sites/2/2026/09/55530621280_840fed4729_k.jpg?w=1200&h=675&crop=1",
-      "url": "https://jovempan.com.br/politica/fux-propoe-extinguir-turmas-do-stf-e-limitar-decisoes-individuais/",
-      "article": "https://jovempan.com.br/politica/fux-propoe-extinguir-turmas-do-stf-e-limitar-decisoes-individuais/",
-      "equivalent": false,
-      "origin": "publisher-linked",
-      "verification": "http-confirmed",
-      "credit": "Fonte: jovempan.com.br; autoria na origem",
-      "license": "Direitos não verificados",
-      "licenseUrl": "https://jovempan.com.br/politica/fux-propoe-extinguir-turmas-do-stf-e-limitar-decisoes-individuais/",
-      "archive": false,
-      "desc": "Imagem indicada pela reportagem; consulte a legenda e a data na fonte."
-    },
     "n-77a0f69452c5e23468db22ce": {
       "src": "https://p2.trrsf.com/image/fget/cf/1200/630/middle/images.terra.com/2027/01/01/1500251415-4r6uvq56mrdvtd52vmzdq73sqq.jpg",
       "url": "https://www.terra.com.br/noticias/educacao/veto-de-lula-a-protecao-contra-bloqueio-de-verba-em-universidades-e-criticado-por-deputados-da-base,ee2fb965bd53ff3ca4434617f8f140c7zlazzvry.html",
@@ -67,45 +54,6 @@
       "credit": "Fonte: www.otempo.com.br; autoria na origem",
       "license": "Direitos não verificados",
       "licenseUrl": "https://www.otempo.com.br/brasil/2027/1/1/goias-investiga-14-mortes-de-bebes-e-criancas-apos-suspeita-de-surto-de-bacteria",
-      "archive": false,
-      "desc": "Imagem indicada pela reportagem; consulte a legenda e a data na fonte."
-    },
-    "n-cd20083b1df96d4865700565": {
-      "src": "https://static.toiimg.com/thumb/msid-137239268,width-1280,height-720,imgsize-28964,resizemode-6,overlay-toi_sw,pt-32,y_pad-600/photo.jpg",
-      "url": "https://timesofindia.indiatimes.com/home/videos/may-be-dead-trumps-bombshell-on-khamenei-israel-claims-supreme-leaders-building-hit-in-strike/videoshow/137239268.cms",
-      "article": "https://timesofindia.indiatimes.com/home/videos/may-be-dead-trumps-bombshell-on-khamenei-israel-claims-supreme-leaders-building-hit-in-strike/videoshow/137239268.cms",
-      "equivalent": false,
-      "origin": "publisher-linked",
-      "verification": "http-confirmed",
-      "credit": "Fonte: timesofindia.indiatimes.com; autoria na origem",
-      "license": "Direitos não verificados",
-      "licenseUrl": "https://timesofindia.indiatimes.com/home/videos/may-be-dead-trumps-bombshell-on-khamenei-israel-claims-supreme-leaders-building-hit-in-strike/videoshow/137239268.cms",
-      "archive": false,
-      "desc": "Imagem indicada pela reportagem; consulte a legenda e a data na fonte."
-    },
-    "n-f950ad4703f685506bcbc935": {
-      "src": "https://dam.mediacorp.sg/image/upload/s--yYXupmh1--/c_fill,g_auto,h_676,w_1200/fl_relative,g_south_east,l_mediacorp:cna:watermark:2024-04:reuters_1,w_0.1/f_auto,q_auto/v1/mediacorp/cna/image/2027/01/02/2027-01-02t073059z_1161608991_rc27kpa82fv5_rtrmadp_3_iran-crisis-usa.JPG?itok=hkZl1I01",
-      "url": "https://www.channelnewsasia.com/singapore/us-iran-strikes-singaporeans-middle-east-uae-dubai-6746596",
-      "article": "https://www.channelnewsasia.com/singapore/us-iran-strikes-singaporeans-middle-east-uae-dubai-6746596",
-      "equivalent": false,
-      "origin": "publisher-linked",
-      "verification": "http-confirmed",
-      "credit": "Fonte: www.channelnewsasia.com; autoria na origem",
-      "license": "Direitos não verificados",
-      "licenseUrl": "https://www.channelnewsasia.com/singapore/us-iran-strikes-singaporeans-middle-east-uae-dubai-6746596",
-      "archive": false,
-      "desc": "Imagem indicada pela reportagem; consulte a legenda e a data na fonte."
-    },
-    "n-3675e394865ebe501e8ff34a": {
-      "src": "https://static.toiimg.com/thumb/msid-137237375,width-1280,height-720,imgsize-28964,resizemode-6,overlay-toi_sw,pt-32,y_pad-600/photo.jpg",
-      "url": "https://timesofindia.indiatimes.com/home/videos/cuba-in-flames-taiwan-on-edge-has-trump-just-opened-the-door-for-xi-jinpings-boldest-move-yet/videoshow/137237375.cms",
-      "article": "https://timesofindia.indiatimes.com/home/videos/cuba-in-flames-taiwan-on-edge-has-trump-just-opened-the-door-for-xi-jinpings-boldest-move-yet/videoshow/137237375.cms",
-      "equivalent": false,
-      "origin": "publisher-linked",
-      "verification": "http-confirmed",
-      "credit": "Fonte: timesofindia.indiatimes.com; autoria na origem",
-      "license": "Direitos não verificados",
-      "licenseUrl": "https://timesofindia.indiatimes.com/home/videos/cuba-in-flames-taiwan-on-edge-has-trump-just-opened-the-door-for-xi-jinpings-boldest-move-yet/videoshow/137237375.cms",
       "archive": false,
       "desc": "Imagem indicada pela reportagem; consulte a legenda e a data na fonte."
     },
@@ -187,6 +135,45 @@
       "archive": false,
       "desc": "Imagem indicada pela reportagem; consulte a legenda e a data na fonte."
     },
+    "n-cd20083b1df96d4865700565": {
+      "src": "https://static.toiimg.com/thumb/msid-137239268,width-1280,height-720,imgsize-28964,resizemode-6,overlay-toi_sw,pt-32,y_pad-600/photo.jpg",
+      "url": "https://timesofindia.indiatimes.com/home/videos/may-be-dead-trumps-bombshell-on-khamenei-israel-claims-supreme-leaders-building-hit-in-strike/videoshow/137239268.cms",
+      "article": "https://timesofindia.indiatimes.com/home/videos/may-be-dead-trumps-bombshell-on-khamenei-israel-claims-supreme-leaders-building-hit-in-strike/videoshow/137239268.cms",
+      "equivalent": false,
+      "origin": "publisher-linked",
+      "verification": "http-confirmed",
+      "credit": "Fonte: timesofindia.indiatimes.com; autoria na origem",
+      "license": "Direitos não verificados",
+      "licenseUrl": "https://timesofindia.indiatimes.com/home/videos/may-be-dead-trumps-bombshell-on-khamenei-israel-claims-supreme-leaders-building-hit-in-strike/videoshow/137239268.cms",
+      "archive": false,
+      "desc": "Imagem indicada pela reportagem; consulte a legenda e a data na fonte."
+    },
+    "n-f950ad4703f685506bcbc935": {
+      "src": "https://dam.mediacorp.sg/image/upload/s--yYXupmh1--/c_fill,g_auto,h_676,w_1200/fl_relative,g_south_east,l_mediacorp:cna:watermark:2024-04:reuters_1,w_0.1/f_auto,q_auto/v1/mediacorp/cna/image/2027/01/02/2027-01-02t073059z_1161608991_rc27kpa82fv5_rtrmadp_3_iran-crisis-usa.JPG?itok=hkZl1I01",
+      "url": "https://www.channelnewsasia.com/singapore/us-iran-strikes-singaporeans-middle-east-uae-dubai-6746596",
+      "article": "https://www.channelnewsasia.com/singapore/us-iran-strikes-singaporeans-middle-east-uae-dubai-6746596",
+      "equivalent": false,
+      "origin": "publisher-linked",
+      "verification": "http-confirmed",
+      "credit": "Fonte: www.channelnewsasia.com; autoria na origem",
+      "license": "Direitos não verificados",
+      "licenseUrl": "https://www.channelnewsasia.com/singapore/us-iran-strikes-singaporeans-middle-east-uae-dubai-6746596",
+      "archive": false,
+      "desc": "Imagem indicada pela reportagem; consulte a legenda e a data na fonte."
+    },
+    "n-3675e394865ebe501e8ff34a": {
+      "src": "https://static.toiimg.com/thumb/msid-137237375,width-1280,height-720,imgsize-28964,resizemode-6,overlay-toi_sw,pt-32,y_pad-600/photo.jpg",
+      "url": "https://timesofindia.indiatimes.com/home/videos/cuba-in-flames-taiwan-on-edge-has-trump-just-opened-the-door-for-xi-jinpings-boldest-move-yet/videoshow/137237375.cms",
+      "article": "https://timesofindia.indiatimes.com/home/videos/cuba-in-flames-taiwan-on-edge-has-trump-just-opened-the-door-for-xi-jinpings-boldest-move-yet/videoshow/137237375.cms",
+      "equivalent": false,
+      "origin": "publisher-linked",
+      "verification": "http-confirmed",
+      "credit": "Fonte: timesofindia.indiatimes.com; autoria na origem",
+      "license": "Direitos não verificados",
+      "licenseUrl": "https://timesofindia.indiatimes.com/home/videos/cuba-in-flames-taiwan-on-edge-has-trump-just-opened-the-door-for-xi-jinpings-boldest-move-yet/videoshow/137237375.cms",
+      "archive": false,
+      "desc": "Imagem indicada pela reportagem; consulte a legenda e a data na fonte."
+    },
     "n-9a3ec436573a0787ce3f626c": {
       "src": "https://www.clarin.com/img/2026/05/01/Iv32V6tSM_2000x1500__1.jpg",
       "url": "https://www.clarin.com/estados-unidos/donald-trump-firma-orden-ejecutiva-endurece-control-fraude-visas-estados-unidos-nuevas-verificaciones-solicitud_0_zAbMG3L99o.html",
@@ -223,6 +210,19 @@
       "credit": "Fonte: www.dw.com; autoria na origem",
       "license": "Direitos não verificados",
       "licenseUrl": "https://www.dw.com/de/bundeswehr-2027-diese-probleme-muss-die-truppe-l%C3%B6sen/a-80108703?maca=de-rss-de-top-1016-rdf",
+      "archive": false,
+      "desc": "Imagem indicada pela reportagem; consulte a legenda e a data na fonte."
+    },
+    "n-7dc7f873c6bde51cbb8be783": {
+      "src": "https://static.toiimg.com/thumb/msid-137243699,width-1280,height-720,imgsize-28964,resizemode-6,overlay-toi_sw,pt-32,y_pad-600/photo.jpg",
+      "url": "https://timesofindia.indiatimes.com/home/videos/iranian-missile-storm-returns-to-israel-tel-aviv-rocked-as-irgc-launches-fresh-wave-of-strikes/videoshow/137243699.cms",
+      "article": "https://timesofindia.indiatimes.com/home/videos/iranian-missile-storm-returns-to-israel-tel-aviv-rocked-as-irgc-launches-fresh-wave-of-strikes/videoshow/137243699.cms",
+      "equivalent": false,
+      "origin": "publisher-linked",
+      "verification": "http-confirmed",
+      "credit": "Fonte: timesofindia.indiatimes.com; autoria na origem",
+      "license": "Direitos não verificados",
+      "licenseUrl": "https://timesofindia.indiatimes.com/home/videos/iranian-missile-storm-returns-to-israel-tel-aviv-rocked-as-irgc-launches-fresh-wave-of-strikes/videoshow/137243699.cms",
       "archive": false,
       "desc": "Imagem indicada pela reportagem; consulte a legenda e a data na fonte."
     }
