@@ -2,105 +2,91 @@
   "schema": 1,
   "status": "publicada",
   "date": "2027-01-02",
-  "updatedAt": "2027-01-02T09:14:59.457953-03:00",
+  "updatedAt": "2027-01-02T09:17:55.310665-03:00",
   "lead": "n-7dc7f873c6bde51cbb8be783",
   "cover": [
-    "n-77a0f69452c5e23468db22ce",
-    "n-21e31dda3e46a217f4afce5e",
-    "n-35ad77520b215c8ae38fa922",
+    "n-73d6b1d287b4a3b3f04e2454",
+    "n-b08f3c032aab22e30c5d7ca2",
+    "n-e850e21d4d19a0c07d9f8003",
     "n-d62e3fecb867207cd6994b89",
     "n-7dc7f873c6bde51cbb8be783",
-    "n-cd20083b1df96d4865700565",
+    "n-2de41da56c60698e9fcb9333",
+    "n-fcff11babab329c61ff9aac9",
     "n-63404c79e166675bf83fd3c2",
-    "n-f950ad4703f685506bcbc935",
-    "n-3675e394865ebe501e8ff34a"
+    "n-389236047a1c86e217eedeff"
   ],
   "daily": {
     "Brasil": [
-      "n-26030e596d93a7fc2471314a",
-      "n-77a0f69452c5e23468db22ce",
-      "n-21e31dda3e46a217f4afce5e",
-      "n-35ad77520b215c8ae38fa922",
-      "n-d62e3fecb867207cd6994b89"
+      "n-73d6b1d287b4a3b3f04e2454",
+      "n-b08f3c032aab22e30c5d7ca2",
+      "n-e850e21d4d19a0c07d9f8003",
+      "n-d62e3fecb867207cd6994b89",
+      "n-35ad77520b215c8ae38fa922"
     ],
     "Mundo": [
-      "n-cd20083b1df96d4865700565",
+      "n-7dc7f873c6bde51cbb8be783",
+      "n-2de41da56c60698e9fcb9333",
+      "n-fcff11babab329c61ff9aac9",
       "n-63404c79e166675bf83fd3c2",
-      "n-f950ad4703f685506bcbc935",
-      "n-3675e394865ebe501e8ff34a",
-      "n-ee36949b902ce5e188e12bb0"
+      "n-389236047a1c86e217eedeff"
     ]
   },
   "videoTitles": [
-    "STF EM PAUTA: FUX PROPÕE FIM DAS TURMAS E LULA VETA ORÇAMENTO DAS UNIVERSIDADES",
-    "SAÚDE SOB ALERTA: COVID CRESCE NO BRASIL E SURTO BACTERIANO EM GOIÁS",
-    "SEGURANÇA E CONFLITOS: ACIDENTE FATAL NO PARANÁ E TENSÃO NO ORIENTE MÉDIO"
+    "TEMPESTADE DE MÍSSEIS EM TEL AVIV | GOVERNO LULA CRITICADO POR VETO ORÇAMENTÁRIO",
+    "ATAQUE CONTRA KHAMENEI NO IRÃ | INVESTIGAÇÃO DE HOMICÍDIO EM SÃO PAULO",
+    "BOMBARDEIOS NO IRAQUE | MUDANÇAS NO STF PROPOSTAS POR FUX",
+    "CONFLITO NOS EUA E IMPEACHMENT | SURTO BACTERIANO EM GOIÁS"
   ],
   "coverThumbnails": [
-    "REFORMA DO STF: FUX DEFENDE FIM DAS TURMAS E LIMITAÇÃO DE DECISÕES INDIVIDUAIS",
-    "GOLPE NO IRÃ: TRUMP SUGERE MORTE DE KHAMENEI APÓS ATAQUE ISRAELENSE AO COMPLEXO",
-    "BASE GOVERNISTA VIRA CONTRA LULA APÓS VETO QUE BLOQUEIA VERBAS PARA AS UNIVERSIDADES",
-    "CINGAPURA DETERMINA SAÍDA DE CIDADÃOS DO ORIENTE MÉDIO POR RISCO DE GUERRA"
+    "GUERRA NO ORIENTE MÉDIO: IRÃ LANÇA NOVA ONDA DE ATAQUES COM MÍSSEIS CONTRA ISRAEL",
+    "JUSTIÇA DE SÃO PAULO APURA CRIME DE HOMICÍDIO EM ACIDENTE FATAL DE TRÂNSITO NO RÉVEILLON",
+    "MINISTRO FUX APRESENTA PROPOSTA PARA DERRUBAR TURMAS E LIMITAR DECISÕES NO SUPREMO",
+    "ISRAEL ATACA LÍDER IRANIANO EM BOMBARDEIO E SITUAÇÃO DE KHAMENEI É MANTIDA SOB MISTÉRIO"
   ],
   "news": [
     {
-      "id": "n-7dc7f873c6bde51cbb8be783",
-      "cat": "Mundo",
-      "type": "Crises e geopolítica",
-      "title": "Tempestade de mísseis do Irã atinge Israel em nova onda de ataques",
-      "source": "timesofindia.indiatimes.com",
-      "date": "02/01",
-      "url": "https://timesofindia.indiatimes.com/home/videos/iranian-missile-storm-returns-to-israel-tel-aviv-rocked-as-irgc-launches-fresh-wave-of-strikes/videoshow/137243699.cms",
-      "youtube": [
-        "IRÃ LANÇA NOVA ONDA DE MÍSSEIS CONTRA ISRAEL APÓS TENSÃO NA REGIÃO"
-      ],
-      "thumbnail": [
-        "IRÃ LANÇA NOVA ONDA DE MÍSSEIS CONTRA ISRAEL APÓS TENSÃO NA REGIÃO"
-      ]
-    },
-    {
-      "id": "n-77a0f69452c5e23468db22ce",
-      "cat": "Brasil",
-      "type": "Política e instituições",
-      "title": "Veto de Lula à proteção contra bloqueio de verba em universidades é criticado por deputados da base",
-      "source": "www.terra.com.br",
-      "date": "01/01",
-      "url": "https://www.terra.com.br/noticias/educacao/veto-de-lula-a-protecao-contra-bloqueio-de-verba-em-universidades-e-criticado-por-deputados-da-base,ee2fb965bd53ff3ca4434617f8f140c7zlazzvry.html",
-      "youtube": [
-        "DEPUTADOS ALIADOS CRITICAM VETO DE LULA A PROTEÇÃO ORÇAMENTÁRIA PARA UNIVERSIDADES FEDERAIS"
-      ],
-      "thumbnail": [
-        "DEPUTADOS ALIADOS CRITICAM VETO DE LULA A PROTEÇÃO ORÇAMENTÁRIA PARA UNIVERSIDADES FEDERAIS"
-      ]
-    },
-    {
-      "id": "n-21e31dda3e46a217f4afce5e",
-      "cat": "Brasil",
-      "type": "Emergências e tragédias",
-      "title": "Condutor que provocou acidente com morte na BR-376 admite que ingeriu bebida alcoólica antes de dirigir: ‘Tomei duas cervejas em casa’",
-      "source": "g1.globo.com",
-      "date": "02/01",
-      "url": "https://g1.globo.com/pr/parana/noticia/2027/01/02/condutor-que-provocou-acidente-com-morte-na-br-376-admite-que-ingeriu-bebida-alcoolica-antes-de-dirigir-tomei-duas-cervejas-em-casa.ghtml",
-      "youtube": [
-        "MOTORISTA ADMITE CONSUMO DE ÁLCOOL APÓS ACIDENTE FATAL NA RODOVIA BR-376 NO PARANÁ"
-      ],
-      "thumbnail": [
-        "MOTORISTA ADMITE CONSUMO DE ÁLCOOL APÓS ACIDENTE FATAL NA RODOVIA BR-376 NO PARANÁ"
-      ]
-    },
-    {
-      "id": "n-35ad77520b215c8ae38fa922",
+      "id": "n-73d6b1d287b4a3b3f04e2454",
       "cat": "Brasil",
       "type": "Notícias",
-      "title": "Covid-19: casos graves crescem em dez estados e internações continuam em alta no Rio de Janeiro e Mato Grosso",
-      "source": "veja.abril.com.br",
-      "date": "01/01",
-      "url": "https://veja.abril.com.br/saude/covid-19-casos-graves-crescem-em-dez-estados-e-internacoes-continuam-em-alta-no-rio-de-janeiro-e-mato-grosso/",
+      "title": "Polícia investiga como homicídio doloso batida de carro que matou quatro jovens na madrugada do Ano-Novo em SP; veja vídeos",
+      "source": "g1.globo.com",
+      "date": "02/01",
+      "url": "https://g1.globo.com/sp/sao-paulo/noticia/2027/01/02/policia-investiga-como-homicidio-doloso-batida-de-carro-que-matou-quatro-jovens-na-madrugada-do-ano-novo-em-sp-veja-videos.ghtml",
       "youtube": [
-        "ALTA DE CASOS GRAVES DE COVID-19 EM DEZ ESTADOS ACENDE ALERTA DE SAÚDE NO BRASIL"
+        "POLÍCIA INVESTIGA HOMICÍDIO DOLOSO EM ACIDENTE COM QUATRO MORTOS APÓS RÉVEILLON EM SÃO PAULO"
       ],
       "thumbnail": [
-        "ALTA DE CASOS GRAVES DE COVID-19 EM DEZ ESTADOS ACENDE ALERTA DE SAÚDE NO BRASIL"
+        "POLÍCIA INVESTIGA HOMICÍDIO DOLOSO EM ACIDENTE COM QUATRO MORTOS APÓS RÉVEILLON EM SÃO PAULO"
+      ]
+    },
+    {
+      "id": "n-b08f3c032aab22e30c5d7ca2",
+      "cat": "Brasil",
+      "type": "Política e instituições",
+      "title": "Fux propõe fim das turmas do STF e exigência de oito votos para aprovar liminares",
+      "source": "www.gazetadopovo.com.br",
+      "date": "01/01",
+      "url": "https://www.gazetadopovo.com.br/republica/fux-propoe-fim-das-turmas-do-stf-e-exigencia-de-oito-votos-para-aprovar-liminares/",
+      "youtube": [
+        "MINISTRO FUX PROPÕE FIM DAS TURMAS NO SUPREMO E RIGOR MAIOR EM DECISÕES MONOCRÁTICAS"
+      ],
+      "thumbnail": [
+        "MINISTRO FUX PROPÕE FIM DAS TURMAS NO SUPREMO E RIGOR MAIOR EM DECISÕES MONOCRÁTICAS"
+      ]
+    },
+    {
+      "id": "n-e850e21d4d19a0c07d9f8003",
+      "cat": "Brasil",
+      "type": "Política e instituições",
+      "title": "Deputados da base criticam veto de Lula à proteção contra bloqueio de verba em universidades",
+      "source": "jovempan.com.br",
+      "date": "01/01",
+      "url": "https://jovempan.com.br/politica/deputados-da-base-criticam-veto-de-lula-a-protecao-contra-bloqueio-de-verba-em-universidades/",
+      "youtube": [
+        "BASE ALIADA DO GOVERNO LULA CRITICA VETO A PROTEÇÃO ORÇAMENTÁRIA PARA AS UNIVERSIDADES"
+      ],
+      "thumbnail": [
+        "BASE ALIADA DO GOVERNO LULA CRITICA VETO A PROTEÇÃO ORÇAMENTÁRIA PARA AS UNIVERSIDADES"
       ]
     },
     {
@@ -112,55 +98,25 @@
       "date": "01/01",
       "url": "https://www.otempo.com.br/brasil/2027/1/1/goias-investiga-14-mortes-de-bebes-e-criancas-apos-suspeita-de-surto-de-bacteria",
       "youtube": [
-        "GOIÁS INVESTIGA SURTO BACTERIANO APÓS MORTES DE QUATORZE CRIANÇAS E BEBÊS NO ESTADO"
+        "GOIÁS INVESTIGA SURTO BACTERIANO APÓS QUATORZE MORTES DE CRIANÇAS E BEBÊS NO ESTADO"
       ],
       "thumbnail": [
-        "GOIÁS INVESTIGA SURTO BACTERIANO APÓS MORTES DE QUATORZE CRIANÇAS E BEBÊS NO ESTADO"
+        "GOIÁS INVESTIGA SURTO BACTERIANO APÓS QUATORZE MORTES DE CRIANÇAS E BEBÊS NO ESTADO"
       ]
     },
     {
-      "id": "n-26030e596d93a7fc2471314a",
+      "id": "n-35ad77520b215c8ae38fa922",
       "cat": "Brasil",
       "type": "Notícias",
-      "title": "Isenção para R$ 5 mil, dividendos e IRPFM: como será a declaração do IR 2027",
-      "source": "www.infomoney.com.br",
-      "date": "02/01",
-      "url": "https://www.infomoney.com.br/mercados/isencao-para-r-5-mil-dividendos-e-irpfm-como-sera-a-declaracao-do-imposto-de-renda-2027/",
-      "youtube": [
-        "REGRAS PARA A DECLARAÇÃO DO IMPOSTO DE RENDA 2027 TRAZEM MUDANÇAS SOBRE ISENÇÃO E ALÍQUOTAS"
-      ],
-      "thumbnail": [
-        "REGRAS PARA A DECLARAÇÃO DO IMPOSTO DE RENDA 2027 TRAZEM MUDANÇAS SOBRE ISENÇÃO E ALÍQUOTAS"
-      ]
-    },
-    {
-      "id": "n-73d6b1d287b4a3b3f04e2454",
-      "cat": "Brasil",
-      "type": "Notícias",
-      "title": "Polícia investiga como homicídio doloso batida de carro que matou quatro jovens na madrugada do Ano-Novo em SP; veja vídeos",
-      "source": "g1.globo.com",
-      "date": "02/01",
-      "url": "https://g1.globo.com/sp/sao-paulo/noticia/2027/01/02/policia-investiga-como-homicidio-doloso-batida-de-carro-que-matou-quatro-jovens-na-madrugada-do-ano-novo-em-sp-veja-videos.ghtml",
-      "youtube": [
-        "POLÍCIA APURA HOMICÍDIO DOLOSO EM ACIDENTE QUE VITIMOU QUATRO JOVENS NO ANO-NOVO EM SÃO PAULO"
-      ],
-      "thumbnail": [
-        "POLÍCIA APURA HOMICÍDIO DOLOSO EM ACIDENTE QUE VITIMOU QUATRO JOVENS NO ANO-NOVO EM SÃO PAULO"
-      ]
-    },
-    {
-      "id": "n-3af0a421b2ff57b5cd500084",
-      "cat": "Brasil",
-      "type": "Escândalos e justiça",
-      "title": "Justiça do Rio mantém prisão de piloto de lancha envolvida em acidente que matou goleiro do Santos",
-      "source": "www1.folha.uol.com.br",
+      "title": "Covid-19: casos graves crescem em dez estados e internações continuam em alta no Rio de Janeiro e Mato Grosso",
+      "source": "veja.abril.com.br",
       "date": "01/01",
-      "url": "https://www1.folha.uol.com.br/cotidiano/2027/01/justica-do-rio-mantem-prisao-de-piloto-de-lancha-envolvida-em-acidente-que-matou-goleiro-do-santos.shtml",
+      "url": "https://veja.abril.com.br/saude/covid-19-casos-graves-crescem-em-dez-estados-e-internacoes-continuam-em-alta-no-rio-de-janeiro-e-mato-grosso/",
       "youtube": [
-        "JUSTIÇA MANTÉM PRISÃO DE PILOTO DE LANCHA POR MORTE DE GOLEIRO DO SANTOS NO RIO"
+        "CASOS GRAVES DE COVID-19 CRESCEM EM DEZ ESTADOS COM ALTA NAS INTERNAÇÕES NO RIO E MT"
       ],
       "thumbnail": [
-        "JUSTIÇA MANTÉM PRISÃO DE PILOTO DE LANCHA POR MORTE DE GOLEIRO DO SANTOS NO RIO"
+        "CASOS GRAVES DE COVID-19 CRESCEM EM DEZ ESTADOS COM ALTA NAS INTERNAÇÕES NO RIO E MT"
       ]
     },
     {
@@ -172,25 +128,25 @@
       "date": "01/01",
       "url": "https://tnonline.uol.com.br/noticias/cotidiano/explosao-de-fogos-de-artificio-deixa-ao-menos-16-feridos-durante-reveillon-no-parana-1186677",
       "youtube": [
-        "ACIDENTE COM EXPLOSÃO DE FOGOS DE ARTIFÍCIO DEIXA DEZESSEIS FERIDOS DURANTE RÉVEILLON NO PR"
+        "EXPLOSÃO DE FOGOS DE ARTIFÍCIO DURANTE O RÉVEILLON DEIXA DEZESSEIS FERIDOS NO PARANÁ"
       ],
       "thumbnail": [
-        "ACIDENTE COM EXPLOSÃO DE FOGOS DE ARTIFÍCIO DEIXA DEZESSEIS FERIDOS DURANTE RÉVEILLON NO PR"
+        "EXPLOSÃO DE FOGOS DE ARTIFÍCIO DURANTE O RÉVEILLON DEIXA DEZESSEIS FERIDOS NO PARANÁ"
       ]
     },
     {
-      "id": "n-3a074eff39ac0466fb9700f1",
+      "id": "n-5a0aaf84260c3e8b0de1811a",
       "cat": "Brasil",
       "type": "Notícias",
-      "title": "Arthur Sales morre aos 24 anos após grave lesão em treino na África do Sul",
-      "source": "www.correiobraziliense.com.br",
+      "title": "Mulher morre após carro perder controle em ultrapassagem na BR-381, na Grande BH; VÍDEO",
+      "source": "g1.globo.com",
       "date": "01/01",
-      "url": "https://www.correiobraziliense.com.br/esportes/2027/01/7562064-arthur-sales-morre-aos-24-anos-apos-grave-lesao-em-treino-na-africa-do-sul.html",
+      "url": "https://g1.globo.com/mg/minas-gerais/noticia/2027/01/01/mulher-morre-apos-carro-perder-controle-em-ultrapassagem-na-br-381-na-grande-bh-video.ghtml",
       "youtube": [
-        "JOGADOR ARTHUR SALES MORRE AOS VINTE E QUATRO ANOS APÓS ACIDENTE FATAL EM TREINAMENTO"
+        "MULHER MORRE EM ACIDENTE GRAVE DURANTE TENTATIVA DE ULTRAPASSAGEM NA RODOVIA BR-381"
       ],
       "thumbnail": [
-        "JOGADOR ARTHUR SALES MORRE AOS VINTE E QUATRO ANOS APÓS ACIDENTE FATAL EM TREINAMENTO"
+        "MULHER MORRE EM ACIDENTE GRAVE DURANTE TENTATIVA DE ULTRAPASSAGEM NA RODOVIA BR-381"
       ]
     },
     {
@@ -202,25 +158,85 @@
       "date": "01/01",
       "url": "https://g1.globo.com/pr/parana/noticia/2027/01/01/cnj-esclarecimentos-tjpr-sergio-moro-prisoes-litoral.ghtml",
       "youtube": [
-        "CNJ ABRE INVESTIGAÇÃO CONTRA SERGIO MORO E TRIBUNAL POR REUNIÃO SOBRE PRISÕES NO PARANÁ"
+        "CONSELHO NACIONAL DE JUSTIÇA INVESTIGA MINISTRO SERGIO MORO POR REUNIÃO SOBRE PRISÕES"
       ],
       "thumbnail": [
-        "CNJ ABRE INVESTIGAÇÃO CONTRA SERGIO MORO E TRIBUNAL POR REUNIÃO SOBRE PRISÕES NO PARANÁ"
+        "CONSELHO NACIONAL DE JUSTIÇA INVESTIGA MINISTRO SERGIO MORO POR REUNIÃO SOBRE PRISÕES"
       ]
     },
     {
-      "id": "n-cd20083b1df96d4865700565",
-      "cat": "Mundo",
-      "type": "Crises e geopolítica",
-      "title": "‘Pode estar morto’: bomba de Trump sobre Khamenei; Israel alega que prédio do Líder Supremo foi atingido",
-      "source": "timesofindia.indiatimes.com",
+      "id": "n-26030e596d93a7fc2471314a",
+      "cat": "Brasil",
+      "type": "Notícias",
+      "title": "Isenção para R$ 5 mil, dividendos e IRPFM: como será a declaração do IR 2027",
+      "source": "www.infomoney.com.br",
       "date": "02/01",
-      "url": "https://timesofindia.indiatimes.com/home/videos/may-be-dead-trumps-bombshell-on-khamenei-israel-claims-supreme-leaders-building-hit-in-strike/videoshow/137239268.cms",
+      "url": "https://www.infomoney.com.br/mercados/isencao-para-r-5-mil-dividendos-e-irpfm-como-sera-a-declaracao-do-imposto-de-renda-2027/",
       "youtube": [
-        "TRUMP SUGERE MORTE DE LÍDER SUPREMO DO IRÃ APÓS ATAQUE ISRAELENSE CONTRA COMPLEXO NO TEERÃ"
+        "IMPOSTO DE RENDA 2027 TRAZ NOVAS REGRAS PARA ISENÇÃO E TRIBUTAÇÃO DE DIVIDENDOS"
       ],
       "thumbnail": [
-        "TRUMP SUGERE MORTE DE LÍDER SUPREMO DO IRÃ APÓS ATAQUE ISRAELENSE CONTRA COMPLEXO NO TEERÃ"
+        "IMPOSTO DE RENDA 2027 TRAZ NOVAS REGRAS PARA ISENÇÃO E TRIBUTAÇÃO DE DIVIDENDOS"
+      ]
+    },
+    {
+      "id": "n-ce324bd89f35bd3519c1cf0f",
+      "cat": "Brasil",
+      "type": "Notícias",
+      "title": "Fiocruz alerta para riscos do calor e da falta de energia no Rio",
+      "source": "agenciabrasil.ebc.com.br",
+      "date": "01/01",
+      "url": "https://agenciabrasil.ebc.com.br/radioagencia-nacional/saude/audio/2027-01/fiocruz-alerta-para-riscos-do-calor-e-da-falta-de-energia-no-rio",
+      "youtube": [
+        "FIOCRUZ EMITE ALERTA SOBRE RISCOS À SAÚDE COM CALOR E FALTA DE ENERGIA NO RIO"
+      ],
+      "thumbnail": [
+        "FIOCRUZ EMITE ALERTA SOBRE RISCOS À SAÚDE COM CALOR E FALTA DE ENERGIA NO RIO"
+      ]
+    },
+    {
+      "id": "n-7dc7f873c6bde51cbb8be783",
+      "cat": "Mundo",
+      "type": "Crises e geopolítica",
+      "title": "Tempestade de mísseis iraniana retorna a Israel; Tel Aviv abalada com nova onda de ataques da Guarda Revolucionária",
+      "source": "timesofindia.indiatimes.com",
+      "date": "02/01",
+      "url": "https://timesofindia.indiatimes.com/home/videos/iranian-missile-storm-returns-to-israel-tel-aviv-rocked-as-irgc-launches-fresh-wave-of-strikes/videoshow/137243699.cms",
+      "youtube": [
+        "NOVA ONDA DE MÍSSEIS DO IRÃ ATINGE ISRAEL E ABALA A CIDADE DE TEL AVIV"
+      ],
+      "thumbnail": [
+        "NOVA ONDA DE MÍSSEIS DO IRÃ ATINGE ISRAEL E ABALA A CIDADE DE TEL AVIV"
+      ]
+    },
+    {
+      "id": "n-2de41da56c60698e9fcb9333",
+      "cat": "Mundo",
+      "type": "Crises e geopolítica",
+      "title": "Forças de Defesa de Israel confirmam que atacaram Khamenei em bombardeio noturno; destino permanece incerto",
+      "source": "www.timesofisrael.com",
+      "date": "02/01",
+      "url": "https://www.timesofisrael.com/liveblog_entry/idf-confirms-it-targeted-khamenei-in-overnight-strike-fate-remains-unclear",
+      "youtube": [
+        "ISRAEL ATACA LÍDER DO IRÃ EM BOMBARDEIO NOTURNO E DESTINO DE KHAMENEI É INCERTO"
+      ],
+      "thumbnail": [
+        "ISRAEL ATACA LÍDER DO IRÃ EM BOMBARDEIO NOTURNO E DESTINO DE KHAMENEI É INCERTO"
+      ]
+    },
+    {
+      "id": "n-fcff11babab329c61ff9aac9",
+      "cat": "Mundo",
+      "type": "Notícias",
+      "title": "Mídia relata ataques também no Iraque, com bombardeios em Bagdá, Kerbala e Erbil",
+      "source": "www.ansa.it",
+      "date": "02/01",
+      "url": "https://www.ansa.it/sito/notizie/topnews/2027/01/02/media-colpito-anche-liraq-raid-a-baghdad-kerbala-e-erbil_0084dd20-efc9-49f2-928b-dd63cf4e6737.html",
+      "youtube": [
+        "ATAQUES AÉREOS ATINGEM DIVERSAS CIDADES NO IRAQUE APÓS ESCALADA DE CONFLITO"
+      ],
+      "thumbnail": [
+        "ATAQUES AÉREOS ATINGEM DIVERSAS CIDADES NO IRAQUE APÓS ESCALADA DE CONFLITO"
       ]
     },
     {
@@ -232,195 +248,180 @@
       "date": "02/01",
       "url": "https://www.timesofisrael.com/liveblog_entry/us-embassy-in-riyadh-hit-by-drones-sources-say/",
       "youtube": [
-        "DRONES ATACAM EMBAIXADA DOS ESTADOS UNIDOS NA ARÁBIA SAUDITA SEGUNDO RELATOS DE FONTES"
+        "EMBAIXADA DOS ESTADOS UNIDOS EM RIADE É ALVO DE ATAQUE COM DRONES"
       ],
       "thumbnail": [
-        "DRONES ATACAM EMBAIXADA DOS ESTADOS UNIDOS NA ARÁBIA SAUDITA SEGUNDO RELATOS DE FONTES"
+        "EMBAIXADA DOS ESTADOS UNIDOS EM RIADE É ALVO DE ATAQUE COM DRONES"
       ]
     },
     {
-      "id": "n-f950ad4703f685506bcbc935",
+      "id": "n-389236047a1c86e217eedeff",
       "cat": "Mundo",
       "type": "Notícias",
-      "title": "Cingapura aconselha cidadãos a adiar viagens ao Oriente Médio e pede que deixem a região",
-      "source": "www.channelnewsasia.com",
+      "title": "Deputado democrata diz que apresentará artigos para o impeachment de Trump em 3 de janeiro",
+      "source": "www.ansa.it",
       "date": "02/01",
-      "url": "https://www.channelnewsasia.com/singapore/us-iran-strikes-singaporeans-middle-east-uae-dubai-6746596",
+      "url": "https://www.ansa.it/sito/notizie/topnews/2027/01/02/deputato-dem-il-3-gennaio-introduco-articoli-per-limpeachment-di-trump_7f866623-b0f8-4d0e-ab0d-841de47b1bef.html",
       "youtube": [
-        "CINGAPURA ORIENTA CIDADÃOS A DEIXAREM O ORIENTE MÉDIO POR RISCO DE NOVOS CONFLITOS MILITARES"
+        "PARLAMENTAR DEMOCRATA ANUNCIA PEDIDO DE IMPEACHMENT CONTRA DONALD TRUMP"
       ],
       "thumbnail": [
-        "CINGAPURA ORIENTA CIDADÃOS A DEIXAREM O ORIENTE MÉDIO POR RISCO DE NOVOS CONFLITOS MILITARES"
+        "PARLAMENTAR DEMOCRATA ANUNCIA PEDIDO DE IMPEACHMENT CONTRA DONALD TRUMP"
       ]
     },
     {
-      "id": "n-3675e394865ebe501e8ff34a",
+      "id": "n-9c102f898cfffa2088367b02",
       "cat": "Mundo",
       "type": "Crises e geopolítica",
-      "title": "Cuba em chamas, Taiwan no limite: Trump abriu caminho para a jogada mais ousada de Xi Jinping?",
-      "source": "timesofindia.indiatimes.com",
+      "title": "Presidente da Colômbia diz que ataque contra grupo de tráfico de drogas mata 31 pessoas",
+      "source": "www.aljazeera.com",
       "date": "02/01",
-      "url": "https://timesofindia.indiatimes.com/home/videos/cuba-in-flames-taiwan-on-edge-has-trump-just-opened-the-door-for-xi-jinpings-boldest-move-yet/videoshow/137237375.cms",
+      "url": "https://www.aljazeera.com/news/2027/1/2/colombias-president-says-strike-on-drug-trafficking-group-kills-31?traffic_source=rss",
       "youtube": [
-        "TENSÕES EM CUBA E TAIWAN LEVANTAM DÚVIDAS SOBRE A POLÍTICA EXTERNA DE DONALD TRUMP NO MUNDO"
+        "OPERAÇÃO CONTRA NARCOTRÁFICO NA COLÔMBIA DEIXA MAIS DE TRINTA MORTOS"
       ],
       "thumbnail": [
-        "TENSÕES EM CUBA E TAIWAN LEVANTAM DÚVIDAS SOBRE A POLÍTICA EXTERNA DE DONALD TRUMP NO MUNDO"
+        "OPERAÇÃO CONTRA NARCOTRÁFICO NA COLÔMBIA DEIXA MAIS DE TRINTA MORTOS"
       ]
     },
     {
       "id": "n-ee36949b902ce5e188e12bb0",
       "cat": "Mundo",
       "type": "Crises e geopolítica",
-      "title": "Seis ucranianos mortos durante uma trégua em que Ucrânia e Rússia denunciam violações",
+      "title": "Seis ucranianos mortos durante uma trégua na qual Ucrânia e Rússia denunciam violações",
       "source": "efe.com",
       "date": "01/01",
       "url": "https://efe.com/mundo/2027-01-01/rusia-ucrania-tregua-ataques/",
       "youtube": [
-        "TRÉGUA ENTRE RÚSSIA E UCRÂNIA É MARCADA POR VIOLAÇÕES E SEIS MORTES CONFIRMADAS NO CONFLITO"
+        "VIOLAÇÕES EM TRÉGUA ENTRE RÚSSIA E UCRÂNIA RESULTAM NA MORTE DE SEIS PESSOAS"
       ],
       "thumbnail": [
-        "TRÉGUA ENTRE RÚSSIA E UCRÂNIA É MARCADA POR VIOLAÇÕES E SEIS MORTES CONFIRMADAS NO CONFLITO"
+        "VIOLAÇÕES EM TRÉGUA ENTRE RÚSSIA E UCRÂNIA RESULTAM NA MORTE DE SEIS PESSOAS"
       ]
     },
     {
-      "id": "n-b2c8602fec773d8723e5367d",
+      "id": "n-ed70f805f07a5ad4d98b9e18",
       "cat": "Mundo",
-      "type": "Política e instituições",
-      "title": "Congresso dos EUA deve frear Trump na questão do Irã, diz senador",
+      "type": "Notícias",
+      "title": "Seis mortos em confrontos em Bangladesh no distrito natal da ex-primeira-ministra Hasina",
+      "source": "www.arabnews.com",
+      "date": "02/01",
+      "url": "https://www.arabnews.com/world/six-dead-in-bangladesh-clashes-in-ex-pm-hasinas-home-district-3018557",
+      "youtube": [
+        "CONFRONTOS NO DISTRITO DA EX-PRIMEIRA-MINISTRA DE BANGLADESH DEIXAM SEIS MORTOS"
+      ],
+      "thumbnail": [
+        "CONFRONTOS NO DISTRITO DA EX-PRIMEIRA-MINISTRA DE BANGLADESH DEIXAM SEIS MORTOS"
+      ]
+    },
+    {
+      "id": "n-08ff2a84e4b157d4713fec03",
+      "cat": "Mundo",
+      "type": "Notícias",
+      "title": "Instrutores russos treinaram mais de 1.800 agentes de defesa e segurança na República Centro-Africana em 2026",
       "source": "tass.com",
       "date": "02/01",
-      "url": "https://tass.com/world/2244245",
+      "url": "https://tass.com/politics/2244273",
       "youtube": [
-        "SENADOR COBRA INTERVENÇÃO DO CONGRESSO DOS ESTADOS UNIDOS SOBRE AS DECISÕES DE TRUMP NO IRÃ"
+        "RÚSSIA TREINOU MAIS DE MIL E OITOCENTOS MILITARES NA REPÚBLICA CENTRO-AFRICANA"
       ],
       "thumbnail": [
-        "SENADOR COBRA INTERVENÇÃO DO CONGRESSO DOS ESTADOS UNIDOS SOBRE AS DECISÕES DE TRUMP NO IRÃ"
+        "RÚSSIA TREINOU MAIS DE MIL E OITOCENTOS MILITARES NA REPÚBLICA CENTRO-AFRICANA"
       ]
     },
     {
-      "id": "n-9a3ec436573a0787ce3f626c",
+      "id": "n-d7593344253ffbd73eb5e27e",
       "cat": "Mundo",
-      "type": "Escândalos e justiça",
-      "title": "Donald Trump assina ordem executiva que endurece o controle de fraude em vistos para os Estados Unidos",
-      "source": "www.clarin.com",
+      "type": "Política e instituições",
+      "title": "Congresso dos EUA está ficando mais jovem após vitórias democratas, mostra análise da AP",
+      "source": "apnews.com",
       "date": "02/01",
-      "url": "https://www.clarin.com/estados-unidos/donald-trump-firma-orden-ejecutiva-endurece-control-fraude-visas-estados-unidos-nuevas-verificaciones-solicitud_0_zAbMG3L99o.html",
+      "url": "https://apnews.com/article/congress-age-generations-democrats-17746a78574d45040f73cbf6a08b1f1c",
       "youtube": [
-        "DONALD TRUMP ASSINA NOVA ORDEM EXECUTIVA QUE RIGORIZA CONTROLE E FRAUDE EM VISTOS DOS EUA"
+        "CONGRESSO DOS ESTADOS UNIDOS APRESENTA RENOVAÇÃO ETÁRIA APÓS ELEIÇÕES"
       ],
       "thumbnail": [
-        "DONALD TRUMP ASSINA NOVA ORDEM EXECUTIVA QUE RIGORIZA CONTROLE E FRAUDE EM VISTOS DOS EUA"
-      ]
-    },
-    {
-      "id": "n-6e4207df97c6b1aaf8d80664",
-      "cat": "Mundo",
-      "type": "Notícias",
-      "title": "Aeroporto de Dubai diz que alguns voos estão atrasados ou cancelados",
-      "source": "www.channelnewsasia.com",
-      "date": "02/01",
-      "url": "https://www.channelnewsasia.com/world/dubai-airport-says-some-flights-are-delayed-or-cancelled-6746561",
-      "youtube": [
-        "AEROPORTO DE DUBAI CONFIRMA ATRASOS E CANCELAMENTOS DE VOO APÓS PERÍODO DE TURBULÊNCIA"
-      ],
-      "thumbnail": [
-        "AEROPORTO DE DUBAI CONFIRMA ATRASOS E CANCELAMENTOS DE VOO APÓS PERÍODO DE TURBULÊNCIA"
-      ]
-    },
-    {
-      "id": "n-7869e3cf19a99f9663d86071",
-      "cat": "Mundo",
-      "type": "Notícias",
-      "title": "Bundeswehr 2027: Estes problemas as tropas precisam resolver",
-      "source": "www.dw.com",
-      "date": "02/01",
-      "url": "https://www.dw.com/de/bundeswehr-2027-diese-probleme-muss-die-truppe-l%C3%B6sen/a-80108703?maca=de-rss-de-top-1016-rdf",
-      "youtube": [
-        "FORÇAS ARMADAS DA ALEMANHA ENFRENTAM DESAFIOS ESTRUTURAIS CRÍTICOS PARA O ANO DE 2027"
-      ],
-      "thumbnail": [
-        "FORÇAS ARMADAS DA ALEMANHA ENFRENTAM DESAFIOS ESTRUTURAIS CRÍTICOS PARA O ANO DE 2027"
+        "CONGRESSO DOS ESTADOS UNIDOS APRESENTA RENOVAÇÃO ETÁRIA APÓS ELEIÇÕES"
       ]
     },
     {
       "id": "n-e1a422218356dcd64f348053",
       "cat": "Mundo",
       "type": "Notícias",
-      "title": "A princesa Isabella da Dinamarca estreia com tiara em uma recepção oficial",
+      "title": "Princesa Isabella da Dinamarca estreia com tiara em recepção oficial",
       "source": "elpais.com",
       "date": "02/01",
       "url": "https://elpais.com/gente/2027-01-02/la-princesa-isabella-de-dinamarca-debuta-con-tiara-en-una-recepcion-oficial.html",
       "youtube": [
-        "PRINCESA ISABELLA DA DINAMARCA APARECE PELA PRIMEIRA VEZ COM TIARA EM RECEPÇÃO REAL OFICIAL"
+        "PRINCESA ISABELLA DA DINAMARCA APARECE COM TIARA EM RECEPÇÃO REAL"
       ],
       "thumbnail": [
-        "PRINCESA ISABELLA DA DINAMARCA APARECE PELA PRIMEIRA VEZ COM TIARA EM RECEPÇÃO REAL OFICIAL"
+        "PRINCESA ISABELLA DA DINAMARCA APARECE COM TIARA EM RECEPÇÃO REAL"
       ]
     }
   ],
   "photos": {
-    "n-77a0f69452c5e23468db22ce": {
+    "n-73d6b1d287b4a3b3f04e2454": {
       "unavailable": true
     },
-    "n-21e31dda3e46a217f4afce5e": {
+    "n-b08f3c032aab22e30c5d7ca2": {
       "unavailable": true
     },
-    "n-35ad77520b215c8ae38fa922": {
+    "n-e850e21d4d19a0c07d9f8003": {
       "unavailable": true
     },
     "n-d62e3fecb867207cd6994b89": {
       "unavailable": true
     },
-    "n-26030e596d93a7fc2471314a": {
-      "unavailable": true
-    },
-    "n-73d6b1d287b4a3b3f04e2454": {
-      "unavailable": true
-    },
-    "n-3af0a421b2ff57b5cd500084": {
+    "n-35ad77520b215c8ae38fa922": {
       "unavailable": true
     },
     "n-61cbedccb53ceb901bd71744": {
       "unavailable": true
     },
-    "n-3a074eff39ac0466fb9700f1": {
+    "n-5a0aaf84260c3e8b0de1811a": {
       "unavailable": true
     },
     "n-880a888112df60925a6ceab0": {
       "unavailable": true
     },
-    "n-cd20083b1df96d4865700565": {
+    "n-26030e596d93a7fc2471314a": {
+      "unavailable": true
+    },
+    "n-ce324bd89f35bd3519c1cf0f": {
+      "unavailable": true
+    },
+    "n-7dc7f873c6bde51cbb8be783": {
+      "unavailable": true
+    },
+    "n-2de41da56c60698e9fcb9333": {
+      "unavailable": true
+    },
+    "n-fcff11babab329c61ff9aac9": {
       "unavailable": true
     },
     "n-63404c79e166675bf83fd3c2": {
       "unavailable": true
     },
-    "n-f950ad4703f685506bcbc935": {
+    "n-389236047a1c86e217eedeff": {
       "unavailable": true
     },
-    "n-3675e394865ebe501e8ff34a": {
+    "n-9c102f898cfffa2088367b02": {
       "unavailable": true
     },
     "n-ee36949b902ce5e188e12bb0": {
       "unavailable": true
     },
-    "n-b2c8602fec773d8723e5367d": {
+    "n-ed70f805f07a5ad4d98b9e18": {
       "unavailable": true
     },
-    "n-9a3ec436573a0787ce3f626c": {
+    "n-08ff2a84e4b157d4713fec03": {
       "unavailable": true
     },
-    "n-6e4207df97c6b1aaf8d80664": {
-      "unavailable": true
-    },
-    "n-7869e3cf19a99f9663d86071": {
+    "n-d7593344253ffbd73eb5e27e": {
       "unavailable": true
     },
     "n-e1a422218356dcd64f348053": {
-      "unavailable": true
-    },
-    "n-7dc7f873c6bde51cbb8be783": {
       "unavailable": true
     }
   },
