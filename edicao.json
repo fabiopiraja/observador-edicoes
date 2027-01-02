@@ -2,46 +2,42 @@
   "schema": 1,
   "status": "publicada",
   "date": "2027-01-02",
-  "updatedAt": "2027-01-02T09:17:55.310665-03:00",
-  "lead": "n-7dc7f873c6bde51cbb8be783",
+  "updatedAt": "2027-01-02T09:44:41.692022-03:00",
+  "lead": "n-9303788177d92ee6739b74f9",
   "cover": [
     "n-73d6b1d287b4a3b3f04e2454",
     "n-b08f3c032aab22e30c5d7ca2",
+    "n-26030e596d93a7fc2471314a",
     "n-e850e21d4d19a0c07d9f8003",
-    "n-d62e3fecb867207cd6994b89",
-    "n-7dc7f873c6bde51cbb8be783",
-    "n-2de41da56c60698e9fcb9333",
-    "n-fcff11babab329c61ff9aac9",
-    "n-63404c79e166675bf83fd3c2",
-    "n-389236047a1c86e217eedeff"
+    "n-9303788177d92ee6739b74f9",
+    "n-2a9638d7fd13d09bdc03c92f",
+    "n-8de8698b23d40d81ce823ecb",
+    "n-4fafc8489ce5c7db007cb5d2",
+    "n-a8aee1946e5ba94588e604ae"
   ],
   "daily": {
     "Brasil": [
       "n-73d6b1d287b4a3b3f04e2454",
       "n-b08f3c032aab22e30c5d7ca2",
+      "n-26030e596d93a7fc2471314a",
       "n-e850e21d4d19a0c07d9f8003",
-      "n-d62e3fecb867207cd6994b89",
-      "n-35ad77520b215c8ae38fa922"
+      "n-61cbedccb53ceb901bd71744"
     ],
     "Mundo": [
-      "n-7dc7f873c6bde51cbb8be783",
-      "n-2de41da56c60698e9fcb9333",
-      "n-fcff11babab329c61ff9aac9",
-      "n-63404c79e166675bf83fd3c2",
-      "n-389236047a1c86e217eedeff"
+      "n-9303788177d92ee6739b74f9",
+      "n-2a9638d7fd13d09bdc03c92f",
+      "n-8de8698b23d40d81ce823ecb",
+      "n-4fafc8489ce5c7db007cb5d2",
+      "n-a8aee1946e5ba94588e604ae"
     ]
   },
   "videoTitles": [
-    "TEMPESTADE DE MÍSSEIS EM TEL AVIV | GOVERNO LULA CRITICADO POR VETO ORÇAMENTÁRIO",
-    "ATAQUE CONTRA KHAMENEI NO IRÃ | INVESTIGAÇÃO DE HOMICÍDIO EM SÃO PAULO",
-    "BOMBARDEIOS NO IRAQUE | MUDANÇAS NO STF PROPOSTAS POR FUX",
-    "CONFLITO NOS EUA E IMPEACHMENT | SURTO BACTERIANO EM GOIÁS"
+    "IRÃ PEDE REUNIÃO NA ONU | TENSÃO NO ORIENTE MÉDIO | MORTE DE SAEED JALILI"
   ],
   "coverThumbnails": [
-    "GUERRA NO ORIENTE MÉDIO: IRÃ LANÇA NOVA ONDA DE ATAQUES COM MÍSSEIS CONTRA ISRAEL",
-    "JUSTIÇA DE SÃO PAULO APURA CRIME DE HOMICÍDIO EM ACIDENTE FATAL DE TRÂNSITO NO RÉVEILLON",
-    "MINISTRO FUX APRESENTA PROPOSTA PARA DERRUBAR TURMAS E LIMITAR DECISÕES NO SUPREMO",
-    "ISRAEL ATACA LÍDER IRANIANO EM BOMBARDEIO E SITUAÇÃO DE KHAMENEI É MANTIDA SOB MISTÉRIO"
+    "IRÃ CONVOCA CONSELHO DA ONU APÓS ATAQUES AÉREOS DE ESTADOS UNIDOS NO ORIENTE MÉDIO",
+    "POLÍCIA INVESTIGA COMO HOMICÍDIO DOLOSO BATIDA QUE MATOU QUATRO JOVENS NO RÉVEILLON EM SP",
+    "MINISTRO LUIZ FUX PROPÕE REFORMA NO STF COM FIM DE TURMAS E MAIOR QUÓRUM EM DECISÕES"
   ],
   "news": [
     {
@@ -53,10 +49,10 @@
       "date": "02/01",
       "url": "https://g1.globo.com/sp/sao-paulo/noticia/2027/01/02/policia-investiga-como-homicidio-doloso-batida-de-carro-que-matou-quatro-jovens-na-madrugada-do-ano-novo-em-sp-veja-videos.ghtml",
       "youtube": [
-        "POLÍCIA INVESTIGA HOMICÍDIO DOLOSO EM ACIDENTE COM QUATRO MORTOS APÓS RÉVEILLON EM SÃO PAULO"
+        "INVESTIGAÇÃO APONTA HOMICÍDIO DOLOSO EM ACIDENTE COM QUATRO MORTOS APÓS O RÉVEILLON EM SÃO PAULO"
       ],
       "thumbnail": [
-        "POLÍCIA INVESTIGA HOMICÍDIO DOLOSO EM ACIDENTE COM QUATRO MORTOS APÓS RÉVEILLON EM SÃO PAULO"
+        "INVESTIGAÇÃO APONTA HOMICÍDIO DOLOSO EM ACIDENTE COM QUATRO MORTOS APÓS O RÉVEILLON EM SÃO PAULO"
       ]
     },
     {
@@ -68,100 +64,10 @@
       "date": "01/01",
       "url": "https://www.gazetadopovo.com.br/republica/fux-propoe-fim-das-turmas-do-stf-e-exigencia-de-oito-votos-para-aprovar-liminares/",
       "youtube": [
-        "MINISTRO FUX PROPÕE FIM DAS TURMAS NO SUPREMO E RIGOR MAIOR EM DECISÕES MONOCRÁTICAS"
+        "MINISTRO FUX DEFENDE FIM DE TURMAS E MAIOR QUÓRUM NO SUPREMO TRIBUNAL FEDERAL PARA LIMINARES"
       ],
       "thumbnail": [
-        "MINISTRO FUX PROPÕE FIM DAS TURMAS NO SUPREMO E RIGOR MAIOR EM DECISÕES MONOCRÁTICAS"
-      ]
-    },
-    {
-      "id": "n-e850e21d4d19a0c07d9f8003",
-      "cat": "Brasil",
-      "type": "Política e instituições",
-      "title": "Deputados da base criticam veto de Lula à proteção contra bloqueio de verba em universidades",
-      "source": "jovempan.com.br",
-      "date": "01/01",
-      "url": "https://jovempan.com.br/politica/deputados-da-base-criticam-veto-de-lula-a-protecao-contra-bloqueio-de-verba-em-universidades/",
-      "youtube": [
-        "BASE ALIADA DO GOVERNO LULA CRITICA VETO A PROTEÇÃO ORÇAMENTÁRIA PARA AS UNIVERSIDADES"
-      ],
-      "thumbnail": [
-        "BASE ALIADA DO GOVERNO LULA CRITICA VETO A PROTEÇÃO ORÇAMENTÁRIA PARA AS UNIVERSIDADES"
-      ]
-    },
-    {
-      "id": "n-d62e3fecb867207cd6994b89",
-      "cat": "Brasil",
-      "type": "Notícias",
-      "title": "Goiás investiga 14 mortes de bebês e crianças após suspeita de surto de bactéria",
-      "source": "www.otempo.com.br",
-      "date": "01/01",
-      "url": "https://www.otempo.com.br/brasil/2027/1/1/goias-investiga-14-mortes-de-bebes-e-criancas-apos-suspeita-de-surto-de-bacteria",
-      "youtube": [
-        "GOIÁS INVESTIGA SURTO BACTERIANO APÓS QUATORZE MORTES DE CRIANÇAS E BEBÊS NO ESTADO"
-      ],
-      "thumbnail": [
-        "GOIÁS INVESTIGA SURTO BACTERIANO APÓS QUATORZE MORTES DE CRIANÇAS E BEBÊS NO ESTADO"
-      ]
-    },
-    {
-      "id": "n-35ad77520b215c8ae38fa922",
-      "cat": "Brasil",
-      "type": "Notícias",
-      "title": "Covid-19: casos graves crescem em dez estados e internações continuam em alta no Rio de Janeiro e Mato Grosso",
-      "source": "veja.abril.com.br",
-      "date": "01/01",
-      "url": "https://veja.abril.com.br/saude/covid-19-casos-graves-crescem-em-dez-estados-e-internacoes-continuam-em-alta-no-rio-de-janeiro-e-mato-grosso/",
-      "youtube": [
-        "CASOS GRAVES DE COVID-19 CRESCEM EM DEZ ESTADOS COM ALTA NAS INTERNAÇÕES NO RIO E MT"
-      ],
-      "thumbnail": [
-        "CASOS GRAVES DE COVID-19 CRESCEM EM DEZ ESTADOS COM ALTA NAS INTERNAÇÕES NO RIO E MT"
-      ]
-    },
-    {
-      "id": "n-61cbedccb53ceb901bd71744",
-      "cat": "Brasil",
-      "type": "Emergências e tragédias",
-      "title": "Explosão de fogos de artifício deixa ao menos 16 feridos durante réveillon no Paraná",
-      "source": "tnonline.uol.com.br",
-      "date": "01/01",
-      "url": "https://tnonline.uol.com.br/noticias/cotidiano/explosao-de-fogos-de-artificio-deixa-ao-menos-16-feridos-durante-reveillon-no-parana-1186677",
-      "youtube": [
-        "EXPLOSÃO DE FOGOS DE ARTIFÍCIO DURANTE O RÉVEILLON DEIXA DEZESSEIS FERIDOS NO PARANÁ"
-      ],
-      "thumbnail": [
-        "EXPLOSÃO DE FOGOS DE ARTIFÍCIO DURANTE O RÉVEILLON DEIXA DEZESSEIS FERIDOS NO PARANÁ"
-      ]
-    },
-    {
-      "id": "n-5a0aaf84260c3e8b0de1811a",
-      "cat": "Brasil",
-      "type": "Notícias",
-      "title": "Mulher morre após carro perder controle em ultrapassagem na BR-381, na Grande BH; VÍDEO",
-      "source": "g1.globo.com",
-      "date": "01/01",
-      "url": "https://g1.globo.com/mg/minas-gerais/noticia/2027/01/01/mulher-morre-apos-carro-perder-controle-em-ultrapassagem-na-br-381-na-grande-bh-video.ghtml",
-      "youtube": [
-        "MULHER MORRE EM ACIDENTE GRAVE DURANTE TENTATIVA DE ULTRAPASSAGEM NA RODOVIA BR-381"
-      ],
-      "thumbnail": [
-        "MULHER MORRE EM ACIDENTE GRAVE DURANTE TENTATIVA DE ULTRAPASSAGEM NA RODOVIA BR-381"
-      ]
-    },
-    {
-      "id": "n-880a888112df60925a6ceab0",
-      "cat": "Brasil",
-      "type": "Notícias",
-      "title": "CNJ investiga Sergio Moro e TJPR por reunião sobre prisões no PR",
-      "source": "g1.globo.com",
-      "date": "01/01",
-      "url": "https://g1.globo.com/pr/parana/noticia/2027/01/01/cnj-esclarecimentos-tjpr-sergio-moro-prisoes-litoral.ghtml",
-      "youtube": [
-        "CONSELHO NACIONAL DE JUSTIÇA INVESTIGA MINISTRO SERGIO MORO POR REUNIÃO SOBRE PRISÕES"
-      ],
-      "thumbnail": [
-        "CONSELHO NACIONAL DE JUSTIÇA INVESTIGA MINISTRO SERGIO MORO POR REUNIÃO SOBRE PRISÕES"
+        "MINISTRO FUX DEFENDE FIM DE TURMAS E MAIOR QUÓRUM NO SUPREMO TRIBUNAL FEDERAL PARA LIMINARES"
       ]
     },
     {
@@ -173,190 +79,280 @@
       "date": "02/01",
       "url": "https://www.infomoney.com.br/mercados/isencao-para-r-5-mil-dividendos-e-irpfm-como-sera-a-declaracao-do-imposto-de-renda-2027/",
       "youtube": [
-        "IMPOSTO DE RENDA 2027 TRAZ NOVAS REGRAS PARA ISENÇÃO E TRIBUTAÇÃO DE DIVIDENDOS"
+        "IMPOSTO DE RENDA 2027 TRAZ MUDANÇAS NA ISENÇÃO E TRIBUTAÇÃO DE DIVIDENDOS PARA O CONTRIBUINTE"
       ],
       "thumbnail": [
-        "IMPOSTO DE RENDA 2027 TRAZ NOVAS REGRAS PARA ISENÇÃO E TRIBUTAÇÃO DE DIVIDENDOS"
+        "IMPOSTO DE RENDA 2027 TRAZ MUDANÇAS NA ISENÇÃO E TRIBUTAÇÃO DE DIVIDENDOS PARA O CONTRIBUINTE"
       ]
     },
     {
-      "id": "n-ce324bd89f35bd3519c1cf0f",
+      "id": "n-e850e21d4d19a0c07d9f8003",
+      "cat": "Brasil",
+      "type": "Política e instituições",
+      "title": "Deputados da base criticam veto de Lula à proteção contra bloqueio de verba em universidades",
+      "source": "jovempan.com.br",
+      "date": "01/01",
+      "url": "https://jovempan.com.br/politica/deputados-da-base-criticam-veto-de-lula-a-protecao-contra-bloqueio-de-verba-em-universidades/",
+      "youtube": [
+        "ALIADOS DO GOVERNO LULA CRITICAM VETO QUE PERMITE BLOQUEIO DE VERBAS NAS UNIVERSIDADES FEDERAIS"
+      ],
+      "thumbnail": [
+        "ALIADOS DO GOVERNO LULA CRITICAM VETO QUE PERMITE BLOQUEIO DE VERBAS NAS UNIVERSIDADES FEDERAIS"
+      ]
+    },
+    {
+      "id": "n-61cbedccb53ceb901bd71744",
+      "cat": "Brasil",
+      "type": "Emergências e tragédias",
+      "title": "Explosão de fogos de artifício deixa ao menos 16 feridos durante réveillon no Paraná",
+      "source": "tnonline.uol.com.br",
+      "date": "01/01",
+      "url": "https://tnonline.uol.com.br/noticias/cotidiano/explosao-de-fogos-de-artificio-deixa-ao-menos-16-feridos-durante-reveillon-no-parana-1186677",
+      "youtube": [
+        "FESTA DE RÉVEILLON NO PARANÁ TERMINA EM TRAGÉDIA COM DEZENAS DE FERIDOS POR FOGOS IRREGULARES"
+      ],
+      "thumbnail": [
+        "FESTA DE RÉVEILLON NO PARANÁ TERMINA EM TRAGÉDIA COM DEZENAS DE FERIDOS POR FOGOS IRREGULARES"
+      ]
+    },
+    {
+      "id": "n-890005df9f937053f8edbb47",
+      "cat": "Brasil",
+      "type": "Política e instituições",
+      "title": "União deve ressarcir SP por custeio de remédio ausente no SUS, decide STF",
+      "source": "www.metropoles.com",
+      "date": "02/01",
+      "url": "https://www.metropoles.com/sao-paulo/uniao-deve-ressarcir-sp-por-custeio-de-remedio-ausente-no-sus-decide-stf",
+      "youtube": [
+        "SUPREMO DETERMINA QUE UNIÃO RESSARÇA ESTADO DE SÃO PAULO POR GASTOS COM MEDICAMENTOS DO SUS"
+      ],
+      "thumbnail": [
+        "SUPREMO DETERMINA QUE UNIÃO RESSARÇA ESTADO DE SÃO PAULO POR GASTOS COM MEDICAMENTOS DO SUS"
+      ]
+    },
+    {
+      "id": "n-31d03ceef9683345fb3b49d3",
       "cat": "Brasil",
       "type": "Notícias",
-      "title": "Fiocruz alerta para riscos do calor e da falta de energia no Rio",
-      "source": "agenciabrasil.ebc.com.br",
+      "title": "Humorista Nilton Pinto está internado em estado grave na UTI",
+      "source": "www.em.com.br",
+      "date": "02/01",
+      "url": "https://www.em.com.br/nacional/2027/01/7562257-humorista-nilton-pinto-esta-internado-em-estado-grave-na-uti.html",
+      "youtube": [
+        "HUMORISTA NILTON PINTO RECEBE CUIDADOS NA UTI APÓS SOFRER AGRAVAMENTO EM SEU ESTADO DE SAÚDE"
+      ],
+      "thumbnail": [
+        "HUMORISTA NILTON PINTO RECEBE CUIDADOS NA UTI APÓS SOFRER AGRAVAMENTO EM SEU ESTADO DE SAÚDE"
+      ]
+    },
+    {
+      "id": "n-d62e3fecb867207cd6994b89",
+      "cat": "Brasil",
+      "type": "Notícias",
+      "title": "Goiás investiga 14 mortes de bebês e crianças após suspeita de surto de bactéria",
+      "source": "www.otempo.com.br",
       "date": "01/01",
-      "url": "https://agenciabrasil.ebc.com.br/radioagencia-nacional/saude/audio/2027-01/fiocruz-alerta-para-riscos-do-calor-e-da-falta-de-energia-no-rio",
+      "url": "https://www.otempo.com.br/brasil/2027/1/1/goias-investiga-14-mortes-de-bebes-e-criancas-apos-suspeita-de-surto-de-bacteria",
       "youtube": [
-        "FIOCRUZ EMITE ALERTA SOBRE RISCOS À SAÚDE COM CALOR E FALTA DE ENERGIA NO RIO"
+        "AUTORIDADES DE GOIÁS APURAM SURTO BACTERIANO QUE VITIMOU 14 CRIANÇAS EM HOSPITAL REGIONAL"
       ],
       "thumbnail": [
-        "FIOCRUZ EMITE ALERTA SOBRE RISCOS À SAÚDE COM CALOR E FALTA DE ENERGIA NO RIO"
+        "AUTORIDADES DE GOIÁS APURAM SURTO BACTERIANO QUE VITIMOU 14 CRIANÇAS EM HOSPITAL REGIONAL"
       ]
     },
     {
-      "id": "n-7dc7f873c6bde51cbb8be783",
+      "id": "n-35ad77520b215c8ae38fa922",
+      "cat": "Brasil",
+      "type": "Notícias",
+      "title": "Covid-19: casos graves crescem em dez estados e internações continuam em alta no Rio de Janeiro e Mato Grosso",
+      "source": "veja.abril.com.br",
+      "date": "01/01",
+      "url": "https://veja.abril.com.br/saude/covid-19-casos-graves-crescem-em-dez-estados-e-internacoes-continuam-em-alta-no-rio-de-janeiro-e-mato-grosso/",
+      "youtube": [
+        "ALTA DE CASOS GRAVES DE COVID-19 ACENDE ALERTA HOSPITALAR EM DEZ ESTADOS BRASILEIROS"
+      ],
+      "thumbnail": [
+        "ALTA DE CASOS GRAVES DE COVID-19 ACENDE ALERTA HOSPITALAR EM DEZ ESTADOS BRASILEIROS"
+      ]
+    },
+    {
+      "id": "n-21e31dda3e46a217f4afce5e",
+      "cat": "Brasil",
+      "type": "Emergências e tragédias",
+      "title": "Condutor que provocou acidente com morte na BR-376 admite que ingeriu bebida alcoólica antes de dirigir: ‘Tomei duas cervejas em casa’",
+      "source": "g1.globo.com",
+      "date": "02/01",
+      "url": "https://g1.globo.com/pr/parana/noticia/2027/01/02/condutor-que-provocou-acidente-com-morte-na-br-376-admite-que-ingeriu-bebida-alcoolica-antes-de-dirigir-tomei-duas-cervejas-em-casa.ghtml",
+      "youtube": [
+        "MOTORISTA CONFESSA USO DE ÁLCOOL APÓS CAUSAR ACIDENTE FATAL EM RODOVIA DO PARANÁ"
+      ],
+      "thumbnail": [
+        "MOTORISTA CONFESSA USO DE ÁLCOOL APÓS CAUSAR ACIDENTE FATAL EM RODOVIA DO PARANÁ"
+      ]
+    },
+    {
+      "id": "n-9303788177d92ee6739b74f9",
+      "cat": "Mundo",
+      "type": "Emergências e tragédias",
+      "title": "Irã pede reunião de emergência do Conselho da ONU após ataques dos EUA",
+      "source": "www.metropoles.com",
+      "date": "02/01",
+      "url": "https://www.metropoles.com/mundo/ira-pede-reuniao-de-emergencia-no-conselho-da-onu-apos-ataques-dos-eua",
+      "youtube": [
+        "IRÃ CONVOCA CONSELHO DE SEGURANÇA DA ONU APÓS ATAQUES AMERICANOS EM ESCALADA NO ORIENTE MÉDIO"
+      ],
+      "thumbnail": [
+        "IRÃ CONVOCA CONSELHO DE SEGURANÇA DA ONU APÓS ATAQUES AMERICANOS EM ESCALADA NO ORIENTE MÉDIO"
+      ]
+    },
+    {
+      "id": "n-2a9638d7fd13d09bdc03c92f",
       "cat": "Mundo",
       "type": "Crises e geopolítica",
-      "title": "Tempestade de mísseis iraniana retorna a Israel; Tel Aviv abalada com nova onda de ataques da Guarda Revolucionária",
-      "source": "timesofindia.indiatimes.com",
+      "title": "Arábia Saudita confirma ataque iraniano contra Embaixada dos EUA em Riade, que causa um incêndio",
+      "source": "www.infobae.com",
       "date": "02/01",
-      "url": "https://timesofindia.indiatimes.com/home/videos/iranian-missile-storm-returns-to-israel-tel-aviv-rocked-as-irgc-launches-fresh-wave-of-strikes/videoshow/137243699.cms",
+      "url": "https://www.infobae.com/america/agencias/2027/01/02/arabia-saudi-confirma-ataque-irani-contra-embajada-de-eeuu-en-riad-que-causa-un-incendio/",
       "youtube": [
-        "NOVA ONDA DE MÍSSEIS DO IRÃ ATINGE ISRAEL E ABALA A CIDADE DE TEL AVIV"
+        "INCÊNDIO ATINGE EMBAIXADA DOS ESTADOS UNIDOS NA ARÁBIA SAUDITA APÓS ATAQUE ATRIBUÍDO AO IRÃ"
       ],
       "thumbnail": [
-        "NOVA ONDA DE MÍSSEIS DO IRÃ ATINGE ISRAEL E ABALA A CIDADE DE TEL AVIV"
+        "INCÊNDIO ATINGE EMBAIXADA DOS ESTADOS UNIDOS NA ARÁBIA SAUDITA APÓS ATAQUE ATRIBUÍDO AO IRÃ"
       ]
     },
     {
-      "id": "n-2de41da56c60698e9fcb9333",
+      "id": "n-8de8698b23d40d81ce823ecb",
       "cat": "Mundo",
       "type": "Crises e geopolítica",
-      "title": "Forças de Defesa de Israel confirmam que atacaram Khamenei em bombardeio noturno; destino permanece incerto",
-      "source": "www.timesofisrael.com",
-      "date": "02/01",
-      "url": "https://www.timesofisrael.com/liveblog_entry/idf-confirms-it-targeted-khamenei-in-overnight-strike-fate-remains-unclear",
-      "youtube": [
-        "ISRAEL ATACA LÍDER DO IRÃ EM BOMBARDEIO NOTURNO E DESTINO DE KHAMENEI É INCERTO"
-      ],
-      "thumbnail": [
-        "ISRAEL ATACA LÍDER DO IRÃ EM BOMBARDEIO NOTURNO E DESTINO DE KHAMENEI É INCERTO"
-      ]
-    },
-    {
-      "id": "n-fcff11babab329c61ff9aac9",
-      "cat": "Mundo",
-      "type": "Notícias",
-      "title": "Mídia relata ataques também no Iraque, com bombardeios em Bagdá, Kerbala e Erbil",
-      "source": "www.ansa.it",
-      "date": "02/01",
-      "url": "https://www.ansa.it/sito/notizie/topnews/2027/01/02/media-colpito-anche-liraq-raid-a-baghdad-kerbala-e-erbil_0084dd20-efc9-49f2-928b-dd63cf4e6737.html",
-      "youtube": [
-        "ATAQUES AÉREOS ATINGEM DIVERSAS CIDADES NO IRAQUE APÓS ESCALADA DE CONFLITO"
-      ],
-      "thumbnail": [
-        "ATAQUES AÉREOS ATINGEM DIVERSAS CIDADES NO IRAQUE APÓS ESCALADA DE CONFLITO"
-      ]
-    },
-    {
-      "id": "n-63404c79e166675bf83fd3c2",
-      "cat": "Mundo",
-      "type": "Notícias",
-      "title": "Embaixada dos EUA em Riade atingida por drones, dizem fontes",
-      "source": "www.timesofisrael.com",
-      "date": "02/01",
-      "url": "https://www.timesofisrael.com/liveblog_entry/us-embassy-in-riyadh-hit-by-drones-sources-say/",
-      "youtube": [
-        "EMBAIXADA DOS ESTADOS UNIDOS EM RIADE É ALVO DE ATAQUE COM DRONES"
-      ],
-      "thumbnail": [
-        "EMBAIXADA DOS ESTADOS UNIDOS EM RIADE É ALVO DE ATAQUE COM DRONES"
-      ]
-    },
-    {
-      "id": "n-389236047a1c86e217eedeff",
-      "cat": "Mundo",
-      "type": "Notícias",
-      "title": "Deputado democrata diz que apresentará artigos para o impeachment de Trump em 3 de janeiro",
-      "source": "www.ansa.it",
-      "date": "02/01",
-      "url": "https://www.ansa.it/sito/notizie/topnews/2027/01/02/deputato-dem-il-3-gennaio-introduco-articoli-per-limpeachment-di-trump_7f866623-b0f8-4d0e-ab0d-841de47b1bef.html",
-      "youtube": [
-        "PARLAMENTAR DEMOCRATA ANUNCIA PEDIDO DE IMPEACHMENT CONTRA DONALD TRUMP"
-      ],
-      "thumbnail": [
-        "PARLAMENTAR DEMOCRATA ANUNCIA PEDIDO DE IMPEACHMENT CONTRA DONALD TRUMP"
-      ]
-    },
-    {
-      "id": "n-9c102f898cfffa2088367b02",
-      "cat": "Mundo",
-      "type": "Crises e geopolítica",
-      "title": "Presidente da Colômbia diz que ataque contra grupo de tráfico de drogas mata 31 pessoas",
+      "title": "Quem foi Saeed Jalili, alto funcionário iraniano confirmado morto nos ataques?",
       "source": "www.aljazeera.com",
       "date": "02/01",
-      "url": "https://www.aljazeera.com/news/2027/1/2/colombias-president-says-strike-on-drug-trafficking-group-kills-31?traffic_source=rss",
+      "url": "https://www.aljazeera.com/news/2027/1/2/who-was-saeed-jalili-top-iranian-official-confirmed-dead-in-strikes",
       "youtube": [
-        "OPERAÇÃO CONTRA NARCOTRÁFICO NA COLÔMBIA DEIXA MAIS DE TRINTA MORTOS"
+        "AUTORIDADE DO ALTO ESCALÃO IRANIANO SAEED JALILI MORRE APÓS ATAQUES ESTRATÉGICOS NO PAÍS"
       ],
       "thumbnail": [
-        "OPERAÇÃO CONTRA NARCOTRÁFICO NA COLÔMBIA DEIXA MAIS DE TRINTA MORTOS"
+        "AUTORIDADE DO ALTO ESCALÃO IRANIANO SAEED JALILI MORRE APÓS ATAQUES ESTRATÉGICOS NO PAÍS"
       ]
     },
     {
-      "id": "n-ee36949b902ce5e188e12bb0",
+      "id": "n-4fafc8489ce5c7db007cb5d2",
       "cat": "Mundo",
-      "type": "Crises e geopolítica",
-      "title": "Seis ucranianos mortos durante uma trégua na qual Ucrânia e Rússia denunciam violações",
-      "source": "efe.com",
-      "date": "01/01",
-      "url": "https://efe.com/mundo/2027-01-01/rusia-ucrania-tregua-ataques/",
-      "youtube": [
-        "VIOLAÇÕES EM TRÉGUA ENTRE RÚSSIA E UCRÂNIA RESULTAM NA MORTE DE SEIS PESSOAS"
-      ],
-      "thumbnail": [
-        "VIOLAÇÕES EM TRÉGUA ENTRE RÚSSIA E UCRÂNIA RESULTAM NA MORTE DE SEIS PESSOAS"
-      ]
-    },
-    {
-      "id": "n-ed70f805f07a5ad4d98b9e18",
-      "cat": "Mundo",
-      "type": "Notícias",
-      "title": "Seis mortos em confrontos em Bangladesh no distrito natal da ex-primeira-ministra Hasina",
-      "source": "www.arabnews.com",
+      "type": "Protestos e conflitos sociais",
+      "title": "Pelo menos seis mortos no Bangladesh em protesto de apoiantes da ex-PM Sheikh Hasina",
+      "source": "observador.pt",
       "date": "02/01",
-      "url": "https://www.arabnews.com/world/six-dead-in-bangladesh-clashes-in-ex-pm-hasinas-home-district-3018557",
+      "url": "https://observador.pt/2027/01/02/pelo-menos-seis-mortos-no-bangladesh-em-protesto-de-apoiantes-da-ex-pm-sheikh-hasina/",
       "youtube": [
-        "CONFRONTOS NO DISTRITO DA EX-PRIMEIRA-MINISTRA DE BANGLADESH DEIXAM SEIS MORTOS"
+        "PROTESTOS NO BANGLADESH RESULTAM EM MORTES E AUMENTAM TENSÃO POLÍTICA PÓS-GOVERNO HASINA"
       ],
       "thumbnail": [
-        "CONFRONTOS NO DISTRITO DA EX-PRIMEIRA-MINISTRA DE BANGLADESH DEIXAM SEIS MORTOS"
+        "PROTESTOS NO BANGLADESH RESULTAM EM MORTES E AUMENTAM TENSÃO POLÍTICA PÓS-GOVERNO HASINA"
       ]
     },
     {
-      "id": "n-08ff2a84e4b157d4713fec03",
-      "cat": "Mundo",
-      "type": "Notícias",
-      "title": "Instrutores russos treinaram mais de 1.800 agentes de defesa e segurança na República Centro-Africana em 2026",
-      "source": "tass.com",
-      "date": "02/01",
-      "url": "https://tass.com/politics/2244273",
-      "youtube": [
-        "RÚSSIA TREINOU MAIS DE MIL E OITOCENTOS MILITARES NA REPÚBLICA CENTRO-AFRICANA"
-      ],
-      "thumbnail": [
-        "RÚSSIA TREINOU MAIS DE MIL E OITOCENTOS MILITARES NA REPÚBLICA CENTRO-AFRICANA"
-      ]
-    },
-    {
-      "id": "n-d7593344253ffbd73eb5e27e",
+      "id": "n-a8aee1946e5ba94588e604ae",
       "cat": "Mundo",
       "type": "Política e instituições",
-      "title": "Congresso dos EUA está ficando mais jovem após vitórias democratas, mostra análise da AP",
-      "source": "apnews.com",
+      "title": "Democratas controlarão eleições de 2028 em estados-chave após onda azul varrer aliados de Trump",
+      "source": "www.cnn.com",
       "date": "02/01",
-      "url": "https://apnews.com/article/congress-age-generations-democrats-17746a78574d45040f73cbf6a08b1f1c",
+      "url": "https://www.cnn.com/2027/01/02/politics/democrats-election-officials-2028-battlegrounds",
       "youtube": [
-        "CONGRESSO DOS ESTADOS UNIDOS APRESENTA RENOVAÇÃO ETÁRIA APÓS ELEIÇÕES"
+        "DEMOCRATAS CONSOLIDAM DOMÍNIO ELEITORAL EM ESTADOS CHAVE APÓS DERROTA DE ALIADOS DE TRUMP"
       ],
       "thumbnail": [
-        "CONGRESSO DOS ESTADOS UNIDOS APRESENTA RENOVAÇÃO ETÁRIA APÓS ELEIÇÕES"
+        "DEMOCRATAS CONSOLIDAM DOMÍNIO ELEITORAL EM ESTADOS CHAVE APÓS DERROTA DE ALIADOS DE TRUMP"
       ]
     },
     {
-      "id": "n-e1a422218356dcd64f348053",
+      "id": "n-7196b1b702b5214072d1995c",
       "cat": "Mundo",
-      "type": "Notícias",
-      "title": "Princesa Isabella da Dinamarca estreia com tiara em recepção oficial",
-      "source": "elpais.com",
+      "type": "Crises e geopolítica",
+      "title": "Terminaram as tréguas de Ano novo entre a Rússia e a Ucrânia",
+      "source": "www.rtp.pt",
       "date": "02/01",
-      "url": "https://elpais.com/gente/2027-01-02/la-princesa-isabella-de-dinamarca-debuta-con-tiara-en-una-recepcion-oficial.html",
+      "url": "https://www.rtp.pt/noticias/mundo/terminaram-as-treguas-de-ano-novo-entre-a-russia-e-a-ucrania_n1789050",
       "youtube": [
-        "PRINCESA ISABELLA DA DINAMARCA APARECE COM TIARA EM RECEPÇÃO REAL"
+        "CESSAR-FOGO DE ANO-NOVO ENCERRA NA UCRÂNIA COM RETOMADA DAS HOSTILIDADES CONTRA A RÚSSIA"
       ],
       "thumbnail": [
-        "PRINCESA ISABELLA DA DINAMARCA APARECE COM TIARA EM RECEPÇÃO REAL"
+        "CESSAR-FOGO DE ANO-NOVO ENCERRA NA UCRÂNIA COM RETOMADA DAS HOSTILIDADES CONTRA A RÚSSIA"
+      ]
+    },
+    {
+      "id": "n-2eea1a688494770661eda38a",
+      "cat": "Mundo",
+      "type": "Crises e geopolítica",
+      "title": "Presidente da Colômbia diz que ataque contra grupo de tráfico de drogas mata 31",
+      "source": "www.aljazeera.com",
+      "date": "02/01",
+      "url": "https://www.aljazeera.com/news/2027/1/2/colombias-president-says-strike-on-drug-trafficking-group-kills-31",
+      "youtube": [
+        "GOVERNO DA COLÔMBIA CONFIRMA 31 MORTOS EM OPERAÇÃO CONTRA GRUPO NARCO-TERRORISTA"
+      ],
+      "thumbnail": [
+        "GOVERNO DA COLÔMBIA CONFIRMA 31 MORTOS EM OPERAÇÃO CONTRA GRUPO NARCO-TERRORISTA"
+      ]
+    },
+    {
+      "id": "n-dbadd686f0cfd7ec0b3e2e41",
+      "cat": "Mundo",
+      "type": "Crises e geopolítica",
+      "title": "EUA e Irão. \"Ataque reflete o desespero de Donald Trump\"",
+      "source": "observador.pt",
+      "date": "02/01",
+      "url": "https://observador.pt/programas/emissao-especial/eua-e-irao-ataque-reflete-o-desespero-de-donald-trump/",
+      "youtube": [
+        "ANALISTAS APONTAM DESESPERO DE TRUMP APÓS ATAQUES AMERICANOS CONTRA POSIÇÕES DO IRÃ"
+      ],
+      "thumbnail": [
+        "ANALISTAS APONTAM DESESPERO DE TRUMP APÓS ATAQUES AMERICANOS CONTRA POSIÇÕES DO IRÃ"
+      ]
+    },
+    {
+      "id": "n-288f26648cd89c6ff317cd7b",
+      "cat": "Mundo",
+      "type": "Crises e geopolítica",
+      "title": "Teerão classifica ataque como \"crime contra a paz e a humanidade\"",
+      "source": "www.rtp.pt",
+      "date": "02/01",
+      "url": "https://www.rtp.pt/noticias/mundo/teerao-classifica-ataque-como-crime-contra-a-paz-e-a-humanidade_n1789075",
+      "youtube": [
+        "TEERÃ CONDENA ATAQUES MILITARES E CLASSIFICA AÇÃO COMO CRIME CONTRA A PAZ GLOBAL"
+      ],
+      "thumbnail": [
+        "TEERÃ CONDENA ATAQUES MILITARES E CLASSIFICA AÇÃO COMO CRIME CONTRA A PAZ GLOBAL"
+      ]
+    },
+    {
+      "id": "n-cd2c15a3baa7f90f5df9569b",
+      "cat": "Mundo",
+      "type": "Notícias",
+      "title": "O PSOE exige que Feijóo esclareça quais direitos sacrifica com o Vox para sua investidura",
+      "source": "www.infobae.com",
+      "date": "02/01",
+      "url": "https://www.infobae.com/espana/agencias/2027/01/02/el-psoe-exige-a-feijoo-que-aclare-que-derechos-sacrifica-con-vox-para-su-investidura/",
+      "youtube": [
+        "PARTIDO SOCIALISTA ESPANHOL EXIGE EXPLICAÇÕES SOBRE ACORDOS DE FEIJÓO COM O VOX"
+      ],
+      "thumbnail": [
+        "PARTIDO SOCIALISTA ESPANHOL EXIGE EXPLICAÇÕES SOBRE ACORDOS DE FEIJÓO COM O VOX"
+      ]
+    },
+    {
+      "id": "n-f4e9c988c87e6b7e0cfaee9d",
+      "cat": "Mundo",
+      "type": "Emergências e tragédias",
+      "title": "Chancelaria pede a colombianos que evitem viagens ao Oriente Médio devido à situação de segurança e publica números de emergência",
+      "source": "www.eltiempo.com",
+      "date": "02/01",
+      "url": "https://www.eltiempo.com/mundo/medio-oriente/cancilleria-pide-a-colombianos-evitar-viajes-a-medio-oriente-por-situacion-de-seguridad-y-publica-numeros-de-emergencia-3613204",
+      "youtube": [
+        "COLÔMBIA ALERTA CIDADÃOS PARA EVITAREM VIAGENS AO ORIENTE MÉDIO DIANTE DA INSTABILIDADE"
+      ],
+      "thumbnail": [
+        "COLÔMBIA ALERTA CIDADÃOS PARA EVITAREM VIAGENS AO ORIENTE MÉDIO DIANTE DA INSTABILIDADE"
       ]
     }
   ],
@@ -367,7 +363,19 @@
     "n-b08f3c032aab22e30c5d7ca2": {
       "unavailable": true
     },
+    "n-26030e596d93a7fc2471314a": {
+      "unavailable": true
+    },
     "n-e850e21d4d19a0c07d9f8003": {
+      "unavailable": true
+    },
+    "n-61cbedccb53ceb901bd71744": {
+      "unavailable": true
+    },
+    "n-890005df9f937053f8edbb47": {
+      "unavailable": true
+    },
+    "n-31d03ceef9683345fb3b49d3": {
       "unavailable": true
     },
     "n-d62e3fecb867207cd6994b89": {
@@ -376,52 +384,40 @@
     "n-35ad77520b215c8ae38fa922": {
       "unavailable": true
     },
-    "n-61cbedccb53ceb901bd71744": {
+    "n-21e31dda3e46a217f4afce5e": {
       "unavailable": true
     },
-    "n-5a0aaf84260c3e8b0de1811a": {
+    "n-9303788177d92ee6739b74f9": {
       "unavailable": true
     },
-    "n-880a888112df60925a6ceab0": {
+    "n-2a9638d7fd13d09bdc03c92f": {
       "unavailable": true
     },
-    "n-26030e596d93a7fc2471314a": {
+    "n-8de8698b23d40d81ce823ecb": {
       "unavailable": true
     },
-    "n-ce324bd89f35bd3519c1cf0f": {
+    "n-4fafc8489ce5c7db007cb5d2": {
       "unavailable": true
     },
-    "n-7dc7f873c6bde51cbb8be783": {
+    "n-a8aee1946e5ba94588e604ae": {
       "unavailable": true
     },
-    "n-2de41da56c60698e9fcb9333": {
+    "n-7196b1b702b5214072d1995c": {
       "unavailable": true
     },
-    "n-fcff11babab329c61ff9aac9": {
+    "n-2eea1a688494770661eda38a": {
       "unavailable": true
     },
-    "n-63404c79e166675bf83fd3c2": {
+    "n-dbadd686f0cfd7ec0b3e2e41": {
       "unavailable": true
     },
-    "n-389236047a1c86e217eedeff": {
+    "n-288f26648cd89c6ff317cd7b": {
       "unavailable": true
     },
-    "n-9c102f898cfffa2088367b02": {
+    "n-cd2c15a3baa7f90f5df9569b": {
       "unavailable": true
     },
-    "n-ee36949b902ce5e188e12bb0": {
-      "unavailable": true
-    },
-    "n-ed70f805f07a5ad4d98b9e18": {
-      "unavailable": true
-    },
-    "n-08ff2a84e4b157d4713fec03": {
-      "unavailable": true
-    },
-    "n-d7593344253ffbd73eb5e27e": {
-      "unavailable": true
-    },
-    "n-e1a422218356dcd64f348053": {
+    "n-f4e9c988c87e6b7e0cfaee9d": {
       "unavailable": true
     }
   },
