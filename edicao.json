@@ -2,47 +2,60 @@
   "schema": 1,
   "status": "publicada",
   "date": "2027-01-02",
-  "updatedAt": "2027-01-02T04:42:40.234124-03:00",
-  "lead": "n-b08f3c032aab22e30c5d7ca2",
+  "updatedAt": "2027-01-02T07:09:54.694284-03:00",
+  "lead": "n-72eb1f83280c9d41b5086877",
   "cover": [
-    "n-77a0f69452c5e23468db22ce",
-    "n-880a888112df60925a6ceab0",
-    "n-35ad77520b215c8ae38fa922",
-    "n-9c11711e3eb3825cb02873d6",
     "n-b08f3c032aab22e30c5d7ca2",
-    "n-90f5e5d3c22de79d3687b88c",
-    "n-5c711229818bb6e5ba5c0ca7",
-    "n-6a00d692fd3f9039916c83c3",
-    "n-c9a0169c7d8ec8f1e33b2ead"
+    "n-e850e21d4d19a0c07d9f8003",
+    "n-d64d2d41997ac028666cce59",
+    "n-26030e596d93a7fc2471314a",
+    "n-72eb1f83280c9d41b5086877",
+    "n-b9b46c96926c71615e85536b",
+    "n-b4d4aff78b6d524e5c29ca3d",
+    "n-42fae4cc27414acb626c11a4",
+    "n-5a1a564e936193630f34f3db"
   ],
   "daily": {
     "Brasil": [
+      "n-72eb1f83280c9d41b5086877",
       "n-b08f3c032aab22e30c5d7ca2",
-      "n-77a0f69452c5e23468db22ce",
-      "n-880a888112df60925a6ceab0",
-      "n-35ad77520b215c8ae38fa922",
-      "n-9c11711e3eb3825cb02873d6"
+      "n-e850e21d4d19a0c07d9f8003",
+      "n-d64d2d41997ac028666cce59",
+      "n-26030e596d93a7fc2471314a"
     ],
     "Mundo": [
-      "n-90f5e5d3c22de79d3687b88c",
-      "n-5c711229818bb6e5ba5c0ca7",
-      "n-6a00d692fd3f9039916c83c3",
-      "n-c9a0169c7d8ec8f1e33b2ead",
-      "n-3ba18930ef686e9497d9e64b"
+      "n-b9b46c96926c71615e85536b",
+      "n-b4d4aff78b6d524e5c29ca3d",
+      "n-42fae4cc27414acb626c11a4",
+      "n-5a1a564e936193630f34f3db",
+      "n-4d79fbedc49922c369f99a27"
     ]
   },
   "videoTitles": [
-    "REFORMA NO STF E TENSÃO NO ORIENTE MÉDIO: O QUE MUDA NO JUDICIÁRIO E NA SEGURANÇA MUNDIAL",
-    "GOVERNO LULA EM CHEQUE E CRISE NO IRÃ: VETOS E DIPLOMACIA EM FOCO NESTA SEGUNDA",
-    "INVESTIGAÇÕES NO JUDICIÁRIO E SAÚDE PÚBLICA: CASOS DE COVID E MORO EM DEBATE"
+    "NOVA REGRA DO IMPOSTO DE RENDA EM 2027 | AMEAÇAS DO IRÃ CONTRA TRUMP E JD VANCE"
   ],
   "coverThumbnails": [
-    "FUX PROPÕE FIM DAS TURMAS DO STF E EXIGÊNCIA DE OITO VOTOS PARA LIMINARES DE MINISTROS",
-    "BASE ALIADA CRITICA VETO DE LULA QUE PODE CAUSAR BLOQUEIO DE VERBAS NAS UNIVERSIDADES",
-    "IRÃ RENOVA AMEAÇAS DE ATACAR ECONOMIA GLOBAL APÓS ADVERTÊNCIA SOBRE NOVOS BOMBARDEIOS",
-    "ISRAEL EMITE ALERTA NACIONAL DE ATAQUE AÉREO E ORIENTA POPULAÇÃO A BUSCAR ABRIGOS"
+    "FUX PROPÕE REFORMA RADICAL NO SUPREMO COM FIM DAS TURMAS E CONTROLE DE LIMINARES",
+    "ISRAEL DECLARA PRONTIDÃO PARA CONFLITO LONGO CONTRA IRÃ APÓS NOVOS ATAQUES",
+    "BASE ALIADA DE LULA APONTA INSATISFAÇÃO COM VETOS A VERBAS DE UNIVERSIDADES",
+    "INTELIGÊNCIA DOS EUA REVELA PLANO IRANIANO PARA ASSASSINAR DONALD TRUMP"
   ],
   "news": [
+    {
+      "id": "n-72eb1f83280c9d41b5086877",
+      "cat": "Brasil",
+      "type": "Política e instituições",
+      "title": "Fux propõe extinguir turmas do STF e limitar decisões individuais",
+      "source": "jovempan.com.br",
+      "date": "01/01",
+      "url": "https://jovempan.com.br/politica/fux-propoe-extinguir-turmas-do-stf-e-limitar-decisoes-individuais/",
+      "youtube": [
+        "FUX DEFENDE FIM DAS TURMAS DO STF E MAIOR CONTROLE SOBRE LIMINARES INDIVIDUAIS DE MINISTROS"
+      ],
+      "thumbnail": [
+        "FUX DEFENDE FIM DAS TURMAS DO STF E MAIOR CONTROLE SOBRE LIMINARES INDIVIDUAIS DE MINISTROS"
+      ]
+    },
     {
       "id": "n-b08f3c032aab22e30c5d7ca2",
       "cat": "Brasil",
@@ -52,25 +65,55 @@
       "date": "01/01",
       "url": "https://www.gazetadopovo.com.br/republica/fux-propoe-fim-das-turmas-do-stf-e-exigencia-de-oito-votos-para-aprovar-liminares/",
       "youtube": [
-        "FUX DEFENDE FIM DE TURMAS NO STF E MAIOR RIGOR EM DECISÕES INDIVIDUAIS DE MINISTROS"
+        "PROPOSTA DE FUX EXIGE OITO VOTOS PARA LIMINARES E PEDE FIM DAS TURMAS NO SUPREMO TRIBUNAL"
       ],
       "thumbnail": [
-        "FUX DEFENDE FIM DE TURMAS NO STF E MAIOR RIGOR EM DECISÕES INDIVIDUAIS DE MINISTROS"
+        "PROPOSTA DE FUX EXIGE OITO VOTOS PARA LIMINARES E PEDE FIM DAS TURMAS NO SUPREMO TRIBUNAL"
       ]
     },
     {
-      "id": "n-77a0f69452c5e23468db22ce",
+      "id": "n-e850e21d4d19a0c07d9f8003",
       "cat": "Brasil",
       "type": "Política e instituições",
-      "title": "Veto de Lula à proteção contra bloqueio de verba em universidades é criticado por deputados da base",
-      "source": "www.terra.com.br",
+      "title": "Deputados da base criticam veto de Lula à proteção contra bloqueio de verba em universidades",
+      "source": "jovempan.com.br",
       "date": "01/01",
-      "url": "https://www.terra.com.br/noticias/educacao/veto-de-lula-a-protecao-contra-bloqueio-de-verba-em-universidades-e-criticado-por-deputados-da-base,ee2fb965bd53ff3ca4434617f8f140c7zlazzvry.html",
+      "url": "https://jovempan.com.br/politica/deputados-da-base-criticam-veto-de-lula-a-protecao-contra-bloqueio-de-verba-em-universidades/",
       "youtube": [
-        "DEPUTADOS DA BASE DE LULA CRITICAM VETO QUE ABRE PORTA PARA CORTE EM UNIVERSIDADES"
+        "VETO DE LULA AO ORÇAMENTO DAS UNIVERSIDADES GERA DESCONTENTAMENTO NA BASE ALIADA DO CONGRESSO"
       ],
       "thumbnail": [
-        "DEPUTADOS DA BASE DE LULA CRITICAM VETO QUE ABRE PORTA PARA CORTE EM UNIVERSIDADES"
+        "VETO DE LULA AO ORÇAMENTO DAS UNIVERSIDADES GERA DESCONTENTAMENTO NA BASE ALIADA DO CONGRESSO"
+      ]
+    },
+    {
+      "id": "n-d64d2d41997ac028666cce59",
+      "cat": "Brasil",
+      "type": "Política e instituições",
+      "title": "Juristas elogiam proposta de Fux de limitar decisões individuais, mas criticam fim de Turmas do STF",
+      "source": "www.estadao.com.br",
+      "date": "01/01",
+      "url": "https://www.estadao.com.br/politica/juristas-elogiam-proposta-de-fux-de-limitar-decisoes-individuais-mas-criticam-fim-de-turmas-do-stf/",
+      "youtube": [
+        "JURISTAS ANALISAM PLANO DE FUX PARA LIMITAR DECISÕES MONOCRÁTICAS NO SUPREMO TRIBUNAL FEDERAL"
+      ],
+      "thumbnail": [
+        "JURISTAS ANALISAM PLANO DE FUX PARA LIMITAR DECISÕES MONOCRÁTICAS NO SUPREMO TRIBUNAL FEDERAL"
+      ]
+    },
+    {
+      "id": "n-26030e596d93a7fc2471314a",
+      "cat": "Brasil",
+      "type": "Notícias",
+      "title": "Isenção para R$ 5 mil, dividendos e IRPFM: como será a declaração do IR 2027",
+      "source": "www.infomoney.com.br",
+      "date": "02/01",
+      "url": "https://www.infomoney.com.br/mercados/isencao-para-r-5-mil-dividendos-e-irpfm-como-sera-a-declaracao-do-imposto-de-renda-2027/",
+      "youtube": [
+        "NOVA REGRA DO IMPOSTO DE RENDA EM 2027 TRAZ ISENÇÃO PARA CINCO MIL REAIS E NOVAS ALÍQUOTAS"
+      ],
+      "thumbnail": [
+        "NOVA REGRA DO IMPOSTO DE RENDA EM 2027 TRAZ ISENÇÃO PARA CINCO MIL REAIS E NOVAS ALÍQUOTAS"
       ]
     },
     {
@@ -82,10 +125,25 @@
       "date": "01/01",
       "url": "https://g1.globo.com/pr/parana/noticia/2027/01/01/cnj-esclarecimentos-tjpr-sergio-moro-prisoes-litoral.ghtml",
       "youtube": [
-        "CNJ ABRE INVESTIGAÇÃO CONTRA SERGIO MORO E TRIBUNAL POR REUNIÃO SOBRE PRISÕES NO PARANÁ"
+        "CONSELHO NACIONAL DE JUSTIÇA ABRE INVESTIGAÇÃO CONTRA SERGIO MORO POR REUNIÃO NO PARANÁ"
       ],
       "thumbnail": [
-        "CNJ ABRE INVESTIGAÇÃO CONTRA SERGIO MORO E TRIBUNAL POR REUNIÃO SOBRE PRISÕES NO PARANÁ"
+        "CONSELHO NACIONAL DE JUSTIÇA ABRE INVESTIGAÇÃO CONTRA SERGIO MORO POR REUNIÃO NO PARANÁ"
+      ]
+    },
+    {
+      "id": "n-73d6b1d287b4a3b3f04e2454",
+      "cat": "Brasil",
+      "type": "Notícias",
+      "title": "Polícia investiga como homicídio doloso batida de carro que matou quatro jovens na madrugada do Ano-Novo em SP; veja vídeos",
+      "source": "g1.globo.com",
+      "date": "02/01",
+      "url": "https://g1.globo.com/sp/sao-paulo/noticia/2027/01/02/policia-investiga-como-homicidio-doloso-batida-de-carro-que-matou-quatro-jovens-na-madrugada-do-ano-novo-em-sp-veja-videos.ghtml",
+      "youtube": [
+        "HOMICÍDIO DOLOSO É INVESTIGADO APÓS ACIDENTE FATAL QUE MATOU QUATRO JOVENS EM SÃO PAULO"
+      ],
+      "thumbnail": [
+        "HOMICÍDIO DOLOSO É INVESTIGADO APÓS ACIDENTE FATAL QUE MATOU QUATRO JOVENS EM SÃO PAULO"
       ]
     },
     {
@@ -97,25 +155,10 @@
       "date": "01/01",
       "url": "https://veja.abril.com.br/saude/covid-19-casos-graves-crescem-em-dez-estados-e-internacoes-continuam-em-alta-no-rio-de-janeiro-e-mato-grosso/",
       "youtube": [
-        "CASOS GRAVES DE COVID-19 CRESCEM EM DEZ ESTADOS BRASILEIROS E PRESSIONAM O SISTEMA"
+        "CASOS GRAVES DE COVID-19 CRESCEM EM DEZ ESTADOS BRASILEIROS COM ALTA NAS INTERNAÇÕES"
       ],
       "thumbnail": [
-        "CASOS GRAVES DE COVID-19 CRESCEM EM DEZ ESTADOS BRASILEIROS E PRESSIONAM O SISTEMA"
-      ]
-    },
-    {
-      "id": "n-9c11711e3eb3825cb02873d6",
-      "cat": "Brasil",
-      "type": "Notícias",
-      "title": "Goiás investiga se mortes de bebês estão ligadas a surto de bactéria",
-      "source": "noticias.uol.com.br",
-      "date": "01/01",
-      "url": "https://noticias.uol.com.br/cotidiano/ultimas-noticias/2027/01/01/goias-investiga-se-mortes-de-bebes-estao-ligadas-a-surto-de-bacteria.ghtm",
-      "youtube": [
-        "GOIÁS APURA SE SURTO DE BACTÉRIA EM HOSPITAL CAUSOU MORTES DE RECÉM-NASCIDOS"
-      ],
-      "thumbnail": [
-        "GOIÁS APURA SE SURTO DE BACTÉRIA EM HOSPITAL CAUSOU MORTES DE RECÉM-NASCIDOS"
+        "CASOS GRAVES DE COVID-19 CRESCEM EM DEZ ESTADOS BRASILEIROS COM ALTA NAS INTERNAÇÕES"
       ]
     },
     {
@@ -127,25 +170,10 @@
       "date": "02/01",
       "url": "https://g1.globo.com/pr/parana/noticia/2027/01/02/condutor-que-provocou-acidente-com-morte-na-br-376-admite-que-ingeriu-bebida-alcoolica-antes-de-dirigir-tomei-duas-cervejas-em-casa.ghtml",
       "youtube": [
-        "MOTORISTA CONFESSA USO DE ÁLCOOL APÓS CAUSAR ACIDENTE FATAL EM RODOVIA NO PARANÁ"
+        "MOTORISTA CONFESSA BEBIDA ANTES DE ACIDENTE FATAL NA RODOVIA BR-376 NESTA SEMANA"
       ],
       "thumbnail": [
-        "MOTORISTA CONFESSA USO DE ÁLCOOL APÓS CAUSAR ACIDENTE FATAL EM RODOVIA NO PARANÁ"
-      ]
-    },
-    {
-      "id": "n-3af0a421b2ff57b5cd500084",
-      "cat": "Brasil",
-      "type": "Escândalos e justiça",
-      "title": "Justiça do Rio mantém prisão de piloto de lancha envolvida em acidente que matou goleiro do Santos",
-      "source": "www1.folha.uol.com.br",
-      "date": "01/01",
-      "url": "https://www1.folha.uol.com.br/cotidiano/2027/01/justica-do-rio-mantem-prisao-de-piloto-de-lancha-envolvida-em-acidente-que-matou-goleiro-do-santos.shtml",
-      "youtube": [
-        "JUSTIÇA DO RIO MANTÉM PRISÃO DE PILOTO APÓS MORTE DE GOLEIRO EM ACIDENTE MARÍTIMO"
-      ],
-      "thumbnail": [
-        "JUSTIÇA DO RIO MANTÉM PRISÃO DE PILOTO APÓS MORTE DE GOLEIRO EM ACIDENTE MARÍTIMO"
+        "MOTORISTA CONFESSA BEBIDA ANTES DE ACIDENTE FATAL NA RODOVIA BR-376 NESTA SEMANA"
       ]
     },
     {
@@ -157,270 +185,240 @@
       "date": "01/01",
       "url": "https://tnonline.uol.com.br/noticias/cotidiano/explosao-de-fogos-de-artificio-deixa-ao-menos-16-feridos-durante-reveillon-no-parana-1186677",
       "youtube": [
-        "EXPLOSÃO DE FOGOS DE ARTIFÍCIO DURANTE FESTA DE RÉVEILLON DEIXA 16 PESSOAS FERIDAS"
+        "FESTA DE RÉVEILLON NO PARANÁ TERMINA COM DEZESSEIS FERIDOS APÓS EXPLOSÃO DE FOGOS"
       ],
       "thumbnail": [
-        "EXPLOSÃO DE FOGOS DE ARTIFÍCIO DURANTE FESTA DE RÉVEILLON DEIXA 16 PESSOAS FERIDAS"
+        "FESTA DE RÉVEILLON NO PARANÁ TERMINA COM DEZESSEIS FERIDOS APÓS EXPLOSÃO DE FOGOS"
       ]
     },
     {
-      "id": "n-390a093567e724579f37db31",
-      "cat": "Brasil",
-      "type": "Emergências e tragédias",
-      "title": "Acidente na BR-040 deixa três mortos e interdita trecho em Minas",
-      "source": "www.otempo.com.br",
-      "date": "01/01",
-      "url": "https://www.otempo.com.br/cidades/2027/1/1/acidente-na-br-040-deixa-tres-mortos-e-interdita-trecho-em-minas",
-      "youtube": [
-        "TRÊS PESSOAS MORREM APÓS ACIDENTE GRAVE QUE INTERDITOU RODOVIA EM MINAS GERAIS"
-      ],
-      "thumbnail": [
-        "TRÊS PESSOAS MORREM APÓS ACIDENTE GRAVE QUE INTERDITOU RODOVIA EM MINAS GERAIS"
-      ]
-    },
-    {
-      "id": "n-5a0aaf84260c3e8b0de1811a",
+      "id": "n-3a074eff39ac0466fb9700f1",
       "cat": "Brasil",
       "type": "Notícias",
-      "title": "Mulher morre após carro perder controle em ultrapassagem na BR-381, na Grande BH; VÍDEO",
-      "source": "g1.globo.com",
+      "title": "Arthur Sales morre aos 24 anos após grave lesão em treino na África do Sul",
+      "source": "www.correiobraziliense.com.br",
       "date": "01/01",
-      "url": "https://g1.globo.com/mg/minas-gerais/noticia/2027/01/01/mulher-morre-apos-carro-perder-controle-em-ultrapassagem-na-br-381-na-grande-bh-video.ghtml",
+      "url": "https://www.correiobraziliense.com.br/esportes/2027/01/7562064-arthur-sales-morre-aos-24-anos-apos-grave-lesao-em-treino-na-africa-do-sul.html",
       "youtube": [
-        "CARRO PERDE CONTROLE E MULHER MORRE APÓS TENTATIVA DE ULTRAPASSAGEM EM RODOVIA"
+        "JOGADOR ARTHUR SALES MORRE AOS VINTE E QUATRO ANOS APÓS ACIDENTE DURANTE TREINAMENTO"
       ],
       "thumbnail": [
-        "CARRO PERDE CONTROLE E MULHER MORRE APÓS TENTATIVA DE ULTRAPASSAGEM EM RODOVIA"
+        "JOGADOR ARTHUR SALES MORRE AOS VINTE E QUATRO ANOS APÓS ACIDENTE DURANTE TREINAMENTO"
       ]
     },
     {
-      "id": "n-42cae1c8d805b78b8e327701",
-      "cat": "Brasil",
-      "type": "Emergências e tragédias",
-      "title": "Explosão de fogos que matou 3 no Réveillon em São Bernardo também danificou casas e carros",
-      "source": "www.otempo.com.br",
-      "date": "01/01",
-      "url": "https://www.otempo.com.br/sao-paulo/2027/1/1/explosao-de-fogos-que-matou-3-no-reveillon-em-sao-bernardo-tambem-danificou-casas-e-carros",
-      "youtube": [
-        "TRAGÉDIA EM SÃO BERNARDO: EXPLOSÃO DE FOGOS DEIXA TRÊS MORTOS E DESTRUIÇÃO URBANA"
-      ],
-      "thumbnail": [
-        "TRAGÉDIA EM SÃO BERNARDO: EXPLOSÃO DE FOGOS DEIXA TRÊS MORTOS E DESTRUIÇÃO URBANA"
-      ]
-    },
-    {
-      "id": "n-90f5e5d3c22de79d3687b88c",
-      "cat": "Mundo",
-      "type": "Economia e impostos",
-      "title": "Irã renova ameaças de atingir a economia global caso os EUA ataquem novamente",
-      "source": "www.straitstimes.com",
-      "date": "02/01",
-      "url": "https://www.straitstimes.com/world/middle-east/iran-renews-threats-to-hit-global-economy-if-us-strikes-again",
-      "youtube": [
-        "IRÃ PROMETE ATAQUE À ECONOMIA MUNDIAL SE OS ESTADOS UNIDOS INICIAREM NOVAS AÇÕES MILITARES"
-      ],
-      "thumbnail": [
-        "IRÃ PROMETE ATAQUE À ECONOMIA MUNDIAL SE OS ESTADOS UNIDOS INICIAREM NOVAS AÇÕES MILITARES"
-      ]
-    },
-    {
-      "id": "n-5c711229818bb6e5ba5c0ca7",
+      "id": "n-b9b46c96926c71615e85536b",
       "cat": "Mundo",
       "type": "Crises e geopolítica",
-      "title": "Alerta de ataque aéreo emitido em todo o Israel, população é aconselhada a buscar abrigo",
-      "source": "tass.com",
+      "title": "Israel diz estar pronto para operação longa contra o Irã",
+      "source": "www.gazetadopovo.com.br",
       "date": "02/01",
-      "url": "https://tass.com/emergencies/2244179",
+      "url": "https://www.gazetadopovo.com.br/mundo/exercito-de-israel-diz-estar-pronto-para-operacao-prolongada-e-acusa-ira-de-produzir-armas-quimicas/",
       "youtube": [
-        "ALERTA NACIONAL DE ATAQUE AÉREO EM ISRAEL MANTÉM POPULAÇÃO EM ESTADO DE ALERTA MÁXIMO"
+        "ISRAEL ANUNCIA PREPARAÇÃO PARA CONFLITO PROLONGADO CONTRA O IRÃ NO ORIENTE MÉDIO"
       ],
       "thumbnail": [
-        "ALERTA NACIONAL DE ATAQUE AÉREO EM ISRAEL MANTÉM POPULAÇÃO EM ESTADO DE ALERTA MÁXIMO"
+        "ISRAEL ANUNCIA PREPARAÇÃO PARA CONFLITO PROLONGADO CONTRA O IRÃ NO ORIENTE MÉDIO"
       ]
     },
     {
-      "id": "n-6a00d692fd3f9039916c83c3",
-      "cat": "Mundo",
-      "type": "Política e instituições",
-      "title": "Burnham realiza reunião sobre Irã enquanto governo do Reino Unido evacua diplomatas",
-      "source": "www.straitstimes.com",
-      "date": "02/01",
-      "url": "https://www.straitstimes.com/world/europe/burnham-holds-iran-meeting-as-uk-government-evacuates-diplomats-bloomberg-news-reports",
-      "youtube": [
-        "REINO UNIDO INICIA EVACUAÇÃO DE DIPLOMATAS EM MEIO A CRISE COM O GOVERNO DO IRÃ"
-      ],
-      "thumbnail": [
-        "REINO UNIDO INICIA EVACUAÇÃO DE DIPLOMATAS EM MEIO A CRISE COM O GOVERNO DO IRÃ"
-      ]
-    },
-    {
-      "id": "n-c9a0169c7d8ec8f1e33b2ead",
-      "cat": "Mundo",
-      "type": "Política e instituições",
-      "title": "Irã prende dezenas por supostas ligações com protestos antigovernamentais de 2026",
-      "source": "www.straitstimes.com",
-      "date": "02/01",
-      "url": "https://www.straitstimes.com/world/middle-east/iran-arrests-dozens-over-alleged-links-to-anti-government-protests",
-      "youtube": [
-        "IRÃ REALIZA ONDA DE PRISÕES CONTRA ATIVISTAS LIGADOS A PROTESTOS ANTIGOVERNAMENTAIS"
-      ],
-      "thumbnail": [
-        "IRÃ REALIZA ONDA DE PRISÕES CONTRA ATIVISTAS LIGADOS A PROTESTOS ANTIGOVERNAMENTAIS"
-      ]
-    },
-    {
-      "id": "n-3ba18930ef686e9497d9e64b",
+      "id": "n-b4d4aff78b6d524e5c29ca3d",
       "cat": "Mundo",
       "type": "Crises e geopolítica",
-      "title": "Cuba enfrenta incertezas perto de completar 70 anos de regime após investida dos EUA",
-      "source": "www.bbc.com",
-      "date": "01/01",
-      "url": "https://www.bbc.com/portuguese/articles/c39wwggjzrp2o",
+      "title": "Trump sugere '50% de chance' de ter assassinado Motjaba Khamenei; Irã convoca reunião emergencial na ONU",
+      "source": "operamundi.uol.com.br",
+      "date": "02/01",
+      "url": "https://operamundi.uol.com.br/guerra-eua-israel-x-ira/trump-sugere-50-de-chance-de-ter-assassinado-motjaba-khamenei-ira-convoca-reuniao-emergencial-na-onu/",
       "youtube": [
-        "CUBA VIVE TENSÃO PÓS-ATAQUE DOS ESTADOS UNIDOS PERTO DE SETE DÉCADAS DE REVOLUÇÃO"
+        "TRUMP COMENTA ATAQUE CONTRA LÍDER IRANIANO ENQUANTO ONU CONVOCA REUNIÃO DE EMERGÊNCIA"
       ],
       "thumbnail": [
-        "CUBA VIVE TENSÃO PÓS-ATAQUE DOS ESTADOS UNIDOS PERTO DE SETE DÉCADAS DE REVOLUÇÃO"
+        "TRUMP COMENTA ATAQUE CONTRA LÍDER IRANIANO ENQUANTO ONU CONVOCA REUNIÃO DE EMERGÊNCIA"
       ]
     },
     {
-      "id": "n-46d41ea36d040254a42dcf76",
+      "id": "n-42fae4cc27414acb626c11a4",
       "cat": "Mundo",
-      "type": "Emergências e tragédias",
-      "title": "Queda de avião em Imo: BBC News entra na cena onde o acidente matou quatro pessoas em Owerri",
-      "source": "www.bbc.com",
-      "date": "01/01",
-      "url": "https://www.bbc.com/pidgin/watch/ck5yy5p0dyelo",
+      "type": "Crises e geopolítica",
+      "title": "EUA dizem que Irã tinha planos para matar Trump, seus familiares e JD Vance",
+      "source": "noticias.uol.com.br",
+      "date": "02/01",
+      "url": "https://noticias.uol.com.br/internacional/ultimas-noticias/2027/01/02/eua-dizem-que-ira-tinha-planos-para-matar-trump-seus-familiares-e-jd-vance.ghtm",
       "youtube": [
-        "QUEDA DE AERONAVE NA NIGÉRIA DEIXA AO MENOS QUATRO MORTOS EM REGIÃO DE OWERRI"
+        "GOVERNO DOS ESTADOS UNIDOS DENUNCIA PLANO DO IRÃ PARA ASSASSINAR TRUMP E ALIADOS"
       ],
       "thumbnail": [
-        "QUEDA DE AERONAVE NA NIGÉRIA DEIXA AO MENOS QUATRO MORTOS EM REGIÃO DE OWERRI"
+        "GOVERNO DOS ESTADOS UNIDOS DENUNCIA PLANO DO IRÃ PARA ASSASSINAR TRUMP E ALIADOS"
       ]
     },
     {
-      "id": "n-594efcf213b055bde3301f92",
+      "id": "n-5a1a564e936193630f34f3db",
+      "cat": "Mundo",
+      "type": "Crises e geopolítica",
+      "title": "Irã diz ter começado 'resposta esmagadora' a ataques de EUA e Israel",
+      "source": "www1.folha.uol.com.br",
+      "date": "01/01",
+      "url": "https://www1.folha.uol.com.br/mundo/2027/01/ira-diz-ter-comecado-resposta-esmagadora-a-ataques-de-eua-e-israel.shtml",
+      "youtube": [
+        "TEERÃ INICIA RESPOSTA MILITAR APÓS OFENSIVA CONJUNTA DOS ESTADOS UNIDOS E ISRAEL"
+      ],
+      "thumbnail": [
+        "TEERÃ INICIA RESPOSTA MILITAR APÓS OFENSIVA CONJUNTA DOS ESTADOS UNIDOS E ISRAEL"
+      ]
+    },
+    {
+      "id": "n-4d79fbedc49922c369f99a27",
+      "cat": "Mundo",
+      "type": "Crises e geopolítica",
+      "title": "‘Não acabou por um longo tempo’, diz Trump enquanto EUA e Israel atacam o Irã novamente",
+      "source": "economictimes.indiatimes.com",
+      "date": "02/01",
+      "url": "https://economictimes.indiatimes.com/news/international/world-news/not-over-by-a-long-shot-says-trump-as-us-israel-strike-iran-again/videoshow/137240432.cms",
+      "youtube": [
+        "TRUMP PROMETE CONTINUIDADE NOS ATAQUES CONTRA O IRÃ AO LADO DAS FORÇAS DE ISRAEL"
+      ],
+      "thumbnail": [
+        "TRUMP PROMETE CONTINUIDADE NOS ATAQUES CONTRA O IRÃ AO LADO DAS FORÇAS DE ISRAEL"
+      ]
+    },
+    {
+      "id": "n-5eb8f78bdc7c084c1cea3dd3",
+      "cat": "Mundo",
+      "type": "Crises e geopolítica",
+      "title": "Lei de restrição de exportação de semicondutores é aprovada nos EUA, afetando o Japão e provocando ameaças de retaliação da China",
+      "source": "www.asahi.com",
+      "date": "02/01",
+      "url": "https://www.asahi.com/articles/ASW1225KNW12UHBI00WM.html?ref=rss",
+      "youtube": [
+        "EUA APROVAM LEI DE SEMICONDUTORES E CHINESES AMEAÇAM REPRESÁLIAS A NEGÓCIOS GLOBAIS"
+      ],
+      "thumbnail": [
+        "EUA APROVAM LEI DE SEMICONDUTORES E CHINESES AMEAÇAM REPRESÁLIAS A NEGÓCIOS GLOBAIS"
+      ]
+    },
+    {
+      "id": "n-9c97387e40400efc2467db32",
+      "cat": "Mundo",
+      "type": "Política e instituições",
+      "title": "Governo e rebeldes da República Democrática do Congo fecham acordo de cessar-fogo de um mês; 660 mil pessoas deslocadas por guerra e Ebola",
+      "source": "www.yomiuri.co.jp",
+      "date": "02/01",
+      "url": "https://www.yomiuri.co.jp/world/20270102-GYT1T00151/",
+      "youtube": [
+        "CESSAR-FOGO É ACORDADO NA REPÚBLICA DEMOCRÁTICA DO CONGO APÓS CRISE HUMANITÁRIA"
+      ],
+      "thumbnail": [
+        "CESSAR-FOGO É ACORDADO NA REPÚBLICA DEMOCRÁTICA DO CONGO APÓS CRISE HUMANITÁRIA"
+      ]
+    },
+    {
+      "id": "n-64055a78931f390199fd2798",
       "cat": "Mundo",
       "type": "Notícias",
-      "title": "China anuncia retaliação após EUA proibirem venda de carros chineses",
-      "source": "www.otempo.com.br",
-      "date": "01/01",
-      "url": "https://www.otempo.com.br/mundo/2027/1/1/china-anuncia-retaliacao-apos-eua-proibirem-venda-de-carros-chineses",
-      "youtube": [
-        "CHINA PROMETE RETALIAÇÃO COMERCIAL CONTRA OS EUA APÓS VETO A CARROS CHINESES"
-      ],
-      "thumbnail": [
-        "CHINA PROMETE RETALIAÇÃO COMERCIAL CONTRA OS EUA APÓS VETO A CARROS CHINESES"
-      ]
-    },
-    {
-      "id": "n-b9c5011c2cbc8786d1a67c30",
-      "cat": "Mundo",
-      "type": "Política e instituições",
-      "title": "Carros incendiados e prisões após violência no Ano Novo, diz governo francês",
-      "source": "www.straitstimes.com",
+      "title": "Em 12 meses, 9 mil ataques hacker a infraestruturas na Itália e 50 mil alertas",
+      "source": "www.ansa.it",
       "date": "02/01",
-      "url": "https://www.straitstimes.com/world/europe/cars-torched-arrests-in-new-year-violence-french-government",
+      "url": "https://www.ansa.it/sito/notizie/cronaca/2027/01/02/in-12-mesi-9mila-attacchi-hacker-a-infrastrutture-in-italia-50mila-alert_0ee9fbf7-1fa8-44aa-ab95-072e4bd74980.html",
       "youtube": [
-        "VIOLÊNCIA NO RÉVEILLON NA FRANÇA RESULTA EM VEÍCULOS INCENDIADOS E DEZENAS DE PRISÕES"
+        "ITALIA ENFRENTA ONDA DE NOVE MIL ATAQUES HACKERS CONTRA INFRAESTRUTURA NACIONAL"
       ],
       "thumbnail": [
-        "VIOLÊNCIA NO RÉVEILLON NA FRANÇA RESULTA EM VEÍCULOS INCENDIADOS E DEZENAS DE PRISÕES"
+        "ITALIA ENFRENTA ONDA DE NOVE MIL ATAQUES HACKERS CONTRA INFRAESTRUTURA NACIONAL"
       ]
     },
     {
-      "id": "n-1b8e6cd6bba67327f2ff459d",
+      "id": "n-66e56001f7f42ea99a1a25bb",
       "cat": "Mundo",
-      "type": "Crises e geopolítica",
-      "title": "Moçambique: bispos católicos exigem fim da guerra no norte",
-      "source": "www.dw.com",
-      "date": "01/01",
-      "url": "https://www.dw.com/pt-002/bispos-cat%C3%B3licos-exigem-fim-da-guerra-no-norte-de-mo%C3%A7ambique/a-80331145?maca=por-RSS_VAF_Club-K-22869-xml-cb",
-      "youtube": [
-        "BISPOS CATÓLICOS DE MOÇAMBIQUE FAZEM APELO PELO FIM DOS CONFLITOS NO NORTE DO PAÍS"
-      ],
-      "thumbnail": [
-        "BISPOS CATÓLICOS DE MOÇAMBIQUE FAZEM APELO PELO FIM DOS CONFLITOS NO NORTE DO PAÍS"
-      ]
-    },
-    {
-      "id": "n-46409f57191a5bc22105cd6b",
-      "cat": "Mundo",
-      "type": "Crises e geopolítica",
-      "title": "Quatro pessoas morrem em ataque a cidade iraquiana",
-      "source": "tass.com",
+      "type": "Notícias",
+      "title": "Pessoal do Exército conduz operações de resgate noturnas após avalanche em Gurez",
+      "source": "economictimes.indiatimes.com",
       "date": "02/01",
-      "url": "https://tass.com/world/2244201",
+      "url": "https://economictimes.indiatimes.com/news/videos/army-personnel-conduct-night-rescue-operations-after-avalanche-in-gurez/videoshow/137240531.cms",
       "youtube": [
-        "ATAQUE ARMADO EM CIDADE DO IRAQUE DEIXA QUATRO MORTOS SEGUNDO TV LOCAL"
+        "OPERACÕES DE RESGATE SÃO REALIZADAS APÓS AVALANCHE ATINGIR REGIÃO DE GUREZ"
       ],
       "thumbnail": [
-        "ATAQUE ARMADO EM CIDADE DO IRAQUE DEIXA QUATRO MORTOS SEGUNDO TV LOCAL"
+        "OPERACÕES DE RESGATE SÃO REALIZADAS APÓS AVALANCHE ATINGIR REGIÃO DE GUREZ"
+      ]
+    },
+    {
+      "id": "n-5fed9911c067dc9cf97db1ce",
+      "cat": "Mundo",
+      "type": "Notícias",
+      "title": "Imperador expressa esperança por um ano pacífico em saudação de Ano Novo",
+      "source": "www.japantimes.co.jp",
+      "date": "02/01",
+      "url": "https://www.japantimes.co.jp/news/2027/01/02/japan/society/emperor-2027-new-year-greeting/",
+      "youtube": [
+        "IMPERADOR DO JAPÃO CLAMA PELA PAZ GLOBAL EM DISCURSO DE ANO NOVO"
+      ],
+      "thumbnail": [
+        "IMPERADOR DO JAPÃO CLAMA PELA PAZ GLOBAL EM DISCURSO DE ANO NOVO"
       ]
     }
   ],
   "photos": {
+    "n-72eb1f83280c9d41b5086877": {
+      "unavailable": true
+    },
     "n-b08f3c032aab22e30c5d7ca2": {
       "unavailable": true
     },
-    "n-77a0f69452c5e23468db22ce": {
+    "n-e850e21d4d19a0c07d9f8003": {
+      "unavailable": true
+    },
+    "n-d64d2d41997ac028666cce59": {
+      "unavailable": true
+    },
+    "n-26030e596d93a7fc2471314a": {
       "unavailable": true
     },
     "n-880a888112df60925a6ceab0": {
       "unavailable": true
     },
-    "n-35ad77520b215c8ae38fa922": {
+    "n-73d6b1d287b4a3b3f04e2454": {
       "unavailable": true
     },
-    "n-9c11711e3eb3825cb02873d6": {
+    "n-35ad77520b215c8ae38fa922": {
       "unavailable": true
     },
     "n-21e31dda3e46a217f4afce5e": {
       "unavailable": true
     },
-    "n-3af0a421b2ff57b5cd500084": {
-      "unavailable": true
-    },
     "n-61cbedccb53ceb901bd71744": {
       "unavailable": true
     },
-    "n-390a093567e724579f37db31": {
+    "n-3a074eff39ac0466fb9700f1": {
       "unavailable": true
     },
-    "n-5a0aaf84260c3e8b0de1811a": {
+    "n-b9b46c96926c71615e85536b": {
       "unavailable": true
     },
-    "n-42cae1c8d805b78b8e327701": {
+    "n-b4d4aff78b6d524e5c29ca3d": {
       "unavailable": true
     },
-    "n-90f5e5d3c22de79d3687b88c": {
+    "n-42fae4cc27414acb626c11a4": {
       "unavailable": true
     },
-    "n-5c711229818bb6e5ba5c0ca7": {
+    "n-5a1a564e936193630f34f3db": {
       "unavailable": true
     },
-    "n-6a00d692fd3f9039916c83c3": {
+    "n-4d79fbedc49922c369f99a27": {
       "unavailable": true
     },
-    "n-c9a0169c7d8ec8f1e33b2ead": {
+    "n-5eb8f78bdc7c084c1cea3dd3": {
       "unavailable": true
     },
-    "n-3ba18930ef686e9497d9e64b": {
+    "n-9c97387e40400efc2467db32": {
       "unavailable": true
     },
-    "n-46d41ea36d040254a42dcf76": {
+    "n-64055a78931f390199fd2798": {
       "unavailable": true
     },
-    "n-594efcf213b055bde3301f92": {
+    "n-66e56001f7f42ea99a1a25bb": {
       "unavailable": true
     },
-    "n-b9c5011c2cbc8786d1a67c30": {
-      "unavailable": true
-    },
-    "n-1b8e6cd6bba67327f2ff459d": {
-      "unavailable": true
-    },
-    "n-46409f57191a5bc22105cd6b": {
+    "n-5fed9911c067dc9cf97db1ce": {
       "unavailable": true
     }
   },
