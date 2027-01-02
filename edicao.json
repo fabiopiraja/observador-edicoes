@@ -1,422 +1,426 @@
 {
   "schema": 1,
   "status": "publicada",
-  "date": "2027-01-01",
-  "updatedAt": "2027-01-01T19:03:20.096819-03:00",
-  "lead": "n-60bd3ccb228ab446fca992f8",
+  "date": "2027-01-02",
+  "updatedAt": "2027-01-02T04:42:40.234124-03:00",
+  "lead": "n-b08f3c032aab22e30c5d7ca2",
   "cover": [
-    "n-428f790adfe1bd3eaa22b290",
-    "n-87c0b404cdb537d3f69e40cc",
-    "n-72eb1f83280c9d41b5086877",
-    "n-d1279f67ebe2848df819f2c1",
-    "n-60bd3ccb228ab446fca992f8",
-    "n-1b2860efef890bbcf7c387e3",
-    "n-2653df0c8fa19ec39e53c8c3",
-    "n-6b6bfd165d7f36d42d5224e7",
-    "n-e5d801efed8798a3d5c85983"
+    "n-77a0f69452c5e23468db22ce",
+    "n-880a888112df60925a6ceab0",
+    "n-35ad77520b215c8ae38fa922",
+    "n-9c11711e3eb3825cb02873d6",
+    "n-b08f3c032aab22e30c5d7ca2",
+    "n-90f5e5d3c22de79d3687b88c",
+    "n-5c711229818bb6e5ba5c0ca7",
+    "n-6a00d692fd3f9039916c83c3",
+    "n-c9a0169c7d8ec8f1e33b2ead"
   ],
   "daily": {
     "Brasil": [
-      "n-60bd3ccb228ab446fca992f8",
-      "n-428f790adfe1bd3eaa22b290",
-      "n-87c0b404cdb537d3f69e40cc",
-      "n-72eb1f83280c9d41b5086877",
-      "n-d1279f67ebe2848df819f2c1"
+      "n-b08f3c032aab22e30c5d7ca2",
+      "n-77a0f69452c5e23468db22ce",
+      "n-880a888112df60925a6ceab0",
+      "n-35ad77520b215c8ae38fa922",
+      "n-9c11711e3eb3825cb02873d6"
     ],
     "Mundo": [
-      "n-1b2860efef890bbcf7c387e3",
-      "n-2653df0c8fa19ec39e53c8c3",
-      "n-6b6bfd165d7f36d42d5224e7",
-      "n-e5d801efed8798a3d5c85983",
-      "n-50fb6f4284ebdd3cae7bf9d5"
+      "n-90f5e5d3c22de79d3687b88c",
+      "n-5c711229818bb6e5ba5c0ca7",
+      "n-6a00d692fd3f9039916c83c3",
+      "n-c9a0169c7d8ec8f1e33b2ead",
+      "n-3ba18930ef686e9497d9e64b"
     ]
   },
   "videoTitles": [
-    "LULA VETA ORÇAMENTO, DEMOCRATAS ASSUMEM EUA E UCRÂNIA DENUNCIA ATAQUES RUSSO",
-    "NOVA LDO E VETO DE LULA | REINO UNIDO PROÍBE CIGARRO PARA JOVENS E TARIFAS DE TRUMP",
-    "DEMOCRATAS NOS EUA | MUDANÇAS NA LDO DE LULA E AUMENTO DE TARIFAS DE TRUMP"
+    "REFORMA NO STF E TENSÃO NO ORIENTE MÉDIO: O QUE MUDA NO JUDICIÁRIO E NA SEGURANÇA MUNDIAL",
+    "GOVERNO LULA EM CHEQUE E CRISE NO IRÃ: VETOS E DIPLOMACIA EM FOCO NESTA SEGUNDA",
+    "INVESTIGAÇÕES NO JUDICIÁRIO E SAÚDE PÚBLICA: CASOS DE COVID E MORO EM DEBATE"
   ],
   "coverThumbnails": [
-    "LULA VETA MUDANÇA NA LDO PARA IMPEDIR CORTE DE GASTOS EM PODERES",
-    "DEMOCRATAS CONQUISTAM MAIORIA NO CONGRESSO AMERICANO EM MUDANÇA POLÍTICA",
-    "PRESIDENTE LULA VETA CONTROLE DE EX-PARLAMENTARES SOBRE REPASSE DE EMENDAS",
-    "RÚSSIA É ACUSADA DE ATACAR ALVOS NA UCRÂNIA DURANTE TRÉGUA DE ANO NOVO"
+    "FUX PROPÕE FIM DAS TURMAS DO STF E EXIGÊNCIA DE OITO VOTOS PARA LIMINARES DE MINISTROS",
+    "BASE ALIADA CRITICA VETO DE LULA QUE PODE CAUSAR BLOQUEIO DE VERBAS NAS UNIVERSIDADES",
+    "IRÃ RENOVA AMEAÇAS DE ATACAR ECONOMIA GLOBAL APÓS ADVERTÊNCIA SOBRE NOVOS BOMBARDEIOS",
+    "ISRAEL EMITE ALERTA NACIONAL DE ATAQUE AÉREO E ORIENTA POPULAÇÃO A BUSCAR ABRIGOS"
   ],
   "news": [
     {
-      "id": "n-60bd3ccb228ab446fca992f8",
+      "id": "n-b08f3c032aab22e30c5d7ca2",
       "cat": "Brasil",
       "type": "Política e instituições",
-      "title": "Lula veta regra do Orçamento que pouparia Congresso e Judiciário de cortes para cumprir meta fiscal",
-      "source": "valor.globo.com",
+      "title": "Fux propõe fim das turmas do STF e exigência de oito votos para aprovar liminares",
+      "source": "www.gazetadopovo.com.br",
       "date": "01/01",
-      "url": "https://valor.globo.com/politica/noticia/2027/01/01/lula-veta-regra-do-oramento-que-pouparia-congresso-e-judicirio-de-cortes-para-cumprir-meta-fiscal.ghtml",
+      "url": "https://www.gazetadopovo.com.br/republica/fux-propoe-fim-das-turmas-do-stf-e-exigencia-de-oito-votos-para-aprovar-liminares/",
       "youtube": [
-        "LULA VETA REGRA ORÇAMENTÁRIA PARA GARANTIR META FISCAL E CORTES EM OUTROS PODERES"
+        "FUX DEFENDE FIM DE TURMAS NO STF E MAIOR RIGOR EM DECISÕES INDIVIDUAIS DE MINISTROS"
       ],
       "thumbnail": [
-        "LULA VETA REGRA ORÇAMENTÁRIA PARA GARANTIR META FISCAL E CORTES EM OUTROS PODERES"
+        "FUX DEFENDE FIM DE TURMAS NO STF E MAIOR RIGOR EM DECISÕES INDIVIDUAIS DE MINISTROS"
       ]
     },
     {
-      "id": "n-428f790adfe1bd3eaa22b290",
+      "id": "n-77a0f69452c5e23468db22ce",
       "cat": "Brasil",
       "type": "Política e instituições",
-      "title": "Lula veta trecho na LDO que permitia a ex-parlamentares manter controle sobre emendas",
-      "source": "jovempan.com.br",
-      "date": "01/01",
-      "url": "https://jovempan.com.br/politica/lula-veta-trecho-na-ldo-que-permitia-a-ex-parlamentares-manter-controle-sobre-emendas/",
-      "youtube": [
-        "GOVERNO VETA TRECHO DA LDO QUE MANTINHA CONTROLE DE EX-PARLAMENTARES SOBRE EMENDAS"
-      ],
-      "thumbnail": [
-        "GOVERNO VETA TRECHO DA LDO QUE MANTINHA CONTROLE DE EX-PARLAMENTARES SOBRE EMENDAS"
-      ]
-    },
-    {
-      "id": "n-87c0b404cdb537d3f69e40cc",
-      "cat": "Brasil",
-      "type": "Política e instituições",
-      "title": "Trabalhador sofre acidente em obra de estrutura onde Lula discursará na posse",
-      "source": "valor.globo.com",
-      "date": "01/01",
-      "url": "https://valor.globo.com/brasil/noticia/2027/01/01/trabalhador-sofre-acidente-em-obra-de-estrutura-onde-lula-discursar-na-posse.ghtml",
-      "youtube": [
-        "TRABALHADOR FICA FERIDO APÓS ACIDENTE EM ESTRUTURA PARA POSSE PRESIDENCIAL EM BRASÍLIA"
-      ],
-      "thumbnail": [
-        "TRABALHADOR FICA FERIDO APÓS ACIDENTE EM ESTRUTURA PARA POSSE PRESIDENCIAL EM BRASÍLIA"
-      ]
-    },
-    {
-      "id": "n-72eb1f83280c9d41b5086877",
-      "cat": "Brasil",
-      "type": "Política e instituições",
-      "title": "Fux propõe extinguir turmas do STF e limitar decisões individuais",
-      "source": "jovempan.com.br",
-      "date": "01/01",
-      "url": "https://jovempan.com.br/politica/fux-propoe-extinguir-turmas-do-stf-e-limitar-decisoes-individuais/",
-      "youtube": [
-        "MINISTRO LUIZ FUX PROPÕE FIM DAS TURMAS DO SUPREMO E LIMITAÇÃO DE DECISÕES MONOCRÁTICAS"
-      ],
-      "thumbnail": [
-        "MINISTRO LUIZ FUX PROPÕE FIM DAS TURMAS DO SUPREMO E LIMITAÇÃO DE DECISÕES MONOCRÁTICAS"
-      ]
-    },
-    {
-      "id": "n-d1279f67ebe2848df819f2c1",
-      "cat": "Brasil",
-      "type": "Notícias",
-      "title": "Delegado aposentado da PF será número 2 de Alckmin no Ministério da Segurança Pública",
-      "source": "valor.globo.com",
-      "date": "01/01",
-      "url": "https://valor.globo.com/politica/noticia/2027/01/01/delegado-aposentado-da-pf-ser-nmero-2-de-alckmin-no-ministrio-da-segurana-pblica.ghtml",
-      "youtube": [
-        "DELEGADO APOSENTADO DA PF ASSUME CARGO DE ADJUNTO NO MINISTÉRIO DA SEGURANÇA PÚBLICA"
-      ],
-      "thumbnail": [
-        "DELEGADO APOSENTADO DA PF ASSUME CARGO DE ADJUNTO NO MINISTÉRIO DA SEGURANÇA PÚBLICA"
-      ]
-    },
-    {
-      "id": "n-71140bec969ee76954bec547",
-      "cat": "Brasil",
-      "type": "Notícias",
-      "title": "Bancos passam a analisar dívidas antes de conceder crédito rotativo",
-      "source": "agenciabrasil.ebc.com.br",
-      "date": "01/01",
-      "url": "https://agenciabrasil.ebc.com.br/radioagencia-nacional/economia/audio/2027-01/bancos-passam-analisar-dividas-antes-de-conceder-credito-rotativo",
-      "youtube": [
-        "BANCOS MUDAM CRITÉRIOS E PASSAM A ANALISAR DÍVIDAS PARA CONCESSÃO DE CRÉDITO ROTATIVO"
-      ],
-      "thumbnail": [
-        "BANCOS MUDAM CRITÉRIOS E PASSAM A ANALISAR DÍVIDAS PARA CONCESSÃO DE CRÉDITO ROTATIVO"
-      ]
-    },
-    {
-      "id": "n-4aa217d04a9a4cb24fdda612",
-      "cat": "Brasil",
-      "type": "Notícias",
-      "title": "Após apagões no RS, Aneel fará fiscalização na RGE e CEEE Equatorial",
+      "title": "Veto de Lula à proteção contra bloqueio de verba em universidades é criticado por deputados da base",
       "source": "www.terra.com.br",
       "date": "01/01",
-      "url": "https://www.terra.com.br/noticias/brasil/apos-apagoes-no-rs-aneel-fara-fiscalizacao-na-rge-e-ceee-equatorial,929b4096f0cc3e13920e658175215da4t6pkzvyt.html",
+      "url": "https://www.terra.com.br/noticias/educacao/veto-de-lula-a-protecao-contra-bloqueio-de-verba-em-universidades-e-criticado-por-deputados-da-base,ee2fb965bd53ff3ca4434617f8f140c7zlazzvry.html",
       "youtube": [
-        "ANEEL ANUNCIA FISCALIZAÇÃO EM CONCESSIONÁRIAS APÓS APAGÕES NO RIO GRANDE DO SUL"
+        "DEPUTADOS DA BASE DE LULA CRITICAM VETO QUE ABRE PORTA PARA CORTE EM UNIVERSIDADES"
       ],
       "thumbnail": [
-        "ANEEL ANUNCIA FISCALIZAÇÃO EM CONCESSIONÁRIAS APÓS APAGÕES NO RIO GRANDE DO SUL"
+        "DEPUTADOS DA BASE DE LULA CRITICAM VETO QUE ABRE PORTA PARA CORTE EM UNIVERSIDADES"
       ]
     },
     {
-      "id": "n-6df43380d30551c14377d4b4",
+      "id": "n-880a888112df60925a6ceab0",
       "cat": "Brasil",
       "type": "Notícias",
-      "title": "Após virada sem luz, moradores protestam diferentes cidades do RS",
-      "source": "noticias.uol.com.br",
+      "title": "CNJ investiga Sergio Moro e TJPR por reunião sobre prisões no PR",
+      "source": "g1.globo.com",
       "date": "01/01",
-      "url": "https://noticias.uol.com.br/cotidiano/ultimas-noticias/2027/01/01/apos-virada-sem-luz-moradores-protestam-em-oito-pontos-do-rs.ghtm",
+      "url": "https://g1.globo.com/pr/parana/noticia/2027/01/01/cnj-esclarecimentos-tjpr-sergio-moro-prisoes-litoral.ghtml",
       "youtube": [
-        "MORADORES PROTESTAM APÓS FALTA DE LUZ DURANTE AS FESTAS DE FIM DE ANO NO RS"
+        "CNJ ABRE INVESTIGAÇÃO CONTRA SERGIO MORO E TRIBUNAL POR REUNIÃO SOBRE PRISÕES NO PARANÁ"
       ],
       "thumbnail": [
-        "MORADORES PROTESTAM APÓS FALTA DE LUZ DURANTE AS FESTAS DE FIM DE ANO NO RS"
+        "CNJ ABRE INVESTIGAÇÃO CONTRA SERGIO MORO E TRIBUNAL POR REUNIÃO SOBRE PRISÕES NO PARANÁ"
       ]
     },
     {
-      "id": "n-84b8fd65b7ff17f24a30ce95",
+      "id": "n-35ad77520b215c8ae38fa922",
       "cat": "Brasil",
       "type": "Notícias",
-      "title": "Condenado por matar Eloá é recapturado em imóvel alugado no litoral de SP",
-      "source": "noticias.uol.com.br",
+      "title": "Covid-19: casos graves crescem em dez estados e internações continuam em alta no Rio de Janeiro e Mato Grosso",
+      "source": "veja.abril.com.br",
       "date": "01/01",
-      "url": "https://noticias.uol.com.br/cotidiano/ultimas-noticias/2027/01/01/condenado-por-matar-eloa-e-recapturado-em-imovel-alugado-no-litoral-de-sp.ghtm",
+      "url": "https://veja.abril.com.br/saude/covid-19-casos-graves-crescem-em-dez-estados-e-internacoes-continuam-em-alta-no-rio-de-janeiro-e-mato-grosso/",
       "youtube": [
-        "CONDENADO PELO CASO ELOÁ É PRESO NOVAMENTE EM CASA NO LITORAL PAULISTA"
+        "CASOS GRAVES DE COVID-19 CRESCEM EM DEZ ESTADOS BRASILEIROS E PRESSIONAM O SISTEMA"
       ],
       "thumbnail": [
-        "CONDENADO PELO CASO ELOÁ É PRESO NOVAMENTE EM CASA NO LITORAL PAULISTA"
+        "CASOS GRAVES DE COVID-19 CRESCEM EM DEZ ESTADOS BRASILEIROS E PRESSIONAM O SISTEMA"
       ]
     },
     {
-      "id": "n-ad64e4d080fe56468014137d",
+      "id": "n-9c11711e3eb3825cb02873d6",
+      "cat": "Brasil",
+      "type": "Notícias",
+      "title": "Goiás investiga se mortes de bebês estão ligadas a surto de bactéria",
+      "source": "noticias.uol.com.br",
+      "date": "01/01",
+      "url": "https://noticias.uol.com.br/cotidiano/ultimas-noticias/2027/01/01/goias-investiga-se-mortes-de-bebes-estao-ligadas-a-surto-de-bacteria.ghtm",
+      "youtube": [
+        "GOIÁS APURA SE SURTO DE BACTÉRIA EM HOSPITAL CAUSOU MORTES DE RECÉM-NASCIDOS"
+      ],
+      "thumbnail": [
+        "GOIÁS APURA SE SURTO DE BACTÉRIA EM HOSPITAL CAUSOU MORTES DE RECÉM-NASCIDOS"
+      ]
+    },
+    {
+      "id": "n-21e31dda3e46a217f4afce5e",
+      "cat": "Brasil",
+      "type": "Emergências e tragédias",
+      "title": "Condutor que provocou acidente com morte na BR-376 admite que ingeriu bebida alcoólica antes de dirigir: ‘Tomei duas cervejas em casa’",
+      "source": "g1.globo.com",
+      "date": "02/01",
+      "url": "https://g1.globo.com/pr/parana/noticia/2027/01/02/condutor-que-provocou-acidente-com-morte-na-br-376-admite-que-ingeriu-bebida-alcoolica-antes-de-dirigir-tomei-duas-cervejas-em-casa.ghtml",
+      "youtube": [
+        "MOTORISTA CONFESSA USO DE ÁLCOOL APÓS CAUSAR ACIDENTE FATAL EM RODOVIA NO PARANÁ"
+      ],
+      "thumbnail": [
+        "MOTORISTA CONFESSA USO DE ÁLCOOL APÓS CAUSAR ACIDENTE FATAL EM RODOVIA NO PARANÁ"
+      ]
+    },
+    {
+      "id": "n-3af0a421b2ff57b5cd500084",
       "cat": "Brasil",
       "type": "Escândalos e justiça",
-      "title": "Justiça mantém preso piloto de lancha da tragédia que matou Diógenes",
-      "source": "www.terra.com.br",
+      "title": "Justiça do Rio mantém prisão de piloto de lancha envolvida em acidente que matou goleiro do Santos",
+      "source": "www1.folha.uol.com.br",
       "date": "01/01",
-      "url": "https://www.terra.com.br/esportes/santos/justica-mantem-preso-piloto-de-lancha-da-tragedia-que-matou-diogenes,820d94a36c0b4283e045d0a1c611f782xjp2n2n8.html",
+      "url": "https://www1.folha.uol.com.br/cotidiano/2027/01/justica-do-rio-mantem-prisao-de-piloto-de-lancha-envolvida-em-acidente-que-matou-goleiro-do-santos.shtml",
       "youtube": [
-        "JUSTIÇA MANTÉM PRISÃO DE PILOTO DE LANCHA ENVOLVIDA EM MORTE DE GOLEIRO"
+        "JUSTIÇA DO RIO MANTÉM PRISÃO DE PILOTO APÓS MORTE DE GOLEIRO EM ACIDENTE MARÍTIMO"
       ],
       "thumbnail": [
-        "JUSTIÇA MANTÉM PRISÃO DE PILOTO DE LANCHA ENVOLVIDA EM MORTE DE GOLEIRO"
+        "JUSTIÇA DO RIO MANTÉM PRISÃO DE PILOTO APÓS MORTE DE GOLEIRO EM ACIDENTE MARÍTIMO"
       ]
     },
     {
-      "id": "n-5b77d8f0b2906a36c6399729",
+      "id": "n-61cbedccb53ceb901bd71744",
       "cat": "Brasil",
-      "type": "Economia e impostos",
-      "title": "União recusa ações de Cemig, MGI e Codemge para abater dívida de Minas no Propag",
+      "type": "Emergências e tragédias",
+      "title": "Explosão de fogos de artifício deixa ao menos 16 feridos durante réveillon no Paraná",
+      "source": "tnonline.uol.com.br",
+      "date": "01/01",
+      "url": "https://tnonline.uol.com.br/noticias/cotidiano/explosao-de-fogos-de-artificio-deixa-ao-menos-16-feridos-durante-reveillon-no-parana-1186677",
+      "youtube": [
+        "EXPLOSÃO DE FOGOS DE ARTIFÍCIO DURANTE FESTA DE RÉVEILLON DEIXA 16 PESSOAS FERIDAS"
+      ],
+      "thumbnail": [
+        "EXPLOSÃO DE FOGOS DE ARTIFÍCIO DURANTE FESTA DE RÉVEILLON DEIXA 16 PESSOAS FERIDAS"
+      ]
+    },
+    {
+      "id": "n-390a093567e724579f37db31",
+      "cat": "Brasil",
+      "type": "Emergências e tragédias",
+      "title": "Acidente na BR-040 deixa três mortos e interdita trecho em Minas",
       "source": "www.otempo.com.br",
       "date": "01/01",
-      "url": "https://www.otempo.com.br/politica/2027/1/1/uniao-recusa-acoes-de-cemig-mgi-e-codemge-para-abater-divida-de-minas-no-propag",
+      "url": "https://www.otempo.com.br/cidades/2027/1/1/acidente-na-br-040-deixa-tres-mortos-e-interdita-trecho-em-minas",
       "youtube": [
-        "UNIÃO REJEITA USO DE AÇÕES DE ESTATAIS MINEIRAS PARA QUITAÇÃO DE DÍVIDAS NO PROPAG"
+        "TRÊS PESSOAS MORREM APÓS ACIDENTE GRAVE QUE INTERDITOU RODOVIA EM MINAS GERAIS"
       ],
       "thumbnail": [
-        "UNIÃO REJEITA USO DE AÇÕES DE ESTATAIS MINEIRAS PARA QUITAÇÃO DE DÍVIDAS NO PROPAG"
+        "TRÊS PESSOAS MORREM APÓS ACIDENTE GRAVE QUE INTERDITOU RODOVIA EM MINAS GERAIS"
       ]
     },
     {
-      "id": "n-1b2860efef890bbcf7c387e3",
-      "cat": "Mundo",
+      "id": "n-5a0aaf84260c3e8b0de1811a",
+      "cat": "Brasil",
       "type": "Notícias",
-      "title": "Democratas assumem maioria no Congresso dos EUA e Europa respira aliviada",
-      "source": "www.clarin.com",
+      "title": "Mulher morre após carro perder controle em ultrapassagem na BR-381, na Grande BH; VÍDEO",
+      "source": "g1.globo.com",
       "date": "01/01",
-      "url": "https://www.clarin.com/mundo/democratas-asumen-mayoria-congreso-eeuu-europa-respira-aliviada_0_XJXKkBywod.html",
+      "url": "https://g1.globo.com/mg/minas-gerais/noticia/2027/01/01/mulher-morre-apos-carro-perder-controle-em-ultrapassagem-na-br-381-na-grande-bh-video.ghtml",
       "youtube": [
-        "DEMOCRATAS ASSUMEM MAIORIA NO CONGRESSO AMERICANO E GERA ALÍVIO NA EUROPA"
+        "CARRO PERDE CONTROLE E MULHER MORRE APÓS TENTATIVA DE ULTRAPASSAGEM EM RODOVIA"
       ],
       "thumbnail": [
-        "DEMOCRATAS ASSUMEM MAIORIA NO CONGRESSO AMERICANO E GERA ALÍVIO NA EUROPA"
+        "CARRO PERDE CONTROLE E MULHER MORRE APÓS TENTATIVA DE ULTRAPASSAGEM EM RODOVIA"
       ]
     },
     {
-      "id": "n-2653df0c8fa19ec39e53c8c3",
-      "cat": "Mundo",
-      "type": "Crises e geopolítica",
-      "title": "Ataques russos mataram seis na Ucrânia durante cessar-fogo de ano novo, diz Kiev",
-      "source": "www.bbc.co.uk",
+      "id": "n-42cae1c8d805b78b8e327701",
+      "cat": "Brasil",
+      "type": "Emergências e tragédias",
+      "title": "Explosão de fogos que matou 3 no Réveillon em São Bernardo também danificou casas e carros",
+      "source": "www.otempo.com.br",
       "date": "01/01",
-      "url": "https://www.bbc.co.uk/news/articles/ckq6692g1yg4o?at_medium=RSS&at_campaign=rss",
+      "url": "https://www.otempo.com.br/sao-paulo/2027/1/1/explosao-de-fogos-que-matou-3-no-reveillon-em-sao-bernardo-tambem-danificou-casas-e-carros",
       "youtube": [
-        "UCRÂNIA ACUSA RÚSSIA DE VIOLAR CESSAR-FOGO E MATAR SEIS EM ATAQUES"
+        "TRAGÉDIA EM SÃO BERNARDO: EXPLOSÃO DE FOGOS DEIXA TRÊS MORTOS E DESTRUIÇÃO URBANA"
       ],
       "thumbnail": [
-        "UCRÂNIA ACUSA RÚSSIA DE VIOLAR CESSAR-FOGO E MATAR SEIS EM ATAQUES"
+        "TRAGÉDIA EM SÃO BERNARDO: EXPLOSÃO DE FOGOS DEIXA TRÊS MORTOS E DESTRUIÇÃO URBANA"
       ]
     },
     {
-      "id": "n-6b6bfd165d7f36d42d5224e7",
+      "id": "n-90f5e5d3c22de79d3687b88c",
       "cat": "Mundo",
       "type": "Economia e impostos",
-      "title": "Trump anuncia aumento de tarifas sobre carros canadenses, podendo intensificar guerra comercial",
-      "source": "www.bbc.com",
-      "date": "01/01",
-      "url": "https://www.bbc.com/japanese/articles/c9m22x2edx1do?at_medium=RSS&at_campaign=rss",
-      "youtube": [
-        "TRUMP ANUNCIA TARIFAS SOBRE CARROS CANADENSES EM MEIO A RISCO DE GUERRA COMERCIAL"
-      ],
-      "thumbnail": [
-        "TRUMP ANUNCIA TARIFAS SOBRE CARROS CANADENSES EM MEIO A RISCO DE GUERRA COMERCIAL"
-      ]
-    },
-    {
-      "id": "n-e5d801efed8798a3d5c85983",
-      "cat": "Mundo",
-      "type": "Notícias",
-      "title": "Reino Unido proíbe venda de cigarro para nascidos a partir de 1º de janeiro de 2009, visando 'geração livre de fumo'",
-      "source": "www.bbc.com",
-      "date": "01/01",
-      "url": "https://www.bbc.com/japanese/articles/crgqqvxx0w82o?at_medium=RSS&at_campaign=rss",
-      "youtube": [
-        "REINO UNIDO PROÍBE VENDA DE CIGARROS PARA JOVENS E MIRA GERAÇÃO SEM FUMO"
-      ],
-      "thumbnail": [
-        "REINO UNIDO PROÍBE VENDA DE CIGARROS PARA JOVENS E MIRA GERAÇÃO SEM FUMO"
-      ]
-    },
-    {
-      "id": "n-50fb6f4284ebdd3cae7bf9d5",
-      "cat": "Mundo",
-      "type": "Notícias",
-      "title": "Entra em vigor proibição da UE sobre importações de GNL russo",
+      "title": "Irã renova ameaças de atingir a economia global caso os EUA ataquem novamente",
       "source": "www.straitstimes.com",
-      "date": "01/01",
-      "url": "https://www.straitstimes.com/world/europe/eu-ban-on-russian-lng-imports-comes-into-effect",
+      "date": "02/01",
+      "url": "https://www.straitstimes.com/world/middle-east/iran-renews-threats-to-hit-global-economy-if-us-strikes-again",
       "youtube": [
-        "UNIÃO EUROPEIA VETA IMPORTAÇÃO DE GÁS NATURAL LIQUEFEITO DA RÚSSIA"
+        "IRÃ PROMETE ATAQUE À ECONOMIA MUNDIAL SE OS ESTADOS UNIDOS INICIAREM NOVAS AÇÕES MILITARES"
       ],
       "thumbnail": [
-        "UNIÃO EUROPEIA VETA IMPORTAÇÃO DE GÁS NATURAL LIQUEFEITO DA RÚSSIA"
+        "IRÃ PROMETE ATAQUE À ECONOMIA MUNDIAL SE OS ESTADOS UNIDOS INICIAREM NOVAS AÇÕES MILITARES"
       ]
     },
     {
-      "id": "n-df1fb773083e7d138f608b4d",
+      "id": "n-5c711229818bb6e5ba5c0ca7",
       "cat": "Mundo",
       "type": "Crises e geopolítica",
-      "title": "Autoridades de Gaza: ataques israelenses matam 15 palestinos",
-      "source": "www.bbc.co.uk",
-      "date": "01/01",
-      "url": "https://www.bbc.co.uk/programmes/p0pwysxp",
+      "title": "Alerta de ataque aéreo emitido em todo o Israel, população é aconselhada a buscar abrigo",
+      "source": "tass.com",
+      "date": "02/01",
+      "url": "https://tass.com/emergencies/2244179",
       "youtube": [
-        "ATAQUES DE ISRAEL EM GAZA DEIXAM 15 PALESTINOS MORTOS SEGUNDO AUTORIDADES"
+        "ALERTA NACIONAL DE ATAQUE AÉREO EM ISRAEL MANTÉM POPULAÇÃO EM ESTADO DE ALERTA MÁXIMO"
       ],
       "thumbnail": [
-        "ATAQUES DE ISRAEL EM GAZA DEIXAM 15 PALESTINOS MORTOS SEGUNDO AUTORIDADES"
+        "ALERTA NACIONAL DE ATAQUE AÉREO EM ISRAEL MANTÉM POPULAÇÃO EM ESTADO DE ALERTA MÁXIMO"
       ]
     },
     {
-      "id": "n-157a93b234be8f32d60ef508",
-      "cat": "Mundo",
-      "type": "Crises e geopolítica",
-      "title": "Pessoal da embaixada do Reino Unido no Irã foi retirado temporariamente, diz Foreign Office",
-      "source": "www.bbc.co.uk",
-      "date": "01/01",
-      "url": "https://www.bbc.co.uk/news/articles/cv4gg681zw37o?at_medium=RSS&at_campaign=rss",
-      "youtube": [
-        "REINO UNIDO RETIRA TEMPORARIAMENTE FUNCIONÁRIOS DE EMBAIXADA NO IRÃ"
-      ],
-      "thumbnail": [
-        "REINO UNIDO RETIRA TEMPORARIAMENTE FUNCIONÁRIOS DE EMBAIXADA NO IRÃ"
-      ]
-    },
-    {
-      "id": "n-1e64777a64c6673f0afbb048",
+      "id": "n-6a00d692fd3f9039916c83c3",
       "cat": "Mundo",
       "type": "Política e instituições",
-      "title": "Líder da oposição venezuelana, Machado, convoca protestos exigindo eleições",
-      "source": "www.aljazeera.com",
-      "date": "01/01",
-      "url": "https://www.aljazeera.com/news/2027/1/1/venezuelan-opposition-leader-machado-calls-for-protests-demanding-elections?traffic_source=rss",
+      "title": "Burnham realiza reunião sobre Irã enquanto governo do Reino Unido evacua diplomatas",
+      "source": "www.straitstimes.com",
+      "date": "02/01",
+      "url": "https://www.straitstimes.com/world/europe/burnham-holds-iran-meeting-as-uk-government-evacuates-diplomats-bloomberg-news-reports",
       "youtube": [
-        "OPOSIÇÃO NA VENEZUELA CONVOCA PROTESTOS PELA REALIZAÇÃO DE ELEIÇÕES"
+        "REINO UNIDO INICIA EVACUAÇÃO DE DIPLOMATAS EM MEIO A CRISE COM O GOVERNO DO IRÃ"
       ],
       "thumbnail": [
-        "OPOSIÇÃO NA VENEZUELA CONVOCA PROTESTOS PELA REALIZAÇÃO DE ELEIÇÕES"
+        "REINO UNIDO INICIA EVACUAÇÃO DE DIPLOMATAS EM MEIO A CRISE COM O GOVERNO DO IRÃ"
       ]
     },
     {
-      "id": "n-568f394e4cc0d68eb53ad263",
+      "id": "n-c9a0169c7d8ec8f1e33b2ead",
       "cat": "Mundo",
-      "type": "Notícias",
-      "title": "Avalanche em grande escala na Caxemira indiana deixa pelo menos 60 mortos",
+      "type": "Política e instituições",
+      "title": "Irã prende dezenas por supostas ligações com protestos antigovernamentais de 2026",
+      "source": "www.straitstimes.com",
+      "date": "02/01",
+      "url": "https://www.straitstimes.com/world/middle-east/iran-arrests-dozens-over-alleged-links-to-anti-government-protests",
+      "youtube": [
+        "IRÃ REALIZA ONDA DE PRISÕES CONTRA ATIVISTAS LIGADOS A PROTESTOS ANTIGOVERNAMENTAIS"
+      ],
+      "thumbnail": [
+        "IRÃ REALIZA ONDA DE PRISÕES CONTRA ATIVISTAS LIGADOS A PROTESTOS ANTIGOVERNAMENTAIS"
+      ]
+    },
+    {
+      "id": "n-3ba18930ef686e9497d9e64b",
+      "cat": "Mundo",
+      "type": "Crises e geopolítica",
+      "title": "Cuba enfrenta incertezas perto de completar 70 anos de regime após investida dos EUA",
       "source": "www.bbc.com",
       "date": "01/01",
-      "url": "https://www.bbc.com/japanese/articles/cmr44ng522qqo?at_medium=RSS&at_campaign=rss",
+      "url": "https://www.bbc.com/portuguese/articles/c39wwggjzrp2o",
       "youtube": [
-        "AVALANCHE NA REGIÃO DA CAXEMIRA NA ÍNDIA CAUSA PELO MENOS 60 MORTES"
+        "CUBA VIVE TENSÃO PÓS-ATAQUE DOS ESTADOS UNIDOS PERTO DE SETE DÉCADAS DE REVOLUÇÃO"
       ],
       "thumbnail": [
-        "AVALANCHE NA REGIÃO DA CAXEMIRA NA ÍNDIA CAUSA PELO MENOS 60 MORTES"
+        "CUBA VIVE TENSÃO PÓS-ATAQUE DOS ESTADOS UNIDOS PERTO DE SETE DÉCADAS DE REVOLUÇÃO"
       ]
     },
     {
-      "id": "n-f45b738490b38cb3bb8ed279",
+      "id": "n-46d41ea36d040254a42dcf76",
+      "cat": "Mundo",
+      "type": "Emergências e tragédias",
+      "title": "Queda de avião em Imo: BBC News entra na cena onde o acidente matou quatro pessoas em Owerri",
+      "source": "www.bbc.com",
+      "date": "01/01",
+      "url": "https://www.bbc.com/pidgin/watch/ck5yy5p0dyelo",
+      "youtube": [
+        "QUEDA DE AERONAVE NA NIGÉRIA DEIXA AO MENOS QUATRO MORTOS EM REGIÃO DE OWERRI"
+      ],
+      "thumbnail": [
+        "QUEDA DE AERONAVE NA NIGÉRIA DEIXA AO MENOS QUATRO MORTOS EM REGIÃO DE OWERRI"
+      ]
+    },
+    {
+      "id": "n-594efcf213b055bde3301f92",
       "cat": "Mundo",
       "type": "Notícias",
-      "title": "Novo naufrágio no Mediterrâneo deixa pelo menos 25 migrantes desaparecidos",
-      "source": "elpais.com",
+      "title": "China anuncia retaliação após EUA proibirem venda de carros chineses",
+      "source": "www.otempo.com.br",
       "date": "01/01",
-      "url": "https://elpais.com/internacional/2027-01-01/un-nuevo-naufragio-en-el-mediterraneo-deja-decenas-de-migrantes-desaparecidos.html",
-      "youtube": [],
-      "thumbnail": []
+      "url": "https://www.otempo.com.br/mundo/2027/1/1/china-anuncia-retaliacao-apos-eua-proibirem-venda-de-carros-chineses",
+      "youtube": [
+        "CHINA PROMETE RETALIAÇÃO COMERCIAL CONTRA OS EUA APÓS VETO A CARROS CHINESES"
+      ],
+      "thumbnail": [
+        "CHINA PROMETE RETALIAÇÃO COMERCIAL CONTRA OS EUA APÓS VETO A CARROS CHINESES"
+      ]
+    },
+    {
+      "id": "n-b9c5011c2cbc8786d1a67c30",
+      "cat": "Mundo",
+      "type": "Política e instituições",
+      "title": "Carros incendiados e prisões após violência no Ano Novo, diz governo francês",
+      "source": "www.straitstimes.com",
+      "date": "02/01",
+      "url": "https://www.straitstimes.com/world/europe/cars-torched-arrests-in-new-year-violence-french-government",
+      "youtube": [
+        "VIOLÊNCIA NO RÉVEILLON NA FRANÇA RESULTA EM VEÍCULOS INCENDIADOS E DEZENAS DE PRISÕES"
+      ],
+      "thumbnail": [
+        "VIOLÊNCIA NO RÉVEILLON NA FRANÇA RESULTA EM VEÍCULOS INCENDIADOS E DEZENAS DE PRISÕES"
+      ]
+    },
+    {
+      "id": "n-1b8e6cd6bba67327f2ff459d",
+      "cat": "Mundo",
+      "type": "Crises e geopolítica",
+      "title": "Moçambique: bispos católicos exigem fim da guerra no norte",
+      "source": "www.dw.com",
+      "date": "01/01",
+      "url": "https://www.dw.com/pt-002/bispos-cat%C3%B3licos-exigem-fim-da-guerra-no-norte-de-mo%C3%A7ambique/a-80331145?maca=por-RSS_VAF_Club-K-22869-xml-cb",
+      "youtube": [
+        "BISPOS CATÓLICOS DE MOÇAMBIQUE FAZEM APELO PELO FIM DOS CONFLITOS NO NORTE DO PAÍS"
+      ],
+      "thumbnail": [
+        "BISPOS CATÓLICOS DE MOÇAMBIQUE FAZEM APELO PELO FIM DOS CONFLITOS NO NORTE DO PAÍS"
+      ]
+    },
+    {
+      "id": "n-46409f57191a5bc22105cd6b",
+      "cat": "Mundo",
+      "type": "Crises e geopolítica",
+      "title": "Quatro pessoas morrem em ataque a cidade iraquiana",
+      "source": "tass.com",
+      "date": "02/01",
+      "url": "https://tass.com/world/2244201",
+      "youtube": [
+        "ATAQUE ARMADO EM CIDADE DO IRAQUE DEIXA QUATRO MORTOS SEGUNDO TV LOCAL"
+      ],
+      "thumbnail": [
+        "ATAQUE ARMADO EM CIDADE DO IRAQUE DEIXA QUATRO MORTOS SEGUNDO TV LOCAL"
+      ]
     }
   ],
   "photos": {
-    "n-60bd3ccb228ab446fca992f8": {
+    "n-b08f3c032aab22e30c5d7ca2": {
       "unavailable": true
     },
-    "n-428f790adfe1bd3eaa22b290": {
+    "n-77a0f69452c5e23468db22ce": {
       "unavailable": true
     },
-    "n-87c0b404cdb537d3f69e40cc": {
+    "n-880a888112df60925a6ceab0": {
       "unavailable": true
     },
-    "n-72eb1f83280c9d41b5086877": {
+    "n-35ad77520b215c8ae38fa922": {
       "unavailable": true
     },
-    "n-d1279f67ebe2848df819f2c1": {
+    "n-9c11711e3eb3825cb02873d6": {
       "unavailable": true
     },
-    "n-71140bec969ee76954bec547": {
+    "n-21e31dda3e46a217f4afce5e": {
       "unavailable": true
     },
-    "n-4aa217d04a9a4cb24fdda612": {
+    "n-3af0a421b2ff57b5cd500084": {
       "unavailable": true
     },
-    "n-6df43380d30551c14377d4b4": {
+    "n-61cbedccb53ceb901bd71744": {
       "unavailable": true
     },
-    "n-84b8fd65b7ff17f24a30ce95": {
+    "n-390a093567e724579f37db31": {
       "unavailable": true
     },
-    "n-ad64e4d080fe56468014137d": {
+    "n-5a0aaf84260c3e8b0de1811a": {
       "unavailable": true
     },
-    "n-5b77d8f0b2906a36c6399729": {
+    "n-42cae1c8d805b78b8e327701": {
       "unavailable": true
     },
-    "n-1b2860efef890bbcf7c387e3": {
+    "n-90f5e5d3c22de79d3687b88c": {
       "unavailable": true
     },
-    "n-2653df0c8fa19ec39e53c8c3": {
+    "n-5c711229818bb6e5ba5c0ca7": {
       "unavailable": true
     },
-    "n-6b6bfd165d7f36d42d5224e7": {
+    "n-6a00d692fd3f9039916c83c3": {
       "unavailable": true
     },
-    "n-e5d801efed8798a3d5c85983": {
+    "n-c9a0169c7d8ec8f1e33b2ead": {
       "unavailable": true
     },
-    "n-50fb6f4284ebdd3cae7bf9d5": {
+    "n-3ba18930ef686e9497d9e64b": {
       "unavailable": true
     },
-    "n-df1fb773083e7d138f608b4d": {
+    "n-46d41ea36d040254a42dcf76": {
       "unavailable": true
     },
-    "n-157a93b234be8f32d60ef508": {
+    "n-594efcf213b055bde3301f92": {
       "unavailable": true
     },
-    "n-1e64777a64c6673f0afbb048": {
+    "n-b9c5011c2cbc8786d1a67c30": {
       "unavailable": true
     },
-    "n-568f394e4cc0d68eb53ad263": {
+    "n-1b8e6cd6bba67327f2ff459d": {
       "unavailable": true
     },
-    "n-f45b738490b38cb3bb8ed279": {
+    "n-46409f57191a5bc22105cd6b": {
       "unavailable": true
     }
   },
