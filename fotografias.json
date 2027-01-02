@@ -1,20 +1,20 @@
 {
   "schema": 1,
   "date": "2027-01-02",
-  "updatedAt": "2027-01-02T09:44:41.692022-03:00",
-  "generatedAt": "2027-01-02T09:48:29.158709-03:00",
-  "editionSha": "05f50074326bff9b165193546119824dba7a5ac3",
+  "updatedAt": "2027-01-02T10:05:13.001148-03:00",
+  "generatedAt": "2027-01-02T10:05:39.186502-03:00",
+  "editionSha": "a1e42035806d67372a7543deb87e8b0bd78428c7",
   "photos": {
     "n-9303788177d92ee6739b74f9": {
-      "src": "https://p2.trrsf.com/image/fget/cf/1200/630/middle/images.terra.com/2027/01/02/ira-1iut7dmae0j01.jpg",
-      "url": "https://www.terra.com.br/noticias/mundo/ira-pede-reuniao-de-emergencia-do-conselho-de-seguranca-da-onu-apos-ataques-dos-eua-e-de-israel,77075a1d50f665ec74872e79f505eb436iqdxyh4.html",
+      "src": "https://s2-oglobo.glbimg.com/-dy-LkdbQHYKy4RtSE_l4dlhO14=/3500x0/filters:format(jpeg)/https://i.s3.glbimg.com/v1/AUTH_da025474c0c44edd99332dddb09cabe8/internal_photos/bs/2027/8/0/dqLHAxRNiDk1XUNLj6YQ/117322749-a-fireball-erupts-into-the-sky-following-an-explosion-in-tehran-on-january-2-2027-explosio.jpg",
+      "url": "https://oglobo.globo.com/mundo/noticia/2027/01/02/ira-pede-reuniao-de-emergencia-do-conselho-de-seguranca-da-onu-apos-ataques-de-eua-e-israel.ghtml",
       "article": "https://www.metropoles.com/mundo/ira-pede-reuniao-de-emergencia-no-conselho-da-onu-apos-ataques-dos-eua",
       "equivalent": true,
       "origin": "publisher-linked",
       "verification": "http-confirmed",
-      "credit": "Fonte: www.terra.com.br; autoria na origem",
+      "credit": "Fonte: oglobo.globo.com; autoria na origem",
       "license": "Direitos não verificados",
-      "licenseUrl": "https://www.terra.com.br/noticias/mundo/ira-pede-reuniao-de-emergencia-do-conselho-de-seguranca-da-onu-apos-ataques-dos-eua-e-de-israel,77075a1d50f665ec74872e79f505eb436iqdxyh4.html",
+      "licenseUrl": "https://oglobo.globo.com/mundo/noticia/2027/01/02/ira-pede-reuniao-de-emergencia-do-conselho-de-seguranca-da-onu-apos-ataques-de-eua-e-israel.ghtml",
       "archive": false,
       "desc": "Imagem indicada pela reportagem; consulte a legenda e a data na fonte."
     },
@@ -31,16 +31,16 @@
       "archive": false,
       "desc": "Imagem indicada pela reportagem; consulte a legenda e a data na fonte."
     },
-    "n-b08f3c032aab22e30c5d7ca2": {
-      "src": "https://media.gazetadopovo.com.br/2027/01/02080056/7aa8fc36e1f1c6e88729be72bf3ca9c755225029w-380x214.jpg",
-      "url": "https://www.gazetadopovo.com.br/republica/fux-propoe-fim-das-turmas-do-stf-e-exigencia-de-oito-votos-para-aprovar-liminares/",
-      "article": "https://www.gazetadopovo.com.br/republica/fux-propoe-fim-das-turmas-do-stf-e-exigencia-de-oito-votos-para-aprovar-liminares/",
+    "n-e850e21d4d19a0c07d9f8003": {
+      "src": "https://jovempan.com.br/wp-content/uploads/sites/2/2026/11/Design-sem-nome-2026-11-12T224435.608.png?w=1000&h=600&crop=1",
+      "url": "https://jovempan.com.br/politica/deputados-da-base-criticam-veto-de-lula-a-protecao-contra-bloqueio-de-verba-em-universidades/",
+      "article": "https://jovempan.com.br/politica/deputados-da-base-criticam-veto-de-lula-a-protecao-contra-bloqueio-de-verba-em-universidades/",
       "equivalent": false,
       "origin": "publisher-linked",
       "verification": "http-confirmed",
-      "credit": "Fonte: www.gazetadopovo.com.br; autoria na origem",
+      "credit": "Fonte: jovempan.com.br; autoria na origem",
       "license": "Direitos não verificados",
-      "licenseUrl": "https://www.gazetadopovo.com.br/republica/fux-propoe-fim-das-turmas-do-stf-e-exigencia-de-oito-votos-para-aprovar-liminares/",
+      "licenseUrl": "https://jovempan.com.br/politica/deputados-da-base-criticam-veto-de-lula-a-protecao-contra-bloqueio-de-verba-em-universidades/",
       "archive": false,
       "desc": "Imagem indicada pela reportagem; consulte a legenda e a data na fonte."
     },
@@ -57,21 +57,8 @@
       "archive": false,
       "desc": "Imagem indicada pela reportagem; consulte a legenda e a data na fonte."
     },
-    "n-e850e21d4d19a0c07d9f8003": {
-      "src": "https://jovempan.com.br/wp-content/uploads/sites/2/2026/11/Design-sem-nome-2026-11-12T224435.608.png?resize=768",
-      "url": "https://jovempan.com.br/politica/deputados-da-base-criticam-veto-de-lula-a-protecao-contra-bloqueio-de-verba-em-universidades/",
-      "article": "https://jovempan.com.br/politica/deputados-da-base-criticam-veto-de-lula-a-protecao-contra-bloqueio-de-verba-em-universidades/",
-      "equivalent": false,
-      "origin": "publisher-linked",
-      "verification": "http-confirmed",
-      "credit": "Fonte: jovempan.com.br; autoria na origem",
-      "license": "Direitos não verificados",
-      "licenseUrl": "https://jovempan.com.br/politica/deputados-da-base-criticam-veto-de-lula-a-protecao-contra-bloqueio-de-verba-em-universidades/",
-      "archive": false,
-      "desc": "Imagem indicada pela reportagem; consulte a legenda e a data na fonte."
-    },
     "n-2a9638d7fd13d09bdc03c92f": {
-      "src": "https://www.infobae.com/resizer/v2/UL7SQHMYBFBTFJ6534NWASYYYY.jpg?auth=92d71f40683057af154ac6552e685d4b60945d73eb40af2879c16ac946674a54&smart=true&width=400&height=225&quality=85",
+      "src": "https://www.infobae.com/resizer/v2/LWBENDYYLVF7JANSKMI2UNGIVU.jpg?auth=3f46490d00334b0f90ca28599bde3b50d546336319c660396fe807c97238045e&smart=true&width=400&height=225&quality=85",
       "url": "https://www.infobae.com/america/agencias/2027/01/02/arabia-saudi-confirma-ataque-irani-contra-embajada-de-eeuu-en-riad-que-causa-un-incendio/",
       "article": "https://www.infobae.com/america/agencias/2027/01/02/arabia-saudi-confirma-ataque-irani-contra-embajada-de-eeuu-en-riad-que-causa-un-incendio/",
       "equivalent": false,
@@ -83,21 +70,21 @@
       "archive": false,
       "desc": "Imagem indicada pela reportagem; consulte a legenda e a data na fonte."
     },
-    "n-8de8698b23d40d81ce823ecb": {
-      "src": "https://www.aljazeera.com/wp-content/uploads/2027/01/reuters_6b38693c-1798859068.jpg?resize=1920%2C1440",
-      "url": "https://www.aljazeera.com/news/2027/1/2/who-was-saeed-jalili-top-iranian-official-confirmed-dead-in-strikes",
-      "article": "https://www.aljazeera.com/news/2027/1/2/who-was-saeed-jalili-top-iranian-official-confirmed-dead-in-strikes",
+    "n-c1e0ee92b15dab2f2c522dfb": {
+      "src": "https://www.clarin.com/img/2027/01/02/W8WhmeRQ8_2000x1500__1.jpg",
+      "url": "https://www.clarin.com/mundo/lider-supremo-irani-ahmad-vahidi-acusado-atentado-amia-lista-objetivos-ataque-eeuu-israel_0_zw6TMKjpDF.html",
+      "article": "https://www.clarin.com/mundo/lider-supremo-irani-ahmad-vahidi-acusado-atentado-amia-lista-objetivos-ataque-eeuu-israel_0_zw6TMKjpDF.html",
       "equivalent": false,
       "origin": "publisher-linked",
       "verification": "http-confirmed",
-      "credit": "Fonte: www.aljazeera.com; autoria na origem",
+      "credit": "Fonte: www.clarin.com; autoria na origem",
       "license": "Direitos não verificados",
-      "licenseUrl": "https://www.aljazeera.com/news/2027/1/2/who-was-saeed-jalili-top-iranian-official-confirmed-dead-in-strikes",
+      "licenseUrl": "https://www.clarin.com/mundo/lider-supremo-irani-ahmad-vahidi-acusado-atentado-amia-lista-objetivos-ataque-eeuu-israel_0_zw6TMKjpDF.html",
       "archive": false,
       "desc": "Imagem indicada pela reportagem; consulte a legenda e a data na fonte."
     },
     "n-4fafc8489ce5c7db007cb5d2": {
-      "src": "https://wm.observador.pt/wm/l/https%3A%2F%2Fbordalo.observador.pt%2Fv2%2Frs%3Afill%3A770%3A403%2Fc%3A2000%3A1126%3Anowe%3A0%3A100%2Fq%3A70%2Ff%3Awebp%2Fplain%2Fhttps%3A%2F%2Fs3.observador.pt%2Fwp-content%2Fuploads%2F2027%2F01%2F02085934%2F48363510.jpg?layer=obstop:T",
+      "src": "https://bordalo.observador.pt/v2/rs:fill:900/c:2000:1126:nowe:0:100/q:70/f:webp/plain/https://s3.observador.pt/wp-content/uploads/2027/01/02085934/48363510.jpg",
       "url": "https://observador.pt/2027/01/02/pelo-menos-seis-mortos-no-bangladesh-em-protesto-de-apoiantes-da-ex-pm-sheikh-hasina/",
       "article": "https://observador.pt/2027/01/02/pelo-menos-seis-mortos-no-bangladesh-em-protesto-de-apoiantes-da-ex-pm-sheikh-hasina/",
       "equivalent": false,
@@ -109,34 +96,34 @@
       "archive": false,
       "desc": "Imagem indicada pela reportagem; consulte a legenda e a data na fonte."
     },
-    "n-a8aee1946e5ba94588e604ae": {
-      "src": "https://media.cnn.com/api/v1/images/stellar/prod/01-gettyimages-2302769939.JPG?c=16x9&q=w_800,c_fill",
-      "url": "https://www.cnn.com/2027/01/02/politics/democrats-election-officials-2028-battlegrounds",
-      "article": "https://www.cnn.com/2027/01/02/politics/democrats-election-officials-2028-battlegrounds",
+    "n-f1f46c5fdd0b51f603f4c778": {
+      "src": "https://cdn.tnonline.com.br/img/Artigo-Destaque/1180000/fogos-atingiram-o-publico-durante-o-reveillon-em-t-01186706-0-202701020842.jpg?xid=1897504",
+      "url": "https://tnonline.uol.com.br/noticias/parana/prefeitura-cobra-empresa-apos-fogos-atingirem-publico-e-ferirem-20-no-pr-1186706",
+      "article": "https://tnonline.uol.com.br/noticias/parana/prefeitura-cobra-empresa-apos-fogos-atingirem-publico-e-ferirem-20-no-pr-1186706",
       "equivalent": false,
       "origin": "publisher-linked",
       "verification": "http-confirmed",
-      "credit": "Fonte: www.cnn.com; autoria na origem",
+      "credit": "Fonte: tnonline.uol.com.br; autoria na origem",
       "license": "Direitos não verificados",
-      "licenseUrl": "https://www.cnn.com/2027/01/02/politics/democrats-election-officials-2028-battlegrounds",
+      "licenseUrl": "https://tnonline.uol.com.br/noticias/parana/prefeitura-cobra-empresa-apos-fogos-atingirem-publico-e-ferirem-20-no-pr-1186706",
       "archive": false,
       "desc": "Imagem indicada pela reportagem; consulte a legenda e a data na fonte."
     },
-    "n-61cbedccb53ceb901bd71744": {
-      "src": "https://www.estadao.com.br/resizer/v2/OJQ2LVGN6BGLNHAOCI562RCGWQ.jpg?quality=80&auth=021e4897d539e83234650eed90a28157245b788f2a17a3e8ff8ce55e22e98c9c&width=1200&height=1200&smart=true",
-      "url": "https://www.estadao.com.br/brasil/explosao-de-fogos-de-artificio-deixa-ao-menos-16-feridos-durante-reveillon-no-parana/",
-      "article": "https://tnonline.uol.com.br/noticias/cotidiano/explosao-de-fogos-de-artificio-deixa-ao-menos-16-feridos-durante-reveillon-no-parana-1186677",
-      "equivalent": true,
+    "n-35ad77520b215c8ae38fa922": {
+      "src": "https://veja.abril.com.br/wp-content/uploads/2026/11/GettyImages-1305490652.jpg?crop=1&resize=1212,909",
+      "url": "https://veja.abril.com.br/saude/covid-19-casos-graves-crescem-em-dez-estados-e-internacoes-continuam-em-alta-no-rio-de-janeiro-e-mato-grosso/",
+      "article": "https://veja.abril.com.br/saude/covid-19-casos-graves-crescem-em-dez-estados-e-internacoes-continuam-em-alta-no-rio-de-janeiro-e-mato-grosso/",
+      "equivalent": false,
       "origin": "publisher-linked",
       "verification": "http-confirmed",
-      "credit": "Fonte: www.estadao.com.br; autoria na origem",
+      "credit": "Fonte: veja.abril.com.br; autoria na origem",
       "license": "Direitos não verificados",
-      "licenseUrl": "https://www.estadao.com.br/brasil/explosao-de-fogos-de-artificio-deixa-ao-menos-16-feridos-durante-reveillon-no-parana/",
+      "licenseUrl": "https://veja.abril.com.br/saude/covid-19-casos-graves-crescem-em-dez-estados-e-internacoes-continuam-em-alta-no-rio-de-janeiro-e-mato-grosso/",
       "archive": false,
       "desc": "Imagem indicada pela reportagem; consulte a legenda e a data na fonte."
     },
     "n-31d03ceef9683345fb3b49d3": {
-      "src": "https://midias.em.com.br/_midias/jpg/2027/01/02/7562257-a18bbb29fa324d2c89d010e98d6e5388-68537594.jpg?20270102084104?20270102084104",
+      "src": "https://midias.em.com.br/_midias/jpg/2027/01/02/1600x900/1_7562257-a18bbb29fa324d2c89d010e98d6e5388-68537594.jpg?20270102084104?20270102084104",
       "url": "https://www.em.com.br/nacional/2027/01/7562257-humorista-nilton-pinto-esta-internado-em-estado-grave-na-uti.html",
       "article": "https://www.em.com.br/nacional/2027/01/7562257-humorista-nilton-pinto-esta-internado-em-estado-grave-na-uti.html",
       "equivalent": false,
@@ -149,7 +136,7 @@
       "desc": "Imagem indicada pela reportagem; consulte a legenda e a data na fonte."
     },
     "n-d62e3fecb867207cd6994b89": {
-      "src": "https://www.otempo.com.br/content/dam/otempo/editorias/brasil/2027/1/1/brasil-goias-infeccao-bacteria-1798837673.png",
+      "src": "https://www.otempo.com.br/adobe/dynamicmedia/deliver/dm-aid--809586d9-e284-4fb3-b620-2bc52d85d29a/brasil-goias-infeccao-bacteria-1798837673.png?quality=90&preferwebp=true&width=1200&height=630",
       "url": "https://www.otempo.com.br/brasil/2027/1/1/goias-investiga-14-mortes-de-bebes-e-criancas-apos-suspeita-de-surto-de-bacteria",
       "article": "https://www.otempo.com.br/brasil/2027/1/1/goias-investiga-14-mortes-de-bebes-e-criancas-apos-suspeita-de-surto-de-bacteria",
       "equivalent": false,
@@ -161,34 +148,34 @@
       "archive": false,
       "desc": "Imagem indicada pela reportagem; consulte a legenda e a data na fonte."
     },
-    "n-35ad77520b215c8ae38fa922": {
-      "src": "https://veja.abril.com.br/wp-content/uploads/2026/11/GettyImages-1305490652.jpg?quality=70&strip=info&resize=1200,630&crop=1",
-      "url": "https://veja.abril.com.br/saude/covid-19-casos-graves-crescem-em-dez-estados-e-internacoes-continuam-em-alta-no-rio-de-janeiro-e-mato-grosso/",
-      "article": "https://veja.abril.com.br/saude/covid-19-casos-graves-crescem-em-dez-estados-e-internacoes-continuam-em-alta-no-rio-de-janeiro-e-mato-grosso/",
+    "n-3a074eff39ac0466fb9700f1": {
+      "src": "https://midias.correiobraziliense.com.br/_midias/jpg/2026/12/20/675x450/1_sales-web-68473225.jpg",
+      "url": "https://www.correiobraziliense.com.br/esportes/2027/01/7562064-arthur-sales-morre-aos-24-anos-apos-grave-lesao-em-treino-na-africa-do-sul.html",
+      "article": "https://www.correiobraziliense.com.br/esportes/2027/01/7562064-arthur-sales-morre-aos-24-anos-apos-grave-lesao-em-treino-na-africa-do-sul.html",
       "equivalent": false,
       "origin": "publisher-linked",
       "verification": "http-confirmed",
-      "credit": "Fonte: veja.abril.com.br; autoria na origem",
+      "credit": "Fonte: www.correiobraziliense.com.br; autoria na origem",
       "license": "Direitos não verificados",
-      "licenseUrl": "https://veja.abril.com.br/saude/covid-19-casos-graves-crescem-em-dez-estados-e-internacoes-continuam-em-alta-no-rio-de-janeiro-e-mato-grosso/",
+      "licenseUrl": "https://www.correiobraziliense.com.br/esportes/2027/01/7562064-arthur-sales-morre-aos-24-anos-apos-grave-lesao-em-treino-na-africa-do-sul.html",
       "archive": false,
       "desc": "Imagem indicada pela reportagem; consulte a legenda e a data na fonte."
     },
-    "n-21e31dda3e46a217f4afce5e": {
-      "src": "https://s2-g1.glbimg.com/UySLbmk6zZSsejQ3GOnlRANnD0c=/2000x0/filters:format(jpeg)/https://i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2027/K/G/XFv7rbRkuilGx4xZDDOA/colagem-1798846292459.jpg",
-      "url": "https://g1.globo.com/pr/parana/noticia/2027/01/02/condutor-que-provocou-acidente-com-morte-na-br-376-admite-que-ingeriu-bebida-alcoolica-antes-de-dirigir-tomei-duas-cervejas-em-casa.ghtml",
-      "article": "https://g1.globo.com/pr/parana/noticia/2027/01/02/condutor-que-provocou-acidente-com-morte-na-br-376-admite-que-ingeriu-bebida-alcoolica-antes-de-dirigir-tomei-duas-cervejas-em-casa.ghtml",
+    "n-b08f3c032aab22e30c5d7ca2": {
+      "src": "https://media.gazetadopovo.com.br/2026/11/03183731/luiz-fux-stf.jpg",
+      "url": "https://www.gazetadopovo.com.br/republica/fux-propoe-fim-das-turmas-do-stf-e-exigencia-de-oito-votos-para-aprovar-liminares/",
+      "article": "https://www.gazetadopovo.com.br/republica/fux-propoe-fim-das-turmas-do-stf-e-exigencia-de-oito-votos-para-aprovar-liminares/",
       "equivalent": false,
       "origin": "publisher-linked",
       "verification": "http-confirmed",
-      "credit": "Fonte: g1.globo.com; autoria na origem",
+      "credit": "Fonte: www.gazetadopovo.com.br; autoria na origem",
       "license": "Direitos não verificados",
-      "licenseUrl": "https://g1.globo.com/pr/parana/noticia/2027/01/02/condutor-que-provocou-acidente-com-morte-na-br-376-admite-que-ingeriu-bebida-alcoolica-antes-de-dirigir-tomei-duas-cervejas-em-casa.ghtml",
+      "licenseUrl": "https://www.gazetadopovo.com.br/republica/fux-propoe-fim-das-turmas-do-stf-e-exigencia-de-oito-votos-para-aprovar-liminares/",
       "archive": false,
       "desc": "Imagem indicada pela reportagem; consulte a legenda e a data na fonte."
     },
     "n-2eea1a688494770661eda38a": {
-      "src": "https://www.aljazeera.com/wp-content/uploads/2026/12/AP26338711310301-1797305682.jpg?resize=1920%2C1440",
+      "src": "https://www.aljazeera.com/wp-content/uploads/2026/12/AP26338711310301-1797305682.jpg?resize=1920%2C1080",
       "url": "https://www.aljazeera.com/news/2027/1/2/colombias-president-says-strike-on-drug-trafficking-group-kills-31",
       "article": "https://www.aljazeera.com/news/2027/1/2/colombias-president-says-strike-on-drug-trafficking-group-kills-31",
       "equivalent": false,
@@ -200,8 +187,21 @@
       "archive": false,
       "desc": "Imagem indicada pela reportagem; consulte a legenda e a data na fonte."
     },
+    "n-f4e9c988c87e6b7e0cfaee9d": {
+      "src": "https://imagenes2.eltiempo.com/files/image_1200_675/files/fp/uploads/2027/01/02/6b38959ee834a.r_d.111-204-0.jpeg",
+      "url": "https://www.eltiempo.com/mundo/medio-oriente/cancilleria-pide-a-colombianos-evitar-viajes-a-medio-oriente-por-situacion-de-seguridad-y-publica-numeros-de-emergencia-3613204",
+      "article": "https://www.eltiempo.com/mundo/medio-oriente/cancilleria-pide-a-colombianos-evitar-viajes-a-medio-oriente-por-situacion-de-seguridad-y-publica-numeros-de-emergencia-3613204",
+      "equivalent": false,
+      "origin": "publisher-linked",
+      "verification": "http-confirmed",
+      "credit": "Fonte: www.eltiempo.com; autoria na origem",
+      "license": "Direitos não verificados",
+      "licenseUrl": "https://www.eltiempo.com/mundo/medio-oriente/cancilleria-pide-a-colombianos-evitar-viajes-a-medio-oriente-por-situacion-de-seguridad-y-publica-numeros-de-emergencia-3613204",
+      "archive": false,
+      "desc": "Imagem indicada pela reportagem; consulte a legenda e a data na fonte."
+    },
     "n-dbadd686f0cfd7ec0b3e2e41": {
-      "src": "https://bordalo.observador.pt/v2/rs:fill:770:403/c:770:433:nowe:0:0/q:70/plain/https://s3.observador.pt/wp-content/uploads/2021/04/13110229/770-podcast-especiais-radio-observador.jpg",
+      "src": "https://bordalo.observador.pt/v2/rs:fill:900/c:770:433:nowe:0:0/q:70/f:webp/plain/https://s3.observador.pt/wp-content/uploads/2021/04/13110229/770-podcast-especiais-radio-observador.jpg",
       "url": "https://observador.pt/programas/emissao-especial/eua-e-irao-ataque-reflete-o-desespero-de-donald-trump/",
       "article": "https://observador.pt/programas/emissao-especial/eua-e-irao-ataque-reflete-o-desespero-de-donald-trump/",
       "equivalent": false,
@@ -214,7 +214,7 @@
       "desc": "Imagem indicada pela reportagem; consulte a legenda e a data na fonte."
     },
     "n-cd2c15a3baa7f90f5df9569b": {
-      "src": "https://www.infobae.com/resizer/v2/UQP72UGEZNGAXFIAVPIT6APC4Y.jpg?auth=9b754bae32b55490a70f2a3a6f2cc8ba82ac0d75bbfcc673e64b49991c243d59&smart=true&width=400&height=225&quality=85",
+      "src": "https://www.infobae.com/resizer/v2/MD4AYR437JHUZJ4UDXSNC7SWOQ.jpg?auth=9373ada40c7889ac1110ad60d61ff114d610a3b3b30cb27ace0b1bcc93c7aead&smart=true&width=400&height=225&quality=85",
       "url": "https://www.infobae.com/espana/agencias/2027/01/02/el-psoe-exige-a-feijoo-que-aclare-que-derechos-sacrifica-con-vox-para-su-investidura/",
       "article": "https://www.infobae.com/espana/agencias/2027/01/02/el-psoe-exige-a-feijoo-que-aclare-que-derechos-sacrifica-con-vox-para-su-investidura/",
       "equivalent": false,
@@ -226,16 +226,16 @@
       "archive": false,
       "desc": "Imagem indicada pela reportagem; consulte a legenda e a data na fonte."
     },
-    "n-f4e9c988c87e6b7e0cfaee9d": {
-      "src": "https://imagenes2.eltiempo.com/files/og_thumbnail/files/fp/uploads/2027/01/02/6b38959ee834a.r_d.111-204-6250.jpeg",
-      "url": "https://www.eltiempo.com/mundo/medio-oriente/cancilleria-pide-a-colombianos-evitar-viajes-a-medio-oriente-por-situacion-de-seguridad-y-publica-numeros-de-emergencia-3613204",
-      "article": "https://www.eltiempo.com/mundo/medio-oriente/cancilleria-pide-a-colombianos-evitar-viajes-a-medio-oriente-por-situacion-de-seguridad-y-publica-numeros-de-emergencia-3613204",
+    "n-6aa51b27960f135ae3f7343e": {
+      "src": "https://s.rfi.fr/media/display/bbc0bb46-0696-11f2-b7d4-59ec80bf33d0/w:1280/p:16x9/AP26365699949549.jpg",
+      "url": "https://www.rfi.fr/fr/am%C3%A9riques/20270102-cuba-apr%C3%A8s-la-frappe-am%C3%A9ricaine-les-opposants-craignent-un-durcissement-de-la-r%C3%A9pression",
+      "article": "https://www.rfi.fr/fr/am%C3%A9riques/20270102-cuba-apr%C3%A8s-la-frappe-am%C3%A9ricaine-les-opposants-craignent-un-durcissement-de-la-r%C3%A9pression",
       "equivalent": false,
       "origin": "publisher-linked",
       "verification": "http-confirmed",
-      "credit": "Fonte: www.eltiempo.com; autoria na origem",
+      "credit": "Fonte: www.rfi.fr; autoria na origem",
       "license": "Direitos não verificados",
-      "licenseUrl": "https://www.eltiempo.com/mundo/medio-oriente/cancilleria-pide-a-colombianos-evitar-viajes-a-medio-oriente-por-situacion-de-seguridad-y-publica-numeros-de-emergencia-3613204",
+      "licenseUrl": "https://www.rfi.fr/fr/am%C3%A9riques/20270102-cuba-apr%C3%A8s-la-frappe-am%C3%A9ricaine-les-opposants-craignent-un-durcissement-de-la-r%C3%A9pression",
       "archive": false,
       "desc": "Imagem indicada pela reportagem; consulte a legenda e a data na fonte."
     }
